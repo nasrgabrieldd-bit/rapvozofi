@@ -15,9 +15,9 @@ while any(fila.values()):
     else:
         q=[q for q in rot if fila[q]][0]; ordem.append(fila[q].popleft()); prev=q
 ix={d['id']:i for i,d in enumerate(ordem)}; a,b=ix['yt_009'],ix['yt_003']; ordem[a],ordem[b]=ordem[b],ordem[a]
-dias=[]; d0=dt.date(2026,12,3)
+dias=[]; d0=dt.date(2026,12,2)
 while len(dias)<39:
-    if d0.weekday() in (1,3,5): dias.append(d0)
+    dias.append(d0)
     d0+=dt.timedelta(days=1)
 DS=['seg','ter','qua','qui','sex','sáb','dom']
 o=[];A=o.append
@@ -45,7 +45,7 @@ A("### CAPA (y00_capa.png) — base da miniatura do YouTube\n"
 A("### CENA LARGA (y01 a y03)\n- PNG **1600 × 900**, fundo transparente, a cena dentro de uma folha de papel rasgado horizontal (bordas irregulares).\n- Pessoas só fictícias, de costas, em silhueta ou de longe.\n")
 A("### RECORTE (y04 a y06)\n- PNG com fundo transparente, lado maior **1400 px**, objeto recortado com borda branca de ~12 px, como figurinha de papel.\n")
 A("### Regras para todas\n1. Nenhum texto legível, número, placa, logo, capa de disco real ou marca (nem gramofone do Grammy, nem estatueta do Oscar, nem anéis olímpicos).\n2. Nenhuma pessoa real identificável. Crianças e público só de costas ou de longe.\n3. Transparência real (canal alfa) em CENA LARGA e RECORTE.\n4. Não desenhe setas, títulos ou molduras de texto: isso entra na edição.\n\n**Onde salvar:** `rapvoz_youtube/<id>/imagens/<arquivo>.png` + `manifest.md` + `preview.png`.\n\n---\n")
-A("## 2. Calendário (terça, quinta e sábado, 19h)\n")
+A("## 2. Calendário (todo dia, 16h)\n")
 A("| Data | ID | Quadro | Título provisório |\n|---|---|---|---|")
 for d,dia in zip(ordem,dias): A(f"| {DS[dia.weekday()]} {dia.strftime('%d/%m/%Y')} | {d['id']} | {QN[d['q']]} | {d['titulo']} |")
 A("\n---\n## 3. Pedidos de imagem (39 vídeos)\n")
