@@ -63,45 +63,45 @@ Este pedido é meu. Quero que você execute as instruções do arquivo anexo "ra
 
 | Data | ID | Quadro | Título provisório |
 |---|---|---|---|
-| ter 15/12/2026 | yt_002 | Por trás da faixa | Diário de um Detento e Negro Drama: as histórias por trás de dois clássicos |
-| qui 17/12/2026 | yt_028 | Do Bronx pro mundo | 11 de agosto de 1973: a festa que criou o hip-hop |
-| sáb 19/12/2026 | yt_008 | Por trás da faixa | Emicida e AmarElo: Belchior, Ismália e Principia |
-| ter 22/12/2026 | yt_021 | Quebrada que transforma | CUFA e AfroReggae: o hip-hop que transformou o Rio |
-| qui 24/12/2026 | yt_003 | Raiz | Estação São Bento: onde o hip-hop paulistano nasceu |
-| sáb 26/12/2026 | yt_001 | Raiz | Racionais MC's: do Consciência Black ao Sobrevivendo no Inferno |
-| ter 29/12/2026 | yt_010 | Por trás da faixa | Criolo e Não Existe Amor em SP |
-| qui 31/12/2026 | yt_029 | Do Bronx pro mundo | Rapper's Delight e Sylvia Robinson: o primeiro hit do rap |
-| sáb 02/01/2027 | yt_022 | Quebrada que transforma | Batalhas de rima: Santa Cruz, Aldeia, Duelo de MCs e o freestyle |
-| ter 05/01/2027 | yt_035 | Mulheres no mic | Pioneiras do rap brasileiro: Sharylaine, Dina Di, Nega Gizza e Negra Li |
-| qui 07/01/2027 | yt_023 | Quebrada que transforma | Saraus e slams: a poesia que nasceu no bar e na praça |
-| sáb 09/01/2027 | yt_016 | Você sabia? | Rap, MC, hip-hop: de onde vêm essas palavras |
-| ter 12/01/2027 | yt_009 | Por trás da faixa | Emicida antes de AmarElo: Passarinhos, Boa Esperança e Mandume |
-| qui 14/01/2027 | yt_011 | Por trás da faixa | Gabriel o Pensador: o rap que fez perguntas ao Brasil |
-| sáb 16/01/2027 | yt_030 | Do Bronx pro mundo | Grandmaster Flash: The Message e o Hall da Fama do Rock |
-| ter 19/01/2027 | yt_036 | Mulheres no mic | Rainhas do rap americano: MC Lyte, Queen Latifah e Salt-N-Pepa |
-| qui 21/01/2027 | yt_024 | Quebrada que transforma | LAB Fantasma: como uma camiseta virou empresa |
-| sáb 23/01/2027 | yt_017 | Você sabia? | Os elementos do hip-hop e a Zulu Nation |
-| ter 26/01/2027 | yt_004 | Raiz | Antes do rap nacional: bailes black, rádio e o primeiro disco |
-| qui 28/01/2027 | yt_012 | Por trás da faixa | Baco Exu do Blues: Bluesman e o prêmio em Cannes |
-| sáb 30/01/2027 | yt_031 | Do Bronx pro mundo | Run-DMC: o dia em que o rap derrubou o muro do rock |
-| ter 02/02/2027 | yt_037 | Mulheres no mic | Lauryn Hill e Missy Elliott: duas mulheres que mudaram o rap |
-| qui 04/02/2027 | yt_025 | Quebrada que transforma | Rap além do eixo: GOG em Brasília e Brô MC's em Dourados |
-| sáb 06/02/2027 | yt_018 | Você sabia? | Como nasce uma batida: sample, scratch, beatbox, boom bap e trap |
-| ter 09/02/2027 | yt_005 | Raiz | As posses e a Casa do Hip Hop: quando o hip-hop virou escola |
-| qui 11/02/2027 | yt_013 | Por trás da faixa | Dear Mama e Juicy: dois clássicos dos anos 90 |
-| sáb 13/02/2027 | yt_032 | Do Bronx pro mundo | Breaking: do papelão no Bronx às Olimpíadas |
-| ter 16/02/2027 | yt_038 | Mulheres no mic | Cardi B e Doechii: as mulheres no topo do Grammy de rap |
-| qui 18/02/2027 | yt_026 | Quebrada que transforma | Rappers que investiram na quebrada: Nipsey Hussle, Chance the Rapper e Jay-Z |
-| sáb 20/02/2027 | yt_019 | Você sabia? | Rap no Grammy: do boicote de 1989 aos recordes |
-| ter 23/02/2027 | yt_006 | Raiz | Sabotage: o rap que entrou no cinema |
-| qui 25/02/2027 | yt_014 | Por trás da faixa | Kendrick Lamar: Alright, DAMN. e o Pulitzer |
-| sáb 27/02/2027 | yt_033 | Do Bronx pro mundo | Os filmes e a TV que espalharam o hip-hop: Wild Style, Beat Street e Yo! MTV Raps |
-| ter 02/03/2027 | yt_039 | Mulheres no mic | Nova geração: Flora Matos, Tássia Reis, Drik Barbosa e Tasha & Tracie |
-| qui 04/03/2027 | yt_027 | Quebrada que transforma | Hip-hop que salva vidas: Hip Hop Public Health e Nas em Harvard |
-| sáb 06/03/2027 | yt_020 | Você sabia? | O rap ganhou os palcos: Broadway, Kennedy Center e o Hall da Fama dos Compositores |
-| ter 09/03/2027 | yt_007 | Raiz | Rappin' Hood e o samba no rap |
-| qui 11/03/2027 | yt_015 | Por trás da faixa | Lose Yourself: como o rap chegou ao Oscar |
-| sáb 13/03/2027 | yt_034 | Do Bronx pro mundo | Super Bowl 2022: o hip-hop no maior palco dos EUA |
+| qui 03/12/2026 | yt_002 | Por trás da faixa | Diário de um Detento e Negro Drama: as histórias por trás de dois clássicos |
+| sáb 05/12/2026 | yt_028 | Do Bronx pro mundo | 11 de agosto de 1973: a festa que criou o hip-hop |
+| ter 08/12/2026 | yt_008 | Por trás da faixa | Emicida e AmarElo: Belchior, Ismália e Principia |
+| qui 10/12/2026 | yt_021 | Quebrada que transforma | CUFA e AfroReggae: o hip-hop que transformou o Rio |
+| sáb 12/12/2026 | yt_003 | Raiz | Estação São Bento: onde o hip-hop paulistano nasceu |
+| ter 15/12/2026 | yt_001 | Raiz | Racionais MC's: do Consciência Black ao Sobrevivendo no Inferno |
+| qui 17/12/2026 | yt_010 | Por trás da faixa | Criolo e Não Existe Amor em SP |
+| sáb 19/12/2026 | yt_029 | Do Bronx pro mundo | Rapper's Delight e Sylvia Robinson: o primeiro hit do rap |
+| ter 22/12/2026 | yt_022 | Quebrada que transforma | Batalhas de rima: Santa Cruz, Aldeia, Duelo de MCs e o freestyle |
+| qui 24/12/2026 | yt_035 | Mulheres no mic | Pioneiras do rap brasileiro: Sharylaine, Dina Di, Nega Gizza e Negra Li |
+| sáb 26/12/2026 | yt_023 | Quebrada que transforma | Saraus e slams: a poesia que nasceu no bar e na praça |
+| ter 29/12/2026 | yt_016 | Você sabia? | Rap, MC, hip-hop: de onde vêm essas palavras |
+| qui 31/12/2026 | yt_009 | Por trás da faixa | Emicida antes de AmarElo: Passarinhos, Boa Esperança e Mandume |
+| sáb 02/01/2027 | yt_011 | Por trás da faixa | Gabriel o Pensador: o rap que fez perguntas ao Brasil |
+| ter 05/01/2027 | yt_030 | Do Bronx pro mundo | Grandmaster Flash: The Message e o Hall da Fama do Rock |
+| qui 07/01/2027 | yt_036 | Mulheres no mic | Rainhas do rap americano: MC Lyte, Queen Latifah e Salt-N-Pepa |
+| sáb 09/01/2027 | yt_024 | Quebrada que transforma | LAB Fantasma: como uma camiseta virou empresa |
+| ter 12/01/2027 | yt_017 | Você sabia? | Os elementos do hip-hop e a Zulu Nation |
+| qui 14/01/2027 | yt_004 | Raiz | Antes do rap nacional: bailes black, rádio e o primeiro disco |
+| sáb 16/01/2027 | yt_012 | Por trás da faixa | Baco Exu do Blues: Bluesman e o prêmio em Cannes |
+| ter 19/01/2027 | yt_031 | Do Bronx pro mundo | Run-DMC: o dia em que o rap derrubou o muro do rock |
+| qui 21/01/2027 | yt_037 | Mulheres no mic | Lauryn Hill e Missy Elliott: duas mulheres que mudaram o rap |
+| sáb 23/01/2027 | yt_025 | Quebrada que transforma | Rap além do eixo: GOG em Brasília e Brô MC's em Dourados |
+| ter 26/01/2027 | yt_018 | Você sabia? | Como nasce uma batida: sample, scratch, beatbox, boom bap e trap |
+| qui 28/01/2027 | yt_005 | Raiz | As posses e a Casa do Hip Hop: quando o hip-hop virou escola |
+| sáb 30/01/2027 | yt_013 | Por trás da faixa | Dear Mama e Juicy: dois clássicos dos anos 90 |
+| ter 02/02/2027 | yt_032 | Do Bronx pro mundo | Breaking: do papelão no Bronx às Olimpíadas |
+| qui 04/02/2027 | yt_038 | Mulheres no mic | Cardi B e Doechii: as mulheres no topo do Grammy de rap |
+| sáb 06/02/2027 | yt_026 | Quebrada que transforma | Rappers que investiram na quebrada: Nipsey Hussle, Chance the Rapper e Jay-Z |
+| ter 09/02/2027 | yt_019 | Você sabia? | Rap no Grammy: do boicote de 1989 aos recordes |
+| qui 11/02/2027 | yt_006 | Raiz | Sabotage: o rap que entrou no cinema |
+| sáb 13/02/2027 | yt_014 | Por trás da faixa | Kendrick Lamar: Alright, DAMN. e o Pulitzer |
+| ter 16/02/2027 | yt_033 | Do Bronx pro mundo | Os filmes e a TV que espalharam o hip-hop: Wild Style, Beat Street e Yo! MTV Raps |
+| qui 18/02/2027 | yt_039 | Mulheres no mic | Nova geração: Flora Matos, Tássia Reis, Drik Barbosa e Tasha & Tracie |
+| sáb 20/02/2027 | yt_027 | Quebrada que transforma | Hip-hop que salva vidas: Hip Hop Public Health e Nas em Harvard |
+| ter 23/02/2027 | yt_020 | Você sabia? | O rap ganhou os palcos: Broadway, Kennedy Center e o Hall da Fama dos Compositores |
+| qui 25/02/2027 | yt_007 | Raiz | Rappin' Hood e o samba no rap |
+| sáb 27/02/2027 | yt_015 | Por trás da faixa | Lose Yourself: como o rap chegou ao Oscar |
+| ter 02/03/2027 | yt_034 | Do Bronx pro mundo | Super Bowl 2022: o hip-hop no maior palco dos EUA |
 
 ---
 ## 3. Pedidos de imagem (39 vídeos)

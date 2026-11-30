@@ -15,7 +15,7 @@ while any(fila.values()):
     else:
         q=[q for q in rot if fila[q]][0]; ordem.append(fila[q].popleft()); prev=q
 ix={d['id']:i for i,d in enumerate(ordem)}; a,b=ix['yt_009'],ix['yt_003']; ordem[a],ordem[b]=ordem[b],ordem[a]
-dias=[]; d0=dt.date(2026,12,15)
+dias=[]; d0=dt.date(2026,12,3)
 while len(dias)<39:
     if d0.weekday() in (1,3,5): dias.append(d0)
     d0+=dt.timedelta(days=1)
