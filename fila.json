@@ -37,8 +37,9 @@
     "via": "publer"
    },
    "youtube": {
-    "status": "pendente",
-    "data_hora": null
+    "status": "agendado",
+    "data_hora": "2026-12-24 13:00",
+    "post_id": 11578
    }
   },
   {
@@ -51,8 +52,9 @@
     "via": "publer"
    },
    "youtube": {
-    "status": "pendente",
-    "data_hora": null
+    "status": "agendado",
+    "data_hora": "2026-12-25 13:00",
+    "post_id": 11579
    }
   },
   {
@@ -65,8 +67,9 @@
     "via": "publer"
    },
    "youtube": {
-    "status": "pendente",
-    "data_hora": null
+    "status": "agendado",
+    "data_hora": "2026-12-26 13:00",
+    "post_id": 11580
    }
   },
   {
