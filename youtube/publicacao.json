@@ -9,7 +9,9 @@
    "fica_publico": "2026-12-02 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_002_mini.jpg",
    "video_id": "8tWGLEG88fU",
-   "miniatura": "ok"
+   "miniatura": "ok",
+   "playlist": "PLQfXbnU9Duas",
+   "playlist_status": "ok (via API)"
   },
   {
    "id": "yt_008",
@@ -18,7 +20,9 @@
    "fica_publico": "2026-12-01 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_008_mini.jpg",
    "video_id": "z98t6xQyxWU",
-   "miniatura": "ok"
+   "miniatura": "ok",
+   "playlist": "PLQfXbnU9Duas",
+   "playlist_status": "ok (via API)"
   },
   {
    "id": "yt_028",
@@ -27,7 +31,9 @@
    "fica_publico": "2026-12-03 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_028_mini.jpg",
    "video_id": null,
-   "miniatura": "pendente"
+   "miniatura": "pendente",
+   "playlist": "PLa3iAKvu1DVc",
+   "playlist_status": "no agendamento"
   },
   {
    "id": "yt_021",
@@ -36,7 +42,9 @@
    "fica_publico": "2026-12-04 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_021_mini.jpg",
    "video_id": null,
-   "miniatura": "pendente"
+   "miniatura": "pendente",
+   "playlist": "PLJJh6Sh3cW2g",
+   "playlist_status": "no agendamento"
   },
   {
    "id": "yt_003",
@@ -45,7 +53,9 @@
    "fica_publico": "2026-12-05 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_003_mini.jpg",
    "video_id": null,
-   "miniatura": "pendente"
+   "miniatura": "pendente",
+   "playlist": "PLdJnd0BfBJvw",
+   "playlist_status": "no agendamento"
   },
   {
    "id": "yt_001",
@@ -54,7 +64,9 @@
    "fica_publico": "2026-12-06 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_001_mini.jpg",
    "video_id": null,
-   "miniatura": "pendente"
+   "miniatura": "pendente",
+   "playlist": "PLdJnd0BfBJvw",
+   "playlist_status": "no agendamento"
   },
   {
    "id": "yt_010",
@@ -63,7 +75,9 @@
    "fica_publico": "2026-12-07 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_010_mini.jpg",
    "video_id": null,
-   "miniatura": "pendente"
+   "miniatura": "pendente",
+   "playlist": "PLQfXbnU9Duas",
+   "playlist_status": "no agendamento"
   },
   {
    "id": "esp_01",
@@ -72,7 +86,9 @@
    "fica_publico": "2026-12-07 15:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/esp_01_mini.jpg",
    "video_id": null,
-   "miniatura": "pendente"
+   "miniatura": "pendente",
+   "playlist": "PLbPqNaS3KoQA",
+   "playlist_status": "no agendamento"
   },
   {
    "id": "yt_029",
@@ -81,8 +97,23 @@
    "fica_publico": "2026-12-08 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_029_mini.jpg",
    "video_id": null,
-   "miniatura": "pendente"
+   "miniatura": "pendente",
+   "playlist": "PLa3iAKvu1DVc",
+   "playlist_status": "no agendamento"
   }
  ],
- "regra_horarios": "Longos às 13h; especiais (seg, qua, sex e dom) às 15h."
+ "regra_horarios": "Longos às 13h; especiais (seg, qua, sex e dom) às 15h.",
+ "playlists": {
+  "raiz": "PLdJnd0BfBJvw",
+  "por_tras_da_faixa": "PLQfXbnU9Duas",
+  "do_bronx_pro_mundo": "PLa3iAKvu1DVc",
+  "quebrada_que_transforma": "PLJJh6Sh3cW2g",
+  "mulheres_no_mic": "PLPN5BTWQvM1Q",
+  "voce_sabia": "PLIzh5l6wFV-0",
+  "linha_do_rap": "PLbPqNaS3KoQA",
+  "destino_rap": "PLBDalyHxj94I",
+  "mito_ou_fato": "PLCRnuUlNrb9c",
+  "caderno_do_rap": "PLJQ2J5gLYXSc"
+ },
+ "regra_playlists": "Todo longo/especial agendado leva platform_options.playlist_id da playlist do seu quadro. Shorts ficam fora."
 }
