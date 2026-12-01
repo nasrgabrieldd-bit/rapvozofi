@@ -3,7 +3,7 @@
 Ideias guardadas para os próximos lotes (lote 4 em diante), anotadas em 01/12/2026.
 Serve para Shorts e longos. Um longo também pode ser cortado em Shorts depois.
 
-**Regra de ouro:** Wikipedia não é fonte. nenhum fato entra sem checagem tripla em fontes confiáveis (jornais,
+**Regra de ouro:** Wikipedia não é fonte. Nenhum fato entra sem checagem tripla em fontes confiáveis (jornais,
 revistas, órgãos oficiais, editoras, academia). Na dúvida, não falar. Nunca falar mal de ninguém.
 Personagens de filme e série protegidos (Marvel, Disney etc.) não aparecem nas imagens.
 Tudo abaixo é pauta candidata e precisa de checagem antes de virar roteiro.
