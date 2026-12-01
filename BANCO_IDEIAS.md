@@ -92,3 +92,104 @@ Regras próprias da série:
   e citar só o nome da faixa e do disco.
 - Explicar a referência original (o mito da caverna, o livro, o filme) com fontes próprias.
 - Funciona em Short (1 referência por vídeo) e em longo (a faixa inteira, referência por referência).
+
+---
+
+# Fontes checadas (01/12/2026)
+
+Legenda: ✅ fato central confirmado em 3 ou mais fontes independentes · ⚠️ confirmado, mas com divergência
+ou detalhe a acertar · 🔎 só a base confirmada; o resto precisa de pesquisa no roteiro.
+Antes de virar roteiro, reconferir números e datas.
+
+## Fontes confiáveis por tipo
+- **Cinema e TV:** Mostra de SP (mostra.org), Festival de Roterdã (iffr.com), Netflix (about.netflix.com e media.netflix.com),
+  History.com, BFI, Criterion, AFI Catalog, Television Academy, Academia do Oscar.
+  Imprensa: Rolling Stone (EUA e Brasil), NPR, Billboard, Variety, Hollywood Reporter, Omelete, AdoroCinema (só ficha técnica).
+- **Moda:** Business of Fashion, NPR, AP, Fast Company, Rock & Roll Hall of Fame, Guinness, MoPOP, Vogue e CBS para o Met Gala.
+  Academia: monografias da ECA-USP (moda e periferia), Revista Iara (Senac), Agência Pública.
+- **Letras e referências:** o próprio artista (entrevistas na Rolling Stone Brasil, Billboard Brasil, podcasts e vídeos oficiais),
+  anotações verificadas do artista no Genius e artigos acadêmicos (SciELO, revistas da USP, Unicamp, UFU, Unifesp).
+  As páginas de "significado" do Letras.mus.br são texto da redação deles, não do artista: servem de pista, nunca de prova de intenção.
+- **Evitar como fonte:** Brainly, blogs pessoais, Recanto das Letras, Wikipedia sozinha (só serve para achar as fontes originais).
+
+## Série 1: Rap nas telas
+1. ✅ **Antônia**: filme de Tata Amaral; Negra Li, Leilah Moreno, Quelynah e Cindy; Brasilândia; virou série da Globo; Thaíde no elenco.
+   Fontes: Mostra de SP (48.mostra.org), IFFR, Guia da Semana, IMDb (série 2006–2007). Estreou em festival em 2006 e no cinema em fev/2007.
+2. ✅ **Carandiru (2003)**: Sabotage fez o Fuinha; foi o último filme dele, que morreu antes da estreia.
+   Fontes: AdoroCinema (curiosidades), Mostra de SP, Catraca Livre, Outras Palavras/Brasil de Fato.
+3. ✅ **Racionais: Das Ruas de São Paulo pro Mundo**: direção de Juliana Vicente (Preta Portê); 46ª Mostra (31/10/2022); Netflix em 16/11/2022.
+   Fontes: Rolling Stone Brasil, Omelete, ELLE Brasil, Olhar Digital, TecMundo.
+4. ✅ **Sabotage: Maestro do Canão**: direção de Ivan 13P (Ivan Vale Ferreira); estreia em 2015; cerca de 30 entrevistas.
+   Fontes: Rolling Stone Brasil (2 matérias), AdoroCinema, Catraca Livre, Outras Palavras/Brasil de Fato.
+5. ⚠️ **Falcão: Meninos do Tráfico**: MV Bill e Celso Athayde, produção da CUFA, 58 min, exibido no Fantástico.
+   Fontes: O Globo (clipping do Senado), Senado Federal, USP, UFES, UERJ, SciELO.
+   Divergência: a maioria das fontes diz 19/03/2006; um artigo da UFF diz maio/2006. Usar 19/03/2006.
+   Tema sensível: tratar com cuidado e sem sensacionalismo.
+6. ⚠️ **Sintonia**: criada por KondZilla; Netflix em 9/08/2019.
+   Fontes: Netflix (release), Omelete, Folha PE, Estado de Minas.
+   A série é mais funk que rap; prioridade baixa. Substituir por *AmarElo: É Tudo Pra Ontem* se precisar.
+7. ⚠️ **Manos e Minas (TV Cultura)**: estreou como programa com Rappin' Hood; depois apresentado por Thaíde, Max B.O., Anelis Assumpção
+   e Roberta Estrela D'Alva; produção encerrada em 2019.
+   Fontes: Le Monde Diplomatique Brasil, Grandes Nomes da Propaganda, Alma Preta, JB (2008).
+   A checar: se começou como quadro do Metrópolis e em que ano (uma fonte diz 1993).
+8. ✅ **Boyz n the Hood (1991)**: estreia de Ice Cube no cinema; John Singleton, aos 24 anos, foi o primeiro negro e o mais jovem
+   indicado ao Oscar de direção.
+   Fontes: History.com, BFI, Criterion, Essence, ABC/GMA.
+9. ✅ **Juice (1992)**: estreia de Tupac no cinema (como Bishop); estreia de Ernest Dickerson como diretor; lançado em 17/01/1992.
+   Fontes: AFI Catalog, Yahoo/entrevista com Dickerson, Essence, Tidal, Hollywood Reporter.
+10. ✅ **Faça a Coisa Certa (1989) e "Fight the Power"**: Spike Lee pediu um hino ao Public Enemy.
+    Fontes: Rolling Stone (entrevista com Spike Lee), NPR (Chuck D), GRAMMY.com, PBS, uDiscover.
+11. ✅ **Um Maluco no Pedaço (1990–1996, NBC)**: Will Smith, já com Grammy, devia cerca de US$ 2,8 milhões ao fisco dos EUA;
+    Quincy Jones foi produtor executivo.
+    Fontes: CNBC, Philadelphia Inquirer, Mental Floss, A.V. Club, Fox News.
+12. ⚠️ **Straight Outta Compton (2015)**: indicado ao Oscar de roteiro original; mais de US$ 200 milhões no mundo.
+    Fontes: oscargoesto/Academia, Essence, VH1, Fortune, IMDb/Box Office Mojo.
+    Atenção: "maior bilheteria de cinebiografia musical" era verdade em 2015, mas o recorde foi superado depois.
+    Não usar sem reconferir; a estreia aparece como US$ 56,1 mi (estimativa) ou US$ 60,2 mi (número final).
+13. ✅ **Hustle & Flow e Three 6 Mafia**: Oscar de 2006 com "It's Hard Out Here for a Pimp"; primeiro grupo de hip-hop a se apresentar
+    na cerimônia e a ganhar Melhor Canção; o segundo rap premiado, depois de "Lose Yourself".
+    Fontes: XXL, ABC News, BMI, Spin, AllHipHop.
+14. ✅ **The Get Down (Netflix, 2016)**: Baz Luhrmann; Nas como produtor executivo; Grandmaster Flash como produtor associado e consultor;
+    Nelson George como historiador.
+    Fontes: Netflix Media Center, NPR, Rolling Stone, Television Academy, BFI.
+15. ✅ **AmarElo: É Tudo Pra Ontem (Netflix, 8/12/2020)**: já checado no longo do AmarElo (yt_008). Reaproveitar fontes com ângulo novo.
+
+## Série 2: Rap e moda
+- ⚠️ **Run-DMC e "My Adidas"**: single lançado em 29/05/1986; show no Madison Square Garden em 19/07/1986 com o público erguendo
+  os tênis; primeiro contrato de patrocínio de um artista de rap com marca esportiva.
+  Fontes: Rock & Roll Hall of Fame, Guinness, Business of Fashion, MoPOP, Complex.
+  Divergência no valor: US$ 1 milhão (Rock Hall, BoF, MoPOP) ou US$ 1,6 milhão (Guinness). Falar "contrato milionário".
+- ⚠️ **Dapper Dan (Harlem)**: roupas com logos de grifes nos anos 80 para clientes como Eric B. & Rakim, LL Cool J e Salt-N-Pepa;
+  loja fechada em 1992; parceria com a Gucci em 2017 e ateliê em 2018.
+  Fontes: NPR (2 matérias), Fast Company, Complex, Hollywood Reporter, AP.
+  Divergência: loja aberta em 1982 ou 1983. Falar "início dos anos 80".
+  Contar sem julgamento; o uso de logos sem autorização é fato citado pelas fontes.
+- ✅ **Snoop Dogg e Tommy Hilfiger**: camisa rugby no Saturday Night Live em 19/03/1994; Fortune relata alta de 64% nas vendas da marca naquele ano.
+  Fontes: Fortune/CNN Money (2000), Adweek, Tidal (livro *Fashion Killa*), Complex, Hypebeast.
+- ✅ **Virgil Abloh e Pharrell na Louis Vuitton**: Abloh entrou em 2018 como primeiro diretor artístico negro da marca e morreu em 11/2021;
+  Pharrell foi nomeado diretor criativo masculino em 14/02/2023.
+  Fontes: NPR, AP/Fortune, Reuters/CBC, Guardian, Dezeen.
+- ✅ **Met Gala 2025 ("Superfine: Tailoring Black Style")**: A$AP Rocky e Pharrell entre os anfitriões, com Colman Domingo e Lewis Hamilton;
+  LeBron James foi anfitrião honorário.
+  Fontes: CBS News, Billboard, NBC News, Hollywood Reporter, BET.
+- 🔎 **Moda de periferia em SP (anos 90)**: há base acadêmica sobre hip-hop, periferia e moda urbana nos anos 90,
+  mas marcas e peças específicas precisam de checagem uma a uma.
+  Fontes de partida: monografia ECA-USP "Estética e moda: manifestações na periferia da cidade de São Paulo" (2017),
+  Revista Iara/Senac ("Moda hip-hop: do gueto à passarela"), monografia USP "Streetwear" (2023), Agência Pública (nov/2025).
+
+## Série 3: Visão Míope
+- ⚠️ **Origem do nome**: a expressão "visão tão míope" está num verso de "Negro É Foda", do Froid.
+  Fontes: Letras.mus.br e Cifra Club.
+  A checar: confirmar no áudio oficial e no Genius, e o disco e o ano da faixa.
+  Citar só as duas palavras, sem reproduzir o verso.
+- ⚠️ **"Pseudosocial" e o mito da caverna**: a própria letra fala em "muitos anos na caverna" e menciona escravidão e Sarkozy.
+  Fontes: Letras.mus.br (letra e texto de significado da redação), Folha Única (resenha) e Rolling Stone Brasil 2026
+  (Froid cita "Pseudosocial" como música política).
+  O mito da caverna em si (Platão, *A República*, livro VII) tem fonte acadêmica farta.
+  A checar: se a faixa é single do Froid ou do Um Barril de Rap, e o ano de lançamento (uma resenha diz 2016).
+  Não há entrevista do Froid explicando a referência: usar "a letra lembra o mito da caverna", nunca "ele quis dizer".
+- **Método para cada episódio:**
+  1. Achar a referência no áudio oficial.
+  2. Procurar se o artista explicou (entrevista ou anotação verificada no Genius).
+  3. Explicar a obra original (filme, livro, filosofia) com fontes próprias.
+  4. Se o artista não explicou, deixar claro que é uma leitura do canal.
