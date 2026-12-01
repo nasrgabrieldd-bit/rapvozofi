@@ -1,0 +1,87 @@
+{
+ "conta_schedulenchill": 478,
+ "conta_composio": "youtube_awest-staver",
+ "itens": [
+  {
+   "id": "yt_002",
+   "post_id": 11590,
+   "sobe_privado": "2026-12-01 09:00",
+   "fica_publico": "2026-12-02 13:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_002_mini.jpg",
+   "video_id": null,
+   "miniatura": "pendente"
+  },
+  {
+   "id": "yt_008",
+   "post_id": 11913,
+   "sobe_privado": "2026-12-01 09:10",
+   "fica_publico": "2026-12-01 13:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_008_mini.jpg",
+   "video_id": null,
+   "miniatura": "pendente"
+  },
+  {
+   "id": "yt_028",
+   "post_id": 11591,
+   "sobe_privado": "2026-12-02 09:00",
+   "fica_publico": "2026-12-03 13:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_028_mini.jpg",
+   "video_id": null,
+   "miniatura": "pendente"
+  },
+  {
+   "id": "yt_021",
+   "post_id": 11914,
+   "sobe_privado": "2026-12-03 09:00",
+   "fica_publico": "2026-12-04 13:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_021_mini.jpg",
+   "video_id": null,
+   "miniatura": "pendente"
+  },
+  {
+   "id": "yt_003",
+   "post_id": 11915,
+   "sobe_privado": "2026-12-04 09:00",
+   "fica_publico": "2026-12-05 13:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_003_mini.jpg",
+   "video_id": null,
+   "miniatura": "pendente"
+  },
+  {
+   "id": "yt_001",
+   "post_id": 11916,
+   "sobe_privado": "2026-12-05 09:00",
+   "fica_publico": "2026-12-06 13:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_001_mini.jpg",
+   "video_id": null,
+   "miniatura": "pendente"
+  },
+  {
+   "id": "yt_010",
+   "post_id": 11917,
+   "sobe_privado": "2026-12-06 09:00",
+   "fica_publico": "2026-12-07 13:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_010_mini.jpg",
+   "video_id": null,
+   "miniatura": "pendente"
+  },
+  {
+   "id": "esp_01",
+   "post_id": 11919,
+   "sobe_privado": "2026-12-06 09:05",
+   "fica_publico": "2026-12-07 13:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/esp_01_mini.jpg",
+   "video_id": null,
+   "miniatura": "pendente"
+  },
+  {
+   "id": "yt_029",
+   "post_id": 11918,
+   "sobe_privado": "2026-12-07 09:00",
+   "fica_publico": "2026-12-08 13:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_029_mini.jpg",
+   "video_id": null,
+   "miniatura": "pendente"
+  }
+ ]
+}
