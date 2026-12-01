@@ -71,3 +71,24 @@ Pautas candidatas:
   61 a 70 s; ligar cada Short a um longo): ver `LOTE4_NOTAS.md`.
 
 (Novas ideias do Gabriel entram abaixo.)
+
+---
+
+## Série 3: Easter eggs do rap (nome provisório)
+
+Desvendar referências, easter eggs e mensagens escondidas nas letras e explicar de onde vem cada referência
+(filosofia, livros, filmes, história).
+Nomes possíveis: "Visão Míope", "Entrelinhas", "Lupa no Verso", "O Que Tá por Trás".
+
+Exemplo do Gabriel: "Pseudosocial" (Froid) e as referências ao mito da caverna, de Platão, entre outras
+(checar quais referências estão de fato na faixa).
+
+Regras próprias da série:
+- Fontes de mais peso: o próprio artista explicando (entrevista, podcast, vídeo oficial, anotação verificada
+  do artista no Genius) e matérias de jornal e revista. Análise de fã ou de site sem autoria não basta.
+- Nunca cravar intenção. Usar frases como "uma leitura possível é...", "a gente acha que..." ou "a faixa lembra...".
+  Se o artista explicou, citar "segundo o próprio artista, em entrevista a X".
+- Não reproduzir trechos da letra (direitos autorais). Descrever a referência com as nossas palavras
+  e citar só o nome da faixa e do disco.
+- Explicar a referência original (o mito da caverna, o livro, o filme) com fontes próprias.
+- Funciona em Short (1 referência por vídeo) e em longo (a faixa inteira, referência por referência).
