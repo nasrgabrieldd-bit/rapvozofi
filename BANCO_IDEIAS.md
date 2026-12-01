@@ -74,11 +74,11 @@ Pautas candidatas:
 
 ---
 
-## Série 3: Easter eggs do rap (nome provisório)
+## Série 3: Visão Míope (easter eggs do rap)
 
 Desvendar referências, easter eggs e mensagens escondidas nas letras e explicar de onde vem cada referência
 (filosofia, livros, filmes, história).
-Nomes possíveis: "Visão Míope", "Entrelinhas", "Lupa no Verso", "O Que Tá por Trás".
+Nome escolhido pelo Gabriel: **Visão Míope**, que já é uma referência ao rap do Froid (checar a origem exata antes de citar no vídeo).
 
 Exemplo do Gabriel: "Pseudosocial" (Froid) e as referências ao mito da caverna, de Platão, entre outras
 (checar quais referências estão de fato na faixa).
