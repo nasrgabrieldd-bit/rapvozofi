@@ -20,3 +20,5 @@ Dados (28 dias até 30/11): 5,6 mil views; 28,8 h; +18 inscritos; 99,3% de espec
 - Cada Short ligado a um longo do mesmo tema (Vídeo relacionado no Studio).
 - Séries numeradas ("Por Trás da Faixa #N") e comentário fixado com pergunta, sem CTA de "segue".
 - Aviso no fim da legenda: "Imagens ilustrativas. Não retratam as pessoas citadas no vídeo."
+
+- Wikipedia não é fonte: nunca citar em roteiro, legenda ou descrição.

@@ -3,7 +3,7 @@
 Ideias guardadas para os próximos lotes (lote 4 em diante), anotadas em 01/12/2026.
 Serve para Shorts e longos. Um longo também pode ser cortado em Shorts depois.
 
-**Regra de ouro:** nenhum fato entra sem checagem tripla em fontes confiáveis (jornais,
+**Regra de ouro:** Wikipedia não é fonte. nenhum fato entra sem checagem tripla em fontes confiáveis (jornais,
 revistas, órgãos oficiais, editoras, academia). Na dúvida, não falar. Nunca falar mal de ninguém.
 Personagens de filme e série protegidos (Marvel, Disney etc.) não aparecem nas imagens.
 Tudo abaixo é pauta candidata e precisa de checagem antes de virar roteiro.
@@ -110,7 +110,8 @@ Antes de virar roteiro, reconferir números e datas.
 - **Letras e referências:** o próprio artista (entrevistas na Rolling Stone Brasil, Billboard Brasil, podcasts e vídeos oficiais),
   anotações verificadas do artista no Genius e artigos acadêmicos (SciELO, revistas da USP, Unicamp, UFU, Unifesp).
   As páginas de "significado" do Letras.mus.br são texto da redação deles, não do artista: servem de pista, nunca de prova de intenção.
-- **Evitar como fonte:** Brainly, blogs pessoais, Recanto das Letras, Wikipedia sozinha (só serve para achar as fontes originais).
+- **Proibido como fonte (regra do Gabriel, 01/12/2026):** Wikipedia e cópias dela (Wikiwand etc.), em nenhum vídeo, legenda ou descrição.
+  Também fora: wikis colaborativas (MusicBrainz, Fandom), Brainly, blogs pessoais, Recanto das Letras.
 
 ## Série 1: Rap nas telas
 1. ✅ **Antônia**: filme de Tata Amaral; Negra Li, Leilah Moreno, Quelynah e Cindy; Brasilândia; virou série da Globo; Thaíde no elenco.
