@@ -1,0 +1,73 @@
+D = []
+def V(vid, data, tema, gancho, abertura, imgs): D.append((vid, data, tema, gancho, abertura, imgs))
+
+V('rv_gta_001','seg 07/12','O rapper que deu voz ao CJ (San Andreas, 2004)','O CJ do San Andreas era rapper de verdade',
+ 'Microfone de estúdio de dublagem em close, com fone de ouvido pendurado, luz laranja de fim de tarde entrando de lado, fundo azul-noite com papel rasgado.',
+ [('c01_maylay','PESSOA','Rapper de Los Angeles de uns 25 anos, cabelo bem curto, camiseta branca larga, olhar confiante para a câmera, microfone na mão. Referência: Young Maylay por volta de 2004.'),
+  ('c02_cena','CENA','Rua residencial do sul de Los Angeles no fim da tarde: casas baixas com cerca, palmeiras altas, céu laranja. Sem placas e sem pessoas.'),
+  ('c03_cena','CENA','Cabine de gravação de voz vista de dentro: microfone com tela antirruído, estante com folhas de roteiro (texto ilegível), vidro mostrando a mesa de som.'),
+  ('c04_fita','RECORTE','Fita cassete de demo com etiqueta em branco, sem escrita.'),
+  ('c05_bike','RECORTE','Bicicleta BMX dos anos 90, vista de lado, sem marca.')])
+V('rv_gta_002','ter 08/12','Dirty South Classics: a rádio de rap de Miami no GTA VI','O GTA 6 tem uma rádio de rap de Miami',
+ 'Carro conversível antigo estacionado na orla à noite, painel com o rádio aceso em laranja em primeiro plano, palmeiras em silhueta, céu turquesa-escuro.',
+ [('c01_trick_trina','PESSOA','Dupla de rap de Miami, um homem e uma mulher lado a lado, sorrindo, roupas coloridas dos anos 2000, correntes douradas. Referência: Trick Daddy e Trina.'),
+  ('c02_cena','CENA','Avenida da orla de Miami ao entardecer, prédios baixos em estilo art déco em tons pastel, palmeiras, sem letreiros nem placas.'),
+  ('c03_radio','RECORTE','Rádio de carro antigo com botões giratórios e mostrador iluminado, sem marca e sem números.'),
+  ('c04_cena','CENA','Estúdio de rádio com dois microfones frente a frente sobre a mesa, luz laranja e turquesa, cadeiras vazias.'),
+  ('c05_caixa','RECORTE','Caixa de som subwoofer de porta-malas, grande e redonda, sem marca.')])
+V('rv_gta_003','qua 09/12','Dr. Dre e as músicas inéditas lançadas no GTA Online (2021)','Dr. Dre lançou músicas inéditas dentro de um jogo',
+ 'Celular deitado sobre uma mesa de som de estúdio, tela acesa mostrando só ondas sonoras abstratas em turquesa, botões e faders em laranja, fundo escuro.',
+ [('c01_dre','PESSOA','Produtor musical de Los Angeles de uns 55 anos, óculos escuros, barba curta grisalha, camiseta preta, braços cruzados diante de uma mesa de som. Referência: Dr. Dre por volta de 2021.'),
+  ('c02_cena','CENA','Estúdio de gravação de luxo com mesa de som enorme e janela de vidro para o mar ao pôr do sol, sem pessoas.'),
+  ('c03_hd','RECORTE','Disco rígido externo pequeno e prateado, com cabo enrolado, sem marca.'),
+  ('c04_cena','CENA','Casa moderna no alto de uma colina de Los Angeles à noite, com as luzes da cidade lá embaixo.'),
+  ('c05_fone','RECORTE','Fone de ouvido grande de estúdio, preto, sem marca.')])
+V('rv_gta_004','qui 10/12','Radio Los Santos: o rap da Costa Oeste de 1992 no San Andreas','Essa rádio do San Andreas tocava o rap de 1992',
+ 'Carro lowrider dos anos 60 em close, de lado, com a dianteira levantada pela suspensão, céu laranja de fim de tarde, palmeiras em silhueta.',
+ [('c01_juliog','PESSOA','Locutor de rádio de Los Angeles dos anos 90, de fone no pescoço e sorriso largo, diante de um microfone de rádio. Referência: o DJ Julio G.'),
+  ('c02_cena','CENA','Rua de Los Angeles no começo dos anos 90, com muros baixos, casas simples e palmeiras, carros antigos estacionados, sem placas.'),
+  ('c03_fita','RECORTE','Fita cassete transparente dos anos 90, com a etiqueta em branco.'),
+  ('c04_cena','CENA','Estúdio de rádio dos anos 90 com dois toca-discos, mesa de som e microfone de braço articulado.'),
+  ('c05_bone','RECORTE','Boné preto de aba reta, sem logo e sem bordado.')])
+V('rv_gta_005','sex 11/12','Vice City Rap Radio: o rap atual nas rádios do GTA VI','A rádio de rap do GTA 6 tem locutores reais',
+ 'Fone de ouvido sem fio e um celular apoiados no capô de um carro à noite, reflexo de neon turquesa e laranja na pintura, gotas de chuva.',
+ [('c01_jt','PESSOA','Rapper de Miami de uns 30 anos, cabelo longo trançado, brincos grandes, jaqueta, olhar firme para a câmera. Referência: a rapper JT.'),
+  ('c02_cena','CENA','Rua de Miami à noite com reflexos de neon no asfalto molhado e palmeiras, sem letreiros legíveis.'),
+  ('c03_fones','RECORTE','Par de fones de ouvido sem fio com o estojo aberto, sem marca.'),
+  ('c04_cena','CENA','Estúdio de rádio moderno com microfone de braço, telas apagadas e luz de neon turquesa.'),
+  ('c05_celular','RECORTE','Celular moderno com a tela mostrando só ondas sonoras abstratas, sem ícones e sem letras.')])
+V('rv_gta_006','sáb 12/12','Mr. Magic: o locutor de rap de Nova York que virou DJ no Vice City','Esse locutor do Vice City existiu de verdade',
+ 'Rádio boombox dos anos 80 em close, apoiado no degrau de uma escada de prédio de tijolos, luz laranja de fim de tarde, sombra forte.',
+ [('c01_mrmagic','PESSOA','Locutor de rádio de Nova York dos anos 80, de fone grande, óculos e jaqueta, falando num microfone de rádio. Referência: Mr. Magic, DJ de rádio de Nova York.'),
+  ('c02_cena','CENA','Rua de Nova York nos anos 80, prédios de tijolo com escadas de incêndio, carros antigos, sem placas.'),
+  ('c03_vinil','RECORTE','Disco de vinil de 12 polegadas com o selo do centro liso, sem letras.'),
+  ('c04_cena','CENA','Estúdio de rádio dos anos 80 com microfone antigo, pilhas de discos e toca-discos, luz laranja.'),
+  ('c05_microfone','RECORTE','Microfone de rádio antigo, cromado, em pedestal de mesa.')])
+V('rv_gta_007','dom 13/12','Os rappers no elenco do San Andreas','O San Andreas escalou rappers de verdade',
+ 'Quatro microfones de estúdio enfileirados em pedestais, iluminados por luz laranja de cima, fundo azul-noite com papel rasgado.',
+ [('c01_icet','PESSOA','Rapper e ator de Los Angeles de uns 45 anos, cabeça raspada, expressão séria, jaqueta de couro. Referência: Ice-T por volta de 2004.'),
+  ('c02_mceiht','PESSOA','Rapper de Compton de uns 35 anos, cavanhaque, boné, olhar sério. Referência: MC Eiht por volta de 2004.'),
+  ('c03_yoyo','PESSOA','Rapper de Los Angeles de uns 30 anos, sorrindo, argolas grandes, cabelo preso. Referência: a rapper Yo-Yo.'),
+  ('c04_chuckd','PESSOA','Rapper de Nova York de uns 40 anos, boné, expressão firme, falando ao microfone. Referência: Chuck D por volta de 2004.'),
+  ('c05_roteiro','RECORTE','Roteiro grampeado com a capa em branco e páginas com texto ilegível.')])
+V('rv_gta_008','seg 14/12','GTA VI: The Album e as 34 faixas inéditas','O GTA 6 ganhou um disco com 34 inéditas',
+ 'Disco de vinil laranja translúcido saindo pela metade de uma capa lisa turquesa, sobre fundo escuro, luz forte de lado.',
+ [('c01_cena','CENA','Palco de show de rap visto do fundo da plateia: luzes laranja e turquesa, fumaça, público fictício de costas com as mãos para cima.'),
+  ('c02_cena','CENA','Loja de discos com prateleiras cheias de capas sem letras e um toca-discos no balcão.'),
+  ('c03_cd','RECORTE','CD prateado saindo de uma caixinha transparente sem encarte.'),
+  ('c04_cena','CENA','Produtor fictício de costas diante de dois monitores e um teclado num estúdio escuro, luz turquesa.'),
+  ('c05_vinil','RECORTE','Dois discos de vinil coloridos (laranja e turquesa) empilhados, selos lisos.')])
+V('rv_gta_009','ter 15/12','DJ Pooh: o produtor que ajudou a escrever o San Andreas','Um dos roteiristas do San Andreas era DJ',
+ 'Toca-discos em close com a agulha sobre o disco e uma folha de roteiro dobrada apoiada ao lado, luz laranja, fundo escuro.',
+ [('c01_pooh','PESSOA','Produtor e roteirista de Los Angeles de uns 35 anos, sorriso tranquilo, boné, camisa xadrez aberta. Referência: DJ Pooh por volta de 2004.'),
+  ('c02_cena','CENA','Varanda de uma casa simples de Los Angeles num dia de sol, cadeira de plástico, mangueira no jardim, sem pessoas.'),
+  ('c03_roteiro','RECORTE','Roteiro de cinema com espiral, aberto, texto ilegível e anotações a caneta.'),
+  ('c04_cena','CENA','Estúdio de produção dos anos 90 com sampler, teclado e duas caixas de som, luz laranja.'),
+  ('c05_toca_discos','RECORTE','Toca-discos profissional visto de cima, sem marca.')])
+V('rv_gta_010','qua 16/12','Franklin (GTA V) e CJ (San Andreas): dubladores primos','O Franklin e o CJ são primos na vida real',
+ 'Dois microfones de estúdio frente a frente, um com luz laranja e outro com luz turquesa, fundo escuro, como num duelo de vozes.',
+ [('c01_fonteno','PESSOA','Ator e rapper de Los Angeles de uns 40 anos, cabelo bem curto, barba rala, camiseta escura, olhar sério. Referência: Shawn Fonteno por volta de 2013.'),
+  ('c02_cena','CENA','Bairro do sul de Los Angeles visto do alto de uma rua em ladeira, casas baixas, palmeiras e os prédios do centro ao fundo.'),
+  ('c03_fotos','RECORTE','Duas fotos instantâneas sem imagem nítida (só borrões de cor laranja e turquesa), presas por um clipe.'),
+  ('c04_cena','CENA','Cabine de dublagem com tela grande apagada, microfone e roteiro na estante.'),
+  ('c05_microfone','RECORTE','Microfone condensador de estúdio com suporte aranha, sem marca.')])
