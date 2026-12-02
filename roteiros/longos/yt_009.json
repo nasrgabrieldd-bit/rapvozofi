@@ -86,12 +86,12 @@
   {
    "capitulo": "O primeiro álbum",
    "fala": [
-    "O primeiro álbum de estúdio, O Glorioso Retorno de Quem Nunca Esteve Aqui, saiu em 21 de agosto de 2013.",
+    "O primeiro álbum de estúdio, O Glorioso Retorno de Quem Nunca Esteve Aqui, saiu em 2013.",
     "Teve participações de Pitty, Tulipa Ruiz e Wilson das Neves, e o single Crisântemo trazia a voz da mãe dele, Dona Jacira."
    ],
    "tts": [
-    "O primeiro álbum de estúdio, O Glorioso Retorno de Quem Nunca Esteve Aqui, saiu em 21 de agosto de 2013.",
-    "Teve participações de Píti, Tulipa Ruíz e Wilson das Neves, e o single Crisântemo trazia a voz da mãe dele, Dona Jacira."
+    "O primeiro álbum de estúdio, O Glorioso Retorno de Quem Nunca Esteve Aqui, saiu em 2013.",
+    "Teve participações de Píti, Tulipa Ruíz e Uílson das Neves, e o single Crisântemo trazia a voz da mãe dele, Dona Jacira."
    ],
    "titulo": "21 DE AGOSTO DE 2013",
    "imgs": [
@@ -285,11 +285,11 @@
  ],
  "post": null,
  "fontes": [
-  "Trajetória, mixtape e Laboratório Fantasma: Rolling Stone Brasil; Deezer (biografia oficial); Qobuz; Wikipedia",
-  "O Glorioso Retorno de Quem Nunca Esteve Aqui: Wikipedia; Qobuz; Deezer",
+  "Trajetória, mixtape e Laboratório Fantasma: Rolling Stone Brasil; Deezer (biografia oficial); Qobuz",
+  "O Glorioso Retorno de Quem Nunca Esteve Aqui: Catraca Livre (2013); Tribuna de Minas (2013); Qobuz; Rolling Stone Brasil",
   "Boa Esperança: Rolling Stone Brasil; Vermelho; Brasil 247; O Imparcial; Outras Palavras",
   "Mandume: Catraca Livre; Rolling Stone Brasil; VICE Brasil; MusicBrainz",
-  "Passarinhos: Rolling Stone Brasil; Wikipedia (Sobre Crianças, Quadris, Pesadelos e Lições de Casa); MusicBrainz"
+  "Passarinhos: Rolling Stone Brasil (24/07/2015); Jornal da Paraíba (2015); MusicBrainz"
  ],
  "outro": 10,
  "mini": {
@@ -299,5 +299,6 @@
    "DO EMICIDA"
   ],
   "img": "rv_faixa_005/c02_rei"
- }
+ },
+ "estrategia": "A_controle"
 }

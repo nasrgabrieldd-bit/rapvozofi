@@ -21,12 +21,14 @@
    ]
   },
   {
-   "capitulo": null,
+   "capitulo": "",
    "fala": [
-    "Neste vídeo, a gente conta de onde vieram os sons que formam uma batida de rap: o sample, as máquinas, o scratch, o beatbox, e o caminho até o boom bap e o trap."
+    "São quatro peças, uma por capítulo: o sample, as máquinas, o scratch e o beatbox.",
+    "Depois, a briga na Justiça, os dois estilos e a chegada ao Brasil."
    ],
    "tts": [
-    "Neste vídeo, a gente conta de onde vieram os sons que formam uma batida de rép: o sêmpou, as máquinas, o scrétch, o bít bócs, e o caminho até o búm bép e o tréap."
+    "São quatro peças, uma por capítulo: o sêmpou, as máquinas, o scrétch e o bít bócs.",
+    "Depois, a briga na Justiça, os dois estilos e a chegada ao Brasil."
    ],
    "titulo": "A HISTÓRIA DOS SONS",
    "imgs": [
@@ -196,7 +198,7 @@
    ],
    "tts": [
     "Um dos pioneiros foi Doug E.",
-    "Fresh, conhecido como o bít bócs humano original.",
+    "Fréch, conhecido como o bít bócs humano original.",
     "Em 1985, ele lançou De Chôu, com emecê Ríki Dí, que depois virou Slíck Ríck.",
     "A faixa tem bít bócs do começo ao fim."
    ],
@@ -267,7 +269,7 @@
    ],
    "tts": [
     "No Brasil, a história se repete.",
-    "Segundo a Nova Brasil FM, Triunfo, de Emicida, nasceu de experiências com samples de jazz numa eme pê cê sessenta.",
+    "Segundo a Nova Brasil éfe ême, Triunfo, de Emicida, nasceu de experiências com samples de jazz numa eme pê cê sessenta.",
     "E Amarelo usa, com autorização, um trecho de Sujeito de Sorte, de Belquiór."
    ],
    "titulo": "DO MPC AO BELCHIOR",
@@ -309,10 +311,10 @@
  ],
  "post": null,
  "fontes": [
-  "Amen break: BBC News; NPR; Wikipedia (Amen break); Mixmag; WFAE",
-  "TR-808 e MPC60: Smithsonian Magazine; MusicTech; Sound On Sound; Red Bull Music Academy; Wikipedia",
+  "Amen break: BBC News; NPR; Mixmag; WFAE",
+  "TR-808 e MPC60: Smithsonian Magazine; MusicTech; Sound On Sound; Red Bull Music Academy",
   "Scratch e beatbox: NPR; Britannica; Red Bull Music Academy; Rolling Stone",
-  "Grand Upright v. Warner (1991): Cambridge University Press (Popular Music); Hastings Law Journal; Wikipedia",
+  "Grand Upright v. Warner (1991): decisão do tribunal (780 F. Supp. 182, S.D.N.Y.); Cambridge University Press (Popular Music); Hastings Law Journal",
   "Brasil: Nova Brasil FM; GRAMMY.com (AmarElo)"
  ],
  "outro": 10,
@@ -323,5 +325,6 @@
    "A MÚSICA"
   ],
   "img": "rv_sabia_012/c03_caixa808"
- }
+ },
+ "estrategia": "D_contagem"
 }

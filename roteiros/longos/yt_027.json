@@ -23,22 +23,6 @@
    ]
   },
   {
-   "capitulo": null,
-   "fala": [
-    "Neste vídeo, a gente conta duas histórias em que o hip-hop virou ferramenta de saúde e de estudo: o Hip Hop Public Health, com Doug E.",
-    "Fresh, e a bolsa de Harvard com o nome de Nas."
-   ],
-   "tts": [
-    "Neste vídeo, a gente conta duas histórias em que o rip róp virou ferramenta de saúde e de estudo: o Rip Róp Pâblic Rélf, com Doug E.",
-    "Fresh, e a bolsa de Rárvard com o nome de Nás."
-   ],
-   "titulo": "HIP-HOP QUE ENSINA",
-   "imgs": [
-    "rv_quebrada_015/c06_doug",
-    "rv_bronx_009/c02_nas"
-   ]
-  },
-  {
    "capitulo": "O médico",
    "fala": [
     "O neurologista é Olajide Williams, nascido em Lagos, na Nigéria, em 1969.",
@@ -80,7 +64,7 @@
    ],
    "tts": [
     "Por meio de um beatboxer chamado Richie Rich, o médico chegou a Doug E.",
-    "Fresh, conhecido como o bít bócs humano original.",
+    "Fréch, conhecido como o bít bócs humano original.",
     "Os dois passavam horas no estúdio testando batidas e rimas."
    ],
    "titulo": "DOUG E. FRESH",
@@ -97,7 +81,7 @@
    ],
    "tts": [
     "Assim nasceu Strôuk Êint Nôu Djôuk, algo como á vê cê não é brincadeira.",
-    "Segundo Williams, levou semanas para acertar a batida e a letra, e depois Doug gravou em poucos dias."
+    "Segundo Uíliams, levou semanas para acertar a batida e a letra, e depois Doug gravou em poucos dias."
    ],
    "titulo": "STROKE AIN'T NO JOKE",
    "imgs": [
@@ -128,7 +112,7 @@
    ],
    "tts": [
     "A parceria virou a organização Rip Róp Pâblic Rélf, que também fala de alimentação e exercício.",
-    "Hoje, Williams é professor de neurologia da Universidade Colâmbia, e o programa chegou a outras cidades e países."
+    "Hoje, Uíliams é professor de neurologia da Universidade Colâmbia, e o programa chegou a outras cidades e países."
    ],
    "titulo": "HIP HOP PUBLIC HEALTH",
    "imgs": [
@@ -244,5 +228,6 @@
    "SALVAR VIDAS"
   ],
   "img": "rv_quebrada_015/c02_coracao"
- }
+ },
+ "estrategia": "C_sem_introducao"
 }

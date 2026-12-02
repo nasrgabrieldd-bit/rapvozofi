@@ -24,12 +24,14 @@
    ]
   },
   {
-   "capitulo": null,
+   "capitulo": "",
    "fala": [
-    "Neste vídeo, a gente abre um dicionário do hip-hop e conta de onde vêm seis palavras que todo mundo usa: rap, MC, hip-hop, DJ, grafite e scratch."
+    "São seis palavras, uma por capítulo: rap, MC, hip-hop, DJ, grafite e scratch.",
+    "E no fim, um detalhe que liga duas delas."
    ],
    "tts": [
-    "Neste vídeo, a gente abre um dicionário do rip róp e conta de onde vêm seis palavras que todo mundo usa: rép, emecê, rip róp, di-djêi, grafite e scrétch."
+    "São seis palavras, uma por capítulo: rép, emecê, rip róp, di-djêi, grafite e scrétch.",
+    "E no fim, um detalhe que liga duas delas."
    ],
    "titulo": "UM DICIONÁRIO DO HIP-HOP",
    "imgs": [
@@ -309,9 +311,9 @@
   "Rap: Online Etymology Dictionary; Merriam-Webster; Billboard Brasil (2026); XXL",
   "MC: Britannica; Merriam-Webster; NPR",
   "Hip-hop: Britannica; Dictionary.com; The Concise Guide to Hip-Hop Music (Macmillan); AllHipHop",
-  "DJ: Wikipedia (Martin Block; History of radio disc jockeys); Wonderopolis; WDIY",
+  "DJ: Museum of Broadcast Communications (Martin Block); Wonderopolis; WDIY",
   "Grafite: Online Etymology Dictionary; Britannica Kids; Encyclopedia.com",
-  "Scratch: KEXP (2023); NPR/WUSF (2023); Wikipedia (Grand Wizzard Theodore)"
+  "Scratch: KEXP (2023); NPR (2023); Far Out Magazine"
  ],
  "outro": 10,
  "mini": {
@@ -321,5 +323,6 @@
    "E POESIA"
   ],
   "img": "rv_sabia_001/c03_dicionario"
- }
+ },
+ "estrategia": "D_contagem"
 }

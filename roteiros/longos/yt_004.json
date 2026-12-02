@@ -23,20 +23,6 @@
    ]
   },
   {
-   "capitulo": null,
-   "fala": [
-    "Neste vídeo, a gente volta ao tempo antes do rap nacional: os bailes black, as primeiras gravações com voz falada, o rádio e o disco que abriu a porta em 1988."
-   ],
-   "tts": [
-    "Neste vídeo, a gente volta ao tempo antes do rép nacional: os bailes black, as primeiras gravações com voz falada, o rádio e o dísco que abriu a porta em 1988."
-   ],
-   "titulo": "ANTES DO RAP NACIONAL",
-   "imgs": [
-    "rv_raiz_009/c01_cena",
-    "rv_raiz_012/c02_radio"
-   ]
-  },
-  {
    "capitulo": "Black Rio",
    "fala": [
     "A reportagem era de Lena Frias, uma das poucas jornalistas negras do Jornal do Brasil, e tinha um título forte:",
@@ -93,7 +79,7 @@
    ],
    "tts": [
     "No documentário sobre a Chíque Chou, Luizão descreve o Palmeiras daquela época como um clube quase proibido para negros.",
-    "Nos bailes, o salão era deles: sapato engraxado, roupa caprichada e cabelo black."
+    "Nos bailes, o salão era deles: sapato engraxado, roupa caprichada e cabelo bléck."
    ],
    "titulo": "QUASE PROIBIDO PARA NEGROS",
    "imgs": [
@@ -221,7 +207,7 @@
     "Eram oito faixas, com Thaíde e DJ Hum, MC Jack, Código 13 e O Credo."
    ],
    "tts": [
-    "Em 1988, chegou às lojas Hip-Hop Cultura de Rua, lembrado como o primeiro dísco dedicado inteiramente ao rép no Brasil.",
+    "Em 1988, chegou às lojas rip róp Cultura de Rua, lembrado como o primeiro dísco dedicado inteiramente ao rép no Brasil.",
     "Eram oito faixas, com Thaíde e di-djêi Rum, emecê Djék, Código 13 e O Credo."
    ],
    "titulo": "1988 · CULTURA DE RUA",
@@ -282,7 +268,7 @@
     "Nesse tempo, a juventude negra das grandes cidades abriu o caminho por onde o rap nacional ia passar."
    ],
    "tts": [
-    "Do baile vigiado pela polícia política ao primeiro LP de rép, foram pouco mais de dez anos.",
+    "Do baile vigiado pela polícia política ao primeiro éle pê de rép, foram pouco mais de dez anos.",
     "Nesse tempo, a juventude negra das grandes cidades abriu o caminho por onde o rép nacional ia passar."
    ],
    "titulo": "PEÇA POR PEÇA",
@@ -314,7 +300,7 @@
     "Conta aqui nos comentários."
    ],
    "tts": [
-    "Alguém da sua família frequentava os bailes black ou gravava rép do rádio em fita?",
+    "Alguém da sua família frequentava os bailes bléck ou gravava rép do rádio em fita?",
     "Conta aqui nos comentários."
    ],
    "titulo": "E PRA VOCÊ?",
@@ -340,5 +326,6 @@
    "VIGIAVA"
   ],
   "img": "rv_raiz_009/c06_cena"
- }
+ },
+ "estrategia": "C_sem_introducao"
 }

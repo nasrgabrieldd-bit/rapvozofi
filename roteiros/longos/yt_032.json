@@ -25,20 +25,6 @@
    ]
   },
   {
-   "capitulo": null,
-   "fala": [
-    "Neste vídeo, a gente conta como o breaking saiu das festas de rua do Bronx, passou pelo cinema e pelos campeonatos e chegou ao pódio olímpico."
-   ],
-   "tts": [
-    "Neste vídeo, a gente conta como o brêiquin saiu das festas de rua do Bronx, passou pelo cinema e pelos campeonatos e chegou ao pódio olímpico."
-   ],
-   "titulo": "DO PAPELÃO ÀS OLIMPÍADAS",
-   "imgs": [
-    "rv_bronx_012/c04_papelao",
-    "rv_sabia_002/s2_04_recorte_medalha"
-   ]
-  },
-  {
    "capitulo": "As festas",
    "fala": [
     "Nos anos 70, nas festas do Bronx, os DJs esticavam o trecho instrumental das músicas, o break.",
@@ -47,7 +33,7 @@
    ],
    "tts": [
     "Nos anos 70, nas festas do Bronx, os di-djêi esticavam o trecho instrumental das músicas, o brêic.",
-    "Quem dançava nesse trecho ganhou o nome de b-boy e b-girl.",
+    "Quem dançava nesse trecho ganhou o nome de bí bói e b-girl.",
     "Bastava um pedaço de papelão no chão e um rádio."
    ],
    "titulo": "DANÇAR NO BREAK",
@@ -79,7 +65,7 @@
    ],
    "tts": [
     "Em 1977, nasceu no Bronx a Róck Stédi Crú, que depois teria como líder Crêizi Légs, um dos bi-bóis mais conhecidos do mundo.",
-    "As jaquetas com o nome da crew viraram símbolo de pertencimento."
+    "As jaquetas com o nome da crú viraram símbolo de pertencimento."
    ],
    "titulo": "1977 · ROCK STEADY CREW",
    "imgs": [
@@ -93,7 +79,7 @@
     "Em 1981, uma batalha entre a Rock Steady e os Dynamic Rockers, no Lincoln Center, em Nova York, foi filmada e chamou a atenção da imprensa."
    ],
    "tts": [
-    "Em 1981, uma batalha entre a Rock Steady e os Dainâmic Róckers, no Líncon Sênter, em Nova York, foi filmada e chamou a atenção da imprensa."
+    "Em 1981, uma batalha entre a Rock Stédi e os Dainâmic Róckers, no Líncon Sênter, em Nova York, foi filmada e chamou a atenção da imprensa."
    ],
    "titulo": "1981 · LINCOLN CENTER",
    "imgs": [
@@ -109,7 +95,7 @@
    ],
    "tts": [
     "Em 1983, o brêiquin chegou às telas.",
-    "A Rock Steady apareceu em Uáild Stáil, filme independente gravado no Bronx, e em Fléchdéns, um sucesso mundial."
+    "A Rock Stédi apareceu em Uáild Stáil, filme independente gravado no Bronx, e em Fléchdéns, um sucesso mundial."
    ],
    "titulo": "1983 · WILD STYLE E FLASHDANCE",
    "imgs": [
@@ -141,7 +127,7 @@
     "A Rock Steady Crew rodou o mundo e chegou a se apresentar para a rainha Elizabeth Segunda, segundo o site oficial das Olimpíadas."
    ],
    "tts": [
-    "A Róck Stédi Crú rodou o mundo e chegou a se apresentar para a rainha Elizabeth Segunda, segundo o site oficial das Olimpíadas."
+    "A Róck Stédi Crú rodou o mundo e chegou a se apresentar para a rainha Elizabét Segunda, segundo o site oficial das Olimpíadas."
    ],
    "titulo": "DO BRONX À RAINHA",
    "imgs": [
@@ -290,5 +276,6 @@
    "PÓDIO EM PARIS"
   ],
   "img": "rv_sabia_002/s2_04_recorte_medalha"
- }
+ },
+ "estrategia": "C_sem_introducao"
 }

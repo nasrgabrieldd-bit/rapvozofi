@@ -175,7 +175,7 @@
     "O duelo também virou tema de pesquisas na UFMG sobre ocupação do espaço público e cultura de rua."
    ],
    "tts": [
-    "O duelo também virou tema de pesquisas na UFMG sobre ocupação do espaço público e cultura de rua."
+    "O duelo também virou tema de pesquisas na ú éfe ême gê sobre ocupação do espaço público e cultura de rua."
    ],
    "titulo": "TEMA DE PESQUISA NA UFMG",
    "imgs": [
@@ -353,5 +353,6 @@
    "DE MCS"
   ],
   "img": "rv_quebrada_005/c03_microfone"
- }
+ },
+ "estrategia": "A_controle"
 }

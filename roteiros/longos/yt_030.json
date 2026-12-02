@@ -22,26 +22,13 @@
    ]
   },
   {
-   "capitulo": null,
-   "fala": [
-    "Neste vídeo, a gente conta a história de Grandmaster Flash: as técnicas que ele inventou, a música que mudou o rumo do rap e os prêmios que colocaram o hip-hop ao lado dos maiores nomes da música."
-   ],
-   "tts": [
-    "Neste vídeo, a gente conta a história de Grândméster Flésh: as técnicas que ele inventou, a música que mudou o rumo do rép e os prêmios que colocaram o rip róp ao lado dos maiores nomes da música."
-   ],
-   "titulo": "GRANDMASTER FLASH",
-   "imgs": [
-    "rv_bronx_006/c01_flash"
-   ]
-  },
-  {
    "capitulo": "Um garoto e os fios",
    "fala": [
     "Joseph Saddler nasceu em 1º de janeiro de 1958, em Barbados, segundo a biografia do Prêmio Polar, e cresceu no South Bronx, em Nova York.",
     "Desde criança era fascinado por eletrônica e estudou numa escola técnica pública, a Samuel Gompers."
    ],
    "tts": [
-    "Djôzef Sédler nasceu em 1º de janeiro de 1958, em Barbádos, segundo a biografia do Prêmio Polar, e cresceu no South Bronx, em Nova York.",
+    "Djôzef Sédler nasceu em 1º de janeiro de 1958, em Barbádos, segundo a biografia do Prêmio Polar, e cresceu no Sáuf Bronx, em Nova York.",
     "Desde criança era fascinado por eletrônica e estudou numa escola técnica pública, a Sâmiuel Gômpers."
    ],
    "titulo": "JOSEPH SADDLER",
@@ -101,7 +88,7 @@
     "Flash ainda foi mentor de Grand Wizzard Theodore, o garoto que é apontado como inventor do scratch."
    ],
    "tts": [
-    "Flash ainda foi mentor de Grând Uízard Tíodor, o garoto que é apontado como inventor do scrétch."
+    "Flésh ainda foi mentor de Grând Uízard Tíodor, o garoto que é apontado como inventor do scrétch."
    ],
    "titulo": "O MESTRE DE THEODORE",
    "imgs": [
@@ -119,7 +106,7 @@
    "tts": [
     "Ao lado dele, cinco emecês:",
     "Méli Mél, Kíd Criôul, Rahím, Cáubói e Escórpio.",
-    "Juntos, viraram Grândméster Flésh and the Fiúrios Fáiv."
+    "Juntos, viraram Grândméster Flésh and dâ Fiúrios Fáiv."
    ],
    "titulo": "CINCO MCS",
    "imgs": [
@@ -133,7 +120,7 @@
     "Em 1981, Flash lançou The Adventures of Grandmaster Flash on the Wheels of Steel, uma faixa montada ao vivo nos toca-discos, com trechos de vários discos misturados em tempo real."
    ],
    "tts": [
-    "Em 1981, Flash lançou Dê Advêntchers óv Grândméster Flésh ón dê Uíls óv Stíl, uma faixa montada ao vivo nos toca-discos, com trechos de vários discos misturados em tempo real."
+    "Em 1981, Flésh lançou Dê Advêntchers óv Grândméster Flésh ón dê Uíls óv Stíl, uma faixa montada ao vivo nos toca-discos, com trechos de vários discos misturados em tempo real."
    ],
    "titulo": "1981 · WHEELS OF STEEL",
    "imgs": [
@@ -166,7 +153,7 @@
    ],
    "tts": [
     "A letra, de Diúk Butí e Méli Mél, descreve a pressão de viver na pobreza de uma grande cidade: barulho, dívidas, violência e falta de saída.",
-    "Um detalhe curioso: apesar do nome na capa, Flash não participa da gravação."
+    "Um detalhe curioso: apesar do nome na capa, Flésh não participa da gravação."
    ],
    "titulo": "UMA CRÔNICA DA CIDADE",
    "imgs": [
@@ -197,7 +184,7 @@
     "Foi a primeira vez que um grupo de rap recebeu essa honra, e quem apresentou o grupo na cerimônia foi Jay-Z."
    ],
    "tts": [
-    "Em 12 de março de 2007, Grândméster Flésh and the Fiúrios Fáiv entraram para o Ról da Fama do Róck.",
+    "Em 12 de março de 2007, Grândméster Flésh and dâ Fiúrios Fáiv entraram para o Ról da Fama do Róck.",
     "Foi a primeira vez que um grupo de rép recebeu essa honra, e quem apresentou o grupo na cerimônia foi Djêi Zí."
    ],
    "titulo": "12 DE MARÇO DE 2007",
@@ -227,7 +214,7 @@
     "O júri destacou que ele mostrou que toca-discos e mesas de som podem ser instrumentos musicais."
    ],
    "tts": [
-    "A cerimônia aconteceu em junho de 2019, em Estocolmo, e Flash recebeu o prêmio das mãos do rei Kárl Gústaf.",
+    "A cerimônia aconteceu em junho de 2019, em Estocolmo, e Flésh recebeu o prêmio das mãos do rei Kárl Gústaf.",
     "O júri destacou que ele mostrou que toca-discos e mesas de som podem ser instrumentos musicais."
    ],
    "titulo": "ESTOCOLMO · JUNHO DE 2019",
@@ -270,7 +257,7 @@
  ],
  "post": null,
  "fontes": [
-  "Biografia e técnicas: Polar Music Prize (biografia oficial); Wikipedia; DJcity (entrevista)",
+  "Biografia e técnicas: Polar Music Prize (biografia oficial); Rock & Roll Hall of Fame (ensaio de 2007); Encyclopedia.com; DJcity (entrevista)",
   "The Message: NPR; USA Today; Rolling Stone; The Source; Georgia Tech (Hip Hop 2020)",
   "Hall da Fama do Rock 2007: Rock & Roll Hall of Fame; Billboard; Britannica",
   "Prêmio Polar 2019: Polar Music Prize; AP (Daily Herald); The Guardian; GRAMMY.com; Digital Music News"
@@ -283,5 +270,6 @@
    "DO TOCA-DISCOS"
   ],
   "img": "rv_bronx_006/c04_mao"
- }
+ },
+ "estrategia": "C_sem_introducao"
 }

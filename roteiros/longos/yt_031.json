@@ -66,7 +66,7 @@
    ],
    "tts": [
     "Quem empurrou o trio para o dísco foi Râssel Símons, irmão de Rân, que mais tarde seria um dos fundadores da gravadora Déf Djém.",
-    "O primeiro sucesso, It's Like That, saiu em 1983."
+    "O primeiro sucesso, Íts Láik Dét, saiu em 1983."
    ],
    "titulo": "O IRMÃO EMPRESÁRIO",
    "imgs": [
@@ -251,7 +251,7 @@
    ],
    "tts": [
     "Em 2009, o trio entrou para o Ról da Fama do Róck, apresentado por Éminem.",
-    "Foi o segundo grupo de rép a receber essa honra, depois de Grândméster Flésh and the Fiúrios Fáiv."
+    "Foi o segundo grupo de rép a receber essa honra, depois de Grândméster Flésh and dâ Fiúrios Fáiv."
    ],
    "titulo": "2009 · HALL DA FAMA",
    "imgs": [
@@ -308,8 +308,8 @@
  "post": null,
  "fontes": [
   "Run-DMC e recordes: Rock & Roll Hall of Fame (perfil e ensaio de 2009); NPR; Britannica; Billboard",
-  "Raising Hell e Walk This Way: Billboard; XXL; Apple Music; Wikipedia (Raising Hell, Run-DMC)",
-  "My Adidas: Rock & Roll Hall of Fame; Wikipedia (My Adidas); Billboard",
+  "Raising Hell e Walk This Way: Billboard; XXL; Apple Music",
+  "My Adidas: Guinness World Records; Rock & Roll Hall of Fame; Britannica; Billboard",
   "Hall da Fama 2009 e Grammy 2016: Rock & Roll Hall of Fame; Britannica; EBSCO Research Starters"
  ],
  "outro": 10,
@@ -320,5 +320,6 @@
    "O MURO DO ROCK"
   ],
   "img": "rv_bronx_005/c04_guitarra"
- }
+ },
+ "estrategia": "A_controle"
 }

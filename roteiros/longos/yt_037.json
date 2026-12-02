@@ -23,12 +23,12 @@
    ]
   },
   {
-   "capitulo": null,
+   "capitulo": "",
    "fala": [
-    "Neste vídeo, a gente acompanha, lado a lado, as carreiras de Lauryn Hill e Missy Elliott, duas artistas que abriram portas diferentes para as mulheres no rap."
+    "Fica uma pergunta até o fim: qual dessas duas artistas foi a primeira rapper mulher a ter um disco de diamante nos Estados Unidos?"
    ],
    "tts": [
-    "Neste vídeo, a gente acompanha, lado a lado, as carreiras de Lórin Ríl e Míssi Éliot, duas artistas que abriram portas diferentes para as mulheres no rép."
+    "Fica uma pergunta até o fim: qual dessas duas artistas foi a primeira répper mulher a ter um dísco de diamante nos Estados Unidos?"
    ],
    "titulo": "DOIS CAMINHOS",
    "imgs": [
@@ -251,12 +251,14 @@
    "fala": [
     "Uma fez história com um único álbum solo.",
     "A outra, com décadas de discos, composições e clipes.",
-    "Dois caminhos diferentes que mostram que não existe um só jeito de mudar o rap."
+    "Dois caminhos diferentes que mostram que não existe um só jeito de mudar o rap.",
+    "E a resposta da pergunta do começo: Lauryn Hill, com o diamante de 2021."
    ],
    "tts": [
     "Uma fez história com um único álbum solo.",
     "A outra, com décadas de discos, composições e clipes.",
-    "Dois caminhos diferentes que mostram que não existe um só jeito de mudar o rép."
+    "Dois caminhos diferentes que mostram que não existe um só jeito de mudar o rép.",
+    "E a resposta da pergunta do começo: Lórin Ríl, com o diamante de 2021."
    ],
    "titulo": "UM ÁLBUM · MUITOS DISCOS",
    "imgs": [
@@ -296,5 +298,6 @@
    "DUAS PIONEIRAS"
   ],
   "img": "rv_mulheres_002/m2_02_recorte_trofeus"
- }
+ },
+ "estrategia": "B_pergunta_aberta"
 }

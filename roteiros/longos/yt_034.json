@@ -23,20 +23,6 @@
    ]
   },
   {
-   "capitulo": null,
-   "fala": [
-    "Neste vídeo, a gente conta a história do show de 13 de fevereiro de 2022, que juntou cinco grandes nomes do rap e do R&B americano e acabou ganhando um prêmio inédito."
-   ],
-   "tts": [
-    "Neste vídeo, a gente conta a história do show de 13 de fevereiro de 2022, que juntou cinco grandes nomes do rép e do ár en bí americano e acabou ganhando um prêmio inédito."
-   ],
-   "titulo": "SUPER BOWL 2022",
-   "imgs": [
-    "rv_bronx_014/c03_bola",
-    "rv_bronx_014/c06_mesa"
-   ]
-  },
-  {
    "capitulo": "O palco",
    "fala": [
     "O jogo foi no estádio SoFi, em Inglewood, na região de Los Angeles.",
@@ -61,7 +47,7 @@
    ],
    "tts": [
     "No palco, Dr.",
-    "Drê, Snúp Dóg, Éminem, Mary J.",
+    "Drê, Snúp Dóg, Éminem, Méri J.",
     "Blige e Kéndric Lamár, com Fífti Cent como convidado.",
     "Cada um cantou sucessos que marcaram os anos 90 e 2000."
    ],
@@ -132,7 +118,7 @@
    "tts": [
     "O espetáculo também levou os prêmios de direção musical e de design de produção.",
     "Para Dr.",
-    "Drê, Snúp Dóg, Éminem, Mary J.",
+    "Drê, Snúp Dóg, Éminem, Méri J.",
     "Blige e Kéndric Lamár, foi o primeiro Émi da carreira."
    ],
    "titulo": "TRÊS EMMYS",
@@ -216,5 +202,6 @@
    "EMMY INÉDITO"
   ],
   "img": "rv_bronx_014/c06_mesa"
- }
+ },
+ "estrategia": "C_sem_introducao"
 }

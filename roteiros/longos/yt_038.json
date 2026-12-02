@@ -25,14 +25,12 @@
    ]
   },
   {
-   "capitulo": null,
+   "capitulo": "",
    "fala": [
-    "Neste vídeo, a gente conta como só três mulheres venceram essa categoria em quase trinta anos, e quem são as duas mais recentes:",
-    "Cardi B e Doechii."
+    "São quatro capítulos para contar como só três mulheres venceram essa categoria: o começo, o Bronx de Cardi B, a Tampa de Doechii e a noite de 2026."
    ],
    "tts": [
-    "Neste vídeo, a gente conta como só três mulheres venceram essa categoria em quase trinta anos, e quem são as duas mais recentes:",
-    "Cárdi Bí e Dôutchi."
+    "São quatro capítulos para contar como só três mulheres venceram essa categoria: o começo, o Bronx de Cárdi Bí, a Tâmpa de Dôutchi e a noite de 2026."
    ],
    "titulo": "TRÊS EM TRINTA ANOS",
    "imgs": [
@@ -249,7 +247,7 @@
  ],
  "post": null,
  "fontes": [
-  "Grammy de melhor álbum de rap: GRAMMY.com; Time; Wikipedia (Grammy Award for Best Rap Album)",
+  "Grammy de melhor álbum de rap: GRAMMY.com (lista de vencedores); XXL; Complex; Time",
   "Cardi B: GRAMMY.com; Billboard; Rolling Stone; Time",
   "Doechii: GRAMMY.com; The Fader; Essence; Elle; Marie Claire",
   "Grammy 2026: GRAMMY.com; NPR; NME"
@@ -262,5 +260,6 @@
    "VENCERAM"
   ],
   "img": "rv_mulheres_014/c03_trofeu"
- }
+ },
+ "estrategia": "D_contagem"
 }

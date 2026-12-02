@@ -25,22 +25,6 @@
    ]
   },
   {
-   "capitulo": null,
-   "fala": [
-    "Neste vídeo, a gente conta como a poesia falada ocupou bares e praças de São Paulo, em dois formatos diferentes: o sarau, onde todo mundo lê, e o slam, onde a poesia vira competição.",
-    "E por que os dois são parentes próximos do rap."
-   ],
-   "tts": [
-    "Neste vídeo, a gente conta como a poesia falada ocupou bares e praças de São Paulo, em dois formatos diferentes: o sarau, onde todo mundo lê, e o slém, onde a poesia vira competição.",
-    "E por que os dois são parentes próximos do rép."
-   ],
-   "titulo": "SARAU × SLAM",
-   "imgs": [
-    "rv_quebrada_002/q2_04_recorte_microfone",
-    "rv_quebrada_007/c03_placas"
-   ]
-  },
-  {
    "capitulo": "O bar que virou sarau",
    "fala": [
     "A primeira parada é Taboão da Serra, vizinha à capital.",
@@ -153,11 +137,11 @@
    "capitulo": null,
    "fala": [
     "Em julho daquele ano, o evento ganhou casa fixa no Green Mill, um bar de jazz onde acontece até hoje.",
-    "O nome slam foi emprestado do esporte, como no grand slam do beisebol e do tênis."
+    "O nome slam veio do vocabulário dos jogos, como o grand slam do beisebol."
    ],
    "tts": [
     "Em julho daquele ano, o evento ganhou casa fixa no Grín Míl, um bar de jazz onde acontece até hoje.",
-    "O nome slém foi emprestado do esporte, como no grénd slém do beisebol e do tênis."
+    "O nome slém veio do vocabulário dos jogos, como o grénd slém do beisebol."
    ],
    "titulo": "SLAM VEM DO ESPORTE",
    "imgs": [
@@ -281,7 +265,7 @@
  "fontes": [
   "Cooperifa: Le Monde Diplomatique Brasil; Outras Palavras; Câmara Municipal de SP (revista Apartes); revistas da USP",
   "Sarau do Binho e Bicicloteca: Outras Palavras; Catraca Livre; Câmara Municipal de São Paulo; Redalyc",
-  "Origem do slam (Chicago, 1986): Roberta Estrela D'Alva, Synergies Brésil (2011); Aletria (UFMG); Wikipedia (Poetry slam)",
+  "Origem do slam (Chicago, 1986): Poetry Foundation; Encyclopedia of Chicago; Poets.org; Roberta Estrela D'Alva, Synergies Brésil (2011); Aletria (UFMG)",
   "ZAP! e slam no Brasil: teses da USP (2022 e 2023); Revista Grau Zero (Uneb); Revista Rebento (Unesp, 2019)",
   "Slam da Guilhermina: Prefeitura de São Paulo; Revista Ponto Urbe (USP); Sesc SP; Revista Boitatá (UEL)"
  ],
@@ -293,5 +277,6 @@
    "DA PERIFERIA"
   ],
   "img": "rv_quebrada_002/q2_01_cena_bar"
- }
+ },
+ "estrategia": "C_sem_introducao"
 }

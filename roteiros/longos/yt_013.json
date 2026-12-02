@@ -19,12 +19,16 @@
    ]
   },
   {
-   "capitulo": null,
+   "capitulo": "",
    "fala": [
-    "Neste vídeo, a gente conta a história de Dear Mama, de Tupac Shakur, e de Juicy, do Notorious B.I.G.: duas faixas sobre infância difícil, mãe e virada de vida."
+    "Qual das duas chegou primeiro a essa lista?",
+    "E quantos anos a outra precisou esperar?",
+    "A resposta vem ao longo da história."
    ],
    "tts": [
-    "Neste vídeo, a gente conta a história de Dír Mâma, de Túpac Chacúr, e de Djúci, do Notórious Bí Ái Djí: duas faixas sobre infância difícil, mãe e virada de vida."
+    "Qual das duas chegou primeiro a essa lista?",
+    "E quantos anos a outra precisou esperar?",
+    "A resposta vem ao longo da história."
    ],
    "titulo": "DEAR MAMA E JUICY",
    "imgs": [
@@ -245,11 +249,13 @@
    "capitulo": "Duas mães",
    "fala": [
     "De Harlem ao Brooklyn, de uma mãe militante a uma mãe que criou o filho sozinha:",
-    "Dear Mama e Juicy mostram que algumas das músicas mais lembradas do rap são, no fundo, cartas para quem segurou a casa."
+    "Dear Mama e Juicy mostram que algumas das músicas mais lembradas do rap são, no fundo, cartas para quem segurou a casa.",
+    "Respondendo à pergunta do começo: Dear Mama entrou em 2010, e Ready to Die, o disco de Juicy, catorze anos depois."
    ],
    "tts": [
     "De Rárlem ao Brúclin, de uma mãe militante a uma mãe que criou o filho sozinha:",
-    "Dír Mâma e Djúci mostram que algumas das músicas mais lembradas do rép são, no fundo, cartas para quem segurou a casa."
+    "Dír Mâma e Djúci mostram que algumas das músicas mais lembradas do rép são, no fundo, cartas para quem segurou a casa.",
+    "Respondendo à pergunta do começo: Dír Mâma entrou em 2010, e Rédi tchu Dái, o dísco de Djúci, catorze anos depois."
    ],
    "titulo": "O QUE FICA",
    "imgs": [
@@ -288,5 +294,6 @@
    "PARA AS MÃES"
   ],
   "img": "rv_faixa_012/c03_carta"
- }
+ },
+ "estrategia": "B_pergunta_aberta"
 }

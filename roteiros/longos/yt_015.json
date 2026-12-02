@@ -23,12 +23,14 @@
    ]
   },
   {
-   "capitulo": null,
+   "capitulo": "",
    "fala": [
-    "Neste vídeo, a gente conta a história de Lose Yourself, de Eminem, a primeira música de rap a ganhar o Oscar, e de como o rap voltou à premiação depois dela."
+    "Então quem subiu ao palco para receber o prêmio?",
+    "A resposta está no meio dessa história."
    ],
    "tts": [
-    "Neste vídeo, a gente conta a história de Lúz Iorsélf, de Éminem, a primeira música de rép a ganhar o Oscar, e de como o rép voltou à premiação depois dela."
+    "Então quem subiu ao palco para receber o prêmio?",
+    "A resposta está no meio dessa história."
    ],
    "titulo": "LOSE YOURSELF",
    "imgs": [
@@ -154,8 +156,8 @@
    ],
    "tts": [
     "A porta aberta por Éminem não fechou.",
-    "Em 2006, o grupo Tríi Síks Máfia, de Memphis, venceu a mesma categoria com uma música do filme Hustle and Flow.",
-    "Foi o primeiro grupo de rip róp a ganhar o prêmio e o primeiro a se apresentar na cerimônia, segundo a XXL."
+    "Em 2006, o grupo Tríi Síks Máfia, de Mênfis, venceu a mesma categoria com uma música do filme Hustle and Flôu.",
+    "Foi o primeiro grupo de rip róp a ganhar o prêmio e o primeiro a se apresentar na cerimônia, segundo a éks éks éle."
    ],
    "titulo": "2006 · THREE 6 MAFIA",
    "imgs": [
@@ -169,7 +171,7 @@
     "O rap voltava ao Oscar falando de história."
    ],
    "tts": [
-    "Em 2015, foi a vez de Cómon e Djón Lédjend, com Glóri, do filme Sélma, sobre a marcha pelos direitos civis liderada por Martin Lúter King, em 1965.",
+    "Em 2015, foi a vez de Cómon e Djón Lédjend, com Glóri, do filme Sélma, sobre a marcha pelos direitos civis liderada por Martin Lúter Kín, em 1965.",
     "O rép voltava ao Oscar falando de história."
    ],
    "titulo": "2015 · GLORY",
@@ -195,11 +197,13 @@
    "capitulo": "Uma chance",
    "fala": [
     "Das batalhas de Detroit ao Oscar:",
-    "Lose Yourself mostrou que o rap podia contar uma história de cinema e vencer no prêmio mais tradicional de Hollywood."
+    "Lose Yourself mostrou que o rap podia contar uma história de cinema e vencer no prêmio mais tradicional de Hollywood.",
+    "E quem recebeu o Oscar no lugar dele foi Luis Resto, um dos compositores da faixa."
    ],
    "tts": [
     "Das batalhas de Detróit ao Oscar:",
-    "Lúz Iorsélf mostrou que o rép podia contar uma história de cinema e vencer no prêmio mais tradicional de Rólivud."
+    "Lúz Iorsélf mostrou que o rép podia contar uma história de cinema e vencer no prêmio mais tradicional de Rólivud.",
+    "E quem recebeu o Oscar no lugar dele foi Luís Résto, um dos compositores da faixa."
    ],
    "titulo": "DA BATALHA AO OSCAR",
    "imgs": [
@@ -237,5 +241,6 @@
    "DORMINDO"
   ],
   "img": "rv_faixa_015/c03_trofeu"
- }
+ },
+ "estrategia": "B_pergunta_aberta"
 }

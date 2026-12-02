@@ -24,12 +24,16 @@
    ]
   },
   {
-   "capitulo": null,
+   "capitulo": "",
    "fala": [
-    "Neste vídeo, a gente conta de onde vem cada um desses elementos, quem organizou a cultura desse jeito e como essa ideia chegou às leis brasileiras."
+    "Mas quem juntou esses elementos numa ideia só?",
+    "E de onde veio o quinto, o conhecimento?",
+    "As respostas aparecem no meio dessa história."
    ],
    "tts": [
-    "Neste vídeo, a gente conta de onde vem cada um desses elementos, quem organizou a cultura desse jeito e como essa ideia chegou às leis brasileiras."
+    "Mas quem juntou esses elementos numa ideia só?",
+    "E de onde veio o quinto, o conhecimento?",
+    "As respostas aparecem no meio dessa história."
    ],
    "titulo": "DO BRONX AO DIÁRIO OFICIAL",
    "imgs": [
@@ -160,7 +164,7 @@
    "tts": [
     "E quem juntou tudo isso numa ideia só?",
     "A organização mais citada é a Iunivérsal Zúlu Nêichon, criada no Bronx em 1973.",
-    "Por isso, 12 de novembro é lembrado como o Dia Mundial do Hip-Hop."
+    "Por isso, 12 de novembro é lembrado como o Dia Mundial do rip róp."
    ],
    "titulo": "12 DE NOVEMBRO DE 1973",
    "imgs": [
@@ -251,10 +255,12 @@
   {
    "capitulo": "Cinco em um",
    "fala": [
-    "De uma festa de volta às aulas no Bronx a um decreto em Brasília: os cinco elementos atravessaram meio século e continuam sendo a forma mais comum de explicar o que é o hip-hop."
+    "De uma festa de volta às aulas no Bronx a um decreto em Brasília: os cinco elementos atravessaram meio século e continuam sendo a forma mais comum de explicar o que é o hip-hop.",
+    "E a resposta da pergunta do começo: a organização mais citada é a Universal Zulu Nation, de onde também veio o quinto elemento."
    ],
    "tts": [
-    "De uma festa de volta às aulas no Bronx a um decreto em Brasília: os cinco elementos atravessaram meio século e continuam sendo a forma mais comum de explicar o que é o rip róp."
+    "De uma festa de volta às aulas no Bronx a um decreto em Brasília: os cinco elementos atravessaram meio século e continuam sendo a forma mais comum de explicar o que é o rip róp.",
+    "E a resposta da pergunta do começo: a organização mais citada é a Iunivérsal Zúlu Nêichon, de onde também veio o quinto elemento."
    ],
    "titulo": "DA FESTA À LEI",
    "imgs": [
@@ -297,5 +303,6 @@
    "VIRARAM LEI"
   ],
   "img": "rv_sabia_005/c06_livros"
- }
+ },
+ "estrategia": "B_pergunta_aberta"
 }

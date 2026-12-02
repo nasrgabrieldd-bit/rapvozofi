@@ -9,12 +9,12 @@
    "capitulo": null,
    "fala": [
     "Até quando?",
-    "Essa pergunta virou refrão, primeiro lugar nas paradas e tema de aula.",
+    "Essa pergunta virou refrão, questão do Enem e tema de aula.",
     "Mas a carreira do rapper que a escreveu começou com uma fita demo e uma polêmica com o presidente da República."
    ],
    "tts": [
     "Até quando?",
-    "Essa pergunta virou refrão, primeiro lugar nas paradas e tema de aula.",
+    "Essa pergunta virou refrão, questão do Enem e tema de aula.",
     "Mas a carreira do répper que a escreveu começou com uma fita demo e uma polêmica com o presidente da República."
    ],
    "titulo": "UM RAP FEITO DE PERGUNTAS",
@@ -23,12 +23,12 @@
    ]
   },
   {
-   "capitulo": null,
+   "capitulo": "",
    "fala": [
-    "Neste vídeo, a gente conta a história de Gabriel o Pensador, o carioca que levou o rap para as rádios do Brasil inteiro nos anos 90, e de como as perguntas viraram a marca da obra dele."
+    "E fica uma pergunta para o fim: que música levou esse carioca, mais de trinta anos depois, ao Grammy Latino?"
    ],
    "tts": [
-    "Neste vídeo, a gente conta a história de Gabriel o Pensador, o carioca que levou o rép para as rádios do Brasil inteiro nos anos 90, e de como as perguntas viraram a marca da obra dele."
+    "E fica uma pergunta para o fim: que música levou esse carioca, mais de trinta anos depois, ao Grémis Latino?"
    ],
    "titulo": "GABRIEL O PENSADOR",
    "imgs": [
@@ -97,11 +97,11 @@
    "capitulo": "1995: Estudo Errado",
    "fala": [
     "No segundo disco, Ainda É Só o Começo, a faixa que mais chamou atenção foi Estudo Errado.",
-    "A música criticava o sistema de ensino do país, chegou ao primeiro lugar e gerou debate entre professores e escolas."
+    "A música criticava o sistema de ensino do país e gerou debate entre professores e escolas."
    ],
    "tts": [
     "No segundo dísco, Ainda É Só o Começo, a faixa que mais chamou atenção foi Estudo Errado.",
-    "A música criticava o sistema de ensino do país, chegou ao primeiro lugar e gerou debate entre professores e escolas."
+    "A música criticava o sistema de ensino do país e gerou debate entre professores e escolas."
    ],
    "titulo": "UMA AULA EM FORMA DE RAP",
    "imgs": []
@@ -170,12 +170,12 @@
    "fala": [
     "Ela passa por falta de escola, saúde precária e violência.",
     "A mensagem central é que não basta esperar a mudança cair do céu.",
-    "A faixa chegou ao primeiro lugar das paradas brasileiras."
+    "Em 2013, um trecho da letra caiu numa questão do Enem."
    ],
    "tts": [
     "Ela passa por falta de escola, saúde precária e violência.",
     "A mensagem central é que não basta esperar a mudança cair do céu.",
-    "A faixa chegou ao primeiro lugar das paradas brasileiras."
+    "Em 2013, um trecho da letra caiu numa questão do Enem."
    ],
    "titulo": "ESCOLA · SAÚDE · VIOLÊNCIA",
    "imgs": [
@@ -232,11 +232,13 @@
    "capitulo": "A pergunta que ficou",
    "fala": [
     "Da fita demo de 1992 ao Grammy Latino de 2024, a marca de Gabriel o Pensador foi transformar crítica em pergunta.",
-    "Em vez de dar a resposta pronta, a letra devolve a dúvida para quem escuta."
+    "Em vez de dar a resposta pronta, a letra devolve a dúvida para quem escuta.",
+    "E a resposta da pergunta do começo: Cachimbo da Paz 2, premiada em 2024."
    ],
    "tts": [
     "Da fita demo de 1992 ao Grémis Latino de 2024, a marca de Gabriel o Pensador foi transformar crítica em pergunta.",
-    "Em vez de dar a resposta pronta, a letra devolve a dúvida para quem escuta."
+    "Em vez de dar a resposta pronta, a letra devolve a dúvida para quem escuta.",
+    "E a resposta da pergunta do começo: Cachimbo da Paz 2, premiada em 2024."
    ],
    "titulo": "PERGUNTAR TAMBÉM É RIMAR",
    "imgs": [
@@ -261,9 +263,9 @@
  ],
  "post": null,
  "fontes": [
-  "Trajetória e Tô Feliz (Matei o Presidente): Wikipedia; Infopédia; Apple Music (biografia); Qobuz (biografia); Sputnikmusic",
-  "Estudo Errado e Quebra-Cabeça: Qobuz (biografia); Wikipedia (paradas e vendas); Apple Music",
-  "Até Quando?: Wikipedia; Deezer (créditos); Revista Eventos Pedagógicos (Unemat); Cultura Genial",
+  "Trajetória e Tô Feliz (Matei o Presidente): Infopédia; Apple Music (biografia); Qobuz (biografia); Nova Brasil FM; Sputnikmusic",
+  "Estudo Errado e Quebra-Cabeça: Qobuz (biografia); Infopédia; Apple Music; Revista Eventos Pedagógicos (Unemat)",
+  "Até Quando?: Deezer (créditos); Infopédia; Descomplica e Estude Grátis (Enem 2013, questão 100); Revista Eventos Pedagógicos (Unemat)",
   "Grammy Latino 2024 (Cachimbo da Paz 2): Latin Grammy (site oficial); Billboard Brasil; IMDb"
  ],
  "outro": 10,
@@ -274,5 +276,6 @@
    "AO BRASIL"
   ],
   "img": "rv_faixa_007/c02_gabriel"
- }
+ },
+ "estrategia": "B_pergunta_aberta"
 }

@@ -22,12 +22,14 @@
    ]
   },
   {
-   "capitulo": null,
+   "capitulo": "",
    "fala": [
-    "Neste vídeo, a gente passa o microfone por quatro décadas do rap feito por mulheres no Brasil: de São Paulo a Campinas, do Rio de volta a São Paulo, até a primeira campeã nacional de batalha de rima."
+    "Uma pergunta para guardar até o fim: quem foi a primeira mulher campeã nacional de batalha de rima?",
+    "Até lá, são quatro décadas de história."
    ],
    "tts": [
-    "Neste vídeo, a gente passa o microfone por quatro décadas do rép feito por mulheres no Brasil: de São Paulo a Campinas, do Rio de volta a São Paulo, até a primeira campeã nacional de batalha de rima."
+    "Uma pergunta para guardar até o fim: quem foi a primeira mulher campeã nacional de batalha de rima?",
+    "Até lá, são quatro décadas de história."
    ],
    "titulo": "QUATRO DÉCADAS · QUATRO VOZES",
    "imgs": [
@@ -59,7 +61,7 @@
    ],
    "tts": [
     "O interesse veio dos discos.",
-    "Charilêine conheceu integrantes da Nação Zulu, uma das equipes, as chamadas crews, que se apresentavam em São Paulo, e se apaixonou pelas fitas de rép.",
+    "Charilêine conheceu integrantes da Nação Zulu, uma das equipes, as chamadas crus, que se apresentavam em São Paulo, e se apaixonou pelas fitas de rép.",
     "Numa cena dominada por homens, a voz dela era rara no microfone."
    ],
    "titulo": "NAÇÃO ZULU",
@@ -219,7 +221,7 @@
     "A história virou também série na TV Globo."
    ],
    "tts": [
-    "Em 2006, ela foi uma das protagonistas de Antônia, filme de Tatá Amaral sobre quatro amigas da Brasilândia que deixam de ser backing vocals de um grupo masculino para montar o próprio grupo.",
+    "Em 2006, ela foi uma das protagonistas de Antônia, filme de Tatá Amaral sobre quatro amigas da Brasilândia que deixam de ser békin vocals de um grupo masculino para montar o próprio grupo.",
     "A história virou também série na TV Globo."
    ],
    "titulo": "ANTÔNIA · 2006",
@@ -280,11 +282,13 @@
    "capitulo": null,
    "fala": [
     "De uma letra reescrita no feminino em 1986 a uma campeã nacional de improviso em 2023.",
-    "Cada uma dessas mulheres abriu um pedaço do caminho para quem veio depois."
+    "Cada uma dessas mulheres abriu um pedaço do caminho para quem veio depois.",
+    "E a resposta da pergunta do começo: a goiana Kaemy, em 2023."
    ],
    "tts": [
     "De uma letra reescrita no feminino em 1986 a uma campeã nacional de improviso em 2023.",
-    "Cada uma dessas mulheres abriu um pedaço do caminho para quem veio depois."
+    "Cada uma dessas mulheres abriu um pedaço do caminho para quem veio depois.",
+    "E a resposta da pergunta do começo: a goiana Kaêmi, em 2023."
    ],
    "titulo": "DE 1986 A 2023",
    "imgs": [
@@ -314,7 +318,7 @@
   "Sharylaine e Rap Girls: Billboard Brasil; Alma Preta; Outras Palavras; Brasil de Fato; Unicamp (PRP)",
   "Dina Di: Google Doodles (2022); Rolling Stone Brasil; G1; Repositório Unilab",
   "Nega Gizza: Rolling Stone Brasil; ELLE Brasil; Revista ArtCultura (UFU)",
-  "Negra Li e Antônia: Carta Capital; Rolling Stone Brasil; Correio Braziliense (2025); Wikipedia (Antônia); IFFR",
+  "Negra Li e Antônia: Carta Capital; Rolling Stone Brasil; Correio Braziliense (2025); IFFR",
   "Frente Nacional de Mulheres no Hip Hop: Revista Hydra (Unifesp, 2025); ALMG (2019); Alma Preta",
   "Kaemy e o Duelo Nacional 2023: O Hoje (05/12/2023); Alma Preta (04/12/2023); Unicamp (PRP, 2024)"
  ],
@@ -326,5 +330,6 @@
    "O RAP NO BRASIL"
   ],
   "img": "rv_mulheres_001/c05_negra_li_palco"
- }
+ },
+ "estrategia": "B_pergunta_aberta"
 }

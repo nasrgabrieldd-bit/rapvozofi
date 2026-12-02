@@ -100,6 +100,45 @@
    "miniatura": "pendente",
    "playlist": "PLa3iAKvu1DVc",
    "playlist_status": "no agendamento"
+  },
+  {
+   "id": "yt_022",
+   "post_id": 12305,
+   "media_id": 14903,
+   "sobe_privado": "2026-12-08 09:00",
+   "fica_publico": "2026-12-09 13:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_022_mini.jpg",
+   "video_id": null,
+   "miniatura": "pendente",
+   "playlist": "PLJJh6Sh3cW2g",
+   "playlist_status": "via S&C",
+   "estrategia": "A_controle"
+  },
+  {
+   "id": "yt_035",
+   "post_id": 12306,
+   "media_id": 14904,
+   "sobe_privado": "2026-12-09 09:00",
+   "fica_publico": "2026-12-10 13:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_035_mini.jpg",
+   "video_id": null,
+   "miniatura": "pendente",
+   "playlist": "PLPN5BTWQvM1Q",
+   "playlist_status": "via S&C",
+   "estrategia": "B_pergunta_aberta"
+  },
+  {
+   "id": "yt_023",
+   "post_id": 12307,
+   "media_id": 14905,
+   "sobe_privado": "2026-12-10 09:00",
+   "fica_publico": "2026-12-11 13:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_023_mini.jpg",
+   "video_id": null,
+   "miniatura": "pendente",
+   "playlist": "PLJJh6Sh3cW2g",
+   "playlist_status": "via S&C",
+   "estrategia": "C_sem_introducao"
   }
  ],
  "regra_horarios": "Longos às 13h; especiais (seg, qua, sex e dom) às 15h.",

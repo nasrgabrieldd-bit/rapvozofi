@@ -23,12 +23,14 @@
    ]
   },
   {
-   "capitulo": null,
+   "capitulo": "",
    "fala": [
-    "Neste vídeo, a gente conta como MC Lyte, Queen Latifah e Salt-N-Pepa saíram de bairros de Nova York e de Nova Jersey para abrir caminho para as mulheres no rap americano."
+    "São três bairros e uma noite: Brooklyn, Newark, Queens e a cerimônia de 1995.",
+    "Depois, o que veio além do microfone e o Hall da Fama."
    ],
    "tts": [
-    "Neste vídeo, a gente conta como emecê Láit, Cuín Latífa e Sólt en Pépa saíram de bairros de Nova York e de Nova Djérsei para abrir caminho para as mulheres no rép americano."
+    "São três bairros e uma noite: Brúclin, Níuark, Cuíns e a cerimônia de 1995.",
+    "Depois, o que veio além do microfone e o Ról da Fama."
    ],
    "titulo": "TRÊS RAINHAS",
    "imgs": [
@@ -308,7 +310,7 @@
    ],
    "tts": [
     "Pouco mais de um ano depois, em 14 de novembro de 2026, foi a vez de emecê Láit e Cuín Latífa, homenageadas na categoria de influência inicial.",
-    "No palco, as duas cantaram juntas um medley que incluiu Iunáiti"
+    "No palco, as duas cantaram juntas um médlei que incluiu Iunáiti"
    ],
    "titulo": "14 DE NOVEMBRO DE 2026",
    "imgs": [
@@ -349,10 +351,10 @@
  ],
  "post": null,
  "fontes": [
-  "MC Lyte: Rock & Roll Hall of Fame (perfil oficial); Wikipedia (MC Lyte, Ruffneck); Yahoo/HuffPost; Qobuz (biografia AllMusic)",
-  "Queen Latifah: Hollywood Walk of Fame (walkoffame.com); Kennedy Center; Fox News/AP; Wikipedia",
+  "MC Lyte: Rock & Roll Hall of Fame (perfil oficial); Yahoo/HuffPost; Qobuz (biografia AllMusic)",
+  "Queen Latifah: Hollywood Walk of Fame (walkoffame.com); Kennedy Center; Fox News/AP",
   "Salt-N-Pepa: Rock & Roll Hall of Fame (perfil oficial); Biography.com; Billboard; Rolling Stone",
-  "Grammy 1995: GRAMMY.com; Wikipedia (37th Annual Grammy Awards); CS Monitor; Rock the Bells",
+  "Grammy 1995: GRAMMY.com; CS Monitor; Rock the Bells",
   "Hall da Fama 2025 e 2026: Rock & Roll Hall of Fame; AP (NBC News, AJC); XXL; ABC7"
  ],
  "outro": 10,
@@ -363,5 +365,6 @@
    "O RAP AMERICANO"
   ],
   "img": "rv_mulheres_012/c01_trio"
- }
+ },
+ "estrategia": "D_contagem"
 }

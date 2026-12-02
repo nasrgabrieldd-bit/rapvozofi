@@ -25,12 +25,12 @@
    ]
   },
   {
-   "capitulo": null,
+   "capitulo": "",
    "fala": [
-    "Neste vídeo, a gente conta como Kendrick Lamar, de Compton, saiu de um refrão cantado em protestos de rua para o Pulitzer, e depois para o maior palco dos Estados Unidos."
+    "São cinco capítulos: Compton, a música Alright, o disco DAMN., o Pulitzer e o maior palco dos Estados Unidos."
    ],
    "tts": [
-    "Neste vídeo, a gente conta como Kéndric Lamár, de Cômpton, saiu de um refrão cantado em protestos de rua para o Púlitzer, e depois para o maior palco dos Estados Unidos."
+    "São cinco capítulos: Cômpton, a música Ólráit, o dísco Dém, o Púlitzer e o maior palco dos Estados Unidos."
    ],
    "titulo": "KENDRICK LAMAR",
    "imgs": [
@@ -227,7 +227,7 @@
  "fontes": [
   "Alright e To Pimp a Butterfly: GRAMMY.com; Rolling Stone; NPR; Billboard",
   "Pulitzer 2018: AP (CBS News, ABC); The New York Times (via Irish Times e Nation); Smithsonian Magazine; NME",
-  "História do Pulitzer de música: Wikipedia (Pulitzer Prize for Music); Dazed; Paste",
+  "História do Pulitzer de música: Pulitzer.org (história dos prêmios); Nieman Reports (Harvard); Dazed; Paste",
   "Super Bowl 2025 e Grammy 2026: Los Angeles Times; People; Variety; XXL"
  ],
  "outro": 10,
@@ -238,5 +238,6 @@
    "O PULITZER"
   ],
   "img": "rv_bronx_002/b2_03_recorte_envelope"
- }
+ },
+ "estrategia": "D_contagem"
 }

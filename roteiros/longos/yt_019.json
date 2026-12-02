@@ -23,12 +23,14 @@
    ]
   },
   {
-   "capitulo": null,
+   "capitulo": "",
    "fala": [
-    "Neste vídeo, a gente conta a história do rap no Grammy, do protesto de 1989 aos recordes de 2025 e 2026."
+    "E fica a pergunta: quem é esse rapper, e quantos Grammys ele tem?",
+    "A resposta está no fim."
    ],
    "tts": [
-    "Neste vídeo, a gente conta a história do rép no Grémis, do protesto de 1989 aos recordes de 2025 e 2026."
+    "E fica a pergunta: quem é esse répper, e quantos Grémis ele tem?",
+    "A resposta está no fim."
    ],
    "titulo": "DO BOICOTE AOS RECORDES",
    "imgs": [
@@ -227,10 +229,12 @@
   {
    "capitulo": "O caminho",
    "fala": [
-    "Das cadeiras vazias de 1989 ao recorde de 2026: o rap precisou protestar para aparecer na TV e, menos de quarenta anos depois, passou a dividir os principais prêmios da noite."
+    "Das cadeiras vazias de 1989 ao recorde de 2026: o rap precisou protestar para aparecer na TV e, menos de quarenta anos depois, passou a dividir os principais prêmios da noite.",
+    "E a resposta da pergunta do começo: Kendrick Lamar, com 27 Grammys."
    ],
    "tts": [
-    "Das cadeiras vazias de 1989 ao recorde de 2026: o rép precisou protestar para aparecer na TV e, menos de quarenta anos depois, passou a dividir os principais prêmios da noite."
+    "Das cadeiras vazias de 1989 ao recorde de 2026: o rép precisou protestar para aparecer na TV e, menos de quarenta anos depois, passou a dividir os principais prêmios da noite.",
+    "E a resposta da pergunta do começo: Kéndric Lamár, com 27 Grémis."
    ],
    "titulo": "DAS CADEIRAS AO TOPO",
    "imgs": [
@@ -270,5 +274,6 @@
    "DO RAP NO GRAMMY"
   ],
   "img": "rv_sabia_010/c04_cadeiras"
- }
+ },
+ "estrategia": "B_pergunta_aberta"
 }

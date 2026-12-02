@@ -25,12 +25,12 @@
    ]
   },
   {
-   "capitulo": null,
+   "capitulo": "",
    "fala": [
-    "Neste vídeo, a gente conta a história de Bluesman, o disco e o filme de Baco Exu do Blues que deram ao Brasil um prêmio inédito em Cannes."
+    "São cinco capítulos: Salvador, o disco Bluesman, o filme, o prêmio em Cannes e o que veio depois."
    ],
    "tts": [
-    "Neste vídeo, a gente conta a história de Blúzmen, o dísco e o filme de Báco Exú do Blúz que deram ao Brasil um prêmio inédito em Cánes."
+    "São cinco capítulos: Salvador, o dísco Blúzmen, o filme, o prêmio em Cánes e o que veio depois."
    ],
    "titulo": "BACO EXU DO BLUES",
    "imgs": [
@@ -295,5 +295,6 @@
    "EM CANNES"
   ],
   "img": "rv_faixa_008/c06_moldura"
- }
+ },
+ "estrategia": "D_contagem"
 }

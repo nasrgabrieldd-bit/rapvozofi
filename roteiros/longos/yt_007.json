@@ -72,14 +72,14 @@
   {
    "capitulo": "A posse",
    "fala": [
-    "Em 1992, ele formou a Posse Mente Zulu, com Johnny MC e DJ Akeen.",
-    "No mesmo ano, o grupo lançou Sou Negrão, um rap com levada de samba que virou um dos grandes sucessos do começo do rap nacional."
+    "Nos anos 90, ele esteve à frente da Posse Mente Zulu.",
+    "Um dos sucessos do grupo foi Sou Negrão, um rap com levada de samba que virou referência no rap nacional."
    ],
    "tts": [
-    "Em 1992, ele formou a Pósse Mente Zúlu, com Djôni emecê e di-djêi Akín.",
-    "No mesmo ano, o grupo lançou Sou Negrão, um rép com levada de samba que virou um dos grandes sucessos do começo do rép nacional."
+    "Nos anos 90, ele esteve à frente da Pósse Mente Zúlu.",
+    "Um dos sucessos do grupo foi Sou Negrão, um rép com levada de samba que virou referência no rép nacional."
    ],
-   "titulo": "1992 · POSSE MENTE ZULU",
+   "titulo": "POSSE MENTE ZULU",
    "imgs": [
     "rv_raiz_013/c02_cena",
     "rv_raiz_014/c06_vinil"
@@ -228,7 +228,7 @@
  ],
  "post": null,
  "fontes": [
-  "Rappin' Hood: Wikipedia; Folha de S.Paulo; CartaCapital; Vermelho",
+  "Rappin' Hood: Folha de S.Paulo; CartaCapital; Vermelho",
   "Sou Negrão e Leci Brandão: Billboard Brasil; Africa Is a Country",
   "Partido-alto, repente e rap: Revista do IEB (USP); artigo acadêmico via Dialnet"
  ],
@@ -240,5 +240,6 @@
    "NO RAP"
   ],
   "img": "rv_raiz_014/c02_pandeiro"
- }
+ },
+ "estrategia": "A_controle"
 }

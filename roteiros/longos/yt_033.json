@@ -141,7 +141,7 @@
    ],
    "tts": [
     "A terceira tela era a da sala de casa.",
-    "Em 6 de agosto de 1988, estreou na eme tê vê americana o Yo!",
+    "Em 6 de agosto de 1988, estreou na eme tê vê americana o Iô!",
     "eme tê vê Raps.",
     "Até então, quase não havia espaço para clipes de rép na emissora."
    ],
@@ -186,11 +186,11 @@
   {
    "capitulo": "A versão brasileira",
    "fala": [
-    "A MTV Brasil entrou no ar em outubro de 1990 e logo ganhou a própria versão do programa, o Yo!, que durou até 2005.",
+    "A MTV Brasil entrou no ar em outubro de 1990 e ganhou a própria versão do programa, o Yo!.",
     "Entre os apresentadores estiveram Thaíde e KL Jay, dos Racionais."
    ],
    "tts": [
-    "A eme tê vê Brasil entrou no ar em outubro de 1990 e logo ganhou a própria versão do programa, o Yo!, que durou até 2005.",
+    "A eme tê vê Brasil entrou no ar em outubro de 1990 e ganhou a própria versão do programa, o Iô!.",
     "Entre os apresentadores estiveram Thaíde e Cá Éle Djêi, dos Racionais."
    ],
    "titulo": "1990 · YO! NA MTV BRASIL",
@@ -235,7 +235,7 @@
   "Wild Style: Britannica; The Criterion Collection; Rolling Stone; Biblioteca do Congresso",
   "Beat Street e Breakin': AllMovie; Red Bull Brasil; Sesc SP; Rolling Stone Brasil",
   "Yo! MTV Raps: NPR (2023); TV Guide; XXL; The Boombox",
-  "MTV Brasil e Yo!: Correio Braziliense; Rolling Stone Brasil; Wikipedia (Yo! MTV Raps)"
+  "MTV Brasil e Yo!: Correio Braziliense (30 anos da MTV Brasil); Rolling Stone Brasil (KL Jay); Red Bull Brasil (Thaíde)"
  ],
  "outro": 10,
  "mini": {
@@ -245,5 +245,6 @@
    "FITA E PELA TV"
   ],
   "img": "rv_bronx_013/c05_vhs"
- }
+ },
+ "estrategia": "A_controle"
 }

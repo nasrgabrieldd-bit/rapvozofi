@@ -24,20 +24,6 @@
    ]
   },
   {
-   "capitulo": null,
-   "fala": [
-    "Neste vídeo, a gente sai do eixo Rio–São Paulo e conta duas histórias do rap brasileiro: a de GOG, em Brasília, e a do Brô MC's, em Dourados."
-   ],
-   "tts": [
-    "Neste vídeo, a gente sai do eixo Rio–São Paulo e conta duas histórias do rép brasileiro: a de Gógue, em Brasília, e a do Brô emecês, em Dourados."
-   ],
-   "titulo": "ALÉM DO EIXO",
-   "imgs": [
-    "rv_raiz_011/c06_mapa",
-    "rv_sabia_003/s3_02_recorte_mapa"
-   ]
-  },
-  {
    "capitulo": "Brasília",
    "fala": [
     "Nos anos 80, Brasília ficou conhecida como a capital do rock.",
@@ -316,5 +302,6 @@
    "DO EIXO"
   ],
   "img": "rv_raiz_011/c06_mapa"
- }
+ },
+ "estrategia": "C_sem_introducao"
 }

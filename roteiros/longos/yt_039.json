@@ -23,14 +23,14 @@
    ]
   },
   {
-   "capitulo": null,
+   "capitulo": "",
    "fala": [
-    "Neste vídeo, a gente conta a trajetória de quatro nomes dessa geração:",
-    "Flora Matos, Tássia Reis, Drik Barbosa e as gêmeas Tasha e Tracie."
+    "Uma pergunta para acompanhar: qual delas fez o primeiro show da história de um grande festival de São Paulo?",
+    "A resposta vem perto do fim."
    ],
    "tts": [
-    "Neste vídeo, a gente conta a trajetória de quatro nomes dessa geração:",
-    "Flora Matos, Tássia Reis, Drík Barbosa e as gêmeas Tácha e Trêici."
+    "Uma pergunta para acompanhar: qual delas fez o primeiro show da história de um grande festival de São Paulo?",
+    "A resposta vem perto do fim."
    ],
    "titulo": "NOVA GERAÇÃO",
    "imgs": [
@@ -192,7 +192,7 @@
     "Em 2023, fizeram o primeiro show da história do festival The Town, em São Paulo."
    ],
    "tts": [
-    "Em 2022, foram indicadas ao Bí Í Tí Rip Róp Auórds, nos Estados Unidos, como melhor flow internacional.",
+    "Em 2022, foram indicadas ao Bí Í Tí Rip Róp Auórds, nos Estados Unidos, como melhor flôu internacional.",
     "Em 2023, fizeram o primeiro show da história do festival De Táun, em São Paulo."
    ],
    "titulo": "DO BLOG AO THE TOWN",
@@ -220,10 +220,12 @@
   {
    "capitulo": "Quatro caminhos",
    "fala": [
-    "Uma filha de músico em Brasília, uma dançarina de Jacareí, uma rapper de batalha e duas gêmeas da moda: quatro caminhos diferentes que mostram como as mulheres ocuparam o rap brasileiro na última década."
+    "Uma filha de músico em Brasília, uma dançarina de Jacareí, uma rapper de batalha e duas gêmeas da moda: quatro caminhos diferentes que mostram como as mulheres ocuparam o rap brasileiro na última década.",
+    "E a resposta da pergunta do começo: Tasha e Tracie, que abriram o The Town em 2023."
    ],
    "tts": [
-    "Uma filha de músico em Brasília, uma dançarina de Jacareí, uma répper de batalha e duas gêmeas da moda: quatro caminhos diferentes que mostram como as mulheres ocuparam o rép brasileiro na última década."
+    "Uma filha de músico em Brasília, uma dançarina de Jacareí, uma répper de batalha e duas gêmeas da moda: quatro caminhos diferentes que mostram como as mulheres ocuparam o rép brasileiro na última década.",
+    "E a resposta da pergunta do começo: Tácha e Trêici, que abriram o De Táun em 2023."
    ],
    "titulo": "INDEPENDENTES E DONAS DO MIC",
    "imgs": [
@@ -263,5 +265,6 @@
    "NO MIC"
   ],
   "img": "rv_mulheres_015/c01_dupla"
- }
+ },
+ "estrategia": "B_pergunta_aberta"
 }

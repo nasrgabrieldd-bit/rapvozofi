@@ -14,7 +14,7 @@
    ],
    "tts": [
     "Trinta e um de março de 2026.",
-    "Uma portaria do Ministério da Educação cria a Escola Nacional de Hip-Hop.",
+    "Uma portaria do Ministério da Educação cria a Escola Nacional de rip róp.",
     "Mas a ideia de levar o rip róp para a sala de aula começou bem antes, numa praça do centro de São Paulo."
    ],
    "titulo": "31 DE MARÇO DE 2026",
@@ -102,14 +102,14 @@
   {
    "capitulo": null,
    "fala": [
-    "Em 1992, nasceu a Posse Mente Zulu, com Rappin' Hood, Johnny MC e DJ Akeen.",
-    "No mesmo ano, lançou Sou Negrão, uma mistura de samba e rap que fez sucesso."
+    "Nos anos 90, surgiu a Posse Mente Zulu, liderada por Rappin' Hood.",
+    "O grupo fez sucesso com Sou Negrão, uma mistura de samba e rap."
    ],
    "tts": [
-    "Em 1992, nasceu a Pósse Mente Zúlu, com Répin Rúd, Djôni emecê e di-djêi Akín.",
-    "No mesmo ano, lançou Sou Negrão, uma mistura de samba e rép que fez sucesso."
+    "Nos anos 90, surgiu a Pósse Mente Zúlu, liderada por Répin Rúd.",
+    "O grupo fez sucesso com Sou Negrão, uma mistura de samba e rép."
    ],
-   "titulo": "1992 · POSSE MENTE ZULU",
+   "titulo": "POSSE MENTE ZULU",
    "imgs": [
     "rv_raiz_013/c02_cena",
     "rv_raiz_013/c04_megafone"
@@ -227,7 +227,7 @@
     "Em março de 2026, o Ministério da Educação criou a Escola Nacional de Hip-Hop, chamada de H2E, com previsão de 50 milhões de reais até 2027 para levar a cultura hip-hop aos currículos das escolas públicas."
    ],
    "tts": [
-    "Em março de 2026, o Ministério da Educação criou a Escola Nacional de Hip-Hop, chamada de agá dois é, com previsão de 50 milhões de reais até 2027 para levar a cultura rip róp aos currículos das escolas públicas."
+    "Em março de 2026, o Ministério da Educação criou a Escola Nacional de rip róp, chamada de agá dois é, com previsão de 50 milhões de reais até 2027 para levar a cultura rip róp aos currículos das escolas públicas."
    ],
    "titulo": "2026 · H2E",
    "imgs": [
@@ -281,7 +281,7 @@
  ],
  "post": null,
  "fontes": [
-  "Posses e Sindicato Negro: Revista Aurora (PUC-SP); Wikipedia (Brazilian hip hop); USP",
+  "Posses e Sindicato Negro: Revista Aurora (PUC-SP, 2020); USP; Agência Brasil (2023); Billboard Brasil (Posse Mente Zulu)",
   "Gestão Paulo Freire e Rap...ensando a educação: TCC ECA-USP (Hip Hop Educom); Revista Pro-Posições (Unicamp)",
   "Projeto Rappers e Pode Crê!: Geledés (livro Projeto Rappers); Alma Preta",
   "Casa do Hip Hop de Diadema: ABC do ABC; Diário do Grande ABC; Catraca Livre",
@@ -296,5 +296,6 @@
    "DAVA AULA"
   ],
   "img": "rv_raiz_013/c05_livros"
- }
+ },
+ "estrategia": "A_controle"
 }

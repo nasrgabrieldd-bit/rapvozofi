@@ -25,12 +25,12 @@
    ]
   },
   {
-   "capitulo": null,
+   "capitulo": "",
    "fala": [
-    "Neste vídeo, a gente conta como o rap chegou a três lugares que pareciam fechados para ele: os teatros da Broadway, a gala do Kennedy Center e o Hall da Fama dos Compositores."
+    "São três portas, uma por capítulo: os teatros da Broadway, a gala do Kennedy Center e o Hall da Fama dos Compositores."
    ],
    "tts": [
-    "Neste vídeo, a gente conta como o rép chegou a três lugares que pareciam fechados para ele: os teatros da Bródwei, a gala do Kennedy Center e o Ról da Fama dos Compositores."
+    "São três portas, uma por capítulo: os teatros da Bródwei, a gala do Kénedi Sénter e o Ról da Fama dos Compositores."
    ],
    "titulo": "O RAP NOS PALCOS",
    "imgs": [
@@ -98,7 +98,7 @@
     "LL Cool J."
    ],
    "tts": [
-    "O segundo palco é o Kennedy Center, em Uóchinton.",
+    "O segundo palco é o Kénedi Sénter, em Uóchinton.",
     "Todo ano, ele homenageia artistas que marcaram a cultura americana, numa gala de terno e gravata.",
     "Em dezembro de 2017, pela primeira vez, o homenageado foi um répper:",
     "Éle Éle Kúl Djêi."
@@ -131,7 +131,7 @@
     "Na cerimônia, Missy Elliott lembrou a importância de Ladies First."
    ],
    "tts": [
-    "Seis anos depois, em dezembro de 2023, Cuín Latífa virou a primeira répper mulher homenageada pelo Kennedy Center.",
+    "Seis anos depois, em dezembro de 2023, Cuín Latífa virou a primeira répper mulher homenageada pelo Kénedi Sénter.",
     "Na cerimônia, Míssi Éliot lembrou a importância de Lêidis Fêrst."
    ],
    "titulo": "2023 · A PRIMEIRA MULHER",
@@ -234,5 +234,6 @@
    "BROADWAY"
   ],
   "img": "rv_sabia_009/c06_mascara"
- }
+ },
+ "estrategia": "D_contagem"
 }
