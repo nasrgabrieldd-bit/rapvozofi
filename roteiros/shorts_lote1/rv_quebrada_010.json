@@ -1,0 +1,127 @@
+{
+ "id": "rv_quebrada_010",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "Uma camiseta feita em casa virou gravadora",
+ "cenas": [
+  {
+   "fala": [
+    "Uma empresa que começou vendendo camiseta feita em casa virou gravadora, editora e marca de moda."
+   ],
+   "tts": [
+    "Uma empresa que começou vendendo camiseta feita em casa virou gravadora, editora e marca de moda."
+   ],
+   "titulo": "DA CAMISETA À GRAVADORA",
+   "imgs": [
+    "rv_quebrada_010/c02_cabide"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2009, os irmãos Emicida e Evandro Fióti criaram o que viria a ser a Laboratório Fantasma.",
+    "No começo, era um coletivo chamado Na Humilde Crew."
+   ],
+   "tts": [
+    "Em 2009, os irmãos Emicida e Evandro Fióti criaram o que viria a ser a Laboratório Fantasma.",
+    "No começo, era um coletivo chamado Na Humilde Crú."
+   ],
+   "titulo": "2009 · NA HUMILDE CREW",
+   "imgs": [
+    "rv_quebrada_010/c05_irmaos"
+   ]
+  },
+  {
+   "fala": [
+    "A primeira mixtape do Emicida foi vendida de mão em mão e passou de dez mil cópias.",
+    "As camisetas eram feitas em casa e vendidas nos shows."
+   ],
+   "tts": [
+    "A primeira mikstêip do Emicida foi vendida de mão em mão e passou de dez mil cópias.",
+    "As camisetas eram feitas em casa e vendidas nos shows."
+   ],
+   "titulo": "DE MÃO EM MÃO",
+   "imgs": [
+    "rv_quebrada_010/c04_caixa"
+   ]
+  },
+  {
+   "fala": [
+    "Com o dinheiro das vendas, o coletivo virou empresa.",
+    "A ideia era cuidar de tudo sem depender de gravadora grande: disco, show, roupa e vídeo."
+   ],
+   "tts": [
+    "Com o dinheiro das vendas, o coletivo virou empresa.",
+    "A ideia era cuidar de tudo sem depender de gravadora grande: dísco, show, roupa e vídeo."
+   ],
+   "titulo": "UM SELO INDEPENDENTE",
+   "imgs": [
+    "rv_quebrada_010/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O selo passou a trabalhar com outros nomes, como Rael e Drik Barbosa, e também a cuidar de shows, festivais e produção de vídeos."
+   ],
+   "tts": [
+    "O selo passou a trabalhar com outros nomes, como Raél e Drik Barbosa, e também a cuidar de shows, festivais e produção de vídeos."
+   ],
+   "titulo": "NOVOS ARTISTAS",
+   "imgs": [
+    "rv_quebrada_010/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2016, a marca de roupas LAB estreou na São Paulo Fashion Week, com modelos negros e periféricos na passarela."
+   ],
+   "tts": [
+    "Em 2016, a marca de roupas Léb estreou na São Paulo Féchon Uíc, com modelos negros e periféricos na passarela."
+   ],
+   "titulo": "SÃO PAULO FASHION WEEK",
+   "imgs": [
+    "rv_quebrada_010/c02_cabide",
+    "rv_quebrada_010/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2022, com a empresa, Emicida virou o primeiro artista brasileiro a fazer show dentro do jogo Fortnite."
+   ],
+   "tts": [
+    "Em 2022, com a empresa, Emicida virou o primeiro artista brasileiro a fazer show dentro do jogo Fórtnait."
+   ],
+   "titulo": "SHOW NO FORTNITE",
+   "imgs": [
+    "rv_quebrada_010/c06_grafico"
+   ]
+  },
+  {
+   "fala": [
+    "A missão declarada da empresa é usar a música para transformar os lugares por onde ela passa."
+   ],
+   "tts": [
+    "A missão declarada da empresa é usar a música para transformar os lugares por onde ela passa."
+   ],
+   "titulo": "MÚSICA QUE TRANSFORMA",
+   "imgs": [
+    "rv_quebrada_010/c06_grafico",
+    "rv_quebrada_010/c05_irmaos"
+   ]
+  },
+  {
+   "fala": [
+    "E tudo começou com uma camiseta:"
+   ],
+   "tts": [
+    "E tudo começou com uma camiseta:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_quebrada_010/c02_cabide"
+   ]
+  }
+ ],
+ "post": "A Laboratório Fantasma foi fundada em 2009 por Emicida e Evandro Fióti, começando como o coletivo Na Humilde Crew, com mixtape e camisetas vendidas de mão em mão. Virou selo, editora, produtora e marca de moda (LAB), estreou na SPFW em 2016 e levou Emicida ao Fortnite em 2022.\nFontes: Isto É Dinheiro, Meio & Mensagem, Prefeitura de São Paulo, WOMEX.\n#labfantasma #emicida #quebrada #empreendedorismo #rapnacional #rapvoz"
+}

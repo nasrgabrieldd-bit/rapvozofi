@@ -1,0 +1,137 @@
+{
+ "id": "rv_bronx_012",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "A crew do Bronx que levou o breaking ao mundo",
+ "cenas": [
+  {
+   "fala": [
+    "Uma turma de dançarinos do Bronx levou o breaking para o cinema e para o mundo."
+   ],
+   "tts": [
+    "Uma turma de dançarinos do Bronx levou o brêiquin para o cinema e para o mundo."
+   ],
+   "titulo": "A CREW MAIS FAMOSA DO BREAKING",
+   "imgs": [
+    "rv_bronx_012/c02_dancarino"
+   ]
+  },
+  {
+   "fala": [
+    "É a Rock Steady Crew, criada em 1977, no Bronx, por dois b-boys, Jimmy D e JoJo."
+   ],
+   "tts": [
+    "É a Róck Stédi Crú, criada em 1977, no Bronx, por dois bi-bóis, Jimmy D e JoJo."
+   ],
+   "titulo": "ROCK STEADY CREW · 1977",
+   "imgs": [
+    "rv_bronx_012/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Depois, o grupo passou a ser liderado por Crazy Legs, um dos b-boys mais conhecidos da história."
+   ],
+   "tts": [
+    "Depois, o grupo passou a ser liderado por Crazy Legs, um dos bi-bóis mais conhecidos da história."
+   ],
+   "titulo": "CRAZY LEGS",
+   "imgs": [
+    "rv_bronx_012/c02_dancarino"
+   ]
+  },
+  {
+   "fala": [
+    "No começo, tudo acontecia na rua.",
+    "Um pedaço de papelão no chão e um rádio já bastavam para começar a roda."
+   ],
+   "tts": [
+    "No começo, tudo acontecia na rua.",
+    "Um pedaço de papelão no chão e um rádio já bastavam para começar a roda."
+   ],
+   "titulo": "PAPELÃO NO CHÃO",
+   "imgs": [
+    "rv_bronx_012/c04_papelao"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1981, uma batalha da Rock Steady contra os Dynamic Rockers, no Lincoln Center, foi filmada e chamou a atenção da imprensa."
+   ],
+   "tts": [
+    "Em 1981, uma batalha da Rock Steady contra os Dynamic Rockers, no Lincoln Center, foi filmada e chamou a atenção da imprensa."
+   ],
+   "titulo": "A BATALHA DE 1981",
+   "imgs": [
+    "rv_bronx_012/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo apareceu em Wild Style e em Flashdance, de 1983, levando o breaking para plateias do mundo inteiro."
+   ],
+   "tts": [
+    "O grupo apareceu em Uáild Stáil e em Flashdance, de 1983, levando o brêiquin para plateias do mundo inteiro."
+   ],
+   "titulo": "NO CINEMA",
+   "imgs": [
+    "rv_bronx_012/c03_jaqueta"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1983, eles lançaram até uma música própria, que entrou nas paradas da Inglaterra."
+   ],
+   "tts": [
+    "Em 1983, eles lançaram até uma música própria, que entrou nas paradas da Inglaterra."
+   ],
+   "titulo": "UM HIT NAS PARADAS",
+   "imgs": [
+    "rv_bronx_012/c05_boombox"
+   ]
+  },
+  {
+   "fala": [
+    "As jaquetas com o nome da crew viraram símbolo.",
+    "Usar o nome nas costas era sinal de pertencimento e respeito."
+   ],
+   "tts": [
+    "As jaquetas com o nome da crew viraram símbolo.",
+    "Usar o nome nas costas era sinal de pertencimento e respeito."
+   ],
+   "titulo": "AS JAQUETAS",
+   "imgs": [
+    "rv_bronx_012/c03_jaqueta",
+    "rv_bronx_012/c02_dancarino"
+   ]
+  },
+  {
+   "fala": [
+    "A Rock Steady Crew segue ativa e comemora o aniversário todo ano em Nova York, com batalhas e encontros de b-boys e b-girls."
+   ],
+   "tts": [
+    "A Róck Stédi Crú segue ativa e comemora o aniversário todo ano em Nova York, com batalhas e encontros de bi-bóis e bi-gârls."
+   ],
+   "titulo": "ATÉ HOJE",
+   "imgs": [
+    "rv_bronx_012/c04_papelao",
+    "rv_bronx_012/c05_boombox"
+   ]
+  },
+  {
+   "fala": [
+    "Você já tentou algum passo de breaking?"
+   ],
+   "tts": [
+    "Você já tentou algum passo de brêiquin?"
+   ],
+   "titulo": "VOCÊ DANÇA?",
+   "imgs": [
+    "rv_bronx_012/c02_dancarino"
+   ]
+  }
+ ],
+ "post": "A Rock Steady Crew foi criada no Bronx em 1977 por Jimmy D e JoJo e depois liderada por Crazy Legs. A batalha contra os Dynamic Rockers no Lincoln Center (1981) ganhou a imprensa, e o grupo apareceu em Wild Style e Flashdance (1983). Segue ativa e celebra aniversário anual em Nova York.\nFontes: Britannica, Smithsonian, Red Bull, Library of Congress.\n#rocksteadycrew #breaking #bboy #bronx #crazylegs #rapvoz"
+}

@@ -1,0 +1,123 @@
+{
+ "id": "rv_mulheres_004",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "Nos anos 90, uma rapper de Campinas passou a ser chamada de rainha do rap nacional."
+   ],
+   "tts": [
+    "Nos anos 90, uma répper de Campinas passou a ser chamada de rainha do rép nacional."
+   ],
+   "titulo": "A RAINHA DO RAP NACIONAL",
+   "imgs": [
+    "rv_mulheres_004/c01_dinadi"
+   ]
+  },
+  {
+   "fala": [
+    "Ela nasceu Viviane Lopes Matias, em 19 de fevereiro de 1976, em Campinas, no interior de São Paulo.",
+    "No rap, virou Dina Di."
+   ],
+   "tts": [
+    "Ela nasceu Viviane Lopes Matias, em 19 de fevereiro de 1976, em Campinas, no interior de São Paulo.",
+    "No rép, virou Dína Dí."
+   ],
+   "titulo": "VIVIANE · CAMPINAS · 1976",
+   "imgs": [
+    "rv_mulheres_004/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1994, ela formou o grupo Visão de Rua, ao lado de Tum e do DJ OG."
+   ],
+   "tts": [
+    "Em 1994, ela formou o grupo Visão de Rua, ao lado de Tum e do di-djêi ô djí."
+   ],
+   "titulo": "VISÃO DE RUA · 1994",
+   "imgs": [
+    "rv_mulheres_004/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "As letras falavam de violência, de cárcere e da vida das mulheres na periferia.",
+    "Músicas como Irmã de Cela e Confidências de uma Presidiária marcaram uma geração."
+   ],
+   "tts": [
+    "As letras falavam de violência, de cárcere e da vida das mulheres na periferia.",
+    "Músicas como Irmã de Cela e Confidências de uma Presidiária marcaram uma geração."
+   ],
+   "titulo": "IRMÃ DE CELA",
+   "imgs": [
+    "rv_mulheres_004/c05_caderno"
+   ]
+  },
+  {
+   "fala": [
+    "Com Dina Di à frente, o Visão de Rua ganhou o Prêmio Hutúz de melhor grupo feminino de rap em 2000 e de novo em 2001."
+   ],
+   "tts": [
+    "Com Dína Dí à frente, o Visão de Rua ganhou o Prêmio Rutúz de melhor grupo feminino de rép em 2000 e de novo em 2001."
+   ],
+   "titulo": "HUTÚZ · 2000 E 2001",
+   "imgs": [
+    "rv_mulheres_004/c04_cd"
+   ]
+  },
+  {
+   "fala": [
+    "Numa cena dominada por homens, ela abriu espaço para a voz feminina e é lembrada como uma das pioneiras do rap feito por mulheres no Brasil."
+   ],
+   "tts": [
+    "Numa cena dominada por homens, ela abriu espaço para a voz feminina e é lembrada como uma das pioneiras do rép feito por mulheres no Brasil."
+   ],
+   "titulo": "UMA VOZ NUM MEIO DE HOMENS",
+   "imgs": [
+    "rv_mulheres_004/c06_cena",
+    "rv_mulheres_004/c01_dinadi"
+   ]
+  },
+  {
+   "fala": [
+    "Dina Di morreu em 19 de março de 2010, aos 34 anos, por causa de uma infecção hospitalar, poucos dias depois de dar à luz a segunda filha."
+   ],
+   "tts": [
+    "Dína Dí morreu em 19 de março de 2010, aos 34 anos, por causa de uma infecção hospitalar, poucos dias depois de dar à luz a segunda filha."
+   ],
+   "titulo": "19/03/2010",
+   "imgs": [
+    "rv_mulheres_004/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2022, no dia em que faria 46 anos, ela foi homenageada com um Doodle na página inicial do Google."
+   ],
+   "tts": [
+    "Em 2022, no dia em que faria 46 anos, ela foi homenageada com um Dúdou na página inicial do Gúgol."
+   ],
+   "titulo": "HOMENAGEM NO GOOGLE · 2022",
+   "imgs": [
+    "rv_mulheres_004/c01_dinadi"
+   ]
+  },
+  {
+   "fala": [
+    "Você já conhecia a história da Dina Di?"
+   ],
+   "tts": [
+    "Você já conhecia a história da Dína Dí?"
+   ],
+   "titulo": "VOCÊ CONHECIA DINA DI?",
+   "imgs": [
+    "rv_mulheres_004/c05_caderno"
+   ]
+  }
+ ],
+ "post": "Dina Di (Viviane Lopes Matias, Campinas, 1976–2010) formou o Visão de Rua em 1994 com Tum e DJ OG. O grupo ganhou o Prêmio Hutúz de melhor grupo feminino em 2000 e 2001. Em 2022, ela foi homenageada com um Google Doodle.\nFontes: Google Doodles, Rolling Stone Brasil, G1, Repositório Unilab.\n#dinadi #visaoderua #mulheresnorap #rapnacional #campinas #rapvoz"
+}

@@ -1,0 +1,241 @@
+{
+ "id": "yt_015",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "titulo_video": "Lose Yourself: como o rap de Eminem ganhou o primeiro Oscar e abriu a porta para outros",
+ "gancho": "O rap que ganhou o Oscar com o autor dormindo",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Vinte e três de março de 2003, cerimônia do Oscar.",
+    "Pela primeira vez, um rap vence melhor canção original.",
+    "Só que o autor não está lá: está em casa, em Detroit, dormindo."
+   ],
+   "tts": [
+    "Vinte e três de março de 2003, cerimônia do Oscar.",
+    "Pela primeira vez, um rép vence melhor canção original.",
+    "Só que o autor não está lá: está em casa, em Detróit, dormindo."
+   ],
+   "titulo": "23 DE MARÇO DE 2003",
+   "imgs": [
+    "rv_faixa_015/c03_trofeu"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente conta a história de Lose Yourself, de Eminem, a primeira música de rap a ganhar o Oscar, e de como o rap voltou à premiação depois dela."
+   ],
+   "tts": [
+    "Neste vídeo, a gente conta a história de Lúz Iorsélf, de Éminem, a primeira música de rép a ganhar o Oscar, e de como o rép voltou à premiação depois dela."
+   ],
+   "titulo": "LOSE YOURSELF",
+   "imgs": [
+    "rv_faixa_015/c02_eminem",
+    "rv_faixa_015/c04_claquete"
+   ]
+  },
+  {
+   "capitulo": "Detroit",
+   "fala": [
+    "A música foi feita para o filme 8 Mile, de 2002.",
+    "Eminem vive um jovem de Detroit que trabalha numa fábrica e tenta vencer nas batalhas de rima da cidade."
+   ],
+   "tts": [
+    "A música foi feita para o filme Êit Máil, de 2002.",
+    "Éminem vive um jovem de Detróit que trabalha numa fábrica e tenta vencer nas batalhas de rima da cidade."
+   ],
+   "titulo": "8 MILE",
+   "imgs": [
+    "rv_faixa_015/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Boa parte do filme se passa nas batalhas de improviso, em casas de show escuras, com o público decidindo quem venceu.",
+    "Lose Yourself resume essa luta: uma única chance de mudar de vida."
+   ],
+   "tts": [
+    "Boa parte do filme se passa nas batalhas de improviso, em casas de show escuras, com o público decidindo quem venceu.",
+    "Lúz Iorsélf resume essa luta: uma única chance de mudar de vida."
+   ],
+   "titulo": "AS BATALHAS",
+   "imgs": [
+    "rv_faixa_015/c06_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O personagem se chama B-Rabbit, e o filme é inspirado, em parte, na própria vida de Eminem.",
+    "Segundo a Rolling Stone, Lose Yourself virou o cartão de visita do personagem e a música de maior sucesso da carreira do rapper."
+   ],
+   "tts": [
+    "O personagem se chama Bí Rébit, e o filme é inspirado, em parte, na própria vida de Éminem.",
+    "Segundo a Rôlin Stôun, Lúz Iorsélf virou o cartão de visita do personagem e a música de maior sucesso da carreira do répper."
+   ],
+   "titulo": "B-RABBIT",
+   "imgs": [
+    "rv_faixa_015/c02_eminem",
+    "rv_faixa_015/c05_caderno"
+   ]
+  },
+  {
+   "capitulo": "A música",
+   "fala": [
+    "A faixa, composta com Jeff Bass e Luis Resto, foi o primeiro número um de Eminem na Billboard e ficou doze semanas seguidas no topo."
+   ],
+   "tts": [
+    "A faixa, composta com Djéf Béss e Luís Résto, foi o primeiro número um de Éminem na Bílbórd e ficou doze semanas seguidas no topo."
+   ],
+   "titulo": "12 SEMANAS NO TOPO",
+   "imgs": [
+    "rv_faixa_015/c05_caderno",
+    "rv_faixa_015/c02_eminem"
+   ]
+  },
+  {
+   "capitulo": "O Oscar",
+   "fala": [
+    "No Oscar de 2003, Lose Yourself venceu melhor canção original.",
+    "Eminem não acreditava que um rap pudesse ganhar e nem foi à cerimônia.",
+    "Quem subiu ao palco para receber foi Luis Resto."
+   ],
+   "tts": [
+    "No Oscar de 2003, Lúz Iorsélf venceu melhor canção original.",
+    "Éminem não acreditava que um rép pudesse ganhar e nem foi à cerimônia.",
+    "Quem subiu ao palco para receber foi Luís Résto."
+   ],
+   "titulo": "A CADEIRA VAZIA",
+   "imgs": [
+    "rv_faixa_015/c03_trofeu"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No ano seguinte, a faixa ainda ganhou dois Grammys de rap.",
+    "Na mesma cerimônia, a canção também concorreu entre as principais da noite."
+   ],
+   "tts": [
+    "No ano seguinte, a faixa ainda ganhou dois Grémis de rép.",
+    "Na mesma cerimônia, a canção também concorreu entre as principais da noite."
+   ],
+   "titulo": "2004 · OS GRAMMYS",
+   "imgs": [
+    "rv_faixa_015/c03_trofeu",
+    "rv_faixa_015/c05_caderno"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Anos depois, a faixa entrou na lista das 500 maiores canções de todos os tempos da revista Rolling Stone.",
+    "Um rap feito para um filme tinha virado clássico fora das telas."
+   ],
+   "tts": [
+    "Anos depois, a faixa entrou na lista das 500 maiores canções de todos os tempos da revista Rôlin Stôun.",
+    "Um rép feito para um filme tinha virado clássico fora das telas."
+   ],
+   "titulo": "ENTRE AS MAIORES",
+   "imgs": [
+    "rv_faixa_015/c05_caderno",
+    "rv_faixa_015/c06_cena"
+   ]
+  },
+  {
+   "capitulo": "Depois dela",
+   "fala": [
+    "A porta aberta por Eminem não fechou.",
+    "Em 2006, o grupo Three 6 Mafia, de Memphis, venceu a mesma categoria com uma música do filme Hustle and Flow.",
+    "Foi o primeiro grupo de hip-hop a ganhar o prêmio e o primeiro a se apresentar na cerimônia, segundo a XXL."
+   ],
+   "tts": [
+    "A porta aberta por Éminem não fechou.",
+    "Em 2006, o grupo Tríi Síks Máfia, de Memphis, venceu a mesma categoria com uma música do filme Hustle and Flow.",
+    "Foi o primeiro grupo de rip róp a ganhar o prêmio e o primeiro a se apresentar na cerimônia, segundo a XXL."
+   ],
+   "titulo": "2006 · THREE 6 MAFIA",
+   "imgs": [
+    "rv_faixa_015/c04_claquete"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2015, foi a vez de Common e John Legend, com Glory, do filme Selma, sobre a marcha pelos direitos civis liderada por Martin Luther King, em 1965.",
+    "O rap voltava ao Oscar falando de história."
+   ],
+   "tts": [
+    "Em 2015, foi a vez de Cómon e Djón Lédjend, com Glóri, do filme Sélma, sobre a marcha pelos direitos civis liderada por Martin Lúter King, em 1965.",
+    "O rép voltava ao Oscar falando de história."
+   ],
+   "titulo": "2015 · GLORY",
+   "imgs": [
+    "rv_faixa_015/c06_cena",
+    "rv_faixa_015/c03_trofeu"
+   ]
+  },
+  {
+   "capitulo": "A volta",
+   "fala": [
+    "Em 2020, dezessete anos depois, Eminem finalmente apareceu no palco do Oscar, de surpresa, para cantar Lose Yourself ao vivo."
+   ],
+   "tts": [
+    "Em 2020, dezessete anos depois, Éminem finalmente apareceu no palco do Oscar, de surpresa, para cantar Lúz Iorsélf ao vivo."
+   ],
+   "titulo": "2020 · A SURPRESA",
+   "imgs": [
+    "rv_faixa_015/c02_eminem"
+   ]
+  },
+  {
+   "capitulo": "Uma chance",
+   "fala": [
+    "Das batalhas de Detroit ao Oscar:",
+    "Lose Yourself mostrou que o rap podia contar uma história de cinema e vencer no prêmio mais tradicional de Hollywood."
+   ],
+   "tts": [
+    "Das batalhas de Detróit ao Oscar:",
+    "Lúz Iorsélf mostrou que o rép podia contar uma história de cinema e vencer no prêmio mais tradicional de Rólivud."
+   ],
+   "titulo": "DA BATALHA AO OSCAR",
+   "imgs": [
+    "rv_faixa_015/c06_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E você, teria ido buscar o prêmio?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "E você, teria ido buscar o prêmio?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_faixa_015/c05_caderno",
+    "rv_faixa_015/c03_trofeu"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Lose Yourself e Oscar 2003: Rolling Stone; CNBC; American Songwriter; XXL",
+  "Oscar 2006 e 2015: XXL; Rolling Stone; Far Out; BET",
+  "Oscar 2020: Rolling Stone; American Songwriter"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "O RAP QUE",
+   "GANHOU O OSCAR",
+   "DORMINDO"
+  ],
+  "img": "rv_faixa_015/c03_trofeu"
+ }
+}

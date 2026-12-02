@@ -1,0 +1,136 @@
+{
+ "id": "rv_raiz_007",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um disco independente que vendeu 1,5 milhão de cópias",
+ "cenas": [
+  {
+   "fala": [
+    "O disco de rap mais vendido do Brasil saiu por uma gravadora criada pelo próprio grupo."
+   ],
+   "tts": [
+    "O dísco de rép mais vendido do Brasil saiu por uma gravadora criada pelo próprio grupo."
+   ],
+   "titulo": "SEM GRAVADORA GRANDE",
+   "imgs": [
+    "rv_raiz_007/c02_cd"
+   ]
+  },
+  {
+   "fala": [
+    "É Sobrevivendo no Inferno, dos Racionais MC's, lançado em dezembro de 1997."
+   ],
+   "tts": [
+    "É Sobrevivendo no Inferno, dos Racionais emecês, lançado em dezembro de 1997."
+   ],
+   "titulo": "SOBREVIVENDO NO INFERNO",
+   "imgs": [
+    "rv_raiz_007/c02_cd",
+    "rv_raiz_007/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O selo era a Cosa Nostra, dos próprios Racionais.",
+    "A decisão de lançar por conta própria tinha a ver com a postura do grupo diante da indústria da música."
+   ],
+   "tts": [
+    "O selo era a Cósa Nóstra, dos próprios Racionais.",
+    "A decisão de lançar por conta própria tinha a ver com a postura do grupo diante da indústria da música."
+   ],
+   "titulo": "COSA NOSTRA",
+   "imgs": [
+    "rv_raiz_007/c04_disco"
+   ]
+  },
+  {
+   "fala": [
+    "Mesmo sem estrutura de grande gravadora, o disco vendeu cerca de 200 mil cópias no primeiro mês."
+   ],
+   "tts": [
+    "Mesmo sem estrutura de grande gravadora, o dísco vendeu cerca de 200 mil cópias no primeiro mês."
+   ],
+   "titulo": "200 MIL NO 1º MÊS",
+   "imgs": [
+    "rv_raiz_007/c06_grafico"
+   ]
+  },
+  {
+   "fala": [
+    "Com o tempo, passou de um milhão e meio de cópias oficiais, um número raro para qualquer disco independente no Brasil."
+   ],
+   "tts": [
+    "Com o tempo, passou de um milhão e meio de cópias oficiais, um número raro para qualquer dísco independente no Brasil."
+   ],
+   "titulo": "1,5 MILHÃO DE CÓPIAS",
+   "imgs": [
+    "rv_raiz_007/c06_grafico",
+    "rv_raiz_007/c02_cd"
+   ]
+  },
+  {
+   "fala": [
+    "E ele circulou muito além das lojas, de mão em mão e nos camelôs das periferias do país."
+   ],
+   "tts": [
+    "E ele circulou muito além das lojas, de mão em mão e nos camelôs das periferias do país."
+   ],
+   "titulo": "DE MÃO EM MÃO",
+   "imgs": [
+    "rv_raiz_007/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "São doze faixas, com músicas como Diário de um Detento, Capítulo 4 Versículo 3 e Mágico de Oz, que falam de violência, fé e sobrevivência na periferia."
+   ],
+   "tts": [
+    "São doze faixas, com músicas como Diário de um Detento, Capítulo 4 Versículo 3 e Mágico de Óz, que falam de violência, fé e sobrevivência na periferia."
+   ],
+   "titulo": "12 FAIXAS",
+   "imgs": [
+    "rv_raiz_007/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Duas décadas depois, a Unicamp colocou o disco na lista de leituras obrigatórias do vestibular, ao lado de obras clássicas da literatura."
+   ],
+   "tts": [
+    "Duas décadas depois, a Unicâmp colocou o dísco na lista de leituras obrigatórias do vestibular, ao lado de obras clássicas da literatura."
+   ],
+   "titulo": "LEITURA DE VESTIBULAR",
+   "imgs": [
+    "rv_raiz_007/c03_cena",
+    "rv_raiz_007/c04_disco"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2018, as letras ganharam edição em livro pela Companhia das Letras."
+   ],
+   "tts": [
+    "Em 2018, as letras ganharam edição em livro pela Companhia das Letras."
+   ],
+   "titulo": "VIROU LIVRO",
+   "imgs": [
+    "rv_raiz_007/c02_cd"
+   ]
+  },
+  {
+   "fala": [
+    "Qual é a sua faixa preferida desse disco?"
+   ],
+   "tts": [
+    "Qual é a sua faixa preferida desse dísco?"
+   ],
+   "titulo": "QUAL É A SUA?",
+   "imgs": [
+    "rv_raiz_007/c06_grafico"
+   ]
+  }
+ ],
+ "post": "Sobrevivendo no Inferno (Racionais MC's, dezembro de 1997) saiu pela Cosa Nostra, selo do próprio grupo. Vendeu cerca de 200 mil cópias no 1º mês e passou de 1,5 milhão de cópias oficiais. Foi incluído nas leituras obrigatórias do vestibular da Unicamp e virou livro pela Companhia das Letras em 2018.\nFontes: G1 (10 anos do disco), Companhia das Letras, ELLE Brasil, Metrópoles.\n#racionais #sobrevivendonoinferno #rapnacional #raiz #rapvoz"
+}

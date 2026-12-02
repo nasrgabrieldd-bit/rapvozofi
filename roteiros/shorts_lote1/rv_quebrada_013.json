@@ -1,0 +1,126 @@
+{
+ "id": "rv_quebrada_013",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "Bolsa de estudo para quem as outras recusam",
+ "cenas": [
+  {
+   "fala": [
+    "Uma fundação de rapper dá bolsa de estudos para quem outras fundações recusariam."
+   ],
+   "tts": [
+    "Uma fundação de répper dá bolsa de estudos para quem outras fundações recusariam."
+   ],
+   "titulo": "NOTAS BAIXAS, CHANCE ALTA",
+   "imgs": [
+    "rv_quebrada_013/c02_capelo"
+   ]
+  },
+  {
+   "fala": [
+    "É a Shawn Carter Foundation, criada em 2003 por Jay-Z, que se chama Shawn Carter, e pela mãe dele, Gloria Carter."
+   ],
+   "tts": [
+    "É a Chón Cárter Faundêichon, criada em 2003 por Djêi Zí, que se chama Chón Cárter, e pela mãe dele, Glória Cárter."
+   ],
+   "titulo": "SHAWN CARTER FOUNDATION",
+   "imgs": [
+    "rv_quebrada_013/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O objetivo é ajudar jovens em situação difícil a entrar e continuar na faculdade.",
+    "A bolsa pode cobrir mensalidade, livros, taxas, viagens e custos de moradia."
+   ],
+   "tts": [
+    "O objetivo é ajudar jovens em situação difícil a entrar e continuar na faculdade.",
+    "A bolsa pode cobrir mensalidade, livros, taxas, viagens e custos de moradia."
+   ],
+   "titulo": "A IDEIA",
+   "imgs": [
+    "rv_quebrada_013/c05_livros"
+   ]
+  },
+  {
+   "fala": [
+    "A fundação apoia estudantes com talento e vontade, mas que, por causa da vida dura, ficaram com notas abaixo do mínimo exigido por outras bolsas."
+   ],
+   "tts": [
+    "A fundação apoia estudantes com talento e vontade, mas que, por causa da vida dura, ficaram com notas abaixo do mínimo exigido por outras bolsas."
+   ],
+   "titulo": "O DIFERENCIAL",
+   "imgs": [
+    "rv_quebrada_013/c02_capelo",
+    "rv_quebrada_013/c05_livros"
+   ]
+  },
+  {
+   "fala": [
+    "Além das bolsas, a fundação organiza visitas a universidades historicamente negras, programas de estudo no exterior e aulas de educação financeira."
+   ],
+   "tts": [
+    "Além das bolsas, a fundação organiza visitas a universidades historicamente negras, programas de estudo no exterior e aulas de educação financeira."
+   ],
+   "titulo": "MAIS QUE DINHEIRO",
+   "imgs": [
+    "rv_quebrada_013/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A ideia é ser uma ponte: abrir portas para quem talvez nunca tivesse pensado em fazer faculdade."
+   ],
+   "tts": [
+    "A ideia é ser uma ponte: abrir portas para quem talvez nunca tivesse pensado em fazer faculdade."
+   ],
+   "titulo": "UMA PONTE",
+   "imgs": [
+    "rv_quebrada_013/c06_ponte"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2023, nos 20 anos da fundação, um jantar de gala em Nova York arrecadou 20 milhões de dólares para os programas."
+   ],
+   "tts": [
+    "Em 2023, nos 20 anos da fundação, um jantar de gala em Nova York arrecadou 20 milhões de dólares para os programas."
+   ],
+   "titulo": "20 ANOS",
+   "imgs": [
+    "rv_quebrada_013/c03_cena",
+    "rv_quebrada_013/c06_ponte"
+   ]
+  },
+  {
+   "fala": [
+    "Gloria Carter comanda a fundação desde o começo.",
+    "Jay-Z costuma dizer que o projeto é da mãe."
+   ],
+   "tts": [
+    "Glória Cárter comanda a fundação desde o começo.",
+    "Djêi Zí costuma dizer que o projeto é da mãe."
+   ],
+   "titulo": "A MÃE NA FRENTE",
+   "imgs": [
+    "rv_quebrada_013/c01_cena",
+    "rv_quebrada_013/c02_capelo"
+   ]
+  },
+  {
+   "fala": [
+    "E essa história começa com uma escolha:"
+   ],
+   "tts": [
+    "E essa história começa com uma escolha:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_quebrada_013/c02_capelo"
+   ]
+  }
+ ],
+ "post": "A Shawn Carter Foundation foi criada em 2003 por Jay-Z (Shawn Carter) e a mãe, Gloria Carter, para ajudar jovens em dificuldade socioeconômica a cursar a faculdade, inclusive quem tem notas abaixo do mínimo de outras bolsas. Em 2023, a gala de 20 anos arrecadou US$ 20 milhões.\nFontes: site da Shawn Carter Foundation, Billboard, Black Enterprise, Rock The Bells.\n#jayz #shawncarterfoundation #educacao #bolsadeestudos #quebrada #rapvoz"
+}

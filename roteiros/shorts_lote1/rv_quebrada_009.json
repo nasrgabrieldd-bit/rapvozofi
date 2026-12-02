@@ -1,0 +1,133 @@
+{
+ "id": "rv_quebrada_009",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "Um bar da periferia virou sarau de poesia",
+ "cenas": [
+  {
+   "fala": [
+    "Um bar da periferia de São Paulo virou um dos saraus mais conhecidos da cidade."
+   ],
+   "tts": [
+    "Um bar da periferia de São Paulo virou um dos saraus mais conhecidos da cidade."
+   ],
+   "titulo": "POESIA NO BAR",
+   "imgs": [
+    "rv_quebrada_009/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Tudo começou no Campo Limpo, zona sul.",
+    "Em meados dos anos 90, o poeta Robinson Padial, o Binho, fazia noites de poesia no próprio bar."
+   ],
+   "tts": [
+    "Tudo começou no Campo Limpo, zona sul.",
+    "Em meados dos anos 90, o poeta Róbinson Padiál, o Binho, fazia noites de poesia no próprio bar."
+   ],
+   "titulo": "CAMPO LIMPO · ANOS 90",
+   "imgs": [
+    "rv_quebrada_009/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "As pessoas começaram a levar os próprios poemas.",
+    "Até que o poeta Sérgio Vaz, frequentador, resumiu: isso é um sarau."
+   ],
+   "tts": [
+    "As pessoas começaram a levar os próprios poemas.",
+    "Até que o poeta Sérgio Vaz, frequentador, resumiu: isso é um sarau."
+   ],
+   "titulo": "ISSO É UM SARAU",
+   "imgs": [
+    "rv_quebrada_009/c04_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Assim o encontro ganhou nome:",
+    "Sarau do Binho.",
+    "Qualquer pessoa podia subir e ler um texto, de poema a letra de rap."
+   ],
+   "tts": [
+    "Assim o encontro ganhou nome:",
+    "Sarau do Binho.",
+    "Qualquer pessoa podia subir e ler um texto, de poema a letra de rép."
+   ],
+   "titulo": "SARAU DO BINHO",
+   "imgs": [
+    "rv_quebrada_009/c01_cena",
+    "rv_quebrada_009/c03_livros"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2009, Binho criou a Bicicloteca, uma biblioteca em cima de uma bicicleta, com livros emprestados de graça nas ruas do bairro.",
+    "O projeto teve apoio do Programa VAI, da prefeitura, e chegou a emprestar dezenas de livros por dia."
+   ],
+   "tts": [
+    "Em 2009, Binho criou a Bicicloteca, uma biblioteca em cima de uma bicicleta, com livros emprestados de graça nas ruas do bairro.",
+    "O projeto teve apoio do Programa Vái, da prefeitura, e chegou a emprestar dezenas de livros por dia."
+   ],
+   "titulo": "A BICICLOTECA",
+   "imgs": [
+    "rv_quebrada_009/c05_bicicleta"
+   ]
+  },
+  {
+   "fala": [
+    "Depois vieram outras ideias, como livros deixados em pontos de ônibus para quem quisesse pegar e ler."
+   ],
+   "tts": [
+    "Depois vieram outras ideias, como livros deixados em pontos de ônibus para quem quisesse pegar e ler."
+   ],
+   "titulo": "LIVRO NO PONTO",
+   "imgs": [
+    "rv_quebrada_009/c03_livros"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2012, o bar foi fechado pela prefeitura.",
+    "Mesmo assim, o sarau não acabou: virou itinerante e passou a acontecer em praças, teatros e escolas."
+   ],
+   "tts": [
+    "Em 2012, o bar foi fechado pela prefeitura.",
+    "Mesmo assim, o sarau não acabou: virou itinerante e passou a acontecer em praças, teatros e escolas."
+   ],
+   "titulo": "O BAR FECHOU",
+   "imgs": [
+    "rv_quebrada_009/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O trabalho do grupo foi reconhecido pela Câmara Municipal de São Paulo, que homenageou o Sarau do Binho."
+   ],
+   "tts": [
+    "O trabalho do grupo foi reconhecido pela Câmara Municipal de São Paulo, que homenageou o Sarau do Binho."
+   ],
+   "titulo": "HOMENAGEM NA CÂMARA",
+   "imgs": [
+    "rv_quebrada_009/c02_cena",
+    "rv_quebrada_009/c04_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "E toda noite começa do mesmo jeito:"
+   ],
+   "tts": [
+    "E toda noite começa do mesmo jeito:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_quebrada_009/c01_cena"
+   ]
+  }
+ ],
+ "post": "O Sarau do Binho nasceu no bar de Robinson Padial (Binho), no Campo Limpo (zona sul de SP), em meados dos anos 90. Em 2009, Binho criou a Bicicloteca. Em 2012, o bar foi fechado pela prefeitura e o sarau virou itinerante.\nFontes: Outras Palavras, Catraca Livre, Câmara Municipal de São Paulo, Revista Redalyc.\n#saraudobinho #sarau #poesia #quebrada #campolimpo #rapvoz"
+}

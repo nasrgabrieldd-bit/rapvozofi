@@ -1,0 +1,128 @@
+{
+ "id": "rv_faixa_012",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um rap para a mãe virou tesouro nacional dos EUA",
+ "cenas": [
+  {
+   "fala": [
+    "Um rap feito para uma mãe foi guardado como tesouro nacional dos Estados Unidos."
+   ],
+   "tts": [
+    "Um rép feito para uma mãe foi guardado como tesouro nacional dos Estados Unidos."
+   ],
+   "titulo": "UM RAP PARA A MÃE",
+   "imgs": [
+    "rv_faixa_012/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "É Dear Mama, de Tupac Shakur, lançada em 1995 no disco Me Against the World."
+   ],
+   "tts": [
+    "É Dír Mâma, de Túpac Chacúr, lançada em 1995 no dísco Mi Eguénst de Uôrld."
+   ],
+   "titulo": "DEAR MAMA · 1995",
+   "imgs": [
+    "rv_faixa_012/c06_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "A música é uma homenagem à mãe dele, Afeni Shakur.",
+    "Fala da infância difícil, da falta de dinheiro e do amor que ficou mesmo nos momentos mais duros."
+   ],
+   "tts": [
+    "A música é uma homenagem à mãe dele, Afêni Chacúr.",
+    "Fala da infância difícil, da falta de dinheiro e do amor que ficou mesmo nos momentos mais duros."
+   ],
+   "titulo": "UMA CARTA EM FORMA DE MÚSICA",
+   "imgs": [
+    "rv_faixa_012/c03_carta"
+   ]
+  },
+  {
+   "fala": [
+    "Tupac não pinta um retrato perfeito.",
+    "Ele fala dos problemas da família e, mesmo assim, agradece tudo o que a mãe fez por ele e pelos irmãos."
+   ],
+   "tts": [
+    "Túpac não pinta um retrato perfeito.",
+    "Ele fala dos problemas da família e, mesmo assim, agradece tudo o que a mãe fez por ele e pelos irmãos."
+   ],
+   "titulo": "SEM ESCONDER NADA",
+   "imgs": [
+    "rv_faixa_012/c05_foto"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2010, a Biblioteca do Congresso americano incluiu Dear Mama no Registro Nacional de Gravações, que preserva sons de importância cultural e histórica."
+   ],
+   "tts": [
+    "Em 2010, a Biblioteca do Congresso americano incluiu Dír Mâma no Registro Nacional de Gravações, que preserva sons de importância cultural e histórica."
+   ],
+   "titulo": "A BIBLIOTECA DO CONGRESSO",
+   "imgs": [
+    "rv_faixa_012/c04_caixa"
+   ]
+  },
+  {
+   "fala": [
+    "Foi apenas a terceira gravação de rap a entrar na lista, depois de The Message, do Grandmaster Flash, e de um disco do Public Enemy."
+   ],
+   "tts": [
+    "Foi apenas a terceira gravação de rép a entrar na lista, depois de De Méssedj, do Grândméster Flésh, e de um dísco do Pâblic Énemi."
+   ],
+   "titulo": "O TERCEIRO RAP",
+   "imgs": [
+    "rv_faixa_012/c06_vinil",
+    "rv_faixa_012/c04_caixa"
+   ]
+  },
+  {
+   "fala": [
+    "A biblioteca descreveu a faixa como uma homenagem não só à mãe dele, mas a todas as mães que seguram a família diante da pobreza e do vício."
+   ],
+   "tts": [
+    "A biblioteca descreveu a faixa como uma homenagem não só à mãe dele, mas a todas as mães que seguram a família diante da pobreza e do vício."
+   ],
+   "titulo": "POR QUE ELA",
+   "imgs": [
+    "rv_faixa_012/c03_carta",
+    "rv_faixa_012/c05_foto"
+   ]
+  },
+  {
+   "fala": [
+    "Tupac morreu em 1996, com 25 anos.",
+    "Dear Mama segue sendo uma das músicas mais lembradas no Dia das Mães nos Estados Unidos."
+   ],
+   "tts": [
+    "Túpac morreu em 1996, com 25 anos.",
+    "Dír Mâma segue sendo uma das músicas mais lembradas no Dia das Mães nos Estados Unidos."
+   ],
+   "titulo": "UM LEGADO",
+   "imgs": [
+    "rv_faixa_012/c01_cena",
+    "rv_faixa_012/c05_foto"
+   ]
+  },
+  {
+   "fala": [
+    "Qual música te lembra a sua mãe?"
+   ],
+   "tts": [
+    "Qual música te lembra a sua mãe?"
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_faixa_012/c03_carta"
+   ]
+  }
+ ],
+ "post": "Dear Mama (Tupac Shakur, 1995, Me Against the World) homenageia Afeni Shakur. Em 2010, entrou no Registro Nacional de Gravações da Biblioteca do Congresso dos EUA (lista de 2009), a terceira gravação de rap da lista, depois de The Message e Fear of a Black Planet.\nFontes: Rolling Stone, NPR, CBS News, BMI.\n#tupac #dearmama #2pac #historiadorap #portrasdafaixa #rapvoz"
+}

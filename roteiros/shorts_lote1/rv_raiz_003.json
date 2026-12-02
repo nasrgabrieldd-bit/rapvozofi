@@ -1,0 +1,132 @@
+{
+ "id": "rv_raiz_003",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "O primeiro disco de rap do Brasil saiu do metrô",
+ "cenas": [
+  {
+   "fala": [
+    "O primeiro disco de rap do Brasil nasceu de uma turma que se encontrava numa estação de metrô."
+   ],
+   "tts": [
+    "O primeiro disco de rép do Brasil nasceu de uma turma que se encontrava numa estação de metrô."
+   ],
+   "titulo": "O 1º DISCO DE RAP DO BRASIL SAIU DO METRÔ",
+   "imgs": [
+    "rv_raiz_003/r3_01_cena_estacao"
+   ]
+  },
+  {
+   "fala": [
+    "Nos anos oitenta, jovens se reuniam na Estação São Bento, no centro de São Paulo, para dançar break e rimar ao som de rádios portáteis e toca-discos."
+   ],
+   "tts": [
+    "Nos anos oitenta, jovens se reuniam na Estação São Bento, no centro de São Paulo, para dançar brêiqui e rimar ao som de rádios portáteis e toca-discos."
+   ],
+   "titulo": "ESTAÇÃO SÃO BENTO · ANOS 80",
+   "imgs": [
+    "rv_raiz_003/r3_01_cena_estacao",
+    "rv_raiz_003/r3_02_recorte_radio"
+   ]
+  },
+  {
+   "fala": [
+    "Dessa turma saíram os artistas do LP Hip-Hop Cultura de Rua, lançado em 1988."
+   ],
+   "tts": [
+    "Dessa turma saíram os artistas do LP Hip-Hop Cultura de Rua, lançado em 1988."
+   ],
+   "titulo": "HIP-HOP CULTURA DE RUA (1988)",
+   "imgs": [
+    "rv_raiz_003/r3_03_recorte_lp"
+   ]
+  },
+  {
+   "fala": [
+    "A coletânea reuniu Thaíde e DJ Hum, MC Jack, Código 13 e o grupo O Credo."
+   ],
+   "tts": [
+    "A coletânea reuniu Thaíde e di-djêi Hum, emecê Jack, Código 13 e o grupo O Credo."
+   ],
+   "titulo": "THAÍDE & DJ HUM · MC JACK · CÓDIGO 13 · O CREDO",
+   "imgs": [
+    "rv_raiz_003/r3_04_recorte_dupla"
+   ]
+  },
+  {
+   "fala": [
+    "Hoje, ela é lembrada como o primeiro álbum dedicado inteiramente ao rap no Brasil."
+   ],
+   "tts": [
+    "Hoje, ela é lembrada como o primeiro álbum dedicado inteiramente ao rép no Brasil."
+   ],
+   "titulo": "1º ÁLBUM SÓ DE RAP",
+   "imgs": [
+    "rv_raiz_003/r3_03_recorte_lp",
+    "KIT:raiz/carimbo_arquivo"
+   ]
+  },
+  {
+   "fala": [
+    "Uma das faixas mais lembradas é Corpo Fechado, de Thaíde e DJ Hum, que virou um clássico do rap nacional."
+   ],
+   "tts": [
+    "Uma das faixas mais lembradas é Corpo Fechado, de Thaíde e di-djêi Hum, que virou um clássico do rép nacional."
+   ],
+   "titulo": "CORPO FECHADO",
+   "imgs": [
+    "rv_raiz_003/r3_05_recorte_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "A dupla estreou em disco ali e seguiu como uma das duplas pioneiras do gênero no país."
+   ],
+   "tts": [
+    "A dupla estreou em disco ali e seguiu como uma das duplas pioneiras do gênero no país."
+   ],
+   "titulo": "PIONEIROS",
+   "imgs": [
+    "rv_raiz_003/r3_04_recorte_dupla"
+   ]
+  },
+  {
+   "fala": [
+    "Pouco depois, outra coletânea, Consciência Black, apresentaria ao público um grupo que ia marcar a história do rap brasileiro: os Racionais MC's."
+   ],
+   "tts": [
+    "Pouco depois, outra coletânea, Consciência Bléc, apresentaria ao público um grupo que ia marcar a história do rép brasileiro: os Racionais emecês."
+   ],
+   "titulo": "DEPOIS VIERAM OS RACIONAIS",
+   "imgs": [
+    "rv_raiz_003/r3_06_cena_loja"
+   ]
+  },
+  {
+   "fala": [
+    "Repara no detalhe: tudo começou num espaço público, com gente comum, dançando e rimando no meio de quem passava."
+   ],
+   "tts": [
+    "Repara no detalhe: tudo começou num espaço público, com gente comum, dançando e rimando no meio de quem passava."
+   ],
+   "titulo": "TUDO COMEÇOU NA RUA",
+   "imgs": [
+    "rv_raiz_003/r3_07_cena_centro"
+   ]
+  },
+  {
+   "fala": [
+    "Você já conhecia essa história?"
+   ],
+   "tts": [
+    "Você já conhecia essa história?"
+   ],
+   "titulo": "VOCÊ JÁ CONHECIA?",
+   "imgs": [
+    "rv_raiz_003/r3_07_cena_centro"
+   ]
+  }
+ ],
+ "post": "Hip-Hop Cultura de Rua (1988) é lembrado como o primeiro disco de rap do Brasil. Reuniu Thaíde & DJ Hum, MC Jack, Código 13 e O Credo, artistas que vieram da turma da Estação São Bento.\nFontes: Agência Brasil (15/11/2023), Gazeta SP, Sesc SP, Red Bull Brasil, USP.\n#rapnacional #hiphopbrasil #thaide #saobento #historiadorap #rapvoz"
+}

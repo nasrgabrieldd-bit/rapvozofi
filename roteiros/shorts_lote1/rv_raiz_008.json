@@ -1,0 +1,139 @@
+{
+ "id": "rv_raiz_008",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um clipe gravado num presídio venceu na MTV",
+ "cenas": [
+  {
+   "fala": [
+    "Em 1998, um clipe gravado dentro de um presídio ganhou dois prêmios na MTV."
+   ],
+   "tts": [
+    "Em 1998, um clipe gravado dentro de um presídio ganhou dois prêmios na eme tê vê."
+   ],
+   "titulo": "O RAP QUE VENCEU A MTV",
+   "imgs": [
+    "rv_raiz_008/c02_tv"
+   ]
+  },
+  {
+   "fala": [
+    "O clipe era Diário de um Detento, dos Racionais MC's, música do disco Sobrevivendo no Inferno."
+   ],
+   "tts": [
+    "O clipe era Diário de um Detento, dos Racionais emecês, música do dísco Sobrevivendo no Inferno."
+   ],
+   "titulo": "DIÁRIO DE UM DETENTO",
+   "imgs": [
+    "rv_raiz_008/c06_racionais"
+   ]
+  },
+  {
+   "fala": [
+    "As imagens foram feitas na própria Casa de Detenção de São Paulo, o Carandiru, onde a história da música se passa."
+   ],
+   "tts": [
+    "As imagens foram feitas na própria Casa de Detenção de São Paulo, o Carandirú, onde a história da música se passa."
+   ],
+   "titulo": "GRAVADO NO CARANDIRU",
+   "imgs": [
+    "rv_raiz_008/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A direção foi de Mauricio Eça e Marcelo Corpani.",
+    "O resultado era cru, sem glamour, bem diferente dos clipes que a MTV costumava passar."
+   ],
+   "tts": [
+    "A direção foi de Maurício Éça e Marcelo Corpâni.",
+    "O resultado era cru, sem glamour, bem diferente dos clipes que a eme tê vê costumava passar."
+   ],
+   "titulo": "MAURICIO EÇA E MARCELO CORPANI",
+   "imgs": [
+    "rv_raiz_008/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No Video Music Brasil de 1998, a música venceu como melhor videoclipe de rap."
+   ],
+   "tts": [
+    "No Vídeo Míuzic Brasil de 1998, a música venceu como melhor videoclipe de rép."
+   ],
+   "titulo": "MELHOR CLIPE DE RAP",
+   "imgs": [
+    "rv_raiz_008/c03_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "E levou também a Escolha da Audiência, o prêmio votado pelo público.",
+    "Um grupo de periferia, de selo independente, vencendo no voto popular."
+   ],
+   "tts": [
+    "E levou também a Escolha da Audiência, o prêmio votado pelo público.",
+    "Um grupo de periferia, de selo independente, vencendo no voto popular."
+   ],
+   "titulo": "ESCOLHA DA AUDIÊNCIA",
+   "imgs": [
+    "rv_raiz_008/c03_trofeu",
+    "rv_raiz_008/c02_tv"
+   ]
+  },
+  {
+   "fala": [
+    "Ao subir ao palco, Mano Brown provocou a plateia, dizendo que a mãe dele provavelmente já tinha lavado muita roupa dos convidados ricos que estavam ali."
+   ],
+   "tts": [
+    "Ao subir ao palco, Mano Bráun provocou a plateia, dizendo que a mãe dele provavelmente já tinha lavado muita roupa dos convidados ricos que estavam ali."
+   ],
+   "titulo": "O DISCURSO",
+   "imgs": [
+    "rv_raiz_008/c06_racionais"
+   ]
+  },
+  {
+   "fala": [
+    "A vitória ajudou a levar o disco para muito além da periferia.",
+    "Sobrevivendo no Inferno passou a tocar em lugares onde o rap ainda nem entrava."
+   ],
+   "tts": [
+    "A vitória ajudou a levar o dísco para muito além da periferia.",
+    "Sobrevivendo no Inferno passou a tocar em lugares onde o rép ainda nem entrava."
+   ],
+   "titulo": "DA MTV PARA O BRASIL",
+   "imgs": [
+    "rv_raiz_008/c04_fita",
+    "rv_raiz_008/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Até hoje, essa noite aparece sempre que alguém conta a história do VMB."
+   ],
+   "tts": [
+    "Até hoje, essa noite aparece sempre que alguém conta a história do vê eme bê."
+   ],
+   "titulo": "UM MARCO DA TV",
+   "imgs": [
+    "rv_raiz_008/c02_tv"
+   ]
+  },
+  {
+   "fala": [
+    "Você lembra desse clipe passando na TV?"
+   ],
+   "tts": [
+    "Você lembra desse clipe passando na TV?"
+   ],
+   "titulo": "VOCÊ LEMBRA?",
+   "imgs": [
+    "rv_raiz_008/c06_racionais"
+   ]
+  }
+ ],
+ "post": "Diário de um Detento (Racionais MC's) venceu Melhor Videoclipe de Rap e Escolha da Audiência no VMB 1998. O clipe, dirigido por Mauricio Eça e Marcelo Corpani, foi gravado no Carandiru. No palco, Mano Brown fez um discurso provocador lembrando a mãe, que lavava roupa para famílias ricas.\nFontes: Wikipedia (VMB 1998), Guia da Semana, Olhar Digital, Nova Brasil FM.\n#racionais #diariodeumdetento #vmb #mtv #rapnacional #raiz #rapvoz"
+}

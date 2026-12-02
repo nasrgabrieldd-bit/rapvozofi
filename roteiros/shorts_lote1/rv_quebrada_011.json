@@ -1,0 +1,135 @@
+{
+ "id": "rv_quebrada_011",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "O 1º estúdio numa reserva indígena é de rappers",
+ "cenas": [
+  {
+   "fala": [
+    "O primeiro estúdio de música construído numa reserva indígena no Brasil é de um grupo de rap."
+   ],
+   "tts": [
+    "O primeiro estúdio de música construído numa reserva indígena no Brasil é de um grupo de rép."
+   ],
+   "titulo": "UM ESTÚDIO NA ALDEIA",
+   "imgs": [
+    "rv_quebrada_011/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "É o Brô MC's, considerado o primeiro grupo de rap indígena do país, criado em 2009."
+   ],
+   "tts": [
+    "É o Brô emecês, considerado o primeiro grupo de rép indígena do país, criado em 2009."
+   ],
+   "titulo": "BRÔ MC'S",
+   "imgs": [
+    "rv_quebrada_011/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Os integrantes são Guarani Kaiowá das aldeias Jaguapiru e Bororó, na Reserva Indígena de Dourados, em Mato Grosso do Sul."
+   ],
+   "tts": [
+    "Os integrantes são Guarani Caiouá das aldeias Jaguapirú e Bororó, na Reserva Indígena de Dourados, em Mato Grosso do Sul."
+   ],
+   "titulo": "DOURADOS · MATO GROSSO DO SUL",
+   "imgs": [
+    "rv_quebrada_011/c06_mapa"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo é formado por Bruno Veron, Clemerson Batista, Kelvin Mbaretê e Charlie Peixoto, duas duplas de irmãos."
+   ],
+   "tts": [
+    "O grupo é formado por Bruno Verón, Clêmerson Batista, Kélvin Mbaretê e Chárli Peixoto, duas duplas de irmãos."
+   ],
+   "titulo": "QUATRO INTEGRANTES",
+   "imgs": [
+    "rv_quebrada_011/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Eles rimam em português e em guarani, falando de território, resistência e do dia a dia nas comunidades."
+   ],
+   "tts": [
+    "Eles rimam em português e em guarani, falando de território, resistência e do dia a dia nas comunidades."
+   ],
+   "titulo": "RIMA EM DUAS LÍNGUAS",
+   "imgs": [
+    "rv_quebrada_011/c04_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2022, o grupo subiu ao palco do Rock in Rio, a convite do rapper Xamã."
+   ],
+   "tts": [
+    "Em 2022, o grupo subiu ao palco do Róck in Ríu, a convite do répper Xamã."
+   ],
+   "titulo": "ROCK IN RIO · 2022",
+   "imgs": [
+    "rv_quebrada_011/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O estúdio foi erguido na aldeia Jaguapiru, com ajuda das famílias e apoio do Instituto Alok.",
+    "A obra enfrentou chuva fora de época e falta de água e luz."
+   ],
+   "tts": [
+    "O estúdio foi erguido na aldeia Jaguapirú, com ajuda das famílias e apoio do Instituto Alóqui.",
+    "A obra enfrentou chuva fora de época e falta de água e luz."
+   ],
+   "titulo": "CONSTRUÍDO COM A FAMÍLIA",
+   "imgs": [
+    "rv_quebrada_011/c03_fones"
+   ]
+  },
+  {
+   "fala": [
+    "A pré-inauguração aconteceu dentro da comemoração dos 15 anos do grupo, com oficinas e gravações para a juventude da reserva."
+   ],
+   "tts": [
+    "A pré-inauguração aconteceu dentro da comemoração dos 15 anos do grupo, com oficinas e gravações para a juventude da reserva."
+   ],
+   "titulo": "15 ANOS DE GRUPO",
+   "imgs": [
+    "rv_quebrada_011/c03_fones",
+    "rv_quebrada_011/c04_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2025, eles lançaram o primeiro álbum de estúdio, Retomada, com o DJ Alok e quase todas as faixas em guarani kaiowá."
+   ],
+   "tts": [
+    "Em 2025, eles lançaram o primeiro álbum de estúdio, Retomada, com o di-djêi Alóqui e quase todas as faixas em guarani caiouá."
+   ],
+   "titulo": "RETOMADA · 2025",
+   "imgs": [
+    "rv_quebrada_011/c05_cena",
+    "rv_quebrada_011/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E tudo começa no mesmo lugar:"
+   ],
+   "tts": [
+    "E tudo começa no mesmo lugar:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_quebrada_011/c01_cena"
+   ]
+  }
+ ],
+ "post": "O Brô MC's, formado em 2009 por Guarani Kaiowá das aldeias Jaguapiru e Bororó (Reserva Indígena de Dourados, MS), é apontado como o 1º grupo de rap indígena do Brasil. Com apoio do Instituto Alok, construiu o 1º estúdio de música numa reserva indígena do país. Em 2025, lançou o disco Retomada.\nFontes: National Geographic Brasil, Campo Grande News, IHU Unisinos, Correio do Estado.\n#bromcs #rapindigena #guaranikaiowa #quebrada #dourados #rapvoz"
+}

@@ -1,0 +1,26 @@
+import sys; sys.path.insert(0,'/home/claude/rv/yt'); from mk_yt import VY
+T='rv_faixa_012/'; B='rv_faixa_014/'; Y='yt_013/'
+VY('yt_013','por_tras_da_faixa',[
+ (None,'DUAS MÚSICAS · UMA BIBLIOTECA',[Y+'y01',T+'c06'],'Duas músicas de rap dos anos 90, uma de cada costa dos Estados Unidos, hoje estão guardadas no mesmo lugar: o Registro Nacional de Gravações da Biblioteca do Congresso americano.'),
+ (None,'DEAR MAMA E JUICY',[T+'c03',B+'c02'],'Neste vídeo, a gente conta a história de Dear Mama, de Tupac Shakur, e de Juicy, do Notorious B.I.G.: duas faixas sobre infância difícil, mãe e virada de vida.'),
+ ('Afeni','UMA MÃE NO TRIBUNAL',[T+'c05',T+'c04'],'A história de Dear Mama começa antes de Tupac nascer. A mãe dele, Afeni Shakur, era militante dos Panteras Negras e foi presa em 1969. Grávida, ela fez a própria defesa no julgamento e foi absolvida, segundo o Hall da Fama do Rock.'),
+ (None,'16 DE JUNHO DE 1971',[Y+'y02',T+'c05'],'Tupac nasceu em 16 de junho de 1971, no Harlem, em Nova York. O nome é uma homenagem a Túpac Amaru Segundo, líder de uma revolta indígena no Peru do século dezoito.'),
+ ('Dear Mama','1995 · ME AGAINST THE WORLD',[T+'c03',T+'c06'],'Dear Mama saiu em 1995, no disco Me Against the World. A letra fala da infância sem dinheiro, das dificuldades da família e, mesmo assim, agradece tudo o que a mãe fez por ele e pelos irmãos.'),
+ (None,'UM RETRATO SEM ENFEITE',[T+'c04',T+'c03'],'Tupac não pinta um retrato perfeito. Ele fala dos problemas da casa e do amor que ficou nos momentos mais duros. É justamente essa honestidade que fez a música atravessar gerações.'),
+ (None,'2010 · A BIBLIOTECA',[Y+'y01',T+'c06'],'Em 2010, Dear Mama entrou para o Registro Nacional de Gravações. Foi só a terceira gravação de hip-hop na lista, depois de The Message e de Fear of a Black Planet, do Public Enemy.'),
+ (None,'TODAS AS MÃES',[T+'c05',T+'c04'],'A biblioteca descreveu a faixa como uma homenagem à mãe de Tupac e a todas as mães que tentam manter a família diante do vício, da pobreza e da indiferença.'),
+ ('Juicy','BEDFORD-STUYVESANT',[Y+'y02',B+'c06'],'Do outro lado, no Brooklyn. Christopher Wallace cresceu no bairro de Bedford-Stuyvesant, criado pela mãe, e ficou conhecido como Biggie, ou Notorious B.I.G.'),
+ (None,'O GAROTO DA BANCA',[Y+'y03',B+'c03'],'Em Juicy, Biggie lembra quando era garoto e lia revistas de rap, sonhando em estar nelas um dia. A música passa pela falta de dinheiro e chega à virada, quando o rap mudou a vida dele e da mãe.'),
+ (None,'JUICY FRUIT',[B+'c05',B+'c04'],'A base usa um sample de Juicy Fruit, sucesso do grupo Mtume, de 1983. É isso que deixa a faixa leve e dançante, mesmo contando uma história de dificuldade.'),
+ (None,'13 DE SETEMBRO DE 1994',[B+'c01',B+'c05'],'Juicy foi o primeiro single do disco Ready to Die. O álbum chegou às lojas em 13 de setembro de 1994, o mesmo dia em que o presidente Bill Clinton assinou uma grande lei federal de combate ao crime, segundo a revista Andscape.'),
+ (None,'2024 · A BIBLIOTECA DE NOVO',[Y+'y01',B+'c05'],'Ready to Die, o único álbum que Biggie lançou em vida, entrou para o Registro Nacional de Gravações em 2024. Agora, as duas histórias estão guardadas lado a lado.'),
+ ('Vidas curtas','1996 E 1997',[T+'c06',B+'c04'],'As duas carreiras foram interrompidas cedo. Tupac morreu baleado em 1996, aos 25 anos. Biggie, também baleado, em 1997, aos 24.'),
+ ('O Hall da Fama','2017 E 2020',[B+'c04',T+'c05'],'Em 2017, Tupac virou o primeiro rapper solo no Hall da Fama do Rock, apresentado por Snoop Dogg. Afeni não viu a homenagem: tinha morrido no ano anterior. Em 2020, foi a vez de Biggie.'),
+ ('Duas mães','O QUE FICA',[T+'c03',B+'c03'],'De Harlem ao Brooklyn, de uma mãe militante a uma mãe que criou o filho sozinha: Dear Mama e Juicy mostram que algumas das músicas mais lembradas do rap são, no fundo, cartas para quem segurou a casa.'),
+ (None,'E PRA VOCÊ?',[T+'c04',B+'c02'],'E pra você, qual música te lembra a sua mãe? Conta aqui nos comentários.'),
+],None,'Dear Mama e Juicy: as histórias por trás de dois clássicos do rap dos anos 90',
+'Duas cartas de rap para as mães que viraram patrimônio',
+['Dear Mama e Tupac: Biblioteca do Congresso (via Rolling Stone e BMI); Rock & Roll Hall of Fame (ensaio de 2017); Essence; WERS',
+ 'Juicy e Ready to Die: Rock & Roll Hall of Fame; Andscape; Billboard; Biblioteca do Congresso (via AP, Deadline e Hypebeast)',
+ 'Hall da Fama 2017 e 2020: Rock & Roll Hall of Fame; XXL; Revolt; New York Daily News'],
+extra={'mini':{'linhas':['DUAS CARTAS','DE RAP','PARA AS MÃES'],'img':'rv_faixa_012/c03_carta'}})

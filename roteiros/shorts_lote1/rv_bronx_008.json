@@ -1,0 +1,127 @@
+{
+ "id": "rv_bronx_008",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O hip-hop fez 50 anos e até o Senado comemorou",
+ "cenas": [
+  {
+   "fala": [
+    "Em 2023, o hip-hop fez 50 anos.",
+    "E até o Senado dos Estados Unidos parou para comemorar."
+   ],
+   "tts": [
+    "Em 2023, o rip róp fez 50 anos.",
+    "E até o Senado dos Estados Unidos parou para comemorar."
+   ],
+   "titulo": "PARABÉNS, HIP-HOP",
+   "imgs": [
+    "rv_bronx_008/c02_bolo"
+   ]
+  },
+  {
+   "fala": [
+    "A data escolhida é 11 de agosto de 1973.",
+    "Nesse dia, o DJ Kool Herc tocou numa festa de volta às aulas no prédio da Sedgwick Avenue, número 1520, no Bronx."
+   ],
+   "tts": [
+    "A data escolhida é 11 de agosto de 1973.",
+    "Nesse dia, o di-djêi Kúl Rérc tocou numa festa de volta às aulas no prédio da Sédjuik Évenu, número 1520, no Bronx."
+   ],
+   "titulo": "11 DE AGOSTO DE 1973",
+   "imgs": [
+    "rv_bronx_008/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Quem organizou a festa foi a irmã dele, Cindy Campbell, para juntar dinheiro para roupas novas.",
+    "Ninguém ali sabia que estava fazendo história."
+   ],
+   "tts": [
+    "Quem organizou a festa foi a irmã dele, Cíndi Câmbel, para juntar dinheiro para roupas novas.",
+    "Ninguém ali sabia que estava fazendo história."
+   ],
+   "titulo": "A FESTA DA IRMÃ",
+   "imgs": [
+    "rv_bronx_008/c05_tocadiscos"
+   ]
+  },
+  {
+   "fala": [
+    "Daquela festa até 2023, o hip-hop saiu de um salão no Bronx para virar um dos estilos mais ouvidos do planeta."
+   ],
+   "tts": [
+    "Daquela festa até 2023, o rip róp saiu de um salão no Bronx para virar um dos estilos mais ouvidos do planeta."
+   ],
+   "titulo": "A LINHA DO TEMPO",
+   "imgs": [
+    "rv_bronx_008/c04_linha"
+   ]
+  },
+  {
+   "fala": [
+    "Em fevereiro de 2023, o Grammy abriu espaço para uma grande homenagem aos 50 anos, com dezenas de artistas de várias gerações no mesmo palco."
+   ],
+   "tts": [
+    "Em fevereiro de 2023, o Grémis abriu espaço para uma grande homenagem aos 50 anos, com dezenas de artistas de várias gerações no mesmo palco."
+   ],
+   "titulo": "HOMENAGEM NO GRAMMY",
+   "imgs": [
+    "rv_bronx_008/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em julho, o Senado americano aprovou por unanimidade uma resolução que transformou 11 de agosto de 2023 no Dia de Celebração do Hip-Hop."
+   ],
+   "tts": [
+    "Em julho, o Senado americano aprovou por unanimidade uma resolução que transformou 11 de agosto de 2023 no Dia de Celebração do Hip-Hop."
+   ],
+   "titulo": "RESOLUÇÃO NO SENADO",
+   "imgs": [
+    "rv_bronx_008/c06_confete"
+   ]
+  },
+  {
+   "fala": [
+    "E no próprio dia 11 de agosto, o Yankee Stadium, no Bronx, recebeu um show com Run-DMC, Snoop Dogg, Nas, Wu-Tang Clan e muitos outros."
+   ],
+   "tts": [
+    "E no próprio dia 11 de agosto, o Iânqui Stêidium, no Bronx, recebeu um show com Rân di-em-cí, Snúp Dóg, Nás, Uú Táng Clén e muitos outros."
+   ],
+   "titulo": "YANKEE STADIUM",
+   "imgs": [
+    "rv_bronx_008/c03_cena",
+    "rv_bronx_008/c06_confete"
+   ]
+  },
+  {
+   "fala": [
+    "Cinquenta anos depois, a festa voltou para o bairro onde tudo começou, só que agora num estádio lotado."
+   ],
+   "tts": [
+    "Cinquenta anos depois, a festa voltou para o bairro onde tudo começou, só que agora num estádio lotado."
+   ],
+   "titulo": "DE VOLTA PARA CASA",
+   "imgs": [
+    "rv_bronx_008/c05_tocadiscos",
+    "rv_bronx_008/c02_bolo"
+   ]
+  },
+  {
+   "fala": [
+    "E você, comemorou os 50 anos do hip-hop?"
+   ],
+   "tts": [
+    "E você, comemorou os 50 anos do rip róp?"
+   ],
+   "titulo": "VOCÊ COMEMOROU?",
+   "imgs": [
+    "rv_bronx_008/c02_bolo"
+   ]
+  }
+ ],
+ "post": "Em 2023, o hip-hop completou 50 anos, contados a partir da festa de DJ Kool Herc em 11/08/1973 (1520 Sedgwick Avenue, Bronx), organizada por Cindy Campbell. O Senado dos EUA aprovou por unanimidade (20/07/2023) uma resolução criando o Hip Hop Celebration Day, e o Yankee Stadium recebeu o show Hip Hop 50 Live.\nFontes: Congresso dos EUA (S.Res.305), GRAMMY.com, ABC7 NY, TheWrap.\n#hiphop50 #koolherc #bronx #hiphop #historiadorap #rapvoz"
+}

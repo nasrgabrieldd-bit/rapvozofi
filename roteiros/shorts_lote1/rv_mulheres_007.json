@@ -1,0 +1,148 @@
+{
+ "id": "rv_mulheres_007",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Ela subiu no palco pela primeira vez aos 4 anos",
+ "cenas": [
+  {
+   "fala": [
+    "Ela subiu no palco pela primeira vez aos quatro anos, na banda do pai."
+   ],
+   "tts": [
+    "Ela subiu no palco pela primeira vez aos quatro anos, na banda do pai."
+   ],
+   "titulo": "DE BRASÍLIA PARA O BRASIL",
+   "imgs": [
+    "rv_mulheres_007/c01_flora"
+   ]
+  },
+  {
+   "fala": [
+    "É Flora Matos, rapper, cantora e compositora nascida em Brasília, em 1988."
+   ],
+   "tts": [
+    "É Flora Matos, répper, cantora e compositora nascida em Brasília, em 1988."
+   ],
+   "titulo": "FLORA MATOS",
+   "imgs": [
+    "rv_mulheres_007/c01_flora"
+   ]
+  },
+  {
+   "fala": [
+    "O pai é o músico baiano Renato Matos.",
+    "Criada entre artistas, Flora começou cedo e, aos treze anos, já frequentava os bailes e eventos de rap do Distrito Federal."
+   ],
+   "tts": [
+    "O pai é o músico baiano Renato Matos.",
+    "Criada entre artistas, Flora começou cedo e, aos treze anos, já frequentava os bailes e eventos de rép do Distrito Federal."
+   ],
+   "titulo": "FILHA DE RENATO MATOS",
+   "imgs": [
+    "rv_mulheres_007/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Aos dezoito, ela se mudou para São Paulo e lançou a primeira mixtape, Flora Matos versus Stereodubs."
+   ],
+   "tts": [
+    "Aos dezoito, ela se mudou para São Paulo e lançou a primeira mikstêip, Flora Matos vérsus Stériodâbs."
+   ],
+   "titulo": "MUDANÇA PARA SÃO PAULO",
+   "imgs": [
+    "rv_mulheres_007/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Uma das faixas, Pretin, estourou e entrou na trilha sonora da novela Malhação, em 2014."
+   ],
+   "tts": [
+    "Uma das faixas, Pretín, estourou e entrou na trilha sonora da novela Malhação, em 2014."
+   ],
+   "titulo": "PRETIN",
+   "imgs": [
+    "rv_mulheres_007/c04_fone"
+   ]
+  },
+  {
+   "fala": [
+    "Em setembro de 2017, depois de anos de espera, Flora lançou de forma independente o primeiro álbum, Eletrocardiograma, com doze faixas."
+   ],
+   "tts": [
+    "Em setembro de 2017, depois de anos de espera, Flora lançou de forma independente o primeiro álbum, Eletrocardiograma, com doze faixas."
+   ],
+   "titulo": "ELETROCARDIOGRAMA · 2017",
+   "imgs": [
+    "rv_mulheres_007/c05_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "No mesmo ano, o disco venceu no WME Awards, premiação dedicada às mulheres da música."
+   ],
+   "tts": [
+    "No mesmo ano, o dísco venceu no dáblio eme í Auórds, premiação dedicada às mulheres da música."
+   ],
+   "titulo": "PRÊMIO NO WME",
+   "imgs": [
+    "rv_mulheres_007/c05_vinil",
+    "rv_mulheres_007/c06_flores"
+   ]
+  },
+  {
+   "fala": [
+    "E uma música dela de 2018, Piloto, viralizou anos depois nas redes e entrou na parada Billboard Brasil Hot 100 em 2023."
+   ],
+   "tts": [
+    "E uma música dela de 2018, Piloto, viralizou anos depois nas redes e entrou na parada Bílbórd Brasil Rót cem em 2023."
+   ],
+   "titulo": "PILOTO VOLTOU",
+   "imgs": [
+    "rv_mulheres_007/c04_fone",
+    "rv_mulheres_007/c01_flora"
+   ]
+  },
+  {
+   "fala": [
+    "Ao longo da carreira, ela gravou com nomes como KL Jay, dos Racionais, e Don L, outro rapper nascido em Brasília."
+   ],
+   "tts": [
+    "Ao longo da carreira, ela gravou com nomes como Cá Éle Djêi, dos Racionais, e Dón Éle, outro répper nascido em Brasília."
+   ],
+   "titulo": "PARCERIAS",
+   "imgs": [
+    "rv_mulheres_007/c04_fone",
+    "rv_mulheres_007/c05_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Desde 2017, Flora segue como artista independente, cuidando da própria carreira."
+   ],
+   "tts": [
+    "Desde 2017, Flora segue como artista independente, cuidando da própria carreira."
+   ],
+   "titulo": "INDEPENDENTE",
+   "imgs": [
+    "rv_mulheres_007/c06_flores"
+   ]
+  },
+  {
+   "fala": [
+    "Qual é a sua música preferida da Flora Matos?"
+   ],
+   "tts": [
+    "Qual é a sua música preferida da Flora Matos?"
+   ],
+   "titulo": "VOCÊ CONHECE?",
+   "imgs": [
+    "rv_mulheres_007/c01_flora"
+   ]
+  }
+ ],
+ "post": "Flora Matos nasceu em Brasília (1988), é filha do músico Renato Matos e começou cedo nos bailes de rap do DF. Em São Paulo, lançou a mixtape Flora Matos vs Stereodubs, com Pretin (trilha de Malhação em 2014). Eletrocardiograma (2017) saiu de forma independente e venceu no WME. Piloto (2018) entrou na Billboard Brasil Hot 100 em 2023.\nFontes: Rolling Stone Brasil, Billboard Brasil, Last.fm (biografia), Folha de Pernambuco.\n#floramatos #mulheresnorap #rapnacional #mulheresnomic #rapvoz"
+}

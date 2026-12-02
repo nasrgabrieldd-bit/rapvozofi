@@ -1,0 +1,127 @@
+{
+ "id": "rv_sabia_015",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "Freestyle já foi rima escrita. Sabia?",
+ "cenas": [
+  {
+   "fala": [
+    "Hoje, freestyle é rimar na hora.",
+    "Mas nos anos 80, a palavra queria dizer outra coisa."
+   ],
+   "tts": [
+    "Hoje, frí stáil é rimar na hora.",
+    "Mas nos anos 80, a palavra queria dizer outra coisa."
+   ],
+   "titulo": "O QUE É FREESTYLE?",
+   "imgs": [
+    "rv_sabia_015/c04_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Atualmente, freestyle é o rap improvisado: o MC cria os versos na hora, em cima da batida, sem ensaiar."
+   ],
+   "tts": [
+    "Atualmente, frí stáil é o rép improvisado: o emecê cria os versos na hora, em cima da batida, sem ensaiar."
+   ],
+   "titulo": "O SENTIDO DE HOJE",
+   "imgs": [
+    "rv_sabia_015/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Mas, segundo rappers da velha escola, como Big Daddy Kane e Kool Moe Dee, freestyle era uma rima escrita, sem tema definido, geralmente para se exaltar."
+   ],
+   "tts": [
+    "Mas, segundo répers da velha escola, como Big Dédi Kêin e Kúl Môu Dí, frí stáil era uma rima escrita, sem tema definido, geralmente para se exaltar."
+   ],
+   "titulo": "O SENTIDO ANTIGO",
+   "imgs": [
+    "rv_sabia_015/c02_cerebro"
+   ]
+  },
+  {
+   "fala": [
+    "O improviso tinha outro nome em inglês.",
+    "Era rimar de cabeça, falando o que viesse na hora."
+   ],
+   "tts": [
+    "O improviso tinha outro nome em inglês.",
+    "Era rimar de cabeça, falando o que viesse na hora."
+   ],
+   "titulo": "DA CABEÇA",
+   "imgs": [
+    "rv_sabia_015/c06_raio"
+   ]
+  },
+  {
+   "fala": [
+    "Kool Moe Dee conta que, até a metade dos anos 80, quase todo freestyle era escrito.",
+    "Com o tempo, a palavra passou a significar improviso."
+   ],
+   "tts": [
+    "Kúl Môu Dí conta que, até a metade dos anos 80, quase todo frí stáil era escrito.",
+    "Com o tempo, a palavra passou a significar improviso."
+   ],
+   "titulo": "A VIRADA",
+   "imgs": [
+    "rv_sabia_015/c03_relogio"
+   ]
+  },
+  {
+   "fala": [
+    "No Brasil, o freestyle virou o coração das batalhas de rima, como a do Santa Cruz e a da Aldeia, onde dois MCs se enfrentam com versos na hora."
+   ],
+   "tts": [
+    "No Brasil, o frí stáil virou o coração das batalhas de rima, como a do Santa Cruz e a da Aldeia, onde dois emecês se enfrentam com versos na hora."
+   ],
+   "titulo": "NAS BATALHAS",
+   "imgs": [
+    "rv_sabia_015/c01_cena",
+    "rv_sabia_015/c04_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Uma pesquisa da USP mostrou que os MCs misturam versos novos com frases que já conhecem, adaptando tudo ao momento da batalha."
+   ],
+   "tts": [
+    "Uma pesquisa da u ésse pê mostrou que os emecês misturam versos novos com frases que já conhecem, adaptando tudo ao momento da batalha."
+   ],
+   "titulo": "IMPROVISO COM TREINO",
+   "imgs": [
+    "rv_sabia_015/c05_dado"
+   ]
+  },
+  {
+   "fala": [
+    "Por isso, quem rima bem de improviso treina muito: vocabulário, rimas prontas na memória e atenção ao que acontece ao redor."
+   ],
+   "tts": [
+    "Por isso, quem rima bem de improviso treina muito: vocabulário, rimas prontas na memória e atenção ao que acontece ao redor."
+   ],
+   "titulo": "TREINO DIÁRIO",
+   "imgs": [
+    "rv_sabia_015/c02_cerebro",
+    "rv_sabia_015/c03_relogio"
+   ]
+  },
+  {
+   "fala": [
+    "E a dúvida sempre começa assim:"
+   ],
+   "tts": [
+    "E a dúvida sempre começa assim:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_sabia_015/c04_microfone"
+   ]
+  }
+ ],
+ "post": "Hoje, freestyle é o rap improvisado. Nos anos 80, segundo Big Daddy Kane e Kool Moe Dee, freestyle era uma rima escrita sem tema definido; o improviso era chamado de rimar de cabeça. No Brasil, o freestyle é a base das batalhas de rima, estudadas por pesquisa da USP na Batalha do Santa Cruz.\nFontes: Complex, Kool Moe Dee (There's a God on the Mic), Paul Edwards (How to Rap), Revista do IEB/USP (2013).\n#freestyle #batalhaderima #improviso #hiphop #vocesabia #rapvoz"
+}

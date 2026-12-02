@@ -1,0 +1,132 @@
+{
+ "id": "rv_mulheres_001",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "Ela começou cantando na igreja e virou uma das pioneiras do rap feito por mulheres no Brasil."
+   ],
+   "tts": [
+    "Ela começou cantando na igreja e virou uma das pioneiras do rép feito por mulheres no Brasil."
+   ],
+   "titulo": "DA IGREJA PRO MIC",
+   "imgs": [
+    "rv_mulheres_001/c01_negra_li_jovem"
+   ]
+  },
+  {
+   "fala": [
+    "Liliane de Carvalho, a Negra Li, cresceu na Brasilândia, na zona norte de São Paulo."
+   ],
+   "tts": [
+    "Liliane de Carvalho, a Nêgra Lí, cresceu na Brasilândia, na zona norte de São Paulo."
+   ],
+   "titulo": "NEGRA LI · BRASILÂNDIA, SP",
+   "imgs": [
+    "rv_mulheres_001/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ainda criança, cantava na igreja evangélica que frequentava com a família."
+   ],
+   "tts": [
+    "Ainda criança, cantava na igreja evangélica que frequentava com a família."
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_mulheres_001/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Adolescente, nos anos 90, entrou para o RZO, um dos grupos mais lembrados do rap paulista."
+   ],
+   "tts": [
+    "Adolescente, nos anos 90, entrou para o érre zê ó, um dos grupos mais lembrados do rép paulista."
+   ],
+   "titulo": "RZO · ANOS 90",
+   "imgs": [
+    "rv_mulheres_001/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Numa cena quase toda masculina, ela se destacou pela voz e pela presença no palco."
+   ],
+   "tts": [
+    "Numa cena quase toda masculina, ela se destacou pela voz e pela presença no palco."
+   ],
+   "titulo": "VOZ · PRESENÇA",
+   "imgs": [
+    "rv_mulheres_001/c05_negra_li_palco"
+   ]
+  },
+  {
+   "fala": [
+    "Depois, seguiu carreira solo e misturou o rap com outros ritmos."
+   ],
+   "tts": [
+    "Depois, seguiu carreira solo e misturou o rép com outros ritmos."
+   ],
+   "titulo": "CARREIRA SOLO",
+   "imgs": [
+    "rv_mulheres_001/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2006, protagonizou o filme \"Antônia\", de Tata Amaral, sobre quatro amigas da Brasilândia que montam um grupo."
+   ],
+   "tts": [
+    "Em 2006, protagonizou o filme Antônia, de Tata Amaral, sobre quatro amigas da Brasilândia que montam um grupo."
+   ],
+   "titulo": "\"ANTÔNIA\" · 2006",
+   "imgs": [
+    "rv_mulheres_001/c07_cinema"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2025, comemorou 30 anos de carreira com \"O Silêncio que Grita\", um disco de rap com Djonga, Liniker e Gloria Groove."
+   ],
+   "tts": [
+    "Em 2025, comemorou 30 anos de carreira com O Silêncio que Grita, um disco de rép com Djônga, Líniker e Glória Grúv."
+   ],
+   "titulo": "30 ANOS · \"O SILÊNCIO QUE GRITA\"",
+   "imgs": [
+    "rv_mulheres_001/c08_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Hoje ela é citada como uma das pioneiras que abriram espaço pras mulheres no rap brasileiro.",
+    "De Liliane, da Brasilândia, a Negra Li: trinta anos de carreira que começaram no coro da igreja."
+   ],
+   "tts": [
+    "Hoje ela é citada como uma das pioneiras que abriram espaço pras mulheres no rép brasileiro.",
+    "De Liliane, da Brasilândia, a Nêgra Lí: trinta anos de carreira que começaram no coro da igreja."
+   ],
+   "titulo": "PIONEIRA",
+   "imgs": [
+    "rv_mulheres_001/c09_negra_li_hoje"
+   ]
+  },
+  {
+   "fala": [
+    "Vozes que abrem caminho."
+   ],
+   "tts": [
+    "Vozes que abrem caminho."
+   ],
+   "titulo": "VOZES QUE ABREM CAMINHO.",
+   "imgs": [
+    "rv_mulheres_001/c09_negra_li_hoje"
+   ]
+  }
+ ],
+ "post": "Da igreja na Brasilândia ao RZO, do filme \"Antônia\" aos 30 anos de carreira com \"O Silêncio que Grita\": a trajetória de Negra Li, uma das pioneiras do rap feito por mulheres no Brasil.\n\nFontes: Carta Capital, Rolling Stone Brasil, Alma Preta (2026), Correio Braziliense (2025)\n\n#negrali #rapnacional #mulheresnorap #rzo #rapvoz"
+}

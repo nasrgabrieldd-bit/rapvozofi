@@ -1,0 +1,136 @@
+{
+ "id": "rv_bronx_007",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O primeiro filme do hip-hop foi feito no Bronx",
+ "cenas": [
+  {
+   "fala": [
+    "Antes de o hip-hop chegar ao cinema comercial, um filme independente mostrou tudo filmado no próprio Bronx."
+   ],
+   "tts": [
+    "Antes de o rip róp chegar ao cinema comercial, um filme independente mostrou tudo filmado no próprio Bronx."
+   ],
+   "titulo": "O PRIMEIRO FILME DO HIP-HOP",
+   "imgs": [
+    "rv_bronx_007/c02_claquete"
+   ]
+  },
+  {
+   "fala": [
+    "É Wild Style, dirigido por Charlie Ahearn e lançado nos cinemas em 1983."
+   ],
+   "tts": [
+    "É Uáild Stáil, dirigido por Chárli Arérn e lançado nos cinemas em 1983."
+   ],
+   "titulo": "WILD STYLE · 1983",
+   "imgs": [
+    "rv_bronx_007/c03_rolo"
+   ]
+  },
+  {
+   "fala": [
+    "Em vez de atores famosos, o filme escalou quem fazia a cultura: grafiteiros, DJs, MCs e dançarinos do Bronx."
+   ],
+   "tts": [
+    "Em vez de atores famosos, o filme escalou quem fazia a cultura: grafiteiros, di-djêi, emecês e dançarinos do Bronx."
+   ],
+   "titulo": "ELENCO DE VERDADE",
+   "imgs": [
+    "rv_bronx_007/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O protagonista é Zoro, vivido pelo grafiteiro Lee Quiñones.",
+    "Fab 5 Freddy e a grafiteira Lady Pink também estão no elenco."
+   ],
+   "tts": [
+    "O protagonista é Zôro, vivido pelo grafiteiro Lí Kinhônes.",
+    "Féb Fáiv Frédi e a grafiteira Lêidi Pínk também estão no elenco."
+   ],
+   "titulo": "ZORO, O GRAFITEIRO",
+   "imgs": [
+    "rv_bronx_007/c05_spray"
+   ]
+  },
+  {
+   "fala": [
+    "Na tela aparecem os quatro elementos juntos: o grafite, o DJ, o MC e o breaking, com Grandmaster Flash, Cold Crush Brothers e a Rock Steady Crew."
+   ],
+   "tts": [
+    "Na tela aparecem os quatro elementos juntos: o grafite, o di-djêi, o emecê e o brêiquin, com Grândméster Flésh, Côld Crâch Brâders e a Róck Stédi Crú."
+   ],
+   "titulo": "OS QUATRO ELEMENTOS",
+   "imgs": [
+    "rv_bronx_007/c06_camera",
+    "rv_bronx_007/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A história acompanha um artista dividido entre pintar trens escondido e ser descoberto pelo mundo das galerias."
+   ],
+   "tts": [
+    "A história acompanha um artista dividido entre pintar trens escondido e ser descoberto pelo mundo das galerias."
+   ],
+   "titulo": "UM ENREDO SIMPLES",
+   "imgs": [
+    "rv_bronx_007/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A trilha foi feita com batidas originais, criadas especialmente para o filme."
+   ],
+   "tts": [
+    "A trilha foi feita com batidas originais, criadas especialmente para o filme."
+   ],
+   "titulo": "TRILHA PRÓPRIA",
+   "imgs": [
+    "rv_bronx_007/c03_rolo",
+    "rv_bronx_007/c02_claquete"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1983, parte do elenco viajou ao Japão para divulgar o filme e fez shows por lá, levando o hip-hop para o outro lado do mundo."
+   ],
+   "tts": [
+    "Em 1983, parte do elenco viajou ao Japão para divulgar o filme e fez shows por lá, levando o rip róp para o outro lado do mundo."
+   ],
+   "titulo": "O FILME VIAJOU",
+   "imgs": [
+    "rv_bronx_007/c06_camera"
+   ]
+  },
+  {
+   "fala": [
+    "Hoje, Wild Style é lembrado como o primeiro filme sobre a cultura hip-hop."
+   ],
+   "tts": [
+    "Hoje, Uáild Stáil é lembrado como o primeiro filme sobre a cultura rip róp."
+   ],
+   "titulo": "CLÁSSICO CULT",
+   "imgs": [
+    "rv_bronx_007/c02_claquete",
+    "rv_bronx_007/c05_spray"
+   ]
+  },
+  {
+   "fala": [
+    "Você já assistiu esse filme?"
+   ],
+   "tts": [
+    "Você já assistiu esse filme?"
+   ],
+   "titulo": "VOCÊ JÁ VIU?",
+   "imgs": [
+    "rv_bronx_007/c03_rolo"
+   ]
+  }
+ ],
+ "post": "Wild Style (Charlie Ahearn, 1983) é considerado o primeiro filme sobre a cultura hip-hop. Gravado no Bronx com quem fazia a cena: Lee Quiñones (Zoro), Fab 5 Freddy, Lady Pink, Grandmaster Flash, Cold Crush Brothers e Rock Steady Crew. Em 1983, parte do elenco fez turnê no Japão.\nFontes: Britannica, The Criterion Collection, Rolling Stone, Library of Congress.\n#wildstyle #hiphop #grafite #breaking #bronx #rapvoz"
+}

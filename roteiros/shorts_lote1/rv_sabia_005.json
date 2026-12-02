@@ -1,0 +1,125 @@
+{
+ "id": "rv_sabia_005",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": true,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "Quando alguém fala hip-hop, quase sempre pensa em música.",
+    "Mas a cultura tem pelo menos quatro partes."
+   ],
+   "tts": [
+    "Quando alguém fala rip róp, quase sempre pensa em música.",
+    "Mas a cultura tem pelo menos quatro partes."
+   ],
+   "titulo": "HIP-HOP NÃO É SÓ MÚSICA",
+   "imgs": [
+    "rv_sabia_005/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O primeiro elemento é o DJ, quem comanda os toca-discos e cria a base para a festa.",
+    "Nas festas do Bronx, DJ Kool Herc ficou conhecido por esticar o trecho mais dançante dos discos."
+   ],
+   "tts": [
+    "O primeiro elemento é o di-djêi, quem comanda os toca-discos e cria a base para a festa.",
+    "Nas festas do Bronx, di-djêi Kúl Rérc ficou conhecido por esticar o trecho mais dançante dos discos."
+   ],
+   "titulo": "1 · DJ",
+   "imgs": [
+    "rv_sabia_005/c02_tocadiscos"
+   ]
+  },
+  {
+   "fala": [
+    "O segundo é o MC, o mestre de cerimônias, que rima por cima dessa base e conversa com o público."
+   ],
+   "tts": [
+    "O segundo é o emecê, o mestre de cerimônias, que rima por cima dessa base e conversa com o público."
+   ],
+   "titulo": "2 · MC",
+   "imgs": [
+    "rv_sabia_005/c03_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "O terceiro é a dança, o breaking, com os b-boys e as b-girls fazendo passos no chão, giros e congelamentos."
+   ],
+   "tts": [
+    "O terceiro é a dança, o brêiquin, com os bi-bóis e as bi-gârls fazendo passos no chão, giros e congelamentos."
+   ],
+   "titulo": "3 · BREAKING",
+   "imgs": [
+    "rv_sabia_005/c04_dancarino"
+   ]
+  },
+  {
+   "fala": [
+    "E o quarto é o grafite, a arte que transforma muros e vagões em painéis."
+   ],
+   "tts": [
+    "E o quarto é o grafite, a arte que transforma muros e vagões em painéis."
+   ],
+   "titulo": "4 · GRAFITE",
+   "imgs": [
+    "rv_sabia_005/c05_spray"
+   ]
+  },
+  {
+   "fala": [
+    "Essa forma de organizar a cultura em pilares é creditada a Afrika Bambaataa e à Zulu Nation, organização criada no Bronx nos anos 70."
+   ],
+   "tts": [
+    "Essa forma de organizar a cultura em pilares é creditada a África Bambatá e à Zúlu Nêichon, organização criada no Bronx nos anos 70."
+   ],
+   "titulo": "ZULU NATION · ANOS 70",
+   "imgs": [
+    "rv_sabia_005/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Com o tempo, entrou um quinto elemento: o conhecimento.",
+    "A ideia é que não dá para rimar, discotecar, dançar ou pintar sem saber de onde a cultura vem."
+   ],
+   "tts": [
+    "Com o tempo, entrou um quinto elemento: o conhecimento.",
+    "A ideia é que não dá para rimar, discotecar, dançar ou pintar sem saber de onde a cultura vem."
+   ],
+   "titulo": "5 · CONHECIMENTO",
+   "imgs": [
+    "rv_sabia_005/c06_livros"
+   ]
+  },
+  {
+   "fala": [
+    "No Brasil, esses pilares aparecem em casas de hip-hop, oficinas e batalhas, e muita gente fala do conhecimento como o elemento que une todos os outros."
+   ],
+   "tts": [
+    "No Brasil, esses pilares aparecem em casas de rip róp, oficinas e batalhas, e muita gente fala do conhecimento como o elemento que une todos os outros."
+   ],
+   "titulo": "NO BRASIL TAMBÉM",
+   "imgs": [
+    "rv_sabia_005/c06_livros",
+    "rv_sabia_005/c02_tocadiscos"
+   ]
+  },
+  {
+   "fala": [
+    "E é por isso que essa história sempre começa assim:"
+   ],
+   "tts": [
+    "E é por isso que essa história sempre começa assim:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_sabia_005/c01_cena"
+   ]
+  }
+ ],
+ "post": "Os quatro elementos do hip-hop são DJ, MC, breaking e grafite. A organização da cultura em pilares é creditada a Afrika Bambaataa e à Zulu Nation, e o conhecimento é citado como o quinto elemento.\nFontes: Dictionary.com, Rock The Bells, Le Monde Diplomatique Brasil, Ohio State University Libraries, Anais ANPUH.\n#hiphop #elementosdohiphop #breaking #grafite #vocesabia #rapvoz"
+}

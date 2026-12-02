@@ -1,0 +1,135 @@
+{
+ "id": "rv_faixa_010",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um rap que compara a gente a passarinhos",
+ "cenas": [
+  {
+   "fala": [
+    "Uma das músicas mais tocadas do Emicida compara as pessoas da cidade grande a passarinhos."
+   ],
+   "tts": [
+    "Uma das músicas mais tocadas do Emicida compara as pessoas da cidade grande a passarinhos."
+   ],
+   "titulo": "UMA MÚSICA SOBRE VOAR",
+   "imgs": [
+    "rv_faixa_010/c02_passaro"
+   ]
+  },
+  {
+   "fala": [
+    "É Passarinhos, parceria com Vanessa da Mata, lançada em julho de 2015."
+   ],
+   "tts": [
+    "É Passarinhos, parceria com Vanessa da Mata, lançada em julho de 2015."
+   ],
+   "titulo": "PASSARINHOS · 2015",
+   "imgs": [
+    "rv_faixa_010/c05_dupla"
+   ]
+  },
+  {
+   "fala": [
+    "Ela faz parte do disco Sobre Crianças, Quadris, Pesadelos e Lições de Casa, lançado em agosto do mesmo ano."
+   ],
+   "tts": [
+    "Ela faz parte do dísco Sobre Crianças, Quadris, Pesadelos e Lições de Casa, lançado em agosto do mesmo ano."
+   ],
+   "titulo": "SOBRE CRIANÇAS, QUADRIS...",
+   "imgs": [
+    "rv_faixa_010/c06_violao"
+   ]
+  },
+  {
+   "fala": [
+    "O disco nasceu depois de uma viagem do Emicida a Angola e Cabo Verde, e muitas faixas trazem essa conexão com o continente africano."
+   ],
+   "tts": [
+    "O dísco nasceu depois de uma viagem do Emicida a Angola e Cabo Verde, e muitas faixas trazem essa conexão com o continente africano."
+   ],
+   "titulo": "O DISCO DA ÁFRICA",
+   "imgs": [
+    "rv_faixa_010/c06_violao",
+    "rv_faixa_010/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ao contrário das faixas mais pesadas do disco, Passarinhos é uma balada, leve, com violão e refrão cantado."
+   ],
+   "tts": [
+    "Ao contrário das faixas mais pesadas do dísco, Passarinhos é uma balada, leve, com violão e refrão cantado."
+   ],
+   "titulo": "UMA BALADA",
+   "imgs": [
+    "rv_faixa_010/c05_dupla",
+    "rv_faixa_010/c06_violao"
+   ]
+  },
+  {
+   "fala": [
+    "A letra fala da correria da cidade grande e de como ela deixa as pessoas cansadas, presas e sem tempo, como passarinhos numa gaiola."
+   ],
+   "tts": [
+    "A letra fala da correria da cidade grande e de como ela deixa as pessoas cansadas, presas e sem tempo, como passarinhos numa gaiola."
+   ],
+   "titulo": "A CIDADE QUE APERTA",
+   "imgs": [
+    "rv_faixa_010/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Mas a mensagem é de cuidado: mesmo no meio do caos, a gente pode se proteger e voar junto."
+   ],
+   "tts": [
+    "Mas a mensagem é de cuidado: mesmo no meio do caos, a gente pode se proteger e voar junto."
+   ],
+   "titulo": "TODO MUNDO QUER VOAR",
+   "imgs": [
+    "rv_faixa_010/c03_gaiola",
+    "rv_faixa_010/c02_passaro"
+   ]
+  },
+  {
+   "fala": [
+    "A música chegou com força às rádios comerciais, e o clipe passou de 50 milhões de visualizações."
+   ],
+   "tts": [
+    "A música chegou com força às rádios comerciais, e o clipe passou de 50 milhões de visualizações."
+   ],
+   "titulo": "RÁDIO E YOUTUBE",
+   "imgs": [
+    "rv_faixa_010/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2020, ganhou uma versão em espanhol com a banda chilena Moral Distraída, chamada Pajaritos."
+   ],
+   "tts": [
+    "Em 2020, ganhou uma versão em espanhol com a banda chilena Moral Distraída, chamada Parrarítos."
+   ],
+   "titulo": "VERSÃO EM ESPANHOL",
+   "imgs": [
+    "rv_faixa_010/c05_dupla",
+    "rv_faixa_010/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Qual música do Emicida você mais ouviu?"
+   ],
+   "tts": [
+    "Qual música do Emicida você mais ouviu?"
+   ],
+   "titulo": "QUAL É A SUA?",
+   "imgs": [
+    "rv_faixa_010/c02_passaro"
+   ]
+  }
+ ],
+ "post": "Passarinhos (Emicida part. Vanessa da Mata) saiu em julho de 2015 e faz parte do disco Sobre Crianças, Quadris, Pesadelos e Lições de Casa (agosto de 2015). A canção foi forte nas rádios, o clipe passou de 50 milhões de views e, em 2020, ganhou versão com a banda chilena Moral Distraída.\nFontes: Rolling Stone Brasil, Wikipedia (Sobre Crianças...), MusicBrainz.\n#emicida #passarinhos #vanessadamata #rapnacional #historiadorap #rapvoz"
+}

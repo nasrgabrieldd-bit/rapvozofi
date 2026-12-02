@@ -1,0 +1,357 @@
+{
+ "id": "yt_022",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "titulo_video": "Batalhas de rima: Santa Cruz, Duelo de MCs, Aldeia e a história do freestyle no Brasil",
+ "gancho": "Três cidades e uma roda de rima",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Dois MCs, uma batida e nenhum verso ensaiado.",
+    "Quem decide quem ganhou é o grito da plateia.",
+    "Parece simples, mas essa fórmula criou algumas das maiores escolas de rap do Brasil."
+   ],
+   "tts": [
+    "Dois emecês, uma batida e nenhum verso ensaiado.",
+    "Quem decide quem ganhou é o grito da plateia.",
+    "Parece simples, mas essa fórmula criou algumas das maiores escolas de rép do Brasil."
+   ],
+   "titulo": "2 MCs · 1 BATIDA · 0 ENSAIO",
+   "imgs": [
+    "rv_sabia_015/c04_microfone",
+    "rv_quebrada_005/c03_microfone"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente vai a três cidades para contar a história das batalhas de rima: uma saída de metrô em São Paulo, um viaduto em Belo Horizonte e uma praça em Barueri.",
+    "E no fim, como a batalha saiu da rua e chegou às leis e às escolas."
+   ],
+   "tts": [
+    "Neste vídeo, a gente vai a três cidades para contar a história das batalhas de rima: uma saída de metrô em São Paulo, um viaduto em Belo Horizonte e uma praça em Barueri.",
+    "E no fim, como a batalha saiu da rua e chegou às leis e às escolas."
+   ],
+   "titulo": "SÃO PAULO · BH · BARUERI",
+   "imgs": [
+    "rv_quebrada_004/c06_mapa",
+    "rv_quebrada_005/c01_cena"
+   ]
+  },
+  {
+   "capitulo": "Antes das batalhas",
+   "fala": [
+    "Antes das rodas fixas, já existiam campeonatos de improviso.",
+    "Em 2004, por exemplo, a Liga dos MCs teve duas edições: uma no Rio, vencida por Gil, e outra em São Paulo, vencida por Max B.O."
+   ],
+   "tts": [
+    "Antes das rodas fixas, já existiam campeonatos de improviso.",
+    "Em 2004, por exemplo, a Liga dos emecês teve duas edições: uma no Rio, vencida por Gil, e outra em São Paulo, vencida por Max Bê Ó"
+   ],
+   "titulo": "2004 · LIGA DOS MCS",
+   "imgs": [
+    "rv_sabia_015/c01_cena",
+    "rv_quebrada_004/c05_microfones"
+   ]
+  },
+  {
+   "capitulo": "A saída do metrô",
+   "fala": [
+    "Em São Paulo, a história começa num sábado, 18 de fevereiro de 2006.",
+    "Um pequeno grupo de jovens se reuniu num dos acessos da estação Santa Cruz, na zona sul, para improvisar versos e disputar uma batalha."
+   ],
+   "tts": [
+    "Em São Paulo, a história começa num sábado, 18 de fevereiro de 2006.",
+    "Um pequeno grupo de jovens se reuniu num dos acessos da estação Santa Cruz, na zona sul, para improvisar versos e disputar uma batalha."
+   ],
+   "titulo": "18 DE FEVEREIRO DE 2006",
+   "imgs": [
+    "rv_quebrada_006/c05_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Não tinha palco nem patrocínio.",
+    "Só a roda, a caixa de som e o microfone.",
+    "Semana após semana, a Batalha do Santa Cruz foi ganhando público."
+   ],
+   "tts": [
+    "Não tinha palco nem patrocínio.",
+    "Só a roda, a caixa de som e o microfone.",
+    "Semana após semana, a Batalha do Santa Cruz foi ganhando público."
+   ],
+   "titulo": "SEM PALCO · SEM PATROCÍNIO",
+   "imgs": [
+    "rv_quebrada_006/c04_microfone",
+    "rv_quebrada_006/c03_caixa"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Por ali passaram nomes que depois ganharam o país, como Emicida, Rashid e Projota.",
+    "A rapper Drik Barbosa também treinou o improviso naquela roda."
+   ],
+   "tts": [
+    "Por ali passaram nomes que depois ganharam o país, como Emicida, Rachíd e Projóta.",
+    "A répper Drík Barbosa também treinou o improviso naquela roda."
+   ],
+   "titulo": "EMICIDA · RASHID · PROJOTA",
+   "imgs": [
+    "rv_quebrada_006/c06_trofeu",
+    "rv_quebrada_006/c02_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2026, a Batalha do Santa Cruz completou 20 anos.",
+    "E um projeto de lei na Assembleia de São Paulo propõe dar à estação o nome da batalha."
+   ],
+   "tts": [
+    "Em 2026, a Batalha do Santa Cruz completou 20 anos.",
+    "E um projeto de lei na Assembleia de São Paulo propõe dar à estação o nome da batalha."
+   ],
+   "titulo": "20 ANOS EM 2026",
+   "imgs": [
+    "rv_quebrada_006/c02_cena",
+    "rv_quebrada_006/c06_trofeu"
+   ]
+  },
+  {
+   "capitulo": "Debaixo do viaduto",
+   "fala": [
+    "No ano seguinte, foi a vez de Belo Horizonte.",
+    "Em 24 de agosto de 2007, o primeiro Duelo de MCs aconteceu na Praça da Estação, organizado pelo coletivo Família de Rua."
+   ],
+   "tts": [
+    "No ano seguinte, foi a vez de Belo Horizonte.",
+    "Em 24 de agosto de 2007, o primeiro Duelo de emecês aconteceu na Praça da Estação, organizado pelo coletivo Família de Rua."
+   ],
+   "titulo": "24 DE AGOSTO DE 2007",
+   "imgs": [
+    "rv_quebrada_004/c04_cena",
+    "rv_quebrada_004/c03_caixa"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Pouco depois, o duelo se mudou para debaixo do Viaduto Santa Tereza, um dos cartões-postais da cidade.",
+    "Ali, toda sexta à noite, dois MCs ficavam frente a frente.",
+    "Em 2013, a imprensa contava cerca de mil e quinhentas pessoas por noite."
+   ],
+   "tts": [
+    "Pouco depois, o duelo se mudou para debaixo do Viaduto Santa Tereza, um dos cartões-postais da cidade.",
+    "Ali, toda sexta à noite, dois emecês ficavam frente a frente.",
+    "Em 2013, a imprensa contava cerca de mil e quinhentas pessoas por noite."
+   ],
+   "titulo": "VIADUTO SANTA TEREZA",
+   "imgs": [
+    "rv_quebrada_004/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2012, o evento ganhou uma versão nacional, com seletivas em vários estados e final em BH.",
+    "O primeiro campeão nacional foi o belo-horizontino Douglas Din, que depois ganhou de novo e foi, por anos, o único bicampeão do torneio."
+   ],
+   "tts": [
+    "Em 2012, o evento ganhou uma versão nacional, com seletivas em vários estados e final em BH.",
+    "O primeiro campeão nacional foi o belo-horizontino Dâglas Din, que depois ganhou de novo e foi, por anos, o único bicampeão do torneio."
+   ],
+   "titulo": "DUELO NACIONAL · 2012",
+   "imgs": [
+    "rv_quebrada_004/c05_microfones",
+    "rv_quebrada_004/c06_mapa"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O duelo também virou tema de pesquisas na UFMG sobre ocupação do espaço público e cultura de rua."
+   ],
+   "tts": [
+    "O duelo também virou tema de pesquisas na UFMG sobre ocupação do espaço público e cultura de rua."
+   ],
+   "titulo": "TEMA DE PESQUISA NA UFMG",
+   "imgs": [
+    "rv_quebrada_004/c02_cena",
+    "rv_quebrada_004/c01_cena"
+   ]
+  },
+  {
+   "capitulo": "A praça das segundas",
+   "fala": [
+    "A terceira parada é Barueri, na Grande São Paulo.",
+    "Em 2016 nasceu ali a Batalha da Aldeia, numa pracinha, toda segunda-feira, gratuita e ao ar livre."
+   ],
+   "tts": [
+    "A terceira parada é Barueri, na Grande São Paulo.",
+    "Em 2016 nasceu ali a Batalha da Aldeia, numa pracinha, toda segunda-feira, gratuita e ao ar livre."
+   ],
+   "titulo": "BARUERI · 2016",
+   "imgs": [
+    "rv_quebrada_005/c02_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A regra é a de sempre: dois MCs, uma batida e poucos segundos para responder.",
+    "No fim de cada rodada, quem escolhe o vencedor é a plateia, no grito.",
+    "Por isso, ninguém rima só para o adversário: rima para a praça inteira."
+   ],
+   "tts": [
+    "A regra é a de sempre: dois emecês, uma batida e poucos segundos para responder.",
+    "No fim de cada rodada, quem escolhe o vencedor é a plateia, no grito.",
+    "Por isso, ninguém rima só para o adversário: rima para a praça inteira."
+   ],
+   "titulo": "A PRAÇA INTEIRA DECIDE",
+   "imgs": [
+    "rv_quebrada_005/c01_cena",
+    "rv_quebrada_005/c03_microfone"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O que mudou o jogo foi a internet.",
+    "As batalhas passaram a ser filmadas, e o canal da Aldeia passou de quatro milhões de inscritos no YouTube.",
+    "Hoje ela é apontada como a maior organização de batalhas da América Latina.",
+    "Em 2026, completou dez anos."
+   ],
+   "tts": [
+    "O que mudou o jogo foi a internet.",
+    "As batalhas passaram a ser filmadas, e o canal da Aldeia passou de quatro milhões de inscritos no Iutúbi.",
+    "Hoje ela é apontada como a maior organização de batalhas da América Latina.",
+    "Em 2026, completou dez anos."
+   ],
+   "titulo": "MAIS DE 4 MILHÕES",
+   "imgs": [
+    "rv_quebrada_005/c04_celular",
+    "rv_quebrada_005/c06_caixa"
+   ]
+  },
+  {
+   "capitulo": "O que é freestyle?",
+   "fala": [
+    "E um detalhe curioso: a própria palavra freestyle mudou de sentido.",
+    "Segundo rappers da velha escola americana, como Kool Moe Dee, nos anos 80 freestyle era uma rima escrita, sem tema definido.",
+    "Só com o tempo a palavra passou a significar improviso."
+   ],
+   "tts": [
+    "E um detalhe curioso: a própria palavra frí stáil mudou de sentido.",
+    "Segundo répers da velha escola americana, como Kúl Môu Dí, nos anos 80 frí stáil era uma rima escrita, sem tema definido.",
+    "Só com o tempo a palavra passou a significar improviso."
+   ],
+   "titulo": "A PALAVRA MUDOU",
+   "imgs": [
+    "rv_sabia_015/c03_relogio",
+    "rv_sabia_015/c06_raio"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No Brasil, um pesquisador da USP acompanhou a Batalha do Santa Cruz por três anos.",
+    "A conclusão: os MCs misturam versos criados na hora com frases que já têm na memória, adaptando tudo ao momento.",
+    "Improvisar bem dá muito treino."
+   ],
+   "tts": [
+    "No Brasil, um pesquisador da u ésse pê acompanhou a Batalha do Santa Cruz por três anos.",
+    "A conclusão: os emecês misturam versos criados na hora com frases que já têm na memória, adaptando tudo ao momento.",
+    "Improvisar bem dá muito treino."
+   ],
+   "titulo": "O QUE A USP DESCOBRIU",
+   "imgs": [
+    "rv_sabia_015/c02_cerebro",
+    "rv_sabia_015/c05_dado"
+   ]
+  },
+  {
+   "capitulo": "Da rua para a lei",
+   "fala": [
+    "Nos últimos anos, as batalhas saíram da rua e entraram na lei.",
+    "Cidades como Recife e Cuiabá declararam suas batalhas patrimônio imaterial, e em 2024 o hip-hop virou patrimônio cultural imaterial do estado de São Paulo."
+   ],
+   "tts": [
+    "Nos últimos anos, as batalhas saíram da rua e entraram na lei.",
+    "Cidades como Recife e Cuiabá declararam suas batalhas patrimônio imaterial, e em 2024 o rip róp virou patrimônio cultural imaterial do estado de São Paulo."
+   ],
+   "titulo": "PATRIMÔNIO",
+   "imgs": [
+    "rv_quebrada_005/c05_trofeu",
+    "rv_quebrada_006/c06_trofeu"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No Rio, a Assembleia Legislativa aprovou em 2024 um projeto que cria um programa de batalhas de rima educacionais nas escolas públicas do estado.",
+    "A roda de improviso virando ferramenta de aula."
+   ],
+   "tts": [
+    "No Rio, a Assembleia Legislativa aprovou em 2024 um projeto que cria um programa de batalhas de rima educacionais nas escolas públicas do estado.",
+    "A roda de improviso virando ferramenta de aula."
+   ],
+   "titulo": "BATALHA NA ESCOLA",
+   "imgs": [
+    "rv_sabia_015/c01_cena",
+    "rv_quebrada_005/c03_microfone"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Uma saída de metrô, um viaduto e uma praça.",
+    "Em cada cidade, a batalha começou com pouca gente e virou ponto de encontro, escola e vitrine para uma geração inteira de MCs."
+   ],
+   "tts": [
+    "Uma saída de metrô, um viaduto e uma praça.",
+    "Em cada cidade, a batalha começou com pouca gente e virou ponto de encontro, escola e vitrine para uma geração inteira de emecês."
+   ],
+   "titulo": "TRÊS CIDADES · UMA RODA",
+   "imgs": [
+    "rv_quebrada_006/c02_cena",
+    "rv_quebrada_004/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E aí, qual é a batalha de rima da sua cidade?",
+    "Escreve aqui nos comentários, que a gente quer conhecer."
+   ],
+   "tts": [
+    "E aí, qual é a batalha de rima da sua cidade?",
+    "Escreve aqui nos comentários, que a gente quer conhecer."
+   ],
+   "titulo": "E NA SUA CIDADE?",
+   "imgs": [
+    "rv_quebrada_005/c01_cena",
+    "rv_quebrada_006/c04_microfone"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Batalha do Santa Cruz: Carta Capital (2026); BNews SP; Revista do Instituto de Estudos Brasileiros (USP, 2013)",
+  "Duelo de MCs: UFMG (Centro Cultural e UFMG Online); Estado de Minas; Brasil de Fato; Prefeitura de BH; Unesp (Diálogos Interdisciplinares sobre a Música Brasileira)",
+  "Batalha da Aldeia: Billboard Brasil; Nova Brasil FM; Metrópoles; Gazeta de S. Paulo",
+  "Freestyle: Complex; Kool Moe Dee (There's a God on the Mic); Paul Edwards (How to Rap)",
+  "Leis e escolas: Alesp (06/08/2024); Billboard Brasil; Brasil de Fato (29/04/2024)"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "A RODA QUE",
+   "FORMOU UMA GERAÇÃO",
+   "DE MCS"
+  ],
+  "img": "rv_quebrada_005/c03_microfone"
+ }
+}

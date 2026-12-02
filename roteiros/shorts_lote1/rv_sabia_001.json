@@ -1,0 +1,131 @@
+{
+ "id": "rv_sabia_001",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": true,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "Rap quer dizer \"ritmo e poesia\"?",
+    "Não é bem assim."
+   ],
+   "tts": [
+    "Rép quer dizer ritmo e poesia?",
+    "Não é bem assim."
+   ],
+   "titulo": "RAP = RITMO E POESIA?",
+   "imgs": [
+    "KIT:voce_sabia/recorte_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Muita gente aprendeu que rap é uma sigla: em inglês, rhythm and poetry."
+   ],
+   "tts": [
+    "Muita gente aprendeu que rép é uma sigla: em inglês, rídam end pôuetri."
+   ],
+   "titulo": "R · A · P",
+   "imgs": [
+    "rv_sabia_001/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Só que os dicionários contam outra história."
+   ],
+   "tts": [
+    "Só que os dicionários contam outra história."
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_sabia_001/c03_dicionario"
+   ]
+  },
+  {
+   "fala": [
+    "Rap é uma palavra antiga do inglês.",
+    "Desde o século 14, ela quer dizer uma batida rápida, um toque seco, tipo bater na porta."
+   ],
+   "tts": [
+    "Rép é uma palavra antiga do inglês.",
+    "Desde o século 14, ela quer dizer uma batida rápida, um toque seco, tipo bater na porta."
+   ],
+   "titulo": "SÉC. 14 · \"BATIDA\"",
+   "imgs": [
+    "rv_sabia_001/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Com o tempo, ganhou outro sentido: conversar, falar solto.",
+    "Esse uso aparece em 1929 e se espalha nos anos 60, na fala afro-americana dos Estados Unidos."
+   ],
+   "tts": [
+    "Com o tempo, ganhou outro sentido: conversar, falar solto.",
+    "Esse uso aparece em 1929 e se espalha nos anos 60, na fala afro-americana dos Estados Unidos."
+   ],
+   "titulo": "1929 · \"CONVERSAR\"",
+   "imgs": [
+    "rv_sabia_001/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No fim dos anos 70, em Nova York, a palavra virou o nome de um jeito de cantar falando em cima da batida."
+   ],
+   "tts": [
+    "No fim dos anos 70, em Nova York, a palavra virou o nome de um jeito de cantar falando em cima da batida."
+   ],
+   "titulo": "NOVA YORK · ANOS 70",
+   "imgs": [
+    "rv_sabia_001/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1979, ela estava no título de \"Rapper's Delight\", do Sugarhill Gang.",
+    "Hoje essa gravação é guardada pela Biblioteca do Congresso dos Estados Unidos."
+   ],
+   "tts": [
+    "Em 1979, ela estava no título de Répers Dilait, do Chúgar Ril Guéng.",
+    "Hoje essa gravação é guardada pela Biblioteca do Congresso dos Estados Unidos."
+   ],
+   "titulo": "\"RAPPER'S DELIGHT\" · 1979",
+   "imgs": [
+    "rv_sabia_001/c07_compacto",
+    "rv_sabia_001/c08_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E o \"ritmo e poesia\"?",
+    "É uma leitura que veio depois e pegou porque descreve bem o que o rap faz.",
+    "Mas não é a origem da palavra."
+   ],
+   "tts": [
+    "E o ritmo e poesia?",
+    "É uma leitura que veio depois e pegou porque descreve bem o que o rép faz.",
+    "Mas não é a origem da palavra."
+   ],
+   "titulo": "RITMO E POESIA = LEITURA · ORIGEM = \"BATER\" E \"CONVERSAR\"",
+   "imgs": [
+    "KIT:voce_sabia/lampada"
+   ]
+  },
+  {
+   "fala": [
+    "Então, da próxima vez que alguém te perguntar..."
+   ],
+   "tts": [
+    "Então, da próxima vez que alguém te perguntar..."
+   ],
+   "titulo": "RAP QUE SURPREENDE.",
+   "imgs": [
+    "KIT:voce_sabia/recorte_microfone"
+   ]
+  }
+ ],
+ "post": "Rap não nasceu como sigla de \"rhythm and poetry\". A palavra vem do inglês antigo (\"batida\"), ganhou o sentido de \"conversar\" e, no fim dos anos 70, em Nova York, virou nome de música.\n\nFontes: Online Etymology Dictionary, Merriam-Webster, Billboard Brasil (2026), XXL\n\n#rap #hiphop #vocesabia #curiosidades #rapvoz"
+}

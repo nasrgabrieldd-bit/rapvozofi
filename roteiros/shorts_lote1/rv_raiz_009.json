@@ -1,0 +1,145 @@
+{
+ "id": "rv_raiz_009",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Antes do rap paulistano, existia o baile black",
+ "cenas": [
+  {
+   "fala": [
+    "Antes do rap paulistano, a juventude negra de São Paulo se encontrava no baile black."
+   ],
+   "tts": [
+    "Antes do rép paulistano, a juventude negra de São Paulo se encontrava no baile black."
+   ],
+   "titulo": "ANTES DO RAP, O BAILE",
+   "imgs": [
+    "rv_raiz_009/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Nos anos 70, equipes de som lotavam quadras, clubes e ginásios com soul e funk americano, o famoso balanço."
+   ],
+   "tts": [
+    "Nos anos 70, equipes de som lotavam quadras, clubes e ginásios com sôul e funk americano, o famoso balanço."
+   ],
+   "titulo": "ANOS 70",
+   "imgs": [
+    "rv_raiz_009/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A mais famosa era a Chic Show, de Luizão.",
+    "Os bailes passaram pela Vila Madalena e pela Barra Funda até chegar ao ginásio do Palmeiras."
+   ],
+   "tts": [
+    "A mais famosa era a Chíque Chou, de Luizão.",
+    "Os bailes passaram pela Vila Madalena e pela Barra Funda até chegar ao ginásio do Palmeiras."
+   ],
+   "titulo": "CHIC SHOW",
+   "imgs": [
+    "rv_raiz_009/c04_caixas"
+   ]
+  },
+  {
+   "fala": [
+    "O próprio Luizão lembrava que aquele era um clube quase proibido para negros.",
+    "Nos bailes, a cena virava."
+   ],
+   "tts": [
+    "O próprio Luizão lembrava que aquele era um clube quase proibido para negros.",
+    "Nos bailes, a cena virava."
+   ],
+   "titulo": "UM CLUBE QUASE PROIBIDO",
+   "imgs": [
+    "rv_raiz_009/c06_cena",
+    "rv_raiz_009/c04_caixas"
+   ]
+  },
+  {
+   "fala": [
+    "Ir ao baile era um acontecimento.",
+    "Sapato engraxado, roupa caprichada e cabelo black.",
+    "Era moda, orgulho e autoestima ao mesmo tempo."
+   ],
+   "tts": [
+    "Ir ao baile era um acontecimento.",
+    "Sapato engraxado, roupa caprichada e cabelo black.",
+    "Era moda, orgulho e autoestima ao mesmo tempo."
+   ],
+   "titulo": "NA ESTICA",
+   "imgs": [
+    "rv_raiz_009/c05_sapato",
+    "rv_raiz_009/c02_cabelo"
+   ]
+  },
+  {
+   "fala": [
+    "Outras equipes também marcaram época, como Zimbabwe, Black Mad e Cascata.",
+    "A Zimbabwe depois virou a gravadora que lançou os Racionais."
+   ],
+   "tts": [
+    "Outras equipes também marcaram época, como Zimbábue, Bléc Méd e Cascata.",
+    "A Zimbábue depois virou a gravadora que lançou os Racionais."
+   ],
+   "titulo": "ZIMBABWE · BLACK MAD · CASCATA",
+   "imgs": [
+    "rv_raiz_009/c03_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "No fim dos anos 70, a Chic Show trouxe até James Brown para tocar no Palmeiras."
+   ],
+   "tts": [
+    "No fim dos anos 70, a Chíque Chou trouxe até Djêims Bráun para tocar no Palmeiras."
+   ],
+   "titulo": "ATÉ JAMES BROWN",
+   "imgs": [
+    "rv_raiz_009/c04_caixas",
+    "rv_raiz_009/c03_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Foi nesses bailes que muitos dos primeiros rappers e dançarinos de São Paulo ouviram as batidas que depois virariam rap."
+   ],
+   "tts": [
+    "Foi nesses bailes que muitos dos primeiros répers e dançarinos de São Paulo ouviram as batidas que depois virariam rép."
+   ],
+   "titulo": "O BERÇO DO RAP",
+   "imgs": [
+    "rv_raiz_009/c01_cena",
+    "rv_raiz_009/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2024, a Chic Show comemorou 50 anos com um festival no mesmo endereço, hoje Allianz Parque."
+   ],
+   "tts": [
+    "Em 2024, a Chíque Chou comemorou 50 anos com um festival no mesmo endereço, hoje Aliânz Parque."
+   ],
+   "titulo": "50 ANOS DEPOIS",
+   "imgs": [
+    "rv_raiz_009/c03_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Alguém da sua família frequentava os bailes black?"
+   ],
+   "tts": [
+    "Alguém da sua família frequentava os bailes black?"
+   ],
+   "titulo": "VOCÊ FOI?",
+   "imgs": [
+    "rv_raiz_009/c02_cabelo"
+   ]
+  }
+ ],
+ "post": "Nos anos 70, equipes de som como Chic Show, Zimbabwe, Black Mad e Cascata faziam bailes black em São Paulo. A Chic Show, de Luizão, chegou ao ginásio do Palmeiras e trouxe James Brown. A Zimbabwe virou a gravadora que lançou os Racionais. Em 2024, a Chic Show celebrou 50 anos no Allianz Parque.\nFontes: Carta Capital, Billboard Brasil, Revista ModaPalavra (UDESC), Gazeta de S. Paulo.\n#bailesblack #chicshow #soul #saopaulo #raiz #rapvoz"
+}

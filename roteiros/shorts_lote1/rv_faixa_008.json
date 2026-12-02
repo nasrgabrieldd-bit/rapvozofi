@@ -1,0 +1,124 @@
+{
+ "id": "rv_faixa_008",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um rap baiano ganhou o prêmio máximo em Cannes",
+ "cenas": [
+  {
+   "fala": [
+    "Um rapper baiano ganhou o prêmio máximo de um festival em Cannes com o filme de um disco."
+   ],
+   "tts": [
+    "Um répper baiano ganhou o prêmio máximo de um festival em Cánes com o filme de um dísco."
+   ],
+   "titulo": "UM CURTA QUE VENCEU CANNES",
+   "imgs": [
+    "rv_faixa_008/c02_baco"
+   ]
+  },
+  {
+   "fala": [
+    "É Baco Exu do Blues, rapper de Salvador.",
+    "Em novembro de 2018, ele lançou o disco Bluesman."
+   ],
+   "tts": [
+    "É Báco Exú do Blúz, répper de Salvador.",
+    "Em novembro de 2018, ele lançou o dísco Blúzmen."
+   ],
+   "titulo": "BACO EXU DO BLUES",
+   "imgs": [
+    "rv_faixa_008/c02_baco"
+   ]
+  },
+  {
+   "fala": [
+    "Na faixa-título, Baco defende que o blues está na raiz de quase toda a música negra, do samba ao funk, e se coloca como herdeiro dessa história."
+   ],
+   "tts": [
+    "Na faixa-título, Baco defende que o blúz está na raiz de quase toda a música negra, do samba ao funk, e se coloca como herdeiro dessa história."
+   ],
+   "titulo": "TUDO É BLUES",
+   "imgs": [
+    "rv_faixa_008/c03_violao"
+   ]
+  },
+  {
+   "fala": [
+    "Junto com o disco, saiu um curta-metragem de mesmo nome, que estreou no YouTube em 23 de novembro de 2018."
+   ],
+   "tts": [
+    "Junto com o dísco, saiu um curta-metragem de mesmo nome, que estreou no Iutúbi em 23 de novembro de 2018."
+   ],
+   "titulo": "O CURTA",
+   "imgs": [
+    "rv_faixa_008/c06_moldura"
+   ]
+  },
+  {
+   "fala": [
+    "O filme fala de como a sociedade enxerga o homem negro e de como ele é julgado antes de ser ouvido, usando o blues como fio da narrativa."
+   ],
+   "tts": [
+    "O filme fala de como a sociedade enxerga o homem negro e de como ele é julgado antes de ser ouvido, usando o blúz como fio da narrativa."
+   ],
+   "titulo": "UMA HISTÓRIA SOBRE OLHAR",
+   "imgs": [
+    "rv_faixa_008/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em junho de 2019, o curta venceu o Grand Prix de Entretenimento para Música no Cannes Lions, o principal festival de criatividade da publicidade."
+   ],
+   "tts": [
+    "Em junho de 2019, o curta venceu o Grã Prí de Entretenimento para Música no Cánes Láions, o principal festival de criatividade da publicidade."
+   ],
+   "titulo": "CANNES LIONS · 2019",
+   "imgs": [
+    "rv_faixa_008/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Foi a primeira vez que o Brasil levou o prêmio máximo nessa categoria.",
+    "O outro Grand Prix do ano foi para This Is America, de Childish Gambino."
+   ],
+   "tts": [
+    "Foi a primeira vez que o Brasil levou o prêmio máximo nessa categoria.",
+    "O outro Grã Prí do ano foi para Dís Is América, de Tcháildich Gambíno."
+   ],
+   "titulo": "O 1º GRAND PRIX DO BRASIL NA CATEGORIA",
+   "imgs": [
+    "rv_faixa_008/c04_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "O disco Bluesman também entrou nas listas de melhores lançamentos nacionais de 2018."
+   ],
+   "tts": [
+    "O dísco Blúzmen também entrou nas listas de melhores lançamentos nacionais de 2018."
+   ],
+   "titulo": "NAS LISTAS DO ANO",
+   "imgs": [
+    "rv_faixa_008/c04_vinil",
+    "rv_faixa_008/c03_violao"
+   ]
+  },
+  {
+   "fala": [
+    "Para você, todo som que veio da música negra é blues?"
+   ],
+   "tts": [
+    "Para você, todo som que veio da música negra é blúz?"
+   ],
+   "titulo": "O QUE VOCÊ ACHA?",
+   "imgs": [
+    "rv_faixa_008/c02_baco"
+   ]
+  }
+ ],
+ "post": "Bluesman, de Baco Exu do Blues (Salvador), saiu em novembro de 2018, com um curta homônimo lançado no YouTube em 23/11/2018. Em junho de 2019, o filme venceu o Grand Prix de Entertainment Lions for Music no Cannes Lions, o primeiro do Brasil na categoria, dividido com This Is America.\nFontes: Meio & Mensagem, AKQA, Rolling Stone Brasil, IstoÉ Dinheiro.\n#bacoexudoblues #bluesman #cannes #rapnacional #historiadorap #rapvoz"
+}

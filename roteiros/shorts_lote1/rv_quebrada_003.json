@@ -1,0 +1,129 @@
+{
+ "id": "rv_quebrada_003",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": true,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "Uma cidade da Grande São Paulo abriu, em 1999, uma casa pública só para o hip-hop.",
+    "Foi a primeira desse tipo no Brasil."
+   ],
+   "tts": [
+    "Uma cidade da Grande São Paulo abriu, em 1999, uma casa pública só para o rip róp.",
+    "Foi a primeira desse tipo no Brasil."
+   ],
+   "titulo": "A PRIMEIRA CASA DO HIP-HOP",
+   "imgs": [
+    "rv_quebrada_003/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A cidade é Diadema, no ABC paulista.",
+    "A Casa do Hip Hop foi criada em 29 de julho de 1999, dentro do Centro Cultural Canhema."
+   ],
+   "tts": [
+    "A cidade é Diadema, no ABC paulista.",
+    "A Casa do Hip Hop foi criada em 29 de julho de 1999, dentro do Centro Cultural Canhêma."
+   ],
+   "titulo": "DIADEMA · 29/07/1999",
+   "imgs": [
+    "rv_quebrada_003/c06_mapa",
+    "rv_quebrada_003/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A proposta era usar os elementos do hip-hop como ferramenta de formação para os jovens da cidade, com oficinas de MC, DJ, breaking e grafite."
+   ],
+   "tts": [
+    "A proposta era usar os elementos do rip róp como ferramenta de formação para os jovens da cidade, com oficinas de emecê, di-djêi, brêiquin e grafite."
+   ],
+   "titulo": "MC · DJ · BREAKING · GRAFITE",
+   "imgs": [
+    "rv_quebrada_003/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O breaking ganhou um peso especial ali.",
+    "Diadema é ligada à história de Nelson Triunfo, um dos pioneiros do hip-hop no Brasil, e virou referência da dança no país."
+   ],
+   "tts": [
+    "O brêiquin ganhou um peso especial ali.",
+    "Diadema é ligada à história de Nélson Triunfo, um dos pioneiros do rip róp no Brasil, e virou referência da dança no país."
+   ],
+   "titulo": "A CASA DO BREAKING",
+   "imgs": [
+    "rv_quebrada_003/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Muitos dançarinos, MCs e DJs da região tiveram o primeiro contato com a cultura nessas oficinas, numa sala simples, perto de casa."
+   ],
+   "tts": [
+    "Muitos dançarinos, emecês e di-djêi da região tiveram o primeiro contato com a cultura nessas oficinas, numa sala simples, perto de casa."
+   ],
+   "titulo": "UM BERÇO DE B-BOYS E B-GIRLS",
+   "imgs": [
+    "rv_quebrada_003/c03_cena",
+    "rv_quebrada_003/c04_spray"
+   ]
+  },
+  {
+   "fala": [
+    "Com o tempo, a casa passou a ser citada como a primeira do gênero na América Latina e virou referência para outros espaços de hip-hop."
+   ],
+   "tts": [
+    "Com o tempo, a casa passou a ser citada como a primeira do gênero na América Latina e virou referência para outros espaços de rip róp."
+   ],
+   "titulo": "1ª DA AMÉRICA LATINA",
+   "imgs": [
+    "rv_quebrada_003/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O espaço também passou por uma fase difícil.",
+    "Foi retomado em 2021, quando comemorou 22 anos com uma festa transmitida pela internet."
+   ],
+   "tts": [
+    "O espaço também passou por uma fase difícil.",
+    "Foi retomado em 2021, quando comemorou 22 anos com uma festa transmitida pela internet."
+   ],
+   "titulo": "PAROU E VOLTOU",
+   "imgs": [
+    "rv_quebrada_003/c04_spray",
+    "rv_quebrada_003/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Hoje, mais de 25 anos depois, ela segue de portas abertas, ensinando a próxima geração a dançar, rimar, discotecar e pintar."
+   ],
+   "tts": [
+    "Hoje, mais de 25 anos depois, ela segue de portas abertas, ensinando a próxima geração a dançar, rimar, discotecar e pintar."
+   ],
+   "titulo": "MAIS DE 25 ANOS",
+   "imgs": [
+    "rv_quebrada_003/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E é por isso que essa história sempre começa assim:"
+   ],
+   "tts": [
+    "E é por isso que essa história sempre começa assim:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_quebrada_003/c01_cena"
+   ]
+  }
+ ],
+ "post": "A Casa do Hip Hop de Diadema foi criada em 29/07/1999, dentro do Centro Cultural Canhema. É apontada como a primeira casa pública de hip-hop do Brasil e da América Latina, com oficinas de MC, DJ, breaking e grafite.\nFontes: ABCdoABC, Catraca Livre, Diário do Grande ABC.\n#casadohiphop #diadema #hiphopbrasil #breaking #quebrada #rapvoz"
+}

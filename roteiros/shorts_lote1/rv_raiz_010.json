@@ -1,0 +1,137 @@
+{
+ "id": "rv_raiz_010",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um rapper ajudou a escrever as falas de um filme",
+ "cenas": [
+  {
+   "fala": [
+    "Um dos maiores rappers do Brasil ajudou a escrever as falas de um personagem do cinema."
+   ],
+   "tts": [
+    "Um dos maiores répers do Brasil ajudou a escrever as falas de um personagem do cinema."
+   ],
+   "titulo": "O RAPPER QUE ESCREVEU UM FILME",
+   "imgs": [
+    "rv_raiz_010/c01_sabotage"
+   ]
+  },
+  {
+   "fala": [
+    "É Sabotage, rapper da zona sul de São Paulo, autor do disco Rap é Compromisso."
+   ],
+   "tts": [
+    "É Sabotage, répper da zona sul de São Paulo, autor do dísco Rép é Compromisso."
+   ],
+   "titulo": "SABOTAGE",
+   "imgs": [
+    "rv_raiz_010/c01_sabotage"
+   ]
+  },
+  {
+   "fala": [
+    "O filme é O Invasor, dirigido por Beto Brant, que estreou nos cinemas em abril de 2002."
+   ],
+   "tts": [
+    "O filme é O Invasor, dirigido por Béto Brânt, que estreou nos cinemas em abril de 2002."
+   ],
+   "titulo": "O INVASOR",
+   "imgs": [
+    "rv_raiz_010/c03_claquete"
+   ]
+  },
+  {
+   "fala": [
+    "O personagem Anísio, vivido por Paulo Miklos, dos Titãs, precisava soar verdadeiro.",
+    "Beto Brant apresentou os dois, e Sabotage ajudou a reescrever as falas."
+   ],
+   "tts": [
+    "O personagem Anísio, vivido por Paulo Míklos, dos Titãs, precisava soar verdadeiro.",
+    "Béto Brânt apresentou os dois, e Sabotage ajudou a reescrever as falas."
+   ],
+   "titulo": "A VOZ DE ANÍSIO",
+   "imgs": [
+    "rv_raiz_010/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Sabotage também aparece no filme e fez parte da trilha sonora, com rap e batidas da periferia paulistana."
+   ],
+   "tts": [
+    "Sabotage também aparece no filme e fez parte da trilha sonora, com rép e batidas da periferia paulistana."
+   ],
+   "titulo": "NA FRENTE DAS CÂMERAS",
+   "imgs": [
+    "rv_raiz_010/c04_rolo"
+   ]
+  },
+  {
+   "fala": [
+    "A trilha de O Invasor, assinada por Sabotage, Paulo Miklos, Daniel Ganjaman, Rica Amabis e Tejo Damasceno, venceu como melhor trilha sonora no Festival de Brasília."
+   ],
+   "tts": [
+    "A trilha de O Invasor, assinada por Sabotage, Paulo Míklos, Daniel Gandjamán, Rica Amábis e Téjo Damasceno, venceu como melhor trilha sonora no Festival de Brasília."
+   ],
+   "titulo": "MELHOR TRILHA",
+   "imgs": [
+    "rv_raiz_010/c06_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "O filme também foi premiado no Festival de Sundance, nos Estados Unidos, como melhor filme latino-americano."
+   ],
+   "tts": [
+    "O filme também foi premiado no Festival de Sândens, nos Estados Unidos, como melhor filme latino-americano."
+   ],
+   "titulo": "SUNDANCE",
+   "imgs": [
+    "rv_raiz_010/c03_claquete",
+    "rv_raiz_010/c04_rolo"
+   ]
+  },
+  {
+   "fala": [
+    "Depois, Sabotage atuou em Carandiru, de Hector Babenco, como o personagem Fuinha."
+   ],
+   "tts": [
+    "Depois, Sabotage atuou em Carandirú, de Éctor Babenco, como o personagem Fuinha."
+   ],
+   "titulo": "CARANDIRU",
+   "imgs": [
+    "rv_raiz_010/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ele morreu em janeiro de 2003, antes da estreia de Carandiru.",
+    "Tinha só 29 anos e muitos planos no cinema e na música."
+   ],
+   "tts": [
+    "Ele morreu em janeiro de 2003, antes da estreia de Carandirú.",
+    "Tinha só 29 anos e muitos planos no cinema e na música."
+   ],
+   "titulo": "UMA CARREIRA INTERROMPIDA",
+   "imgs": [
+    "rv_raiz_010/c06_microfone",
+    "rv_raiz_010/c01_sabotage"
+   ]
+  },
+  {
+   "fala": [
+    "Você já assistiu O Invasor?"
+   ],
+   "tts": [
+    "Você já assistiu O Invasor?"
+   ],
+   "titulo": "VOCÊ JÁ VIU?",
+   "imgs": [
+    "rv_raiz_010/c03_claquete"
+   ]
+  }
+ ],
+ "post": "Sabotage ajudou a reescrever as falas do personagem Anísio (Paulo Miklos) em O Invasor (Beto Brant, 2002), atuou e assinou a trilha com Miklos, Daniel Ganjaman, Rica Amabis e Tejo Damasceno, premiada no Festival de Brasília. Também atuou em Carandiru (2003). Morreu em janeiro de 2003, aos 29 anos.\nFontes: Rolling Stone Brasil, Omelete, IMDb (prêmios), Revista Contracampo (UFF).\n#sabotage #oinvasor #cinema #rapnacional #raiz #rapvoz"
+}

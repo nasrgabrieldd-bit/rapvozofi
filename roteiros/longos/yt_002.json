@@ -1,0 +1,373 @@
+{
+ "id": "yt_002",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "titulo_video": "Diário de um Detento e Negro Drama: as histórias por trás de dois clássicos dos Racionais",
+ "gancho": "Do caderno do Carandiru ao vestibular",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Uma letra escrita num caderno dentro de um presídio virou rap, ganhou prêmio na TV e foi parar na lista de leitura de um dos vestibulares mais disputados do país."
+   ],
+   "tts": [
+    "Uma letra escrita num caderno dentro de um presídio virou rép, ganhou prêmio na TV e foi parar na lista de leitura de um dos vestibulares mais disputados do país."
+   ],
+   "titulo": "DO CADERNO AO VESTIBULAR",
+   "imgs": [
+    "rv_faixa_003/c02_caderno",
+    "rv_faixa_003/c05_racionais"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Hoje a gente vai contar a história de duas músicas dos Racionais MC's:",
+    "Diário de um Detento, de 1997, e Negro Drama, de 2002.",
+    "Cada uma nasceu de um jeito diferente, e as duas mudaram o lugar do rap na cultura brasileira."
+   ],
+   "tts": [
+    "Hoje a gente vai contar a história de duas músicas dos Racionais emecês:",
+    "Diário de um Detento, de 1997, e Negro Drama, de 2002.",
+    "Cada uma nasceu de um jeito diferente, e as duas mudaram o lugar do rép na cultura brasileira."
+   ],
+   "titulo": "DUAS FAIXAS · CINCO ANOS",
+   "imgs": [
+    "rv_raiz_008/c06_racionais"
+   ]
+  },
+  {
+   "capitulo": "O caderno do Carandiru",
+   "fala": [
+    "Começa na Casa de Detenção de São Paulo, o Carandiru, na zona norte da cidade.",
+    "Em 1996, Mano Brown frequentava o presídio e foi apresentado a um detento chamado Josemir Prado, que assinava os textos como Jocenir."
+   ],
+   "tts": [
+    "Começa na Casa de Detenção de São Paulo, o Carandirú, na zona norte da cidade.",
+    "Em 1996, Mano Bráun frequentava o presídio e foi apresentado a um detento chamado Josemir Prado, que assinava os textos como Jocenír."
+   ],
+   "titulo": "CASA DE DETENÇÃO · SP",
+   "imgs": [
+    "rv_faixa_003/c03_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Jocenir escrevia poemas e anotações sobre a rotina da cadeia.",
+    "Brown ficou impressionado e pediu para levar alguns textos com ele.",
+    "Um desses poemas virou a base da letra de Diário de um Detento."
+   ],
+   "tts": [
+    "Jocenír escrevia poemas e anotações sobre a rotina da cadeia.",
+    "Bráun ficou impressionado e pediu para levar alguns textos com ele.",
+    "Um desses poemas virou a base da letra de Diário de um Detento."
+   ],
+   "titulo": "UM CADERNO DE POEMAS",
+   "imgs": [
+    "rv_faixa_003/c02_caderno",
+    "rv_faixa_003/c04_cartas"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Por isso a música é assinada pelos dois.",
+    "E a forma vem do próprio caderno: a letra é narrada em primeira pessoa, como as páginas de um diário, com data e hora marcadas logo no começo."
+   ],
+   "tts": [
+    "Por isso a música é assinada pelos dois.",
+    "E a forma vem do próprio caderno: a letra é narrada em primeira pessoa, como as páginas de um diário, com data e hora marcadas logo no começo."
+   ],
+   "titulo": "JOCENIR + MANO BROWN",
+   "imgs": [
+    "rv_faixa_003/c06_fita",
+    "rv_faixa_003/c05_racionais"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A narrativa acompanha os dias que levaram ao massacre do Carandiru, em 2 de outubro de 1992, quando 111 presos foram mortos dentro do Pavilhão 9."
+   ],
+   "tts": [
+    "A narrativa acompanha os dias que levaram ao massacre do Carandirú, em 2 de outubro de 1992, quando 111 presos foram mortos dentro do Pavilhão 9."
+   ],
+   "titulo": "2 DE OUTUBRO DE 1992",
+   "imgs": [
+    "rv_faixa_003/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A faixa saiu em dezembro de 1997, no disco Sobrevivendo no Inferno, lançado pelo selo do próprio grupo, a Cosa Nostra.",
+    "Era um trabalho independente, mas chegou às rádios e se espalhou pelo país inteiro."
+   ],
+   "tts": [
+    "A faixa saiu em dezembro de 1997, no dísco Sobrevivendo no Inferno, lançado pelo selo do próprio grupo, a Cósa Nóstra.",
+    "Era um trabalho independente, mas chegou às rádios e se espalhou pelo país inteiro."
+   ],
+   "titulo": "SOBREVIVENDO NO INFERNO",
+   "imgs": [
+    "rv_faixa_003/c07_cena",
+    "rv_raiz_008/c04_fita"
+   ]
+  },
+  {
+   "capitulo": "A noite da MTV",
+   "fala": [
+    "Em 1998, a música ganhou um clipe gravado dentro do próprio Carandiru, com direção de Mauricio Eça e Marcelo Corpani.",
+    "As imagens eram cruas, sem glamour, muito diferentes do que costumava passar na televisão."
+   ],
+   "tts": [
+    "Em 1998, a música ganhou um clipe gravado dentro do próprio Carandirú, com direção de Maurício Éça e Marcelo Corpâni.",
+    "As imagens eram cruas, sem glamour, muito diferentes do que costumava passar na televisão."
+   ],
+   "titulo": "UM CLIPE GRAVADO LÁ DENTRO",
+   "imgs": [
+    "rv_raiz_008/c05_cena",
+    "rv_raiz_008/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No Video Music Brasil daquele ano, o clipe venceu como melhor videoclipe de rap e levou também a Escolha da Audiência, o prêmio decidido pelo voto do público.",
+    "Foi o público, e não só o júri, que colocou um rap de periferia no topo da noite."
+   ],
+   "tts": [
+    "No Vídeo Míuzic Brasil daquele ano, o clipe venceu como melhor videoclipe de rép e levou também a Escolha da Audiência, o prêmio decidido pelo voto do público.",
+    "Foi o público, e não só o júri, que colocou um rép de periferia no topo da noite."
+   ],
+   "titulo": "VMB 1998 · DOIS PRÊMIOS",
+   "imgs": [
+    "rv_raiz_008/c03_trofeu",
+    "rv_raiz_008/c02_tv"
+   ]
+  },
+  {
+   "capitulo": "Cinco anos depois",
+   "fala": [
+    "Cinco anos depois, em 27 de outubro de 2002, o grupo lançou Nada Como um Dia Após o Outro Dia.",
+    "É um álbum duplo: o primeiro disco se chama Chora Agora, e o segundo, Ri Depois."
+   ],
+   "tts": [
+    "Cinco anos depois, em 27 de outubro de 2002, o grupo lançou Nada Como um Dia Após o Outro Dia.",
+    "É um álbum duplo: o primeiro dísco se chama Chora Agora, e o segundo, Ri Depois."
+   ],
+   "titulo": "27 DE OUTUBRO DE 2002",
+   "imgs": [
+    "rv_faixa_004/c06_cd"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Uma das faixas centrais é Negro Drama, assinada por Edi Rock e Mano Brown.",
+    "A faixa passa dos seis minutos e meio, e funciona quase como um diálogo:",
+    "Edi Rock abre com a primeira parte, e Brown assume a segunda."
+   ],
+   "tts": [
+    "Uma das faixas centrais é Negro Drama, assinada por Édi Róck e Mano Bráun.",
+    "A faixa passa dos seis minutos e meio, e funciona quase como um diálogo:",
+    "Édi Róck abre com a primeira parte, e Bráun assume a segunda."
+   ],
+   "titulo": "EDI ROCK + MANO BROWN",
+   "imgs": [
+    "rv_faixa_004/c04_brown",
+    "rv_faixa_004/c03_piano"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Se Diário de um Detento olhava para dentro da prisão, Negro Drama olha para a vida inteira de quem nasce negro e periférico no Brasil: o racismo, a falta de oportunidade e as poucas saídas que aparecem."
+   ],
+   "tts": [
+    "Se Diário de um Detento olhava para dentro da prisão, Negro Drama olha para a vida inteira de quem nasce negro e periférico no Brasil: o racismo, a falta de oportunidade e as poucas saídas que aparecem."
+   ],
+   "titulo": "O DRAMA DE NASCER NEGRO",
+   "imgs": [
+    "rv_faixa_004/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Na segunda parte, Brown fala da própria trajetória e do que vem depois da fama.",
+    "É uma ideia que fecha o círculo com 1997: sair da quebrada não significa deixar de ser visto como alguém da quebrada."
+   ],
+   "tts": [
+    "Na segunda parte, Bráun fala da própria trajetória e do que vem depois da fama.",
+    "É uma ideia que fecha o círculo com 1997: sair da quebrada não significa deixar de ser visto como alguém da quebrada."
+   ],
+   "titulo": "O SUCESSO NÃO APAGA A ORIGEM",
+   "imgs": [
+    "rv_faixa_004/c05_cena",
+    "rv_faixa_004/c02_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O mesmo álbum trouxe outros clássicos, como Vida Loka partes um e dois, Jesus Chorou e Da Ponte pra Cá, a faixa que fecha o disco."
+   ],
+   "tts": [
+    "O mesmo álbum trouxe outros clássicos, como Vida Lóca partes um e dois, Jesus Chorou e Da Ponte pra Cá, a faixa que fecha o dísco."
+   ],
+   "titulo": "VIDA LOKA · JESUS CHOROU",
+   "imgs": [
+    "rv_faixa_004/c03_piano",
+    "rv_faixa_004/c06_cd"
+   ]
+  },
+  {
+   "capitulo": "Da rua para a universidade",
+   "fala": [
+    "Negro Drama não ficou só nas caixas de som.",
+    "Em 2004, a revista Estudos Avançados, da USP, publicou um artigo sobre o álbum que dá destaque a Negro Drama e a Jesus Chorou.",
+    "Depois vieram muitos outros trabalhos acadêmicos sobre o grupo."
+   ],
+   "tts": [
+    "Negro Drama não ficou só nas caixas de som.",
+    "Em 2004, a revista Estudos Avançados, da u ésse pê, publicou um artigo sobre o álbum que dá destaque a Negro Drama e a Jesus Chorou.",
+    "Depois vieram muitos outros trabalhos acadêmicos sobre o grupo."
+   ],
+   "titulo": "ESTUDOS AVANÇADOS · 2004",
+   "imgs": [
+    "rv_faixa_004/c02_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E em 23 de maio de 2018, a Unicamp anunciou as obras de leitura obrigatória do vestibular de 2020.",
+    "Na lista, na categoria poesia, ao lado dos sonetos de Camões, estava Sobrevivendo no Inferno."
+   ],
+   "tts": [
+    "E em 23 de maio de 2018, a Unicâmp anunciou as obras de leitura obrigatória do vestibular de 2020.",
+    "Na lista, na categoria poesia, ao lado dos sonetos de Camões, estava Sobrevivendo no Inferno."
+   ],
+   "titulo": "UNICAMP · VESTIBULAR 2020",
+   "imgs": [
+    "rv_raiz_008/c04_fita",
+    "rv_faixa_003/c05_racionais"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O álbum também ganhou edição em livro pela Companhia das Letras.",
+    "Segundo a editora, o disco vendeu mais de um milhão e meio de cópias."
+   ],
+   "tts": [
+    "O álbum também ganhou edição em livro pela Companhia das Letras.",
+    "Segundo a editora, o dísco vendeu mais de um milhão e meio de cópias."
+   ],
+   "titulo": "O DISCO VIROU LIVRO",
+   "imgs": [
+    "rv_faixa_003/c04_cartas"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E o caderno do Carandiru também virou livro.",
+    "Em maio de 2001, Jocenir lançou na Bienal do Rio o Diário de um Detento, com o relato dos quatro anos que passou em presídios paulistas."
+   ],
+   "tts": [
+    "E o caderno do Carandirú também virou livro.",
+    "Em maio de 2001, Jocenír lançou na Bienal do Rio o Diário de um Detento, com o relato dos quatro anos que passou em presídios paulistas."
+   ],
+   "titulo": "O LIVRO DE JOCENIR",
+   "imgs": [
+    "rv_faixa_003/c02_caderno",
+    "rv_faixa_003/c06_fita"
+   ]
+  },
+  {
+   "capitulo": "O que ficou",
+   "fala": [
+    "A Casa de Detenção foi desativada em setembro de 2002.",
+    "Em 8 de dezembro daquele ano, os pavilhões 6, 8 e 9 foram implodidos.",
+    "O Pavilhão 9 era justamente onde aconteceu o massacre."
+   ],
+   "tts": [
+    "A Casa de Detenção foi desativada em setembro de 2002.",
+    "Em 8 de dezembro daquele ano, os pavilhões 6, 8 e 9 foram implodidos.",
+    "O Pavilhão 9 era justamente onde aconteceu o massacre."
+   ],
+   "titulo": "8 DE DEZEMBRO DE 2002",
+   "imgs": [
+    "rv_faixa_003/c03_cena",
+    "rv_faixa_003/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No lugar, hoje existe o Parque da Juventude, com a Biblioteca de São Paulo e duas escolas técnicas funcionando em pavilhões que ficaram de pé."
+   ],
+   "tts": [
+    "No lugar, hoje existe o Parque da Juventude, com a Biblioteca de São Paulo e duas escolas técnicas funcionando em pavilhões que ficaram de pé."
+   ],
+   "titulo": "PARQUE DA JUVENTUDE",
+   "imgs": [
+    "rv_faixa_003/c07_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 16 de novembro de 2022, a Netflix lançou o documentário Racionais:",
+    "Das Ruas de São Paulo pro Mundo, dirigido por Juliana Vicente, que reconta a trajetória do grupo desde os primeiros shows."
+   ],
+   "tts": [
+    "Em 16 de novembro de 2022, a Nétflix lançou o documentário Racionais:",
+    "Das Ruas de São Paulo pro Mundo, dirigido por Juliana Vicente, que reconta a trajetória do grupo desde os primeiros shows."
+   ],
+   "titulo": "NETFLIX · 2022",
+   "imgs": [
+    "rv_raiz_008/c06_racionais",
+    "rv_faixa_004/c04_brown"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E pra você, qual das duas marcou mais:",
+    "Diário de um Detento ou Negro Drama?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "E pra você, qual das duas marcou mais:",
+    "Diário de um Detento ou Negro Drama?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_faixa_004/c04_brown",
+    "rv_faixa_003/c05_racionais"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Labortexto/Bienal 2001: ABRALIC (anais 2015); ANPUH (2011); UFES, dissertação de P. R. A. Carvalho (2011)",
+  "Massacre e implosão: Revista Tempo (SciELO); Revista Garrafa (UFRJ); Wikipedia (Carandiru Penitentiary)",
+  "Negro Drama: Estudos Avançados 18(50), 2004 (USP/SciELO); Redalyc; Wikipedia (Nada Como um Dia Após o Outro Dia)",
+  "Unicamp 2020: Companhia das Letras; Metrópoles; Jornal do Brasil (23/05/2018)",
+  "VMB 1998 e clipe: Wikipedia (Video Music Brasil 1998); Guia da Semana; Olhar Digital; Nova Brasil FM",
+  "Documentário: TecMundo; Omelete; Olhar Digital (19/10/2022)"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "DO CADERNO",
+   "DO CARANDIRU",
+   "AO VESTIBULAR"
+  ],
+  "img": "rv_faixa_003/c02_caderno"
+ }
+}

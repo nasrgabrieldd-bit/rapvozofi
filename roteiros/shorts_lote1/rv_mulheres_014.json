@@ -1,0 +1,134 @@
+{
+ "id": "rv_mulheres_014",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Em 2025, ela entrou para uma lista de só 2 mulheres",
+ "cenas": [
+  {
+   "fala": [
+    "Em 2025, uma rapper da Flórida entrou para uma lista que tinha só duas mulheres."
+   ],
+   "tts": [
+    "Em 2025, uma répper da Flórida entrou para uma lista que tinha só duas mulheres."
+   ],
+   "titulo": "A TERCEIRA DA HISTÓRIA",
+   "imgs": [
+    "rv_mulheres_014/c03_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "É Doechii, rapper e cantora de Tampa, na Flórida."
+   ],
+   "tts": [
+    "É Doechii, répper e cantora de Tampa, na Flórida."
+   ],
+   "titulo": "DOECHII",
+   "imgs": [
+    "rv_mulheres_014/c01_doechii"
+   ]
+  },
+  {
+   "fala": [
+    "Ela ficou conhecida pela internet, com músicas e vídeos que circularam muito nas redes antes de assinar com uma gravadora."
+   ],
+   "tts": [
+    "Ela ficou conhecida pela internet, com músicas e vídeos que circularam muito nas redes antes de assinar com uma gravadora."
+   ],
+   "titulo": "VÍDEOS QUE VIRALIZARAM",
+   "imgs": [
+    "rv_mulheres_014/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Depois, assinou com a Top Dawg Entertainment, a mesma gravadora que lançou Kendrick Lamar e SZA."
+   ],
+   "tts": [
+    "Depois, assinou com a Top Dawg Entertainment, a mesma gravadora que lançou Kéndrick Lamár e SZA."
+   ],
+   "titulo": "TOP DAWG",
+   "imgs": [
+    "rv_mulheres_014/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2024, lançou a mixtape Alligator Bites Never Heal, misturando rap, R&B e house, com letras sobre saúde mental e autoconfiança."
+   ],
+   "tts": [
+    "Em 2024, lançou a mikstêip Alligator Bites Never Heal, misturando rép, ár en bí e house, com letras sobre saúde mental e autoconfiança."
+   ],
+   "titulo": "ALLIGATOR BITES NEVER HEAL",
+   "imgs": [
+    "rv_mulheres_014/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Faixas como Denial Is a River e Nissan Altima viralizaram nas redes e levaram o nome dela para outros países."
+   ],
+   "tts": [
+    "Faixas como Denial Is a River e Nissan Altima viralizaram nas redes e levaram o nome dela para outros países."
+   ],
+   "titulo": "NAS REDES",
+   "imgs": [
+    "rv_mulheres_014/c04_cena",
+    "rv_mulheres_014/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No Grammy de 2025, o trabalho venceu como Melhor Álbum de Rap."
+   ],
+   "tts": [
+    "No Grémis de 2025, o trabalho venceu como Melhor Álbum de Rép."
+   ],
+   "titulo": "GRAMMY · 2025",
+   "imgs": [
+    "rv_mulheres_014/c03_trofeu",
+    "rv_mulheres_014/c06_estrelas"
+   ]
+  },
+  {
+   "fala": [
+    "Com isso, Doechii virou a terceira mulher a ganhar essa categoria, depois de Lauryn Hill, com os Fugees, e de Cardi B."
+   ],
+   "tts": [
+    "Com isso, Doechii virou a terceira mulher a ganhar essa categoria, depois de Lórin Ril, com os Fudjís, e de Cardi B."
+   ],
+   "titulo": "SÓ TRÊS MULHERES",
+   "imgs": [
+    "rv_mulheres_014/c06_estrelas"
+   ]
+  },
+  {
+   "fala": [
+    "No palco, ela fez um discurso emocionado, falando para as meninas negras que a estavam assistindo acreditarem nelas mesmas."
+   ],
+   "tts": [
+    "No palco, ela fez um discurso emocionado, falando para as meninas negras que a estavam assistindo acreditarem nelas mesmas."
+   ],
+   "titulo": "O DISCURSO",
+   "imgs": [
+    "rv_mulheres_014/c01_doechii",
+    "rv_mulheres_014/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Você já ouviu a Doechii?"
+   ],
+   "tts": [
+    "Você já ouviu a Doechii?"
+   ],
+   "titulo": "VOCÊ CONHECE?",
+   "imgs": [
+    "rv_mulheres_014/c01_doechii"
+   ]
+  }
+ ],
+ "post": "Doechii, de Tampa (Flórida), assinou com a Top Dawg Entertainment e lançou Alligator Bites Never Heal (2024). No Grammy de 2025, venceu Melhor Álbum de Rap, tornando-se a terceira mulher a ganhar a categoria, depois de Lauryn Hill (com os Fugees) e Cardi B.\nFontes: GRAMMY.com, Billboard, Rolling Stone.\n#doechii #grammy #mulheresnorap #hiphop #mulheresnomic #rapvoz"
+}

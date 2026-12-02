@@ -1,0 +1,26 @@
+import sys; sys.path.insert(0,'/home/claude/rv/yt'); from mk_yt import VY
+N='rv_quebrada_014/'; C='rv_quebrada_012/'; J='rv_quebrada_013/'; Y='yt_026/'
+VY('yt_026','quebrada_que_transforma',[
+ (None,'28 DE FEVEREIRO DE 2026',[Y+'y01',N+'c06'],'Vinte e oito de fevereiro de 2026, Los Angeles. A esquina das avenidas Crenshaw e Slauson ganha oficialmente um novo nome: Nipsey Hussle Square. É a mesma esquina onde um rapper vendia mixtapes e decidiu investir no próprio bairro.'),
+ (None,'DINHEIRO QUE VOLTA',[N+'c02',C+'c02'],'Neste vídeo, a gente conta três histórias de rappers americanos que levaram dinheiro e oportunidade de volta para onde cresceram: Nipsey Hussle, Chance the Rapper e Jay-Z.'),
+ ('Crenshaw','A ESQUINA',[Y+'y01',N+'c01'],'Nipsey Hussle cresceu em Crenshaw, no sul de Los Angeles. Foi naquela esquina que ele vendia as primeiras mixtapes. Em junho de 2017, abriu ali a própria loja de roupas, a The Marathon.'),
+ (None,'2018 · VECTOR 90',[N+'c05',N+'c03'],'Em fevereiro de 2018, ele inaugurou o Vector 90, com o empresário David Gross, também criado na região. Os dois tinham se conhecido sentados lado a lado num jogo de basquete dos Lakers.'),
+ (None,'GRANDE DEMAIS PARA FALHAR',[N+'c04',N+'c05'],'O espaço tinha um escritório compartilhado para empreendedores e, no andar de baixo, um centro de ciência e tecnologia para crianças e adolescentes, com robótica e programação. O nome era Too Big To Fail, grande demais para falhar.'),
+ (None,'UMA PONTE COM O VALE',[N+'c06',N+'c03'],'A ideia de Nipsey era criar uma ponte entre a periferia e o Vale do Silício, e chamar atenção para a falta de jovens negros e latinos nas carreiras de tecnologia.'),
+ (None,'2019 E DEPOIS',[N+'c02',Y+'y01'],'Nipsey morreu em 2019, aos 33 anos, em frente à própria loja. Depois disso, ganhou o primeiro Grammy, com Racks in the Middle, e a esquina passou a levar o nome dele.'),
+ ('Chicago','UM RAPPER INDEPENDENTE',[C+'c02',C+'c05'],'Em Chicago, Chancelor Bennett, o Chance the Rapper, estudou em escola pública e ficou famoso sem gravadora grande, liberando as músicas de graça. Em 2017, Coloring Book foi o primeiro álbum só de streaming a ganhar um Grammy.'),
+ (None,'6 DE MARÇO DE 2017',[Y+'y02',C+'c03'],'Naquele ano, as escolas públicas da cidade passavam por falta de verba. Em 6 de março de 2017, numa escola do bairro de Auburn Gresham, Chance anunciou a doação de um milhão de dólares do próprio bolso.'),
+ (None,'O DESAFIO',[C+'c03',C+'c04'],'Ele também desafiou empresas a fazer o mesmo. No fim do mês, o time de basquete Chicago Bulls igualou a doação, e o total chegou a 2,2 milhões de dólares.'),
+ (None,'20 ESCOLAS',[C+'c04',Y+'y02'],'Em setembro de 2017, a organização dele, a SocialWorks, anunciou que vinte escolas públicas receberiam cem mil dólares cada uma, ao longo de três anos, para programas de arte, música e literatura.'),
+ ('Nova York','SHAWN CARTER FOUNDATION',[J+'c01',J+'c06'],'Em Nova York, a história tem outro formato. Em 2003, Jay-Z, que se chama Shawn Carter, criou com a mãe, Gloria Carter, uma fundação de bolsas de estudo.'),
+ (None,'PARA QUEM FICOU DE FORA',[J+'c05',J+'c02'],'A fundação apoia jovens em situação difícil que, por causa da vida dura, ficaram com notas abaixo do mínimo exigido por outras bolsas. A ajuda pode cobrir mensalidade, livros e moradia.'),
+ (None,'2023 · 20 ANOS',[Y+'y03',J+'c02'],'Além das bolsas, a fundação organiza visitas a universidades historicamente negras. Em 2023, nos 20 anos da fundação, um jantar de gala em Nova York arrecadou 20 milhões de dólares.'),
+ ('O que fica','TRÊS JEITOS',[J+'c06',N+'c06'],'Um centro de tecnologia, um fundo para escolas públicas e uma fundação de bolsas: três jeitos diferentes de transformar sucesso no rap em oportunidade para o lugar de onde se veio. Aqui no canal, a gente já contou histórias assim no Brasil, como a da LAB Fantasma e a da Casa GOG.'),
+ (None,'E PRA VOCÊ?',[C+'c06',N+'c04'],'E pra você, o que faria mais diferença no seu bairro? Conta aqui nos comentários.'),
+],None,'Rappers que investiram na quebrada: Nipsey Hussle, Chance the Rapper e Jay-Z',
+'Três rappers que devolveram o sucesso para o bairro',
+['Nipsey Hussle e Vector 90: PR Newswire; CBS Los Angeles; Black Enterprise; Spectrum News 1',
+ 'Nipsey Hussle Square (2026): Streetsblog LA; CBS News; The Fader; Complex; Stereogum',
+ 'Chance the Rapper e escolas de Chicago: ABC7 Chicago; WTTW; AP (Washington Times); Rolling Stone; NME',
+ 'Shawn Carter Foundation: site da fundação; Billboard; Black Enterprise; Rock the Bells'],
+extra={'mini':{'linhas':['TRÊS RAPPERS','QUE VOLTARAM','PRO BAIRRO'],'img':'rv_quebrada_012/c03_cheque'}})

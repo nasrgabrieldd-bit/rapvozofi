@@ -1,0 +1,135 @@
+{
+ "id": "rv_mulheres_006",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um verso numa música de 8 minutos mudou a carreira dela",
+ "cenas": [
+  {
+   "fala": [
+    "Uma rapper ficou conhecida no Brasil inteiro depois de um único verso numa música de oito minutos."
+   ],
+   "tts": [
+    "Uma répper ficou conhecida no Brasil inteiro depois de um único verso numa música de oito minutos."
+   ],
+   "titulo": "O VERSO QUE MUDOU TUDO",
+   "imgs": [
+    "rv_mulheres_006/c01_drik"
+   ]
+  },
+  {
+   "fala": [
+    "É Drik Barbosa, rapper, cantora e compositora de São Paulo."
+   ],
+   "tts": [
+    "É Drik Barbosa, répper, cantora e compositora de São Paulo."
+   ],
+   "titulo": "DRIK BARBOSA",
+   "imgs": [
+    "rv_mulheres_006/c01_drik"
+   ]
+  },
+  {
+   "fala": [
+    "Ela afiou o improviso na Batalha do Santa Cruz, uma das rodas de rima mais tradicionais da cidade, por onde passaram nomes como Emicida e Rashid."
+   ],
+   "tts": [
+    "Ela afiou o improviso na Batalha do Santa Cruz, uma das rodas de rima mais tradicionais da cidade, por onde passaram nomes como Emicida e Rachíd."
+   ],
+   "titulo": "BATALHA DO SANTA CRUZ",
+   "imgs": [
+    "rv_mulheres_006/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2013, ela já tinha gravado com Emicida a música Aos Olhos de uma Criança, da trilha do filme de animação O Menino e o Mundo."
+   ],
+   "tts": [
+    "Em 2013, ela já tinha gravado com Emicida a música Aos Olhos de uma Criança, da trilha do filme de animação O Menino e o Mundo."
+   ],
+   "titulo": "O MENINO E O MUNDO",
+   "imgs": [
+    "rv_mulheres_006/c06_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2015, entrou em Mandume, do Emicida.",
+    "O verso dela, sobre feminismo negro, foi um dos mais comentados da faixa."
+   ],
+   "tts": [
+    "Em 2015, entrou em Mandume, do Emicida.",
+    "O verso dela, sobre feminismo negro, foi um dos mais comentados da faixa."
+   ],
+   "titulo": "MANDUME · 2015",
+   "imgs": [
+    "rv_mulheres_006/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Na mesma época, fez parte do coletivo Rimas & Melodias, ao lado de outras seis mulheres da cena paulistana."
+   ],
+   "tts": [
+    "Na mesma época, fez parte do coletivo Rimas & Melodias, ao lado de outras seis mulheres da cena paulistana."
+   ],
+   "titulo": "RIMAS & MELODIAS",
+   "imgs": [
+    "rv_mulheres_006/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2017, assinou com a Laboratório Fantasma, a gravadora fundada por Emicida e pelo irmão, Evandro Fióti."
+   ],
+   "tts": [
+    "Em 2017, assinou com a Laboratório Fantasma, a gravadora fundada por Emicida e pelo irmão, Evandro Fióti."
+   ],
+   "titulo": "LABORATÓRIO FANTASMA",
+   "imgs": [
+    "rv_mulheres_006/c03_cena",
+    "rv_mulheres_006/c04_caderno"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2019, lançou o primeiro disco, que leva o próprio nome, misturando rap, R&B e música brasileira."
+   ],
+   "tts": [
+    "Em 2019, lançou o primeiro dísco, que leva o próprio nome, misturando rép, ár en bí e música brasileira."
+   ],
+   "titulo": "PRIMEIRO DISCO · 2019",
+   "imgs": [
+    "rv_mulheres_006/c06_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Hoje, ela alterna rima e canto na mesma faixa e já dividiu palco e estúdio com alguns dos maiores nomes do rap nacional."
+   ],
+   "tts": [
+    "Hoje, ela alterna rima e canto na mesma faixa e já dividiu palco e estúdio com alguns dos maiores nomes do rép nacional."
+   ],
+   "titulo": "CANTA E RIMA",
+   "imgs": [
+    "rv_mulheres_006/c04_caderno",
+    "rv_mulheres_006/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Qual música da Drik Barbosa você indicaria para quem ainda não conhece?"
+   ],
+   "tts": [
+    "Qual música da Drik Barbosa você indicaria para quem ainda não conhece?"
+   ],
+   "titulo": "VOCÊ CONHECE?",
+   "imgs": [
+    "rv_mulheres_006/c01_drik"
+   ]
+  }
+ ],
+ "post": "Drik Barbosa, de São Paulo, se formou no freestyle da Batalha do Santa Cruz, ganhou o país com o verso em Mandume (Emicida, 2015), integrou o coletivo Rimas & Melodias, entrou na Laboratório Fantasma em 2017 e lançou o disco Drik Barbosa em 2019.\nFontes: Wikipedia (Drik Barbosa), Deezer (biografia oficial), Rolling Stone Brasil, Catraca Livre.\n#drikbarbosa #mulheresnorap #rapnacional #mulheresnomic #rapvoz"
+}

@@ -1,0 +1,136 @@
+{
+ "id": "rv_mulheres_009",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Aos 7 anos, ela vendia bebida no centro do Rio",
+ "cenas": [
+  {
+   "fala": [
+    "Aos sete anos, ela vendia bebida no centro do Rio.",
+    "Anos depois, ajudou a fundar a CUFA."
+   ],
+   "tts": [
+    "Aos sete anos, ela vendia bebida no centro do Rio.",
+    "Anos depois, ajudou a fundar a Cúfa."
+   ],
+   "titulo": "DA FAVELA PARA A CUFA",
+   "imgs": [
+    "rv_mulheres_009/c01_nega_gizza"
+   ]
+  },
+  {
+   "fala": [
+    "É Nega Gizza, nome artístico de Gisele Gomes de Souza, rapper carioca criada na zona norte do Rio."
+   ],
+   "tts": [
+    "É Nêga Guíza, nome artístico de Gisele Gomes de Souza, répper carioca criada na zona norte do Rio."
+   ],
+   "titulo": "NEGA GIZZA",
+   "imgs": [
+    "rv_mulheres_009/c01_nega_gizza"
+   ]
+  },
+  {
+   "fala": [
+    "Filha de empregada doméstica, ela começou a trabalhar cedo, ainda criança, junto com os irmãos."
+   ],
+   "tts": [
+    "Filha de empregada doméstica, ela começou a trabalhar cedo, ainda criança, junto com os irmãos."
+   ],
+   "titulo": "INFÂNCIA DURA",
+   "imgs": [
+    "rv_mulheres_009/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A carreira no rap começou cantando nos shows de MV Bill, que abria espaço para mulheres no palco."
+   ],
+   "tts": [
+    "A carreira no rép começou cantando nos shows de eme vê Bil, que abria espaço para mulheres no palco."
+   ],
+   "titulo": "NA ESTRADA COM MV BILL",
+   "imgs": [
+    "rv_mulheres_009/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2001, ela venceu o Prêmio Hutúz, a principal premiação do rap brasileiro na época, na categoria de melhor demo."
+   ],
+   "tts": [
+    "Em 2001, ela venceu o Prêmio Rutúz, a principal premiação do rép brasileiro na época, na categoria de melhor demo."
+   ],
+   "titulo": "PRÊMIO HUTÚZ",
+   "imgs": [
+    "rv_mulheres_009/c04_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "No começo dos anos 2000, lançou o disco Na Humildade, com letras sobre machismo, racismo e a vida de quem mora na favela."
+   ],
+   "tts": [
+    "No começo dos anos 2000, lançou o dísco Na Humildade, com letras sobre machismo, racismo e a vida de quem mora na favela."
+   ],
+   "titulo": "NA HUMILDADE",
+   "imgs": [
+    "rv_mulheres_009/c05_cd"
+   ]
+  },
+  {
+   "fala": [
+    "Ao lado de MV Bill e do produtor Celso Athayde, ela está entre os fundadores da CUFA, a Central Única das Favelas."
+   ],
+   "tts": [
+    "Ao lado de eme vê Bil e do produtor Celso Ataíde, ela está entre os fundadores da Cúfa, a Central Única das Favelas."
+   ],
+   "titulo": "COFUNDADORA DA CUFA",
+   "imgs": [
+    "rv_mulheres_009/c02_cena",
+    "rv_mulheres_009/c06_flores"
+   ]
+  },
+  {
+   "fala": [
+    "A CUFA usa hip-hop, esporte e educação para abrir oportunidades em comunidades de todo o Brasil."
+   ],
+   "tts": [
+    "A Cúfa usa rip róp, esporte e educação para abrir oportunidades em comunidades de todo o Brasil."
+   ],
+   "titulo": "CULTURA COMO FERRAMENTA",
+   "imgs": [
+    "rv_mulheres_009/c03_cena",
+    "rv_mulheres_009/c06_flores"
+   ]
+  },
+  {
+   "fala": [
+    "Nega Gizza é lembrada como uma das precursoras do rap feminino no país, ao lado de nomes como Dina Di e Negra Li."
+   ],
+   "tts": [
+    "Nêga Guíza é lembrada como uma das precursoras do rép feminino no país, ao lado de nomes como Dína Dí e Nêgra Lí."
+   ],
+   "titulo": "PIONEIRA",
+   "imgs": [
+    "rv_mulheres_009/c04_microfone",
+    "rv_mulheres_009/c01_nega_gizza"
+   ]
+  },
+  {
+   "fala": [
+    "Você conhecia a história da Nega Gizza?"
+   ],
+   "tts": [
+    "Você conhecia a história da Nêga Guíza?"
+   ],
+   "titulo": "VOCÊ CONHECIA?",
+   "imgs": [
+    "rv_mulheres_009/c01_nega_gizza"
+   ]
+  }
+ ],
+ "post": "Nega Gizza (Gisele Gomes de Souza) é rapper carioca, venceu o Prêmio Hutúz de melhor demo em 2001, lançou o disco Na Humildade e é cofundadora da CUFA com MV Bill e Celso Athayde.\nFontes: Rolling Stone Brasil, ELLE Brasil, Black Women of Brazil, Revista ArtCultura (UFU).\n#negagizza #cufa #mulheresnorap #rapnacional #mulheresnomic #rapvoz"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "rv_faixa_015",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O 1º rap a ganhar o Oscar, e ele nem foi",
+ "cenas": [
+  {
+   "fala": [
+    "O primeiro rap a ganhar o Oscar teve um detalhe: o autor nem estava lá."
+   ],
+   "tts": [
+    "O primeiro rép a ganhar o Oscar teve um detalhe: o autor nem estava lá."
+   ],
+   "titulo": "O OSCAR QUE ELE NÃO FOI BUSCAR",
+   "imgs": [
+    "rv_faixa_015/c03_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "É Lose Yourself, de Eminem, feita para o filme 8 Mile, de 2002."
+   ],
+   "tts": [
+    "É Lúz Iorsélf, de Éminem, feita para o filme Êit Máil, de 2002."
+   ],
+   "titulo": "LOSE YOURSELF",
+   "imgs": [
+    "rv_faixa_015/c02_eminem"
+   ]
+  },
+  {
+   "fala": [
+    "No filme, Eminem vive um jovem de Detroit que tenta vencer nas batalhas de rima.",
+    "A música resume essa luta: a chance de uma vida inteira."
+   ],
+   "tts": [
+    "No filme, Éminem vive um jovem de Detróit que tenta vencer nas batalhas de rima.",
+    "A música resume essa luta: a chance de uma vida inteira."
+   ],
+   "titulo": "O FILME",
+   "imgs": [
+    "rv_faixa_015/c04_claquete",
+    "rv_faixa_015/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A faixa foi o primeiro número um de Eminem na Billboard e ficou doze semanas seguidas no topo."
+   ],
+   "tts": [
+    "A faixa foi o primeiro número um de Éminem na Bílbórd e ficou doze semanas seguidas no topo."
+   ],
+   "titulo": "NAS PARADAS",
+   "imgs": [
+    "rv_faixa_015/c05_caderno"
+   ]
+  },
+  {
+   "fala": [
+    "Em 23 de março de 2003, Lose Yourself venceu o Oscar de Melhor Canção Original.",
+    "Foi a primeira vez que um rap ganhou nessa categoria."
+   ],
+   "tts": [
+    "Em 23 de março de 2003, Lúz Iorsélf venceu o Oscar de Melhor Canção Original.",
+    "Foi a primeira vez que um rép ganhou nessa categoria."
+   ],
+   "titulo": "23 DE MARÇO DE 2003",
+   "imgs": [
+    "rv_faixa_015/c03_trofeu",
+    "rv_faixa_015/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Eminem não acreditava que um rap pudesse ganhar e nem foi à cerimônia.",
+    "Ficou em casa, em Detroit, e dormiu durante a transmissão."
+   ],
+   "tts": [
+    "Éminem não acreditava que um rép pudesse ganhar e nem foi à cerimônia.",
+    "Ficou em casa, em Detróit, e dormiu durante a transmissão."
+   ],
+   "titulo": "ELE NÃO FOI",
+   "imgs": [
+    "rv_faixa_015/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Quem recebeu o prêmio foi Luis Resto, músico que compôs a faixa com ele e com Jeff Bass."
+   ],
+   "tts": [
+    "Quem recebeu o prêmio foi Luís Résto, músico que compôs a faixa com ele e com Djéf Béss."
+   ],
+   "titulo": "QUEM SUBIU NO PALCO",
+   "imgs": [
+    "rv_faixa_015/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No ano seguinte, a faixa ainda ganhou dois Grammys de rap.",
+    "E em 2020, Eminem finalmente apareceu no Oscar, de surpresa, para cantar Lose Yourself ao vivo."
+   ],
+   "tts": [
+    "No ano seguinte, a faixa ainda ganhou dois Grémis de rép.",
+    "E em 2020, Éminem finalmente apareceu no Oscar, de surpresa, para cantar Lúz Iorsélf ao vivo."
+   ],
+   "titulo": "17 ANOS DEPOIS",
+   "imgs": [
+    "rv_faixa_015/c02_eminem",
+    "rv_faixa_015/c03_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "Você teria ido buscar o prêmio?"
+   ],
+   "tts": [
+    "Você teria ido buscar o prêmio?"
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_faixa_015/c04_claquete"
+   ]
+  }
+ ],
+ "post": "Lose Yourself (Eminem, 8 Mile, 2002) venceu o Oscar de Melhor Canção Original em 23/03/2003, o primeiro rap na categoria. Eminem não foi à cerimônia; o coautor Luis Resto recebeu o prêmio (a música também é de Jeff Bass). Ele cantou a faixa no Oscar de 2020.\nFontes: Rolling Stone, CNBC, American Songwriter, XXL.\n#eminem #loseyourself #8mile #oscar #portrasdafaixa #rapvoz"
+}

@@ -1,0 +1,138 @@
+{
+ "id": "rv_quebrada_014",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um rapper abriu um centro de tecnologia no bairro",
+ "cenas": [
+  {
+   "fala": [
+    "Um rapper abriu um centro de tecnologia no próprio bairro, para os jovens de lá."
+   ],
+   "tts": [
+    "Um répper abriu um centro de tecnologia no próprio bairro, para os jovens de lá."
+   ],
+   "titulo": "TECNOLOGIA NA QUEBRADA",
+   "imgs": [
+    "rv_quebrada_014/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "É Nipsey Hussle, rapper que cresceu no bairro de Crenshaw, no sul de Los Angeles."
+   ],
+   "tts": [
+    "É Nípsi Râssol, répper que cresceu no bairro de Crénchó, no sul de Los Ânjeles."
+   ],
+   "titulo": "NIPSEY HUSSLE",
+   "imgs": [
+    "rv_quebrada_014/c02_nipsey"
+   ]
+  },
+  {
+   "fala": [
+    "Em fevereiro de 2018, ele inaugurou o Vector 90, junto com o empresário David Gross, também criado na região."
+   ],
+   "tts": [
+    "Em fevereiro de 2018, ele inaugurou o Véctor noventa, junto com o empresário Dêivid Gróss, também criado na região."
+   ],
+   "titulo": "VECTOR 90 · 2018",
+   "imgs": [
+    "rv_quebrada_014/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A parceria começou por acaso: os dois se conheceram sentados lado a lado num jogo de basquete do Los Angeles Lakers."
+   ],
+   "tts": [
+    "A parceria começou por acaso: os dois se conheceram sentados lado a lado num jogo de basquete do Los Ânjeles Lêikers."
+   ],
+   "titulo": "NUM JOGO DOS LAKERS",
+   "imgs": [
+    "rv_quebrada_014/c01_cena",
+    "rv_quebrada_014/c06_mapa"
+   ]
+  },
+  {
+   "fala": [
+    "O espaço reúne um escritório compartilhado e uma incubadora para empreendedores do bairro."
+   ],
+   "tts": [
+    "O espaço reúne um escritório compartilhado e uma incubadora para empreendedores do bairro."
+   ],
+   "titulo": "ESCRITÓRIO COMPARTILHADO",
+   "imgs": [
+    "rv_quebrada_014/c05_notebook"
+   ]
+  },
+  {
+   "fala": [
+    "No andar de baixo, funciona um centro de ciência e tecnologia para crianças e adolescentes, com robótica e programação.",
+    "Ele ganhou o nome de Too Big To Fail, algo como grande demais para falhar."
+   ],
+   "tts": [
+    "No andar de baixo, funciona um centro de ciência e tecnologia para crianças e adolescentes, com robótica e programação.",
+    "Ele ganhou o nome de Tchú Big Tchu Fêil, algo como grande demais para falhar."
+   ],
+   "titulo": "O CENTRO DE CIÊNCIA",
+   "imgs": [
+    "rv_quebrada_014/c04_robo"
+   ]
+  },
+  {
+   "fala": [
+    "A ideia de Nipsey era criar uma ponte entre a periferia e o Vale do Silício, onde ficam as grandes empresas de tecnologia."
+   ],
+   "tts": [
+    "A ideia de Nípsi era criar uma ponte entre a periferia e o Vale do Silício, onde ficam as grandes empresas de tecnologia."
+   ],
+   "titulo": "A PONTE",
+   "imgs": [
+    "rv_quebrada_014/c06_mapa"
+   ]
+  },
+  {
+   "fala": [
+    "Ele queria chamar atenção para a falta de jovens negros e latinos nas carreiras de ciência e tecnologia."
+   ],
+   "tts": [
+    "Ele queria chamar atenção para a falta de jovens negros e latinos nas carreiras de ciência e tecnologia."
+   ],
+   "titulo": "POUCA DIVERSIDADE",
+   "imgs": [
+    "rv_quebrada_014/c05_notebook",
+    "rv_quebrada_014/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Nipsey morreu em 2019.",
+    "O Vector 90 seguiu aberto e continua recebendo jovens e empreendedores de Crenshaw."
+   ],
+   "tts": [
+    "Nípsi morreu em 2019.",
+    "O Véctor noventa seguiu aberto e continua recebendo jovens e empreendedores de Crénchó."
+   ],
+   "titulo": "O LEGADO",
+   "imgs": [
+    "rv_quebrada_014/c02_nipsey",
+    "rv_quebrada_014/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O que faria diferença no seu bairro?"
+   ],
+   "tts": [
+    "O que faria diferença no seu bairro?"
+   ],
+   "titulo": "E NO SEU BAIRRO?",
+   "imgs": [
+    "rv_quebrada_014/c06_mapa"
+   ]
+  }
+ ],
+ "post": "Nipsey Hussle e o empresário David Gross, ambos do sul de Los Angeles, inauguraram em fevereiro de 2018 o Vector 90, em Crenshaw: escritório compartilhado, incubadora e um centro de ciência e tecnologia para jovens. O espaço seguiu aberto depois da morte de Nipsey, em 2019.\nFontes: PR Newswire (2018), CBS Los Angeles, Black Enterprise, Spectrum News 1.\n#nipseyhussle #vector90 #crenshaw #tecnologia #quebrada #rapvoz"
+}

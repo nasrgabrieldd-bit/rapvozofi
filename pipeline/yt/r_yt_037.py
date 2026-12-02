@@ -1,0 +1,28 @@
+import sys; sys.path.insert(0,'/home/claude/rv/yt'); from mk_yt import VY
+L='rv_mulheres_002/'; M='rv_mulheres_003/'; K='KIT:mulheres_no_mic/'; Y='yt_037/'
+VY('yt_037','mulheres_no_mic',[
+ (None,'12 DE JULHO DE 2024',[M+'m3_02_recorte_missy',Y+'y02'],'Doze de julho de 2024. Uma antena da NASA transmite uma música em direção a Vênus. É The Rain, de Missy Elliott, a primeira música de hip-hop enviada ao espaço pela rede de antenas da agência.'),
+ (None,'DOIS CAMINHOS',[L+'m2_03_recorte_lauryn',M+'m3_02_recorte_missy'],'Neste vídeo, a gente acompanha, lado a lado, as carreiras de Lauryn Hill e Missy Elliott, duas artistas que abriram portas diferentes para as mulheres no rap.'),
+ ('1996','THE SCORE',[L+'m2_05_recorte_vinil',L+'m2_04_cena_estudio'],'Começamos em 1996. Lauryn Hill era a única mulher do trio Fugees. O disco The Score levou o Grammy de melhor álbum de rap.'),
+ ('1997','SUPA DUPA FLY',[M+'m3_03_cena_portsmouth',Y+'y02'],'Um ano depois, em 1997, Missy Elliott, nascida em Portsmouth, na Virgínia, lançou o primeiro disco, Supa Dupa Fly. A parceria com o produtor Timbaland e os clipes cheios de efeitos viraram a marca registrada dela.'),
+ (None,'THE RAIN',[Y+'y02',M+'m3_05_recorte_guitarra_mic'],'Desse disco saiu The Rain, a mesma música que, quase trinta anos depois, seria enviada para Vênus.'),
+ ('1998','25 DE AGOSTO DE 1998',[L+'m2_04_cena_estudio',L+'m2_05_recorte_vinil'],'Em 25 de agosto de 1998, Lauryn lançou seu primeiro e único álbum solo de estúdio, The Miseducation of Lauryn Hill, que misturava rap, soul e R&B.'),
+ (None,'422 MIL NA PRIMEIRA SEMANA',[L+'m2_06_recorte_envelope',L+'m2_02_recorte_trofeus'],'O disco estreou em primeiro lugar na Billboard 200, com mais de 422 mil cópias vendidas na primeira semana, um recorde para uma artista mulher na época. E o single Doo Wop, That Thing, estreou direto no topo da parada.'),
+ ('1999','24 DE FEVEREIRO DE 1999',[Y+'y01',L+'m2_01_cena_palco'],'No Grammy de 24 de fevereiro de 1999, Lauryn chegou com dez indicações e saiu com cinco prêmios, entre eles artista revelação, melhor álbum de R&B e álbum do ano.'),
+ (None,'O PRIMEIRO ÁLBUM DO ANO',[L+'m2_06_recorte_envelope',L+'m2_01_cena_palco'],'Foi a primeira vez que um disco de hip-hop venceu álbum do ano. E, até ali, nenhuma artista mulher tinha recebido tantas indicações e prêmios numa única noite.'),
+ (None,'ENQUANTO ISSO, MISSY',[M+'m3_02_recorte_missy',M+'m3_05_recorte_guitarra_mic'],'Enquanto isso, Missy seguia lançando discos e também escrevendo e produzindo para outros artistas. Ao longo da carreira, ganhou quatro Grammys.'),
+ ('2015 e 2019','NA BIBLIOTECA DO CONGRESSO',[K+'microfone_giz',L+'m2_05_recorte_vinil'],'Em 2015, o disco de Lauryn entrou para o Registro Nacional de Gravações da Biblioteca do Congresso dos Estados Unidos, que guarda gravações consideradas importantes para a história do país.'),
+ (None,'2019 · COMPOSITORA',[M+'m3_05_recorte_guitarra_mic',M+'m3_02_recorte_missy'],'Em 2019, Missy virou a primeira artista mulher do hip-hop no Hall da Fama dos Compositores, que homenageia quem escreve as músicas.'),
+ ('2021','DIAMANTE',[L+'m2_02_recorte_trofeus',L+'m2_03_recorte_lauryn'],'Em fevereiro de 2021, The Miseducation of Lauryn Hill ganhou certificado de diamante nos Estados Unidos, por 10 milhões de unidades. Lauryn virou a primeira rapper mulher a chegar a essa marca.'),
+ ('2023','3 DE NOVEMBRO DE 2023',[Y+'y03',M+'m3_04_recorte_latifah'],'Em 3 de novembro de 2023, Missy Elliott virou a primeira rapper mulher no Hall da Fama do Rock. Quem fez a apresentação foi Queen Latifah.'),
+ ('2024','A PRIMEIRA TURNÊ',[M+'m3_01_cena_arena',M+'m3_06_recorte_palmas'],'Em 2024, mais de trinta anos depois de começar, Missy saiu pela primeira vez numa turnê própria pelas arenas da América do Norte, a Out of This World. Foi durante essa turnê que The Rain viajou para Vênus.'),
+ (None,'LAURYN EM SÃO PAULO',[L+'m2_01_cena_palco',L+'m2_03_recorte_lauryn'],'No mesmo mês, Lauryn Hill estava no Brasil: ela foi a atração principal do festival de 50 anos da Chic Show, no Allianz Parque, em São Paulo.'),
+ ('Dois caminhos','UM ÁLBUM · MUITOS DISCOS',[L+'m2_03_recorte_lauryn',M+'m3_02_recorte_missy'],'Uma fez história com um único álbum solo. A outra, com décadas de discos, composições e clipes. Dois caminhos diferentes que mostram que não existe um só jeito de mudar o rap.'),
+ (None,'E PRA VOCÊ?',[K+'linha_tempo_giz',M+'m3_06_recorte_palmas'],'E pra você, qual dessas duas carreiras marcou mais o rap? Conta aqui nos comentários.'),
+],None,'Lauryn Hill e Missy Elliott: os recordes de duas mulheres que mudaram o rap',
+'De Vênus ao álbum do ano: duas mulheres que mudaram o rap',
+['Lauryn Hill: Recording Academy (GRAMMY.com); Guinness World Records; Revolt; Black America Web; Rap-Up; Billboard',
+ 'Missy Elliott: Rock & Roll Hall of Fame; Live Nation; Rolling Stone; Houston Press; Billboard Canadá',
+ 'NASA e The Rain: Rolling Stone; Hot 97; The Source; Citizen Newspaper Group',
+ 'Chic Show 50 anos: Gazeta de S. Paulo; Billboard Brasil; CNN Brasil'],
+extra={'mini':{'linhas':['DE VÊNUS AO','ÁLBUM DO ANO:','DUAS PIONEIRAS'],'img':'rv_mulheres_002/m2_02_recorte_trofeus'}})

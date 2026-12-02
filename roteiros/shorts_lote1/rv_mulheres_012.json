@@ -1,0 +1,128 @@
+{
+ "id": "rv_mulheres_012",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O 1º grupo feminino de rap a ganhar um Grammy",
+ "cenas": [
+  {
+   "fala": [
+    "O primeiro grupo feminino de rap a ganhar um Grammy veio do Queens, em Nova York."
+   ],
+   "tts": [
+    "O primeiro grupo feminino de rép a ganhar um Grémis veio do Cuíns, em Nova York."
+   ],
+   "titulo": "O PRIMEIRO GRAMMY DELAS",
+   "imgs": [
+    "rv_mulheres_012/c03_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "É o Salt-N-Pepa:",
+    "Cheryl James, a Salt, Sandra Denton, a Pepa, e a DJ Spinderella."
+   ],
+   "tts": [
+    "É o Sólt en Pépa:",
+    "Cheryl James, a Salt, Sandra Denton, a Pepa, e a di-djêi Spinderella."
+   ],
+   "titulo": "SALT-N-PEPA",
+   "imgs": [
+    "rv_mulheres_012/c01_trio"
+   ]
+  },
+  {
+   "fala": [
+    "O primeiro grande sucesso veio com Push It, de 1987, que tocou nas pistas e nas rádios do mundo inteiro."
+   ],
+   "tts": [
+    "O primeiro grande sucesso veio com Push It, de 1987, que tocou nas pistas e nas rádios do mundo inteiro."
+   ],
+   "titulo": "PUSH IT · 1987",
+   "imgs": [
+    "rv_mulheres_012/c04_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Além da música, o grupo marcou época pelo visual, com jaquetas, cores fortes e roupas que viraram referência de moda."
+   ],
+   "tts": [
+    "Além da música, o grupo marcou época pelo visual, com jaquetas, cores fortes e roupas que viraram referência de moda."
+   ],
+   "titulo": "ESTILO PRÓPRIO",
+   "imgs": [
+    "rv_mulheres_012/c05_jaqueta"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1993, lançaram Very Necessary, com sucessos como Shoop e Whatta Man, essa última com o grupo En Vogue."
+   ],
+   "tts": [
+    "Em 1993, lançaram Very Necessary, com sucessos como Shoop e Whatta Man, essa última com o grupo En Vogue."
+   ],
+   "titulo": "VERY NECESSARY · 1993",
+   "imgs": [
+    "rv_mulheres_012/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1995, Salt-N-Pepa ganhou o Grammy de Melhor Performance de Rap por Duo ou Grupo, com None of Your Business.",
+    "Foi a primeira vez que um grupo só de mulheres levou um Grammy de rap."
+   ],
+   "tts": [
+    "Em 1995, Sólt en Pépa ganhou o Grémis de Melhor Performance de Rép por Duo ou Grupo, com None of Your Business.",
+    "Foi a primeira vez que um grupo só de mulheres levou um Grémis de rép."
+   ],
+   "titulo": "GRAMMY · 1995",
+   "imgs": [
+    "rv_mulheres_012/c03_trofeu",
+    "rv_mulheres_012/c06_estrelas"
+   ]
+  },
+  {
+   "fala": [
+    "As letras falavam de liberdade, autoestima e de mulheres decidindo por si mesmas, num tempo em que o rap era quase todo masculino."
+   ],
+   "tts": [
+    "As letras falavam de liberdade, autoestima e de mulheres decidindo por si mesmas, num tempo em que o rép era quase todo masculino."
+   ],
+   "titulo": "FALAR DO PRÓPRIO JEITO",
+   "imgs": [
+    "rv_mulheres_012/c04_vinil",
+    "rv_mulheres_012/c05_jaqueta"
+   ]
+  },
+  {
+   "fala": [
+    "Muitas rappers que vieram depois citam o grupo como uma das primeiras inspirações.",
+    "Em 2025, Salt-N-Pepa entrou para o Hall da Fama do Rock, e Spinderella virou a primeira DJ mulher da instituição."
+   ],
+   "tts": [
+    "Muitas répers que vieram depois citam o grupo como uma das primeiras inspirações.",
+    "Em 2025, Sólt en Pépa entrou para o Ról da Fama do Róck, e Spinderella virou a primeira di-djêi mulher da instituição."
+   ],
+   "titulo": "ABRIRAM A PORTA",
+   "imgs": [
+    "rv_mulheres_012/c06_estrelas",
+    "rv_mulheres_012/c01_trio"
+   ]
+  },
+  {
+   "fala": [
+    "Qual é a sua música preferida do Salt-N-Pepa?"
+   ],
+   "tts": [
+    "Qual é a sua música preferida do Sólt en Pépa?"
+   ],
+   "titulo": "QUAL É A SUA?",
+   "imgs": [
+    "rv_mulheres_012/c01_trio"
+   ]
+  }
+ ],
+ "post": "Salt-N-Pepa (Cheryl James, Sandra Denton e DJ Spinderella), do Queens, estourou com Push It (1987) e lançou Very Necessary (1993). Em 1995, venceu o Grammy de Melhor Performance de Rap por Duo ou Grupo com None of Your Business, o primeiro Grammy de rap de um grupo feminino.\nFontes: GRAMMY.com, Billboard, Britannica.\n#saltnpepa #mulheresnorap #grammy #hiphop #mulheresnomic #rapvoz"
+}

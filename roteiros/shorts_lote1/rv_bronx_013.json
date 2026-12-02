@@ -1,0 +1,139 @@
+{
+ "id": "rv_bronx_013",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O filme que espalhou o break por São Paulo",
+ "cenas": [
+  {
+   "fala": [
+    "Um filme americano de 1984 ajudou a acender a febre do break em São Paulo."
+   ],
+   "tts": [
+    "Um filme americano de 1984 ajudou a acender a febre do brêic em São Paulo."
+   ],
+   "titulo": "UM FILME ACENDEU SÃO PAULO",
+   "imgs": [
+    "rv_bronx_013/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "É Beat Street, dirigido por Stan Lathan e lançado nos Estados Unidos em junho de 1984."
+   ],
+   "tts": [
+    "É Beat Street, dirigido por Stan Lathan e lançado nos Estados Unidos em junho de 1984."
+   ],
+   "titulo": "BEAT STREET · 1984",
+   "imgs": [
+    "rv_bronx_013/c05_vhs"
+   ]
+  },
+  {
+   "fala": [
+    "O filme mostrava DJs, MCs, grafiteiros e dançarinos de Nova York, com nomes reais da cena, como a Rock Steady Crew e Afrika Bambaataa."
+   ],
+   "tts": [
+    "O filme mostrava di-djêi, emecês, grafiteiros e dançarinos de Nova York, com nomes reais da cena, como a Róck Stédi Crú e África Bambatá."
+   ],
+   "titulo": "O BRONX NA TELA",
+   "imgs": [
+    "rv_bronx_013/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No Brasil, filmes como Beat Street e Breakin' passaram nos cinemas e depois em fitas de vídeo, que circulavam de mão em mão."
+   ],
+   "tts": [
+    "No Brasil, filmes como Beat Street e Breakin' passaram nos cinemas e depois em fitas de vídeo, que circulavam de mão em mão."
+   ],
+   "titulo": "NA SALA DE CINEMA",
+   "imgs": [
+    "rv_bronx_013/c03_pipoca"
+   ]
+  },
+  {
+   "fala": [
+    "Os jovens assistiam várias vezes, pausando e voltando a fita para copiar cada passo."
+   ],
+   "tts": [
+    "Os jovens assistiam várias vezes, pausando e voltando a fita para copiar cada passo."
+   ],
+   "titulo": "A FITA VHS",
+   "imgs": [
+    "rv_bronx_013/c05_vhs",
+    "rv_bronx_013/c03_pipoca"
+   ]
+  },
+  {
+   "fala": [
+    "Em São Paulo, quem já dançava na rua era Nelson Triunfo, pernambucano que chegou à cidade em 1977 e virou referência da dança."
+   ],
+   "tts": [
+    "Em São Paulo, quem já dançava na rua era Nélson Triunfo, pernambucano que chegou à cidade em 1977 e virou referência da dança."
+   ],
+   "titulo": "NELSON TRIUNFO",
+   "imgs": [
+    "rv_bronx_013/c06_dancarino"
+   ]
+  },
+  {
+   "fala": [
+    "Por volta de 1985, os dançarinos começaram a se reunir na estação São Bento do metrô.",
+    "A partir dali, a cultura se espalhou pelo Brasil."
+   ],
+   "tts": [
+    "Por volta de 1985, os dançarinos começaram a se reunir na estação São Bento do metrô.",
+    "A partir dali, a cultura se espalhou pelo Brasil."
+   ],
+   "titulo": "ESTAÇÃO SÃO BENTO",
+   "imgs": [
+    "rv_bronx_013/c02_cena",
+    "rv_bronx_013/c06_dancarino"
+   ]
+  },
+  {
+   "fala": [
+    "O cinema trouxe as imagens.",
+    "Mas foram os jovens da periferia que transformaram aquilo num movimento brasileiro."
+   ],
+   "tts": [
+    "O cinema trouxe as imagens.",
+    "Mas foram os jovens da periferia que transformaram aquilo num movimento brasileiro."
+   ],
+   "titulo": "DO CINEMA À RUA",
+   "imgs": [
+    "rv_bronx_013/c04_aviao",
+    "rv_bronx_013/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2025, o Sesc 24 de Maio abriu uma grande exposição sobre o hip-hop paulistano dos anos 80, com trechos desses filmes."
+   ],
+   "tts": [
+    "Em 2025, o Sesc 24 de Maio abriu uma grande exposição sobre o rip róp paulistano dos anos 80, com trechos desses filmes."
+   ],
+   "titulo": "EXPOSIÇÃO EM 2025",
+   "imgs": [
+    "rv_bronx_013/c05_vhs",
+    "rv_bronx_013/c06_dancarino"
+   ]
+  },
+  {
+   "fala": [
+    "Você já assistiu Beat Street?"
+   ],
+   "tts": [
+    "Você já assistiu Beat Street?"
+   ],
+   "titulo": "VOCÊ ASSISTIU?",
+   "imgs": [
+    "rv_bronx_013/c05_vhs"
+   ]
+  }
+ ],
+ "post": "Beat Street (Stan Lathan, 1984) mostrou DJs, MCs, grafiteiros e b-boys de Nova York, com Rock Steady Crew e Afrika Bambaataa. No Brasil, filmes assim circularam no cinema e em VHS. Nelson Triunfo já dançava nas ruas de SP desde o fim dos anos 70, e por volta de 1985 o break ocupou a estação São Bento.\nFontes: AllMovie, Red Bull Brasil, Sesc SP, Rolling Stone Brasil.\n#beatstreet #breaking #saobento #nelsontriunfo #hiphopbrasil #rapvoz"
+}

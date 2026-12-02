@@ -1,0 +1,125 @@
+{
+ "id": "rv_sabia_003",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": false,
+ "titulo_video": "O primeiro grupo de rap indígena do Brasil",
+ "cenas": [
+  {
+   "fala": [
+    "Você sabia que existe rap cantado em guarani?",
+    "E o grupo que abriu esse caminho no Brasil já subiu no palco do Rock in Rio."
+   ],
+   "tts": [
+    "Você sabia que existe rép cantado em guarani?",
+    "E o grupo que abriu esse caminho no Brasil já subiu no palco do Róck in Ríu."
+   ],
+   "titulo": "EXISTE RAP CANTADO EM GUARANI",
+   "imgs": [
+    "rv_sabia_003/s3_01_cena_aldeia"
+   ]
+  },
+  {
+   "fala": [
+    "O nome é Brô MC's.",
+    "Os integrantes são do povo Guarani Kaiowá, das aldeias Jaguapiru e Bororó, em Dourados, no Mato Grosso do Sul."
+   ],
+   "tts": [
+    "O nome é Brô emecês.",
+    "Os integrantes são do povo Guarani Caiouá, das aldeias Jaguapiru e Bororó, em Dourados, no Mato Grosso do Sul."
+   ],
+   "titulo": "BRÔ MC'S · DOURADOS (MS)",
+   "imgs": [
+    "rv_sabia_003/s3_02_recorte_mapa",
+    "rv_sabia_003/s3_01_cena_aldeia"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo se formou em 2009 e é reconhecido como o primeiro grupo de rap indígena do país."
+   ],
+   "tts": [
+    "O grupo se formou em 2009 e é reconhecido como o primeiro grupo de rép indígena do país."
+   ],
+   "titulo": "DESDE 2009 · 1º GRUPO DE RAP INDÍGENA",
+   "imgs": [
+    "rv_sabia_003/s3_03_recorte_grupo"
+   ]
+  },
+  {
+   "fala": [
+    "A formação tem Bruno Veron, Clemerson Batista, Kelvin Mbaretê e Charlie Peixoto."
+   ],
+   "tts": [
+    "A formação tem Bruno Veron, Clemerson Batista, Kélvin Mbaretê e Chárli Peixoto."
+   ],
+   "titulo": "BRUNO · CLEMERSON · KELVIN · CHARLIE",
+   "imgs": [
+    "rv_sabia_003/s3_03_recorte_grupo"
+   ]
+  },
+  {
+   "fala": [
+    "As letras misturam português e guarani e falam de território, resistência e do cotidiano nas comunidades.",
+    "Cantar na língua materna é parte da mensagem."
+   ],
+   "tts": [
+    "As letras misturam português e guarani e falam de território, resistência e do cotidiano nas comunidades.",
+    "Cantar na língua materna é parte da mensagem."
+   ],
+   "titulo": "PORTUGUÊS + GUARANI",
+   "imgs": [
+    "rv_sabia_003/s3_04_recorte_caderno"
+   ]
+  },
+  {
+   "fala": [
+    "Em 3 de setembro de 2022, o Brô MC's se apresentou no Palco Sunset do Rock in Rio, a convite do rapper Xamã."
+   ],
+   "tts": [
+    "Em 3 de setembro de 2022, o Brô emecês se apresentou no Palco Sânset do Róck in Ríu, a convite do répper Xamã."
+   ],
+   "titulo": "ROCK IN RIO · 03/09/2022",
+   "imgs": [
+    "rv_sabia_003/s3_05_cena_palco"
+   ]
+  },
+  {
+   "fala": [
+    "Antes do show, o grupo disse que queria usar aquele palco para mostrar a realidade das aldeias e quebrar preconceitos contra os povos indígenas."
+   ],
+   "tts": [
+    "Antes do show, o grupo disse que queria usar aquele palco para mostrar a realidade das aldeias e quebrar preconceitos contra os povos indígenas."
+   ],
+   "titulo": "MOSTRAR A REALIDADE DAS ALDEIAS",
+   "imgs": [
+    "rv_sabia_003/s3_06_recorte_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo também já gravou em parceria com o DJ Alok, levando o rap indígena para ainda mais gente."
+   ],
+   "tts": [
+    "O grupo também já gravou em parceria com o di-djêi Alóqui, levando o rép indígena para ainda mais gente."
+   ],
+   "titulo": "PARCERIA COM ALOK",
+   "imgs": [
+    "KIT:voce_sabia/recorte_fita_k7"
+   ]
+  },
+  {
+   "fala": [
+    "Você já conhecia o rap indígena?"
+   ],
+   "tts": [
+    "Você já conhecia o rép indígena?"
+   ],
+   "titulo": "VOCÊ JÁ CONHECIA?",
+   "imgs": [
+    "KIT:voce_sabia/recorte_fita_k7"
+   ]
+  }
+ ],
+ "post": "Brô MC's, de Dourados (MS), é o primeiro grupo de rap indígena do Brasil. Formado em 2009 por jovens Guarani Kaiowá, canta em português e guarani e se apresentou no Rock in Rio 2022.\nFontes: National Geographic Brasil, Correio do Estado, Campo Grande News, Folha Vitória/Estadão.\n#bromcs #rapindigena #guaranikaiowa #rapnacional #rapvoz"
+}

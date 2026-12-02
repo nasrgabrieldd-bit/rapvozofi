@@ -1,0 +1,125 @@
+{
+ "id": "rv_raiz_002",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "O disco de rap que virou leitura obrigatória",
+ "cenas": [
+  {
+   "fala": [
+    "Um disco de rap entrou na mesma lista de leitura que os sonetos de Camões.",
+    "E isso aconteceu numa das universidades mais concorridas do Brasil."
+   ],
+   "tts": [
+    "Um disco de rép entrou na mesma lista de leitura que os sonetos de Camões.",
+    "E isso aconteceu numa das universidades mais concorridas do Brasil."
+   ],
+   "titulo": "UM DISCO DE RAP VIROU LEITURA OBRIGATÓRIA",
+   "imgs": [
+    "rv_raiz_002/r2_01_cena_vestibular"
+   ]
+  },
+  {
+   "fala": [
+    "Em maio de 2018, a Comvest, comissão que organiza o vestibular da Unicamp, divulgou as obras de leitura obrigatória para o vestibular de 2020."
+   ],
+   "tts": [
+    "Em maio de 2018, a Comvést, comissão que organiza o vestibular da Unicamp, divulgou as obras de leitura obrigatória para o vestibular de 2020."
+   ],
+   "titulo": "MAIO DE 2018 · VESTIBULAR 2020",
+   "imgs": [
+    "rv_raiz_002/r2_02_cena_lista"
+   ]
+  },
+  {
+   "fala": [
+    "No meio de clássicos da literatura em língua portuguesa, apareceu um título diferente:",
+    "Sobrevivendo no Inferno, dos Racionais MC's."
+   ],
+   "tts": [
+    "No meio de clássicos da literatura em língua portuguesa, apareceu um título diferente:",
+    "Sobrevivendo no Inferno, dos Racionais emecês."
+   ],
+   "titulo": "SOBREVIVENDO NO INFERNO",
+   "imgs": [
+    "rv_raiz_002/r2_03_recorte_livros"
+   ]
+  },
+  {
+   "fala": [
+    "O álbum tinha sido lançado em 1997 e já era considerado um marco do rap nacional."
+   ],
+   "tts": [
+    "O álbum tinha sido lançado em 1997 e já era considerado um marco do rép nacional."
+   ],
+   "titulo": "LANÇADO EM 1997",
+   "imgs": [
+    "rv_raiz_002/r2_04_cena_periferia"
+   ]
+  },
+  {
+   "fala": [
+    "Na lista oficial, ele entrou na categoria poesia.",
+    "Ou seja: as letras passaram a ser estudadas como texto literário, com o mesmo cuidado dado aos clássicos."
+   ],
+   "tts": [
+    "Na lista oficial, ele entrou na categoria poesia.",
+    "Ou seja: as letras passaram a ser estudadas como texto literário, com o mesmo cuidado dado aos clássicos."
+   ],
+   "titulo": "CATEGORIA: POESIA",
+   "imgs": [
+    "rv_raiz_002/r2_05_recorte_soneto",
+    "rv_raiz_002/r2_06_recorte_vinil_livro"
+   ]
+  },
+  {
+   "fala": [
+    "No mesmo ano, a Companhia das Letras publicou o disco em formato de livro, com as letras das faixas e um texto de introdução."
+   ],
+   "tts": [
+    "No mesmo ano, a Companhia das Letras publicou o disco em formato de livro, com as letras das faixas e um texto de introdução."
+   ],
+   "titulo": "O DISCO VIROU LIVRO (2018)",
+   "imgs": [
+    "rv_raiz_002/r2_06_recorte_vinil_livro"
+   ]
+  },
+  {
+   "fala": [
+    "Desde então, o disco também virou tema de artigos acadêmicos e de material para professores de literatura."
+   ],
+   "tts": [
+    "Desde então, o disco também virou tema de artigos acadêmicos e de material para professores de literatura."
+   ],
+   "titulo": "NA SALA DE AULA",
+   "imgs": [
+    "rv_raiz_002/r2_07_cena_sala_aula"
+   ]
+  },
+  {
+   "fala": [
+    "Pra quem estuda, a dica é simples: ouvir o disco com a letra aberta, faixa por faixa, como quem lê um livro."
+   ],
+   "tts": [
+    "Pra quem estuda, a dica é simples: ouvir o disco com a letra aberta, faixa por faixa, como quem lê um livro."
+   ],
+   "titulo": "OUVE COM A LETRA ABERTA",
+   "imgs": [
+    "rv_raiz_002/r2_08_recorte_caderno"
+   ]
+  },
+  {
+   "fala": [
+    "E pra você, qual faixa desse disco merecia cair numa prova?"
+   ],
+   "tts": [
+    "E pra você, qual faixa desse disco merecia cair numa prova?"
+   ],
+   "titulo": "QUAL FAIXA CAIRIA NA PROVA?",
+   "imgs": [
+    "rv_raiz_002/r2_08_recorte_caderno"
+   ]
+  }
+ ],
+ "post": "O dia em que um disco de rap entrou na lista de leitura obrigatória da Unicamp. Em 2018, Sobrevivendo no Inferno, dos Racionais MC's, entrou na lista do Vestibular 2020, na categoria poesia.\nFontes: JB e Metrópoles (24/05/2018), Companhia das Letras, Revista Muitas Vozes (UEPG).\n#rapnacional #racionais #hiphop #vestibular #historiadorap #rapvoz\n(Ligar o rótulo \"conteúdo gerado por IA\".)"
+}

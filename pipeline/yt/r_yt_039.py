@@ -1,0 +1,25 @@
+import sys; sys.path.insert(0,'/home/claude/rv/yt'); from mk_yt import VY
+F='rv_mulheres_007/'; T='rv_mulheres_008/'; D='rv_mulheres_006/'; X='rv_mulheres_015/'; Y='yt_039/'
+VY('yt_039','mulheres_no_mic',[
+ (None,'29 DE MARÇO DE 2025',[Y+'y01',D+'c01'],'Vinte e nove de março de 2025, Lollapalooza Brasil. Uma rapper paulistana estreia no festival homenageando Elza Soares e chama outras mulheres do rap para dividir o palco. É um retrato da geração que tomou o microfone depois das pioneiras.'),
+ (None,'NOVA GERAÇÃO',[F+'c01',X+'c01'],'Neste vídeo, a gente conta a trajetória de quatro nomes dessa geração: Flora Matos, Tássia Reis, Drik Barbosa e as gêmeas Tasha e Tracie.'),
+ ('Brasília','FLORA MATOS',[F+'c01',F+'c02'],'Flora Matos nasceu em Brasília, em 1988, filha do músico baiano Renato Matos. Subiu no palco pela primeira vez aos quatro anos, na banda do pai, e aos treze já frequentava os eventos de rap do Distrito Federal.'),
+ (None,'PRETIN E PILOTO',[F+'c04',F+'c05'],'Aos dezoito, mudou-se para São Paulo. A faixa Pretin estourou e entrou na trilha da novela Malhação, em 2014. Anos depois, Piloto, de 2018, viralizou nas redes e entrou na parada Billboard Brasil Hot 100 em 2023.'),
+ (None,'2017 · ELETROCARDIOGRAMA',[F+'c06',F+'c03'],'Em setembro de 2017, Flora lançou de forma independente o primeiro álbum, Eletrocardiograma. Desde então, segue como artista independente, cuidando da própria carreira.'),
+ ('Jacareí','TÁSSIA REIS',[Y+'y03',T+'c01'],'Tássia Reis nasceu em Jacareí, no interior de São Paulo, em 1989. Antes do rap, dançava no carnaval da cidade. Foi pelo hip-hop que se encontrou como artista.'),
+ (None,'OUTRA ESFERA E PRÓSPERA',[T+'c04',T+'c05'],'O primeiro disco cheio, Outra Esfera, saiu em 2016. Em 2019, veio Próspera, eleito um dos melhores discos do ano pela Associação Paulista de Críticos de Arte. Com ele, Tássia tocou no Lollapalooza e no festival Roskilde, na Dinamarca.'),
+ ('Santa Cruz','DRIK BARBOSA',[D+'c01',D+'c04'],'Drik Barbosa afiou o improviso na Batalha do Santa Cruz, uma das rodas de rima mais tradicionais de São Paulo. Em 2015, o verso dela em Mandume, de Emicida, foi um dos mais comentados da faixa.'),
+ (None,'RIMAS E MELODIAS',[T+'c06',D+'c05'],'Na mesma época, Drik e Tássia fizeram parte do coletivo Rimas & Melodias, que reunia rappers e cantoras da cena paulistana. Em 2019, Drik lançou o primeiro disco, com o próprio nome, misturando rap, R&B e música brasileira.'),
+ (None,'2025 · O PALCO DO LOLLA',[Y+'y01',D+'c03'],'No Lollapalooza de 2025, Drik homenageou Elza Soares e recebeu Stefanie, Budah e Karol Conká no palco. Em junho, ganhou o primeiro show próprio no festival João Rock.'),
+ ('Jardim Peri','TASHA E TRACIE',[Y+'y02',X+'c01'],'Tasha e Tracie Okereke são gêmeas da zona norte de São Paulo, filhas de uma brasileira e de um nigeriano, criadas no Jardim Peri. Antes da música, em 2014, criaram um blog sobre moda da periferia.'),
+ (None,'DO BLOG AO THE TOWN',[X+'c04',X+'c05'],'Em 2022, foram indicadas ao BET Hip Hop Awards, nos Estados Unidos, como melhor flow internacional. Em 2023, fizeram o primeiro show da história do festival The Town, em São Paulo.'),
+ (None,'2025 · SERENA E VENUS',[X+'c06',X+'c03'],'Em 2025, lançaram o primeiro álbum, Serena & Venus, com 21 faixas e participação de Liniker. Para elas, moda e música andam juntas: o visual faz parte da mensagem.'),
+ ('Quatro caminhos','INDEPENDENTES E DONAS DO MIC',[F+'c06',X+'c06'],'Uma filha de músico em Brasília, uma dançarina de Jacareí, uma rapper de batalha e duas gêmeas da moda: quatro caminhos diferentes que mostram como as mulheres ocuparam o rap brasileiro na última década.'),
+ (None,'E PRA VOCÊ?',[D+'c06',T+'c03'],'E pra você, qual rapper dessa geração todo mundo precisa ouvir? Conta aqui nos comentários.'),
+],None,'Nova geração do rap: Flora Matos, Tássia Reis, Drik Barbosa e Tasha & Tracie',
+'Quatro caminhos das mulheres no rap brasileiro',
+['Flora Matos: Rolling Stone Brasil; Billboard Brasil; Folha de Pernambuco; Last.fm',
+ 'Tássia Reis: Rolling Stone Brasil; Folha de Pernambuco; APCA; SXSW',
+ 'Drik Barbosa: Rolling Stone Brasil; Billboard Brasil; Gazeta de S. Paulo; Deezer (biografia oficial)',
+ 'Tasha & Tracie: ELLE Brasil; Billboard Brasil; Rolling Stone Brasil; Hypebeast'],
+extra={'mini':{'linhas':['A NOVA','GERAÇÃO','NO MIC'],'img':'rv_mulheres_015/c01_dupla'}})

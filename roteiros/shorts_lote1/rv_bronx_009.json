@@ -1,0 +1,127 @@
+{
+ "id": "rv_bronx_009",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um rapper virou nome de bolsa em Harvard",
+ "cenas": [
+  {
+   "fala": [
+    "Um rapper que saiu cedo da escola virou nome de bolsa de estudos em Harvard."
+   ],
+   "tts": [
+    "Um répper que saiu cedo da escola virou nome de bolsa de estudos em Rárvard."
+   ],
+   "titulo": "DO CONJUNTO PARA HARVARD",
+   "imgs": [
+    "rv_bronx_009/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "É Nas, nascido Nasir Jones.",
+    "Ele cresceu em Queensbridge, um grande conjunto habitacional do Queens, em Nova York."
+   ],
+   "tts": [
+    "É Nás, nascido Nasír Djôuns.",
+    "Ele cresceu em Cuínsbridj, um grande conjunto habitacional do Cuíns, em Nova York."
+   ],
+   "titulo": "NAS · QUEENSBRIDGE",
+   "imgs": [
+    "rv_bronx_009/c02_nas"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1994, lançou o primeiro disco, Illmatic, com retratos detalhados da vida no bairro.",
+    "O disco teve produção de nomes como DJ Premier, Pete Rock, Q-Tip e Large Professor, e hoje é tratado como um dos mais importantes da história do rap."
+   ],
+   "tts": [
+    "Em 1994, lançou o primeiro dísco, Ilmátic, com retratos detalhados da vida no bairro.",
+    "O dísco teve produção de nomes como di-djêi Primiér, Pít Róck, Quiú Típ e Lárdj Proféssor, e hoje é tratado como um dos mais importantes da história do rép."
+   ],
+   "titulo": "ILLMATIC · 1994",
+   "imgs": [
+    "rv_bronx_009/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Nas tinha deixado a escola ainda adolescente.",
+    "A formação veio da leitura, da rua e do caderno de rimas."
+   ],
+   "tts": [
+    "Nás tinha deixado a escola ainda adolescente.",
+    "A formação veio da leitura, da rua e do caderno de rimas."
+   ],
+   "titulo": "CADERNO DE RUA",
+   "imgs": [
+    "rv_bronx_009/c06_caderno"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2013, a Universidade Harvard criou a Nasir Jones Hiphop Fellowship, uma bolsa com o nome dele."
+   ],
+   "tts": [
+    "Em 2013, a Universidade Rárvard criou a Nasír Djôuns Ríp Róp Félouchip, uma bolsa com o nome dele."
+   ],
+   "titulo": "HARVARD · 2013",
+   "imgs": [
+    "rv_bronx_009/c05_capelo"
+   ]
+  },
+  {
+   "fala": [
+    "A bolsa fica no Hutchins Center, centro de estudos africanos e afro-americanos da universidade, e apoia pesquisadores e artistas ligados ao hip-hop."
+   ],
+   "tts": [
+    "A bolsa fica no Râtchins Cênter, centro de estudos africanos e afro-americanos da universidade, e apoia pesquisadores e artistas ligados ao rip róp."
+   ],
+   "titulo": "HUTCHINS CENTER",
+   "imgs": [
+    "rv_bronx_009/c04_livros"
+   ]
+  },
+  {
+   "fala": [
+    "A ideia é tratar o hip-hop como arte e conhecimento, que merece ser estudado como literatura e música."
+   ],
+   "tts": [
+    "A ideia é tratar o rip róp como arte e conhecimento, que merece ser estudado como literatura e música."
+   ],
+   "titulo": "O RAP COMO OBJETO DE ESTUDO",
+   "imgs": [
+    "rv_bronx_009/c04_livros",
+    "rv_bronx_009/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E décadas depois de Illmatic, Nas ganhou o primeiro Grammy da carreira, em 2021, com o disco King's Disease."
+   ],
+   "tts": [
+    "E décadas depois de Ilmátic, Nás ganhou o primeiro Grémis da carreira, em 2021, com o dísco Kíngs Dizíz."
+   ],
+   "titulo": "GRAMMY · 2021",
+   "imgs": [
+    "rv_bronx_009/c02_nas",
+    "rv_bronx_009/c05_capelo"
+   ]
+  },
+  {
+   "fala": [
+    "Para você, rap devia ser estudado na escola?"
+   ],
+   "tts": [
+    "Para você, rép devia ser estudado na escola?"
+   ],
+   "titulo": "O QUE VOCÊ ACHA?",
+   "imgs": [
+    "rv_bronx_009/c01_cena"
+   ]
+  }
+ ],
+ "post": "Nas (Nasir Jones) cresceu em Queensbridge (NY) e lançou Illmatic em 1994. Em 2013, Harvard criou a Nasir Jones Hiphop Fellowship, no Hutchins Center for African & African American Research. Nas venceu seu primeiro Grammy em 2021, com King's Disease.\nFontes: Harvard Gazette, Hutchins Center (Harvard), GRAMMY.com.\n#nas #illmatic #harvard #hiphop #queensbridge #rapvoz"
+}

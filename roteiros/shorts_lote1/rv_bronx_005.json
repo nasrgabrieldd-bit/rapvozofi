@@ -1,0 +1,137 @@
+{
+ "id": "rv_bronx_005",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O dia em que o rap derrubou o muro do rock",
+ "cenas": [
+  {
+   "fala": [
+    "Em 1986, um grupo de rap regravou um rock e chegou ao top 5."
+   ],
+   "tts": [
+    "Em 1986, um grupo de rép regravou um rock e chegou ao top 5."
+   ],
+   "titulo": "RAP + ROCK NO TOPO",
+   "imgs": [
+    "rv_bronx_005/c04_guitarra"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo era o Run-DMC, de Hollis, no Queens:",
+    "Run, DMC e Jam Master Jay."
+   ],
+   "tts": [
+    "O grupo era o Rân di-em-cí, de Rólis, no Cuíns:",
+    "Rân, di-em-cí e Djém Méster Djêi."
+   ],
+   "titulo": "RUN-DMC",
+   "imgs": [
+    "rv_bronx_005/c02_trio"
+   ]
+  },
+  {
+   "fala": [
+    "A música era Walk This Way, um sucesso do Aerosmith lançado em 1975.",
+    "O Run-DMC já usava a batida do começo dela nas festas."
+   ],
+   "tts": [
+    "A música era Uóc Dís Uêi, um sucesso do Érosmif lançado em 1975.",
+    "O Rân di-em-cí já usava a batida do começo dela nas festas."
+   ],
+   "titulo": "WALK THIS WAY · 1975",
+   "imgs": [
+    "rv_bronx_005/c04_guitarra",
+    "rv_bronx_005/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O produtor Rick Rubin sugeriu gravar a música inteira, com o vocalista Steven Tyler e o guitarrista Joe Perry, do próprio Aerosmith."
+   ],
+   "tts": [
+    "O produtor Rík Rúbin sugeriu gravar a música inteira, com o vocalista Stíven Táiler e o guitarrista Djôu Péri, do próprio Érosmif."
+   ],
+   "titulo": "A IDEIA DE RICK RUBIN",
+   "imgs": [
+    "rv_bronx_005/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A faixa entrou no disco Raising Hell, de 1986, o mesmo do hino My Adidas."
+   ],
+   "tts": [
+    "A faixa entrou no dísco Rêizin Rél, de 1986, o mesmo do hino Mái Adídas."
+   ],
+   "titulo": "RAISING HELL",
+   "imgs": [
+    "rv_bronx_005/c03_tenis"
+   ]
+  },
+  {
+   "fala": [
+    "O clipe virou símbolo: as duas bandas ensaiam em salas vizinhas, separadas por uma parede, até que o muro vem abaixo e todo mundo divide o palco."
+   ],
+   "tts": [
+    "O clipe virou símbolo: as duas bandas ensaiam em salas vizinhas, separadas por uma parede, até que o muro vem abaixo e todo mundo divide o palco."
+   ],
+   "titulo": "O MURO QUE CAIU",
+   "imgs": [
+    "rv_bronx_005/c06_tv"
+   ]
+  },
+  {
+   "fala": [
+    "Walk This Way chegou ao quarto lugar da Billboard Hot 100, uma marca rara para o rap naquela época, e tocou na MTV, que quase não passava rap."
+   ],
+   "tts": [
+    "Uóc Dís Uêi chegou ao quarto lugar da Bílbórd Rót cem, uma marca rara para o rép naquela época, e tocou na eme tê vê, que quase não passava rép."
+   ],
+   "titulo": "Nº 4 NA BILLBOARD",
+   "imgs": [
+    "rv_bronx_005/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A parceria levou o Run-DMC para um público novo e também ajudou a trazer o Aerosmith de volta às paradas."
+   ],
+   "tts": [
+    "A parceria levou o Rân di-em-cí para um público novo e também ajudou a trazer o Érosmif de volta às paradas."
+   ],
+   "titulo": "DUAS CARREIRAS DE UMA VEZ",
+   "imgs": [
+    "rv_bronx_005/c02_trio",
+    "rv_bronx_005/c04_guitarra"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2009, o Run-DMC entrou para o Hall da Fama do Rock, o segundo grupo de hip-hop a receber essa honra."
+   ],
+   "tts": [
+    "Em 2009, o Rân di-em-cí entrou para o Ról da Fama do Róck, o segundo grupo de rip róp a receber essa honra."
+   ],
+   "titulo": "HALL DA FAMA · 2009",
+   "imgs": [
+    "rv_bronx_005/c02_trio"
+   ]
+  },
+  {
+   "fala": [
+    "Para você, essa mistura de rap com rock deu certo?"
+   ],
+   "tts": [
+    "Para você, essa mistura de rép com rock deu certo?"
+   ],
+   "titulo": "O QUE VOCÊ ACHA?",
+   "imgs": [
+    "rv_bronx_005/c06_tv"
+   ]
+  }
+ ],
+ "post": "Em 1986, o Run-DMC regravou Walk This Way (Aerosmith, 1975) com Steven Tyler e Joe Perry, por sugestão do produtor Rick Rubin. A faixa, do disco Raising Hell, chegou ao 4º lugar da Billboard Hot 100 e o clipe do muro derrubado virou clássico da MTV.\nFontes: Billboard, Rolling Stone, Rock & Roll Hall of Fame (indução de 2009).\n#rundmc #aerosmith #walkthisway #hiphop #oldschool #rapvoz"
+}

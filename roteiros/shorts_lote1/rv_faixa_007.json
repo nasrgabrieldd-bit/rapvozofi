@@ -1,0 +1,136 @@
+{
+ "id": "rv_faixa_007",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um rap feito quase só de perguntas",
+ "cenas": [
+  {
+   "fala": [
+    "Um dos raps mais tocados do Brasil em 2001 é feito quase só de perguntas."
+   ],
+   "tts": [
+    "Um dos raps mais tocados do Brasil em 2001 é feito quase só de perguntas."
+   ],
+   "titulo": "UMA PERGUNTA REPETIDA",
+   "imgs": [
+    "rv_faixa_007/c06_interrogacao"
+   ]
+  },
+  {
+   "fala": [
+    "É Até Quando?, de Gabriel o Pensador, rapper carioca que estreou em disco em 1992.",
+    "Ele ficou conhecido por letras que misturam crítica social e humor."
+   ],
+   "tts": [
+    "É Até Quando?, de Gabriel o Pensador, répper carioca que estreou em dísco em 1992.",
+    "Ele ficou conhecido por letras que misturam crítica social e humor."
+   ],
+   "titulo": "GABRIEL O PENSADOR",
+   "imgs": [
+    "rv_faixa_007/c02_gabriel"
+   ]
+  },
+  {
+   "fala": [
+    "É a segunda faixa do disco Seja Você Mesmo, Mas Não Seja Sempre o Mesmo, lançado em 2001."
+   ],
+   "tts": [
+    "É a segunda faixa do dísco Seja Você Mesmo, Mas Não Seja Sempre o Mesmo, lançado em 2001."
+   ],
+   "titulo": "SEJA VOCÊ MESMO · 2001",
+   "imgs": [
+    "rv_faixa_007/c05_tv"
+   ]
+  },
+  {
+   "fala": [
+    "A letra repete a pergunta do título para cutucar quem assiste às injustiças do dia a dia e não reage."
+   ],
+   "tts": [
+    "A letra repete a pergunta do título para cutucar quem assiste às injustiças do dia a dia e não reage."
+   ],
+   "titulo": "ATÉ QUANDO?",
+   "imgs": [
+    "rv_faixa_007/c03_relogio"
+   ]
+  },
+  {
+   "fala": [
+    "Ela passa por falta de escola, saúde precária, violência e pela sensação de aceitar tudo calado."
+   ],
+   "tts": [
+    "Ela passa por falta de escola, saúde precária, violência e pela sensação de aceitar tudo calado."
+   ],
+   "titulo": "DA ESCOLA AO HOSPITAL",
+   "imgs": [
+    "rv_faixa_007/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A mensagem central é que não basta esperar a mudança cair do céu.",
+    "É preciso agir."
+   ],
+   "tts": [
+    "A mensagem central é que não basta esperar a mudança cair do céu.",
+    "É preciso agir."
+   ],
+   "titulo": "FÉ COM ATITUDE",
+   "imgs": [
+    "rv_faixa_007/c06_interrogacao",
+    "rv_faixa_007/c03_relogio"
+   ]
+  },
+  {
+   "fala": [
+    "A faixa foi composta por Gabriel o Pensador com Itaal Shur e Tiago Mocotó."
+   ],
+   "tts": [
+    "A faixa foi composta por Gabriel o Pensador com Itál Chur e Tiago Mocotó."
+   ],
+   "titulo": "TRÊS COMPOSITORES",
+   "imgs": [
+    "rv_faixa_007/c02_gabriel"
+   ]
+  },
+  {
+   "fala": [
+    "Até Quando? chegou ao primeiro lugar das paradas brasileiras e tocou muito no rádio e na TV."
+   ],
+   "tts": [
+    "Até Quando? chegou ao primeiro lugar das paradas brasileiras e tocou muito no rádio e na TV."
+   ],
+   "titulo": "PRIMEIRO LUGAR",
+   "imgs": [
+    "rv_faixa_007/c05_tv"
+   ]
+  },
+  {
+   "fala": [
+    "Com o tempo, a letra passou a ser usada em sala de aula e virou tema de estudos sobre linguagem e sociedade."
+   ],
+   "tts": [
+    "Com o tempo, a letra passou a ser usada em sala de aula e virou tema de estudos sobre linguagem e sociedade."
+   ],
+   "titulo": "VIROU AULA",
+   "imgs": [
+    "rv_faixa_007/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Para você, essa pergunta ainda faz sentido hoje?"
+   ],
+   "tts": [
+    "Para você, essa pergunta ainda faz sentido hoje?"
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_faixa_007/c06_interrogacao"
+   ]
+  }
+ ],
+ "post": "Até Quando? (Gabriel o Pensador, Itaal Shur e Tiago Mocotó) é do disco Seja Você Mesmo (Mas Não Seja Sempre o Mesmo), de 2001. Chegou ao 1º lugar nas paradas brasileiras e virou tema de estudos acadêmicos sobre discurso e sociedade.\nFontes: Wikipedia (Gabriel o Pensador), Deezer (créditos do disco), Revista Eventos Pedagógicos (Unemat), Cultura Genial.\n#gabrielopensador #atequando #rapnacional #historiadorap #rapvoz"
+}

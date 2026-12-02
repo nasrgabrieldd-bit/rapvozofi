@@ -1,0 +1,130 @@
+{
+ "id": "rv_raiz_006",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O primeiro disco dos Racionais tinha só 5 faixas",
+ "cenas": [
+  {
+   "fala": [
+    "Antes da fama, os Racionais lançaram um disco curto, por um selo pequeno."
+   ],
+   "tts": [
+    "Antes da fama, os Racionais lançaram um dísco curto, por um selo pequeno."
+   ],
+   "titulo": "O PRIMEIRO DISCO DOS RACIONAIS",
+   "imgs": [
+    "rv_raiz_006/c02_lp"
+   ]
+  },
+  {
+   "fala": [
+    "O disco é Holocausto Urbano, lançado em 1990 pela Zimbabwe Records.",
+    "Foi a estreia dos Racionais MC's num trabalho só deles."
+   ],
+   "tts": [
+    "O dísco é Holocausto Urbano, lançado em 1990 pela Zimbábue Récords.",
+    "Foi a estreia dos Racionais emecês num trabalho só deles."
+   ],
+   "titulo": "HOLOCAUSTO URBANO · 1990",
+   "imgs": [
+    "rv_raiz_006/c02_lp",
+    "rv_raiz_006/c04_racionais"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo já tinha a formação que o Brasil conhece:",
+    "Mano Brown e Ice Blue, da zona sul, e Edi Rock e KL Jay, da zona norte de São Paulo."
+   ],
+   "tts": [
+    "O grupo já tinha a formação que o Brasil conhece:",
+    "Mano Bráun e Áice Blú, da zona sul, e Édi Róck e Cá Éle Djêi, da zona norte de São Paulo."
+   ],
+   "titulo": "MANO BROWN · ICE BLUE · EDI ROCK · KL JAY",
+   "imgs": [
+    "rv_raiz_006/c04_racionais"
+   ]
+  },
+  {
+   "fala": [
+    "Duas músicas já tinham saído antes, numa coletânea de 1988 chamada Consciência Black:",
+    "Pânico na Zona Sul e Tempos Difíceis."
+   ],
+   "tts": [
+    "Duas músicas já tinham saído antes, numa coletânea de 1988 chamada Consciência Bléc:",
+    "Pânico na Zona Sul e Tempos Difíceis."
+   ],
+   "titulo": "CONSCIÊNCIA BLACK · 1988",
+   "imgs": [
+    "rv_raiz_006/c05_radio"
+   ]
+  },
+  {
+   "fala": [
+    "Pânico na Zona Sul falava da violência que atingia a periferia paulistana no fim dos anos 80, de um jeito direto que pouca gente ouvia no rádio."
+   ],
+   "tts": [
+    "Pânico na Zona Sul falava da violência que atingia a periferia paulistana no fim dos anos 80, de um jeito direto que pouca gente ouvia no rádio."
+   ],
+   "titulo": "PÂNICO NA ZONA SUL",
+   "imgs": [
+    "rv_raiz_006/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O disco também trazia faixas novas sobre racismo e sobre a vida no bairro.",
+    "Era um rap de crônica, sem enfeite."
+   ],
+   "tts": [
+    "O dísco também trazia faixas novas sobre racismo e sobre a vida no bairro.",
+    "Era um rép de crônica, sem enfeite."
+   ],
+   "titulo": "RACISMO E PERIFERIA",
+   "imgs": [
+    "rv_raiz_006/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Sem estrutura de grande gravadora, o trabalho circulou nos bailes, nas lojas de disco e de mão em mão."
+   ],
+   "tts": [
+    "Sem estrutura de grande gravadora, o trabalho circulou nos bailes, nas lojas de dísco e de mão em mão."
+   ],
+   "titulo": "DE MÃO EM MÃO",
+   "imgs": [
+    "rv_raiz_006/c05_radio",
+    "rv_raiz_006/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Foi o primeiro passo de uma trajetória que depois teria Raio X do Brasil, Sobrevivendo no Inferno e Nada Como um Dia Após o Outro Dia."
+   ],
+   "tts": [
+    "Foi o primeiro passo de uma trajetória que depois teria Raio X do Brasil, Sobrevivendo no Inferno e Nada Como um Dia Após o Outro Dia."
+   ],
+   "titulo": "A BASE DE TUDO",
+   "imgs": [
+    "rv_raiz_006/c06_cena",
+    "rv_raiz_006/c02_lp"
+   ]
+  },
+  {
+   "fala": [
+    "Você já ouviu o disco que começou tudo?"
+   ],
+   "tts": [
+    "Você já ouviu o dísco que começou tudo?"
+   ],
+   "titulo": "VOCÊ JÁ OUVIU?",
+   "imgs": [
+    "rv_raiz_006/c02_lp"
+   ]
+  }
+ ],
+ "post": "Holocausto Urbano (1990, Zimbabwe Records) é a estreia dos Racionais MC's. Traz Pânico na Zona Sul e Tempos Difíceis, que já tinham saído na coletânea Consciência Black (1988), e faixas novas sobre racismo e periferia.\nFontes: Red Bull Music Academy, Correio Braziliense, AllMusic, Guia da Semana.\n#racionais #holocaustourbano #panicononazonasul #rapnacional #raiz #rapvoz"
+}

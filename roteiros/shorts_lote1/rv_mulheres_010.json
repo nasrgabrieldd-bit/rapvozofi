@@ -1,0 +1,151 @@
+{
+ "id": "rv_mulheres_010",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "A 1ª estrela do hip-hop em Hollywood é dela",
+ "cenas": [
+  {
+   "fala": [
+    "A primeira artista de hip-hop com estrela na Calçada da Fama de Hollywood foi uma mulher."
+   ],
+   "tts": [
+    "A primeira artista de rip róp com estrela na Calçada da Fama de Rólivud foi uma mulher."
+   ],
+   "titulo": "UMA ESTRELA NA CALÇADA",
+   "imgs": [
+    "rv_mulheres_010/c03_estrela"
+   ]
+  },
+  {
+   "fala": [
+    "É Queen Latifah, nascida Dana Owens, em Newark, Nova Jersey."
+   ],
+   "tts": [
+    "É Cuín Latífa, nascida Dêna Ôuens, em Níuark, Nova Djérsei."
+   ],
+   "titulo": "QUEEN LATIFAH",
+   "imgs": [
+    "rv_mulheres_010/c01_latifah"
+   ]
+  },
+  {
+   "fala": [
+    "Ela começou fazendo beatbox num grupo de rap chamado Ladies Fresh, ainda na escola."
+   ],
+   "tts": [
+    "Ela começou fazendo bít bócs num grupo de rép chamado Lêidis Fréch, ainda na escola."
+   ],
+   "titulo": "COMEÇOU NO BEATBOX",
+   "imgs": [
+    "rv_mulheres_010/c06_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Aos dezenove anos, lançou o primeiro disco, All Hail the Queen, de 1989, com a faixa Ladies First, um hino sobre respeito às mulheres no rap."
+   ],
+   "tts": [
+    "Aos dezenove anos, lançou o primeiro dísco, Ól Rêil de Cuín, de 1989, com a faixa Lêidis Fêrst, um hino sobre respeito às mulheres no rép."
+   ],
+   "titulo": "ALL HAIL THE QUEEN",
+   "imgs": [
+    "rv_mulheres_010/c04_coroa"
+   ]
+  },
+  {
+   "fala": [
+    "No começo da carreira, ela fez parte do coletivo Native Tongues, ao lado de grupos como De La Soul e A Tribe Called Quest."
+   ],
+   "tts": [
+    "No começo da carreira, ela fez parte do coletivo Nêitiv Tângs, ao lado de grupos como De Lá Sôul e A Tráib Cóld Cuést."
+   ],
+   "titulo": "NATIVE TONGUES",
+   "imgs": [
+    "rv_mulheres_010/c04_coroa",
+    "rv_mulheres_010/c01_latifah"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1995, ela ganhou um Grammy com U.N.I.T.Y., uma música contra o desrespeito às mulheres."
+   ],
+   "tts": [
+    "Em 1995, ela ganhou um Grémis com Iunáiti, uma música contra o desrespeito às mulheres."
+   ],
+   "titulo": "GRAMMY COM U.N.I.T.Y.",
+   "imgs": [
+    "rv_mulheres_010/c06_microfone",
+    "rv_mulheres_010/c04_coroa"
+   ]
+  },
+  {
+   "fala": [
+    "Depois, Latifah virou atriz de cinema e TV.",
+    "Em 2003, foi indicada ao Oscar pelo musical Chicago."
+   ],
+   "tts": [
+    "Depois, Latifah virou atriz de cinema e TV.",
+    "Em 2003, foi indicada ao Oscar pelo musical Chicágo."
+   ],
+   "titulo": "DO RAP PARA O CINEMA",
+   "imgs": [
+    "rv_mulheres_010/c05_claquete"
+   ]
+  },
+  {
+   "fala": [
+    "Em 4 de janeiro de 2006, recebeu uma estrela na Calçada da Fama de Hollywood.",
+    "Foi a primeira artista de hip-hop a ter essa homenagem."
+   ],
+   "tts": [
+    "Em 4 de janeiro de 2006, recebeu uma estrela na Calçada da Fama de Rólivud.",
+    "Foi a primeira artista de rip róp a ter essa homenagem."
+   ],
+   "titulo": "4 DE JANEIRO DE 2006",
+   "imgs": [
+    "rv_mulheres_010/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ela também criou a própria empresa, a Flavor Unit, que cuidou da carreira de outros artistas e de produções para cinema e TV."
+   ],
+   "tts": [
+    "Ela também criou a própria empresa, a Flêivor Iúnit, que cuidou da carreira de outros artistas e de produções para cinema e TV."
+   ],
+   "titulo": "FLAVOR UNIT",
+   "imgs": [
+    "rv_mulheres_010/c05_claquete",
+    "rv_mulheres_010/c06_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Hoje, ela é lembrada como rapper, cantora, atriz, produtora e empresária, tudo ao mesmo tempo."
+   ],
+   "tts": [
+    "Hoje, ela é lembrada como répper, cantora, atriz, produtora e empresária, tudo ao mesmo tempo."
+   ],
+   "titulo": "RAPPER, ATRIZ, EMPRESÁRIA",
+   "imgs": [
+    "rv_mulheres_010/c03_estrela",
+    "rv_mulheres_010/c01_latifah"
+   ]
+  },
+  {
+   "fala": [
+    "Você sabia que a Queen Latifah veio do rap?"
+   ],
+   "tts": [
+    "Você sabia que a Cuín Latífa veio do rép?"
+   ],
+   "titulo": "VOCÊ SABIA?",
+   "imgs": [
+    "rv_mulheres_010/c03_estrela"
+   ]
+  }
+ ],
+ "post": "Queen Latifah (Dana Owens, Newark, NJ) lançou All Hail the Queen (1989), com Ladies First, ganhou o Grammy com U.N.I.T.Y. e foi indicada ao Oscar por Chicago. Em 04/01/2006, foi a primeira artista de hip-hop a ganhar estrela na Calçada da Fama de Hollywood.\nFontes: Hollywood Walk of Fame, Fox News, The Source, XXL.\n#queenlatifah #ladiesfirst #mulheresnorap #hiphop #mulheresnomic #rapvoz"
+}

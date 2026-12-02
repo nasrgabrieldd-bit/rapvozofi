@@ -1,0 +1,294 @@
+{
+ "id": "yt_032",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "titulo_video": "Breaking: do papelão no Bronx ao pódio olímpico em Paris",
+ "gancho": "Do papelão no Bronx ao pódio em Paris",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Los Angeles, agosto de 1984.",
+    "Na festa de encerramento das Olimpíadas, Lionel Richie canta All Night Long, e entre os dançarinos do show há um grupo de breaking.",
+    "Quarenta anos depois, o breaking virou modalidade olímpica.",
+    "E a mesma Los Angeles deixou a dança fora dos Jogos de 2028."
+   ],
+   "tts": [
+    "Los Ânjeles, agosto de 1984.",
+    "Na festa de encerramento das Olimpíadas, Láionel Rítchi canta Ól Náit Lóng, e entre os dançarinos do show há um grupo de brêiquin.",
+    "Quarenta anos depois, o brêiquin virou modalidade olímpica.",
+    "E a mesma Los Ânjeles deixou a dança fora dos Jogos de 2028."
+   ],
+   "titulo": "LOS ANGELES · 1984",
+   "imgs": [
+    "rv_bronx_012/c02_dancarino"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente conta como o breaking saiu das festas de rua do Bronx, passou pelo cinema e pelos campeonatos e chegou ao pódio olímpico."
+   ],
+   "tts": [
+    "Neste vídeo, a gente conta como o brêiquin saiu das festas de rua do Bronx, passou pelo cinema e pelos campeonatos e chegou ao pódio olímpico."
+   ],
+   "titulo": "DO PAPELÃO ÀS OLIMPÍADAS",
+   "imgs": [
+    "rv_bronx_012/c04_papelao",
+    "rv_sabia_002/s2_04_recorte_medalha"
+   ]
+  },
+  {
+   "capitulo": "As festas",
+   "fala": [
+    "Nos anos 70, nas festas do Bronx, os DJs esticavam o trecho instrumental das músicas, o break.",
+    "Quem dançava nesse trecho ganhou o nome de b-boy e b-girl.",
+    "Bastava um pedaço de papelão no chão e um rádio."
+   ],
+   "tts": [
+    "Nos anos 70, nas festas do Bronx, os di-djêi esticavam o trecho instrumental das músicas, o brêic.",
+    "Quem dançava nesse trecho ganhou o nome de b-boy e b-girl.",
+    "Bastava um pedaço de papelão no chão e um rádio."
+   ],
+   "titulo": "DANÇAR NO BREAK",
+   "imgs": [
+    "rv_sabia_002/s2_05_cena_festa_bronx"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A imprensa chamou a dança de breakdance.",
+    "Mas, segundo a equipe olímpica dos Estados Unidos, muita gente da cultura considera esse termo pejorativo e prefere breaking."
+   ],
+   "tts": [
+    "A imprensa chamou a dança de brêic déns.",
+    "Mas, segundo a equipe olímpica dos Estados Unidos, muita gente da cultura considera esse termo pejorativo e prefere brêiquin."
+   ],
+   "titulo": "O NOME QUE INCOMODA",
+   "imgs": [
+    "rv_bronx_012/c05_boombox",
+    "rv_sabia_002/s2_06_recorte_papelao"
+   ]
+  },
+  {
+   "capitulo": "As crews",
+   "fala": [
+    "Em 1977, nasceu no Bronx a Rock Steady Crew, que depois teria como líder Crazy Legs, um dos b-boys mais conhecidos do mundo.",
+    "As jaquetas com o nome da crew viraram símbolo de pertencimento."
+   ],
+   "tts": [
+    "Em 1977, nasceu no Bronx a Róck Stédi Crú, que depois teria como líder Crêizi Légs, um dos bi-bóis mais conhecidos do mundo.",
+    "As jaquetas com o nome da crew viraram símbolo de pertencimento."
+   ],
+   "titulo": "1977 · ROCK STEADY CREW",
+   "imgs": [
+    "rv_bronx_012/c03_jaqueta",
+    "rv_bronx_012/c02_dancarino"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 1981, uma batalha entre a Rock Steady e os Dynamic Rockers, no Lincoln Center, em Nova York, foi filmada e chamou a atenção da imprensa."
+   ],
+   "tts": [
+    "Em 1981, uma batalha entre a Rock Steady e os Dainâmic Róckers, no Líncon Sênter, em Nova York, foi filmada e chamou a atenção da imprensa."
+   ],
+   "titulo": "1981 · LINCOLN CENTER",
+   "imgs": [
+    "rv_bronx_012/c06_cena",
+    "rv_bronx_012/c02_dancarino"
+   ]
+  },
+  {
+   "capitulo": "O cinema",
+   "fala": [
+    "Em 1983, o breaking chegou às telas.",
+    "A Rock Steady apareceu em Wild Style, filme independente gravado no Bronx, e em Flashdance, um sucesso mundial."
+   ],
+   "tts": [
+    "Em 1983, o brêiquin chegou às telas.",
+    "A Rock Steady apareceu em Uáild Stáil, filme independente gravado no Bronx, e em Fléchdéns, um sucesso mundial."
+   ],
+   "titulo": "1983 · WILD STYLE E FLASHDANCE",
+   "imgs": [
+    "rv_bronx_007/c02_claquete",
+    "rv_bronx_007/c06_camera"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 1984, vieram Beat Street e Breakin'.",
+    "No Brasil, esses filmes passaram nos cinemas e depois em fitas de vídeo.",
+    "Os jovens pausavam e voltavam a fita para copiar cada passo."
+   ],
+   "tts": [
+    "Em 1984, vieram Bít Strít e Brêiquin.",
+    "No Brasil, esses filmes passaram nos cinemas e depois em fitas de vídeo.",
+    "Os jovens pausavam e voltavam a fita para copiar cada passo."
+   ],
+   "titulo": "BEAT STREET E BREAKIN'",
+   "imgs": [
+    "rv_bronx_013/c05_vhs",
+    "rv_bronx_013/c06_dancarino"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A Rock Steady Crew rodou o mundo e chegou a se apresentar para a rainha Elizabeth Segunda, segundo o site oficial das Olimpíadas."
+   ],
+   "tts": [
+    "A Róck Stédi Crú rodou o mundo e chegou a se apresentar para a rainha Elizabeth Segunda, segundo o site oficial das Olimpíadas."
+   ],
+   "titulo": "DO BRONX À RAINHA",
+   "imgs": [
+    "rv_bronx_012/c03_jaqueta",
+    "rv_bronx_012/c06_cena"
+   ]
+  },
+  {
+   "capitulo": "Os campeonatos",
+   "fala": [
+    "Em 2004, a cidade suíça de Biel recebeu a primeira final do Red Bull BC One, com dezesseis b-boys em batalhas de um contra um.",
+    "Em 2018, o campeonato ganhou uma categoria só para b-girls."
+   ],
+   "tts": [
+    "Em 2004, a cidade suíça de Bíl recebeu a primeira final do Réd Búl bí cí uân, com dezesseis bi-bóis em batalhas de um contra um.",
+    "Em 2018, o campeonato ganhou uma categoria só para bi-gârls."
+   ],
+   "titulo": "2004 · RED BULL BC ONE",
+   "imgs": [
+    "rv_sabia_002/s2_03_recorte_bboy"
+   ]
+  },
+  {
+   "capitulo": "A estreia",
+   "fala": [
+    "Em outubro de 2018, o breaking estreou nos Jogos Olímpicos da Juventude, em Buenos Aires, num parque montado em Puerto Madero.",
+    "Crazy Legs estava entre os juízes."
+   ],
+   "tts": [
+    "Em outubro de 2018, o brêiquin estreou nos Jogos Olímpicos da Juventude, em Buenos Aires, num parque montado em Puerto Madero.",
+    "Crêizi Légs estava entre os juízes."
+   ],
+   "titulo": "2018 · BUENOS AIRES",
+   "imgs": [
+    "rv_sabia_002/s2_02_recorte_bgirl"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O sucesso em Buenos Aires fez os organizadores de Paris propor o breaking nos Jogos de 2024.",
+    "O Comitê Olímpico Internacional aprovou a inclusão em 2020."
+   ],
+   "tts": [
+    "O sucesso em Buenos Aires fez os organizadores de Paris propor o brêiquin nos Jogos de 2024.",
+    "O Comitê Olímpico Internacional aprovou a inclusão em 2020."
+   ],
+   "titulo": "2020 · O SIM DE PARIS",
+   "imgs": [
+    "rv_sabia_002/s2_01_cena_praca",
+    "rv_sabia_002/s2_04_recorte_medalha"
+   ]
+  },
+  {
+   "capitulo": "Paris",
+   "fala": [
+    "As batalhas aconteceram na Place de la Concorde.",
+    "Em 9 de agosto de 2024, a japonesa Ami venceu a lituana Nicka e virou a primeira campeã olímpica do breaking."
+   ],
+   "tts": [
+    "As batalhas aconteceram na Plás de la Concórd.",
+    "Em 9 de agosto de 2024, a japonesa Âmi venceu a lituana Níka e virou a primeira campeã olímpica do brêiquin."
+   ],
+   "titulo": "9 DE AGOSTO DE 2024",
+   "imgs": [
+    "rv_sabia_002/s2_01_cena_praca",
+    "rv_sabia_002/s2_02_recorte_bgirl"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No dia seguinte, o canadense Phil Wizard venceu o francês Dany Dann por três a zero, com a torcida da casa a favor do rival.",
+    "O bronze ficou com o americano Victor Montalvo."
+   ],
+   "tts": [
+    "No dia seguinte, o canadense Fíl Uízard venceu o francês Dâni Dan por três a zero, com a torcida da casa a favor do rival.",
+    "O bronze ficou com o americano Víctor Montalvo."
+   ],
+   "titulo": "10 DE AGOSTO DE 2024",
+   "imgs": [
+    "rv_sabia_002/s2_03_recorte_bboy",
+    "rv_sabia_002/s2_04_recorte_medalha"
+   ]
+  },
+  {
+   "capitulo": "E agora?",
+   "fala": [
+    "Só que o breaking não está no programa de Los Angeles 2028.",
+    "Por enquanto, Ami e Phil Wizard seguem como os únicos campeões olímpicos da história da modalidade."
+   ],
+   "tts": [
+    "Só que o brêiquin não está no programa de Los Ânjeles 2028.",
+    "Por enquanto, Âmi e Fíl Uízard seguem como os únicos campeões olímpicos da história da modalidade."
+   ],
+   "titulo": "FORA DE 2028",
+   "imgs": [
+    "rv_bronx_012/c04_papelao"
+   ]
+  },
+  {
+   "capitulo": "O círculo",
+   "fala": [
+    "Das festas do Bronx à praça mais famosa de Paris, o breaking levou cinquenta anos para chegar ao pódio.",
+    "E, na roda, ele continua o mesmo: um chão, uma batida e alguém disposto a entrar."
+   ],
+   "tts": [
+    "Das festas do Bronx à praça mais famosa de Paris, o brêiquin levou cinquenta anos para chegar ao pódio.",
+    "E, na roda, ele continua o mesmo: um chão, uma batida e alguém disposto a entrar."
+   ],
+   "titulo": "DO PAPELÃO AO PÓDIO",
+   "imgs": [
+    "rv_bronx_012/c04_papelao",
+    "rv_sabia_002/s2_06_recorte_papelao"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E pra você, o breaking deveria voltar às Olimpíadas?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "E pra você, o brêiquin deveria voltar às Olimpíadas?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_bronx_012/c02_dancarino",
+    "rv_sabia_002/s2_02_recorte_bgirl"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Origens e crews: Olympics.com; Team USA; Britannica; Smithsonian",
+  "Cinema: Britannica; The Criterion Collection; AllMovie; Red Bull Brasil",
+  "Red Bull BC One: Red Bull; Rock the Bells",
+  "Buenos Aires 2018 e Paris 2024: Olympics.com; World DanceSport Federation; Comitê Olímpico do Canadá; NBC Olympics; CBC; The Japan Times"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "DO PAPELÃO",
+   "NO BRONX AO",
+   "PÓDIO EM PARIS"
+  ],
+  "img": "rv_sabia_002/s2_04_recorte_medalha"
+ }
+}

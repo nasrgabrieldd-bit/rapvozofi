@@ -1,0 +1,128 @@
+{
+ "id": "rv_bronx_010",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O truque de DJ que fez o hip-hop nascer",
+ "cenas": [
+  {
+   "fala": [
+    "O hip-hop nasceu de um truque simples: tocar a mesma parte de um disco sem parar."
+   ],
+   "tts": [
+    "O rip róp nasceu de um truque simples: tocar a mesma parte de um dísco sem parar."
+   ],
+   "titulo": "O TRUQUE QUE CRIOU O HIP-HOP",
+   "imgs": [
+    "rv_bronx_010/c04_carrossel"
+   ]
+  },
+  {
+   "fala": [
+    "O DJ era Kool Herc, que chegou da Jamaica ao Bronx ainda garoto, no fim dos anos 60."
+   ],
+   "tts": [
+    "O di-djêi era Kúl Rérc, que chegou da Jamaica ao Bronx ainda garoto, no fim dos anos 60."
+   ],
+   "titulo": "KOOL HERC",
+   "imgs": [
+    "rv_bronx_010/c01_herc"
+   ]
+  },
+  {
+   "fala": [
+    "Nas festas, ele usava um sistema de som potente, inspirado nos sound systems jamaicanos, que ele chamava de Herculoids."
+   ],
+   "tts": [
+    "Nás festas, ele usava um sistema de som potente, inspirado nos sáund sístems jamaicanos, que ele chamava de Rérquiulóids."
+   ],
+   "titulo": "THE HERCULOIDS",
+   "imgs": [
+    "rv_bronx_010/c06_caixas"
+   ]
+  },
+  {
+   "fala": [
+    "Herc percebeu uma coisa: a pista explodia no break, aquele trecho em que a música fica só na bateria e na percussão."
+   ],
+   "tts": [
+    "Rérc percebeu uma coisa: a pista explodia no brêic, aquele trecho em que a música fica só na bateria e na percussão."
+   ],
+   "titulo": "A PARTE QUE TODO MUNDO ESPERAVA",
+   "imgs": [
+    "rv_bronx_010/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Então ele comprou duas cópias do mesmo disco.",
+    "Enquanto o break tocava num toca-discos, ele voltava o outro para o começo do mesmo trecho."
+   ],
+   "tts": [
+    "Então ele comprou duas cópias do mesmo dísco.",
+    "Enquanto o brêic tocava num toca-discos, ele voltava o outro para o começo do mesmo trecho."
+   ],
+   "titulo": "DOIS DISCOS IGUAIS",
+   "imgs": [
+    "rv_bronx_010/c02_vinis"
+   ]
+  },
+  {
+   "fala": [
+    "Alternando os dois, o break podia durar o tempo que ele quisesse.",
+    "Ele chamava isso de merry-go-round, o carrossel."
+   ],
+   "tts": [
+    "Alternando os dois, o brêic podia durar o tempo que ele quisesse.",
+    "Ele chamava isso de méri gou ráund, o carrossel."
+   ],
+   "titulo": "MERRY-GO-ROUND",
+   "imgs": [
+    "rv_bronx_010/c04_carrossel",
+    "rv_bronx_010/c05_tocadiscos"
+   ]
+  },
+  {
+   "fala": [
+    "Os dançarinos que esperavam esse momento para entrar na roda ficaram conhecidos como break boys e break girls.",
+    "Daí vêm os b-boys e as b-girls."
+   ],
+   "tts": [
+    "Os dançarinos que esperavam esse momento para entrar na roda ficaram conhecidos como brêic bóis e brêic gârls.",
+    "Daí vêm os bi-bóis e as bi-gârls."
+   ],
+   "titulo": "OS BREAK BOYS",
+   "imgs": [
+    "rv_bronx_010/c03_cena",
+    "rv_bronx_010/c01_herc"
+   ]
+  },
+  {
+   "fala": [
+    "Essa ideia de esticar a batida virou a base dos DJs, dos samples e de praticamente toda a música do hip-hop."
+   ],
+   "tts": [
+    "Essa ideia de esticar a batida virou a base dos di-djêi, dos samples e de praticamente toda a música do rip róp."
+   ],
+   "titulo": "A BASE DE TUDO",
+   "imgs": [
+    "rv_bronx_010/c05_tocadiscos",
+    "rv_bronx_010/c02_vinis"
+   ]
+  },
+  {
+   "fala": [
+    "Você sabia que tudo começou com dois discos iguais?"
+   ],
+   "tts": [
+    "Você sabia que tudo começou com dois discos iguais?"
+   ],
+   "titulo": "VOCÊ SABIA?",
+   "imgs": [
+    "rv_bronx_010/c04_carrossel"
+   ]
+  }
+ ],
+ "post": "Kool Herc, DJ nascido na Jamaica e criado no Bronx, percebeu que o público vibrava nos breaks dos discos. Com duas cópias do mesmo LP, alternava entre os toca-discos para estender o trecho: o merry-go-round. Os dançarinos dos breaks viraram os b-boys e b-girls.\nFontes: Britannica, Smithsonian, NPR.\n#koolherc #merrygoround #bronx #dj #breaking #rapvoz"
+}

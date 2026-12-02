@@ -1,0 +1,131 @@
+{
+ "id": "rv_sabia_011",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "Como o rap transforma uma música em outra?",
+ "cenas": [
+  {
+   "fala": [
+    "Muita música de rap é feita recortando pedaços de outras músicas.",
+    "Isso tem nome: sample."
+   ],
+   "tts": [
+    "Muita música de rép é feita recortando pedaços de outras músicas.",
+    "Isso tem nome: sêmpou."
+   ],
+   "titulo": "RECORTAR E COLAR SOM",
+   "imgs": [
+    "rv_sabia_011/c01_tesoura"
+   ]
+  },
+  {
+   "fala": [
+    "Sample, ou amostra, é um trecho gravado de uma música que vira matéria-prima para outra.",
+    "Pode ser uma batida, um acorde, uma voz ou até um ruído."
+   ],
+   "tts": [
+    "Sêmpou, ou amostra, é um trecho gravado de uma música que vira matéria-prima para outra.",
+    "Pode ser uma batida, um acorde, uma voz ou até um ruído."
+   ],
+   "titulo": "O QUE É SAMPLE",
+   "imgs": [
+    "rv_sabia_011/c05_onda"
+   ]
+  },
+  {
+   "fala": [
+    "No começo, os DJs repetiam esses trechos direto dos discos de vinil.",
+    "Nos anos 80, chegaram os samplers, máquinas que gravam e tocam os pedaços com um botão."
+   ],
+   "tts": [
+    "No começo, os di-djêi repetiam esses trechos direto dos discos de vinil.",
+    "Nos anos 80, chegaram os sêmplers, máquinas que gravam e tocam os pedaços com um botão."
+   ],
+   "titulo": "DO TOCA-DISCOS AO SAMPLER",
+   "imgs": [
+    "rv_sabia_011/c03_vinis"
+   ]
+  },
+  {
+   "fala": [
+    "Equipamentos como a MPC viraram símbolo do rap.",
+    "O produtor corta o trecho, organiza nos botões e monta a batida como um quebra-cabeça."
+   ],
+   "tts": [
+    "Equipamentos como a eme pê cê viraram símbolo do rép.",
+    "O produtor corta o trecho, organiza nos botões e monta a batida como um quebra-cabeça."
+   ],
+   "titulo": "A MÁQUINA",
+   "imgs": [
+    "rv_sabia_011/c02_sampler"
+   ]
+  },
+  {
+   "fala": [
+    "Um dos trechos mais sampleados da história tem só alguns segundos: uma virada de bateria da música Amen, Brother, do grupo The Winstons, de 1969."
+   ],
+   "tts": [
+    "Um dos trechos mais sempleados da história tem só alguns segundos: uma virada de bateria da música Êimen, Bráder, do grupo De Uínstons, de 1969."
+   ],
+   "titulo": "O AMEN BREAK",
+   "imgs": [
+    "rv_sabia_011/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Com o sample, um disco de soul dos anos 70 pode virar a base de um rap de hoje, ganhando outra vida e outro sentido."
+   ],
+   "tts": [
+    "Com o sêmpou, um dísco de sôul dos anos 70 pode virar a base de um rép de hoje, ganhando outra vida e outro sentido."
+   ],
+   "titulo": "UM QUEBRA-CABEÇA",
+   "imgs": [
+    "rv_sabia_011/c06_quebracabeca"
+   ]
+  },
+  {
+   "fala": [
+    "Mas não é só pegar.",
+    "Para lançar uma música com sample, é preciso autorização de quem tem os direitos da gravação e da composição."
+   ],
+   "tts": [
+    "Mas não é só pegar.",
+    "Para lançar uma música com sêmpou, é preciso autorização de quem tem os direitos da gravação e da composição."
+   ],
+   "titulo": "PRECISA DE AUTORIZAÇÃO",
+   "imgs": [
+    "rv_sabia_011/c06_quebracabeca",
+    "rv_sabia_011/c05_onda"
+   ]
+  },
+  {
+   "fala": [
+    "No Brasil, um exemplo famoso é AmarElo, do Emicida, que usa um trecho de Sujeito de Sorte, do Belchior."
+   ],
+   "tts": [
+    "No Brasil, um exemplo famoso é Amarelo, do Emicida, que usa um trecho de Sujeito de Sorte, do Belquiór."
+   ],
+   "titulo": "NO BRASIL",
+   "imgs": [
+    "rv_sabia_011/c03_vinis",
+    "rv_sabia_011/c01_tesoura"
+   ]
+  },
+  {
+   "fala": [
+    "E tudo começa com uma pergunta:"
+   ],
+   "tts": [
+    "E tudo começa com uma pergunta:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_sabia_011/c01_tesoura"
+   ]
+  }
+ ],
+ "post": "Sample é um trecho de uma gravação reaproveitado em outra música. Os DJs faziam isso nos toca-discos e, nos anos 80, surgiram os samplers. O Amen break, de Amen, Brother (The Winstons, 1969), é um dos trechos mais sampleados. Para lançar, é preciso autorização dos detentores dos direitos.\nFontes: Britannica, NPR, Rolling Stone Brasil.\n#sample #producao #beatmaker #hiphop #vocesabia #rapvoz"
+}

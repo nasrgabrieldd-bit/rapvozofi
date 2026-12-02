@@ -1,0 +1,277 @@
+{
+ "id": "yt_026",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "titulo_video": "Rappers que investiram na quebrada: Nipsey Hussle, Chance the Rapper e Jay-Z",
+ "gancho": "Três rappers que devolveram o sucesso para o bairro",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Vinte e oito de fevereiro de 2026, Los Angeles.",
+    "A esquina das avenidas Crenshaw e Slauson ganha oficialmente um novo nome:",
+    "Nipsey Hussle Square.",
+    "É a mesma esquina onde um rapper vendia mixtapes e decidiu investir no próprio bairro."
+   ],
+   "tts": [
+    "Vinte e oito de fevereiro de 2026, Los Ânjeles.",
+    "A esquina das avenidas Crénchó e Slóusson ganha oficialmente um novo nome:",
+    "Nípsi Râssol Square.",
+    "É a mesma esquina onde um répper vendia mixtapes e decidiu investir no próprio bairro."
+   ],
+   "titulo": "28 DE FEVEREIRO DE 2026",
+   "imgs": [
+    "rv_quebrada_014/c06_mapa"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente conta três histórias de rappers americanos que levaram dinheiro e oportunidade de volta para onde cresceram:",
+    "Nipsey Hussle, Chance the Rapper e Jay-Z."
+   ],
+   "tts": [
+    "Neste vídeo, a gente conta três histórias de répers americanos que levaram dinheiro e oportunidade de volta para onde cresceram:",
+    "Nípsi Râssol, Tchéns de Rêper e Djêi Zí."
+   ],
+   "titulo": "DINHEIRO QUE VOLTA",
+   "imgs": [
+    "rv_quebrada_014/c02_nipsey",
+    "rv_quebrada_012/c02_chance"
+   ]
+  },
+  {
+   "capitulo": "Crenshaw",
+   "fala": [
+    "Nipsey Hussle cresceu em Crenshaw, no sul de Los Angeles.",
+    "Foi naquela esquina que ele vendia as primeiras mixtapes.",
+    "Em junho de 2017, abriu ali a própria loja de roupas, a The Marathon."
+   ],
+   "tts": [
+    "Nípsi Râssol cresceu em Crénchó, no sul de Los Ânjeles.",
+    "Foi naquela esquina que ele vendia as primeiras mixtapes.",
+    "Em junho de 2017, abriu ali a própria loja de roupas, a De Mératon."
+   ],
+   "titulo": "A ESQUINA",
+   "imgs": [
+    "rv_quebrada_014/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em fevereiro de 2018, ele inaugurou o Vector 90, com o empresário David Gross, também criado na região.",
+    "Os dois tinham se conhecido sentados lado a lado num jogo de basquete dos Lakers."
+   ],
+   "tts": [
+    "Em fevereiro de 2018, ele inaugurou o Véctor noventa, com o empresário Dêivid Gróss, também criado na região.",
+    "Os dois tinham se conhecido sentados lado a lado num jogo de basquete dos Lêikers."
+   ],
+   "titulo": "2018 · VECTOR 90",
+   "imgs": [
+    "rv_quebrada_014/c05_notebook",
+    "rv_quebrada_014/c03_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O espaço tinha um escritório compartilhado para empreendedores e, no andar de baixo, um centro de ciência e tecnologia para crianças e adolescentes, com robótica e programação.",
+    "O nome era Too Big To Fail, grande demais para falhar."
+   ],
+   "tts": [
+    "O espaço tinha um escritório compartilhado para empreendedores e, no andar de baixo, um centro de ciência e tecnologia para crianças e adolescentes, com robótica e programação.",
+    "O nome era Tchú Big Tchu Fêil, grande demais para falhar."
+   ],
+   "titulo": "GRANDE DEMAIS PARA FALHAR",
+   "imgs": [
+    "rv_quebrada_014/c04_robo",
+    "rv_quebrada_014/c05_notebook"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A ideia de Nipsey era criar uma ponte entre a periferia e o Vale do Silício, e chamar atenção para a falta de jovens negros e latinos nas carreiras de tecnologia."
+   ],
+   "tts": [
+    "A ideia de Nípsi era criar uma ponte entre a periferia e o Vale do Silício, e chamar atenção para a falta de jovens negros e latinos nas carreiras de tecnologia."
+   ],
+   "titulo": "UMA PONTE COM O VALE",
+   "imgs": [
+    "rv_quebrada_014/c06_mapa",
+    "rv_quebrada_014/c03_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Nipsey morreu em 2019, aos 33 anos, em frente à própria loja.",
+    "Depois disso, ganhou o primeiro Grammy, com Racks in the Middle, e a esquina passou a levar o nome dele."
+   ],
+   "tts": [
+    "Nípsi morreu em 2019, aos 33 anos, em frente à própria loja.",
+    "Depois disso, ganhou o primeiro Grémis, com Récs in de Mídol, e a esquina passou a levar o nome dele."
+   ],
+   "titulo": "2019 E DEPOIS",
+   "imgs": [
+    "rv_quebrada_014/c02_nipsey"
+   ]
+  },
+  {
+   "capitulo": "Chicago",
+   "fala": [
+    "Em Chicago, Chancelor Bennett, o Chance the Rapper, estudou em escola pública e ficou famoso sem gravadora grande, liberando as músicas de graça.",
+    "Em 2017, Coloring Book foi o primeiro álbum só de streaming a ganhar um Grammy."
+   ],
+   "tts": [
+    "Em Chicágo, Tchénsselor Bénet, o Tchéns de Rêper, estudou em escola pública e ficou famoso sem gravadora grande, liberando as músicas de graça.",
+    "Em 2017, Cálorin Búk foi o primeiro álbum só de streaming a ganhar um Grémis."
+   ],
+   "titulo": "UM RAPPER INDEPENDENTE",
+   "imgs": [
+    "rv_quebrada_012/c02_chance",
+    "rv_quebrada_012/c05_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Naquele ano, as escolas públicas da cidade passavam por falta de verba.",
+    "Em 6 de março de 2017, numa escola do bairro de Auburn Gresham, Chance anunciou a doação de um milhão de dólares do próprio bolso."
+   ],
+   "tts": [
+    "Naquele ano, as escolas públicas da cidade passavam por falta de verba.",
+    "Em 6 de março de 2017, numa escola do bairro de Óburn Grésham, Tchéns anunciou a doação de um milhão de dólares do próprio bolso."
+   ],
+   "titulo": "6 DE MARÇO DE 2017",
+   "imgs": [
+    "rv_quebrada_012/c03_cheque"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Ele também desafiou empresas a fazer o mesmo.",
+    "No fim do mês, o time de basquete Chicago Bulls igualou a doação, e o total chegou a 2,2 milhões de dólares."
+   ],
+   "tts": [
+    "Ele também desafiou empresas a fazer o mesmo.",
+    "No fim do mês, o time de basquete Chicágo Búls igualou a doação, e o total chegou a 2,2 milhões de dólares."
+   ],
+   "titulo": "O DESAFIO",
+   "imgs": [
+    "rv_quebrada_012/c03_cheque",
+    "rv_quebrada_012/c04_mochila"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em setembro de 2017, a organização dele, a SocialWorks, anunciou que vinte escolas públicas receberiam cem mil dólares cada uma, ao longo de três anos, para programas de arte, música e literatura."
+   ],
+   "tts": [
+    "Em setembro de 2017, a organização dele, a Sôuchal Uôrks, anunciou que vinte escolas públicas receberiam cem mil dólares cada uma, ao longo de três anos, para programas de arte, música e literatura."
+   ],
+   "titulo": "20 ESCOLAS",
+   "imgs": [
+    "rv_quebrada_012/c04_mochila"
+   ]
+  },
+  {
+   "capitulo": "Nova York",
+   "fala": [
+    "Em Nova York, a história tem outro formato.",
+    "Em 2003, Jay-Z, que se chama Shawn Carter, criou com a mãe, Gloria Carter, uma fundação de bolsas de estudo."
+   ],
+   "tts": [
+    "Em Nova York, a história tem outro formato.",
+    "Em 2003, Djêi Zí, que se chama Chón Cárter, criou com a mãe, Glória Cárter, uma fundação de bolsas de estudo."
+   ],
+   "titulo": "SHAWN CARTER FOUNDATION",
+   "imgs": [
+    "rv_quebrada_013/c01_cena",
+    "rv_quebrada_013/c06_ponte"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A fundação apoia jovens em situação difícil que, por causa da vida dura, ficaram com notas abaixo do mínimo exigido por outras bolsas.",
+    "A ajuda pode cobrir mensalidade, livros e moradia."
+   ],
+   "tts": [
+    "A fundação apoia jovens em situação difícil que, por causa da vida dura, ficaram com notas abaixo do mínimo exigido por outras bolsas.",
+    "A ajuda pode cobrir mensalidade, livros e moradia."
+   ],
+   "titulo": "PARA QUEM FICOU DE FORA",
+   "imgs": [
+    "rv_quebrada_013/c05_livros",
+    "rv_quebrada_013/c02_capelo"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Além das bolsas, a fundação organiza visitas a universidades historicamente negras.",
+    "Em 2023, nos 20 anos da fundação, um jantar de gala em Nova York arrecadou 20 milhões de dólares."
+   ],
+   "tts": [
+    "Além das bolsas, a fundação organiza visitas a universidades historicamente negras.",
+    "Em 2023, nos 20 anos da fundação, um jantar de gala em Nova York arrecadou 20 milhões de dólares."
+   ],
+   "titulo": "2023 · 20 ANOS",
+   "imgs": [
+    "rv_quebrada_013/c02_capelo"
+   ]
+  },
+  {
+   "capitulo": "O que fica",
+   "fala": [
+    "Um centro de tecnologia, um fundo para escolas públicas e uma fundação de bolsas: três jeitos diferentes de transformar sucesso no rap em oportunidade para o lugar de onde se veio.",
+    "Aqui no canal, a gente já contou histórias assim no Brasil, como a da LAB Fantasma e a da Casa GOG."
+   ],
+   "tts": [
+    "Um centro de tecnologia, um fundo para escolas públicas e uma fundação de bolsas: três jeitos diferentes de transformar sucesso no rép em oportunidade para o lugar de onde se veio.",
+    "Aqui no canal, a gente já contou histórias assim no Brasil, como a da Lébi Fantasma e a da Casa Gógue."
+   ],
+   "titulo": "TRÊS JEITOS",
+   "imgs": [
+    "rv_quebrada_013/c06_ponte",
+    "rv_quebrada_014/c06_mapa"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E pra você, o que faria mais diferença no seu bairro?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "E pra você, o que faria mais diferença no seu bairro?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_quebrada_012/c06_mapa",
+    "rv_quebrada_014/c04_robo"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Nipsey Hussle e Vector 90: PR Newswire; CBS Los Angeles; Black Enterprise; Spectrum News 1",
+  "Nipsey Hussle Square (2026): Streetsblog LA; CBS News; The Fader; Complex; Stereogum",
+  "Chance the Rapper e escolas de Chicago: ABC7 Chicago; WTTW; AP (Washington Times); Rolling Stone; NME",
+  "Shawn Carter Foundation: site da fundação; Billboard; Black Enterprise; Rock the Bells"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "TRÊS RAPPERS",
+   "QUE VOLTARAM",
+   "PRO BAIRRO"
+  ],
+  "img": "rv_quebrada_012/c03_cheque"
+ }
+}

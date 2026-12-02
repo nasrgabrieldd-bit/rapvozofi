@@ -1,0 +1,139 @@
+{
+ "id": "rv_bronx_001",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": true,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "11 de agosto de 1973.",
+    "Uma festa de volta às aulas no Bronx virou a data mais lembrada da história do hip hop."
+   ],
+   "tts": [
+    "11 de agosto de 1973.",
+    "Uma festa de volta às aulas no Bronx virou a data mais lembrada da história do rip róp."
+   ],
+   "titulo": "11.08.1973",
+   "imgs": [
+    "rv_bronx_001/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A festa era da Cindy Campbell.",
+    "Ela queria juntar dinheiro pra comprar roupa nova pra escola."
+   ],
+   "tts": [
+    "A festa era da Cíndi Câmbel.",
+    "Ela queria juntar dinheiro pra comprar roupa nova pra escola."
+   ],
+   "titulo": "CINDY CAMPBELL",
+   "imgs": [
+    "rv_bronx_001/c02_cindy"
+   ]
+  },
+  {
+   "fala": [
+    "O lugar: a sala de recreação de um prédio no número 1520 da Sedgwick Avenue, em Nova York."
+   ],
+   "tts": [
+    "O lugar: a sala de recreação de um prédio no número 1520 da Sédjuik Évenu, em Nova York."
+   ],
+   "titulo": "1520 SEDGWICK AVE · BRONX",
+   "imgs": [
+    "rv_bronx_001/c01_cena",
+    "rv_bronx_001/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A entrada custava 25 centavos pras meninas e 50 pros meninos."
+   ],
+   "tts": [
+    "A entrada custava 25 centavos pras meninas e 50 pros meninos."
+   ],
+   "titulo": "25¢ · 50¢",
+   "imgs": [
+    "rv_bronx_001/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Quem tocava era o irmão dela, Clive Campbell, um imigrante jamaicano que se apresentava como DJ Kool Herc."
+   ],
+   "tts": [
+    "Quem tocava era o irmão dela, Cláiv Câmbel, um imigrante jamaicano que se apresentava como di-djêi Kúl Rérc."
+   ],
+   "titulo": "DJ KOOL HERC",
+   "imgs": [
+    "rv_bronx_001/c04_herc"
+   ]
+  },
+  {
+   "fala": [
+    "Herc percebeu que a pista enchia no break: o trecho da música em que só a bateria e a percussão tocam."
+   ],
+   "tts": [
+    "Rérc percebeu que a pista enchia no brêiqui: o trecho da música em que só a bateria e a percussão tocam."
+   ],
+   "titulo": "BREAK = SÓ BATERIA",
+   "imgs": [
+    "rv_bronx_001/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Então ele usava dois toca-discos pra emendar um break no outro e esticar esse pedaço."
+   ],
+   "tts": [
+    "Então ele usava dois toca-discos pra emendar um brêiqui no outro e esticar esse pedaço."
+   ],
+   "titulo": "2 TOCA-DISCOS",
+   "imgs": [
+    "KIT:do_bronx_pro_mundo/recorte_toca_discos_01",
+    "rv_bronx_001/c05_caixas",
+    "KIT:do_bronx_pro_mundo/recorte_toca_discos_02"
+   ]
+  },
+  {
+   "fala": [
+    "E o amigo dele, Coke La Rock, falava e rimava no microfone por cima da batida."
+   ],
+   "tts": [
+    "E o amigo dele, Côuk La Róck, falava e rimava no microfone por cima da batida."
+   ],
+   "titulo": "COKE LA ROCK · MC",
+   "imgs": [
+    "rv_bronx_001/c06_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Dez anos depois, essa mesma cultura estava nas calçadas do centro de São Paulo."
+   ],
+   "tts": [
+    "Dez anos depois, essa mesma cultura estava nas calçadas do centro de São Paulo."
+   ],
+   "titulo": "BRONX → SÃO PAULO",
+   "imgs": [
+    "RAIZ001/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O prédio ainda está de pé.",
+    "E tudo isso começou num dia só:"
+   ],
+   "tts": [
+    "O prédio ainda está de pé.",
+    "E tudo isso começou num dia só:"
+   ],
+   "titulo": "A HISTÓRIA QUE CRUZOU O OCEANO.",
+   "imgs": [
+    "rv_bronx_001/c01_cena"
+   ]
+  }
+ ],
+ "post": "11 de agosto de 1973: Cindy Campbell faz uma festa de volta às aulas no Bronx e o irmão, DJ Kool Herc, estica os breaks em dois toca-discos. Essa noite é lembrada como o marco do nascimento do hip hop.\n\nFontes: NPR (2023), Smithsonian Magazine, Recording Academy, Rock & Roll Hall of Fame\n\n#hiphop #koolherc #bronx #historiadorap #rapvoz"
+}

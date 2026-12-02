@@ -1,0 +1,151 @@
+{
+ "id": "rv_mulheres_002",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "Cinco Grammys numa noite só",
+ "cenas": [
+  {
+   "fala": [
+    "Numa única noite, ela levou cinco Grammys para casa e mudou a história do hip-hop."
+   ],
+   "tts": [
+    "Numa única noite, ela levou cinco Grémis para casa e mudou a história do rip róp."
+   ],
+   "titulo": "5 GRAMMYS NUMA NOITE SÓ",
+   "imgs": [
+    "rv_mulheres_002/m2_01_cena_palco",
+    "rv_mulheres_002/m2_02_recorte_trofeus"
+   ]
+  },
+  {
+   "fala": [
+    "Ela é Lauryn Hill.",
+    "Antes da carreira solo, ela já tinha ficado conhecida como integrante dos Fugees."
+   ],
+   "tts": [
+    "Ela é Lórin Ril.",
+    "Antes da carreira solo, ela já tinha ficado conhecida como integrante dos Fudjís."
+   ],
+   "titulo": "LAURYN HILL",
+   "imgs": [
+    "rv_mulheres_002/m2_03_recorte_lauryn"
+   ]
+  },
+  {
+   "fala": [
+    "Com o grupo, ela já tinha ganhado Grammys, incluindo Melhor Álbum de Rap."
+   ],
+   "tts": [
+    "Com o grupo, ela já tinha ganhado Grémis, incluindo Melhor Álbum de Rép."
+   ],
+   "titulo": "COM OS FUGEES",
+   "imgs": [
+    "KIT:mulheres_no_mic/microfone_giz"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1998, lançou o primeiro álbum solo:",
+    "The Miseducation of Lauryn Hill.",
+    "O disco misturava rap, soul e R&B."
+   ],
+   "tts": [
+    "Em 1998, lançou o primeiro álbum solo:",
+    "De Misedjiukêichon óv Lórin Ril.",
+    "O disco misturava rép, soul e R&B."
+   ],
+   "titulo": "1998 · PRIMEIRO DISCO SOLO",
+   "imgs": [
+    "rv_mulheres_002/m2_04_cena_estudio",
+    "rv_mulheres_002/m2_05_recorte_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Na cerimônia de 24 de fevereiro de 1999, ela chegou com dez indicações, um recorde para uma mulher numa mesma noite."
+   ],
+   "tts": [
+    "Na cerimônia de 24 de fevereiro de 1999, ela chegou com dez indicações, um recorde para uma mulher numa mesma noite."
+   ],
+   "titulo": "24/02/1999 · 10 INDICAÇÕES",
+   "imgs": [
+    "rv_mulheres_002/m2_01_cena_palco"
+   ]
+  },
+  {
+   "fala": [
+    "Saiu com cinco prêmios, entre eles Artista Revelação, Melhor Álbum de R&B e o mais importante da noite, Álbum do Ano."
+   ],
+   "tts": [
+    "Saiu com cinco prêmios, entre eles Artista Revelação, Melhor Álbum de R&B e o mais importante da noite, Álbum do Ano."
+   ],
+   "titulo": "5 PRÊMIOS",
+   "imgs": [
+    "rv_mulheres_002/m2_02_recorte_trofeus",
+    "rv_mulheres_002/m2_06_recorte_envelope"
+   ]
+  },
+  {
+   "fala": [
+    "Foi a primeira vez que um álbum de hip-hop venceu Álbum do Ano."
+   ],
+   "tts": [
+    "Foi a primeira vez que um álbum de rip róp venceu Álbum do Ano."
+   ],
+   "titulo": "1º ÁLBUM DE HIP-HOP NO TOPO",
+   "imgs": [
+    "rv_mulheres_002/m2_06_recorte_envelope"
+   ]
+  },
+  {
+   "fala": [
+    "E Lauryn se tornou a primeira mulher a ganhar cinco Grammys numa única cerimônia."
+   ],
+   "tts": [
+    "E Lórin se tornou a primeira mulher a ganhar cinco Grémis numa única cerimônia."
+   ],
+   "titulo": "1ª MULHER COM 5 NUMA NOITE",
+   "imgs": [
+    "rv_mulheres_002/m2_03_recorte_lauryn"
+   ]
+  },
+  {
+   "fala": [
+    "No discurso do prêmio principal, ela fez questão de lembrar que aquilo era música hip-hop."
+   ],
+   "tts": [
+    "No discurso do prêmio principal, ela fez questão de lembrar que aquilo era música rip róp."
+   ],
+   "titulo": "\"ISSO É HIP-HOP\"",
+   "imgs": [
+    "rv_mulheres_002/m2_01_cena_palco"
+   ]
+  },
+  {
+   "fala": [
+    "Mais de vinte e cinco anos depois, essa noite segue lembrada como um dos momentos mais importantes da história do gênero."
+   ],
+   "tts": [
+    "Mais de vinte e cinco anos depois, essa noite segue lembrada como um dos momentos mais importantes da história do gênero."
+   ],
+   "titulo": "+25 ANOS DEPOIS",
+   "imgs": [
+    "KIT:mulheres_no_mic/linha_tempo_giz"
+   ]
+  },
+  {
+   "fala": [
+    "E pra você, qual mulher do rap merecia uma noite assim hoje?"
+   ],
+   "tts": [
+    "E pra você, qual mulher do rép merecia uma noite assim hoje?"
+   ],
+   "titulo": "QUEM MERECIA UMA NOITE ASSIM?",
+   "imgs": [
+    "KIT:mulheres_no_mic/linha_tempo_giz"
+   ]
+  }
+ ],
+ "post": "24/02/1999: Lauryn Hill ganhou 5 Grammys numa noite com The Miseducation of Lauryn Hill. Foi o primeiro álbum de hip-hop a vencer Álbum do Ano.\nFontes: Recording Academy (grammy.com), XXL, Black America Web, American Songwriter.\n#laurynhill #mulheresnorap #hiphop #grammy #rapvoz"
+}

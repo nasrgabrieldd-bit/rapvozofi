@@ -1,0 +1,327 @@
+{
+ "id": "yt_018",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "titulo_video": "A história dos sons do rap: Amen break, 808, MPC, scratch, beatbox e o processo de 1991",
+ "gancho": "Sete segundos de bateria que mudaram a música",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Sete segundos de bateria, gravados em 1969 como lado B de um compacto, viraram um dos trechos mais sampleados da história da música.",
+    "E quem tocou nunca recebeu direitos por isso."
+   ],
+   "tts": [
+    "Sete segundos de bateria, gravados em 1969 como lado B de um compacto, viraram um dos trechos mais sempleados da história da música.",
+    "E quem tocou nunca recebeu direitos por isso."
+   ],
+   "titulo": "SETE SEGUNDOS",
+   "imgs": [
+    "rv_sabia_011/c05_onda"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente conta de onde vieram os sons que formam uma batida de rap: o sample, as máquinas, o scratch, o beatbox, e o caminho até o boom bap e o trap."
+   ],
+   "tts": [
+    "Neste vídeo, a gente conta de onde vieram os sons que formam uma batida de rép: o sêmpou, as máquinas, o scrétch, o bít bócs, e o caminho até o búm bép e o tréap."
+   ],
+   "titulo": "A HISTÓRIA DOS SONS",
+   "imgs": [
+    "rv_sabia_011/c06_quebracabeca",
+    "rv_sabia_012/c01_mpc"
+   ]
+  },
+  {
+   "capitulo": "O sample",
+   "fala": [
+    "A música era Amen, Brother, do grupo The Winstons, lado B do sucesso Color Him Father, de 1969.",
+    "O trecho de bateria, tocado por Gregory Coleman, ficou conhecido como Amen break."
+   ],
+   "tts": [
+    "A música era Êimen, Bráder, do grupo De Uínstons, lado B do sucesso Cólor Rim Fáder, de 1969.",
+    "O trecho de bateria, tocado por Grégori Côulman, ficou conhecido como Amen brêic."
+   ],
+   "titulo": "1969 · AMEN, BROTHER",
+   "imgs": [
+    "rv_sabia_011/c03_vinis",
+    "rv_sabia_011/c05_onda"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Nem Coleman nem o líder da banda, Richard Spencer, dono dos direitos, receberam pelo uso do trecho.",
+    "Em 2015, uma campanha de financiamento coletivo, criada por um DJ britânico, arrecadou dinheiro para Spencer."
+   ],
+   "tts": [
+    "Nem Coleman nem o líder da banda, Ríchard Spéncer, dono dos direitos, receberam pelo uso do trecho.",
+    "Em 2015, uma campanha de financiamento coletivo, criada por um di-djêi britânico, arrecadou dinheiro para Spencer."
+   ],
+   "titulo": "SEM DIREITOS",
+   "imgs": [
+    "rv_sabia_011/c01_tesoura",
+    "rv_sabia_011/c03_vinis"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Sample é isso: um trecho de outra gravação usado como matéria-prima de uma música nova.",
+    "No começo, os DJs repetiam esses trechos direto no vinil.",
+    "Depois, vieram as máquinas."
+   ],
+   "tts": [
+    "Sêmpou é isso: um trecho de outra gravação usado como matéria-prima de uma música nova.",
+    "No começo, os di-djêi repetiam esses trechos direto no vinil.",
+    "Depois, vieram as máquinas."
+   ],
+   "titulo": "RECORTAR E REPETIR",
+   "imgs": [
+    "rv_sabia_011/c02_sampler",
+    "rv_sabia_011/c06_quebracabeca"
+   ]
+  },
+  {
+   "capitulo": "As máquinas",
+   "fala": [
+    "Em 1980, a Roland lançou a bateria eletrônica TR-808.",
+    "Foi um fracasso de vendas: saiu de linha em 1983, depois de cerca de 12 mil unidades."
+   ],
+   "tts": [
+    "Em 1980, a Rôland lançou a bateria eletrônica tê érre oito zero oito.",
+    "Foi um fracasso de vendas: saiu de linha em 1983, depois de cerca de 12 mil unidades."
+   ],
+   "titulo": "1980 · A 808",
+   "imgs": [
+    "rv_sabia_012/c03_caixa808"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Mas, vendida barato em lojas de usados, a 808 caiu nas mãos de produtores.",
+    "Em 1982, ela apareceu em Planet Rock e em Sexual Healing, de Marvin Gaye.",
+    "O grave longo da 808 virou assinatura de um som inteiro."
+   ],
+   "tts": [
+    "Mas, vendida barato em lojas de usados, a oito zero oito caiu nas mãos de produtores.",
+    "Em 1982, ela apareceu em Plânet Róck e em Séksual Ríling, de Márvin Guêi.",
+    "O grave longo da oito zero oito virou assinatura de um som inteiro."
+   ],
+   "titulo": "1982 · PLANET ROCK",
+   "imgs": [
+    "rv_sabia_012/c03_caixa808",
+    "rv_sabia_012/c05_onda"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 1988, a Akai lançou a MPC60, criada pelo engenheiro americano Roger Linn.",
+    "Era uma máquina com dezesseis botões que gravava trechos e montava a sequência da batida.",
+    "A MPC virou símbolo dos produtores de rap."
+   ],
+   "tts": [
+    "Em 1988, a Acái lançou a eme pê cê sessenta, criada pelo engenheiro americano Rôdjer Lín.",
+    "Era uma máquina com dezesseis botões que gravava trechos e montava a sequência da batida.",
+    "A eme pê cê virou símbolo dos produtores de rép."
+   ],
+   "titulo": "1988 · A MPC",
+   "imgs": [
+    "rv_sabia_012/c01_mpc",
+    "rv_sabia_011/c02_sampler"
+   ]
+  },
+  {
+   "capitulo": "O scratch",
+   "fala": [
+    "O scratch tem uma origem doméstica.",
+    "Por volta de 1975, no Bronx, o jovem Theodore Livingston treinava no quarto quando a mãe reclamou do volume.",
+    "Segurando o disco, ele mexeu o vinil para frente e para trás e gostou do som."
+   ],
+   "tts": [
+    "O scrétch tem uma origem doméstica.",
+    "Por volta de 1975, no Bronx, o jovem Tíodor Líving-ston treinava no quarto quando a mãe reclamou do volume.",
+    "Segurando o dísco, ele mexeu o vinil para frente e para trás e gostou do som."
+   ],
+   "titulo": "UM QUARTO NO BRONX",
+   "imgs": [
+    "rv_sabia_008/c05_theodore",
+    "rv_sabia_008/c03_tocadiscos"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Ele passou a treinar aquilo de propósito e ficou conhecido como Grand Wizzard Theodore, apontado como inventor do scratch.",
+    "Hoje há campeonatos em que o toca-discos é tocado como instrumento."
+   ],
+   "tts": [
+    "Ele passou a treinar aquilo de propósito e ficou conhecido como Grând Uízard Tíodor, apontado como inventor do scrétch.",
+    "Hoje há campeonatos em que o toca-discos é tocado como instrumento."
+   ],
+   "titulo": "GRAND WIZZARD THEODORE",
+   "imgs": [
+    "rv_sabia_008/c01_mao",
+    "rv_sabia_008/c06_lampada"
+   ]
+  },
+  {
+   "capitulo": "O beatbox",
+   "fala": [
+    "Fazer percussão com a voz é coisa antiga.",
+    "Mas o nome beatbox vem das baterias eletrônicas do começo dos anos 80.",
+    "Nas ruas de Nova York, quem não tinha dinheiro para a máquina fazia a batida com a boca."
+   ],
+   "tts": [
+    "Fazer percussão com a voz é coisa antiga.",
+    "Mas o nome bít bócs vem das baterias eletrônicas do começo dos anos 80.",
+    "Nás ruas de Nova York, quem não tinha dinheiro para a máquina fazia a batida com a boca."
+   ],
+   "titulo": "A BATERIA HUMANA",
+   "imgs": [
+    "rv_sabia_006/c05_microfone"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Um dos pioneiros foi Doug E.",
+    "Fresh, conhecido como o beatbox humano original.",
+    "Em 1985, ele lançou The Show, com MC Ricky D, que depois virou Slick Rick.",
+    "A faixa tem beatbox do começo ao fim."
+   ],
+   "tts": [
+    "Um dos pioneiros foi Doug E.",
+    "Fresh, conhecido como o bít bócs humano original.",
+    "Em 1985, ele lançou De Chôu, com emecê Ríki Dí, que depois virou Slíck Ríck.",
+    "A faixa tem bít bócs do começo ao fim."
+   ],
+   "titulo": "1985 · THE SHOW",
+   "imgs": [
+    "rv_sabia_006/c01_boca",
+    "rv_sabia_006/c03_bateria"
+   ]
+  },
+  {
+   "capitulo": "A lei",
+   "fala": [
+    "Em 1991, o uso de samples foi parar no tribunal.",
+    "Biz Markie usou, sem autorização, um trecho de Alone Again, de Gilbert O'Sullivan.",
+    "O juiz Kevin Duffy decidiu a favor do compositor."
+   ],
+   "tts": [
+    "Em 1991, o uso de samples foi parar no tribunal.",
+    "Bíz Márqui usou, sem autorização, um trecho de Alôun Aguén, de Guílbert ôu Sâlivan.",
+    "O juiz Kévin Dâfi decidiu a favor do compositor."
+   ],
+   "titulo": "1991 · O PROCESSO",
+   "imgs": [
+    "rv_sabia_011/c04_cena",
+    "rv_sabia_011/c01_tesoura"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O caso mudou a indústria: desde então, usar um sample exige autorização de quem tem os direitos.",
+    "O disco seguinte de Biz Markie se chamou All Samples Cleared, ou seja, todos os samples liberados."
+   ],
+   "tts": [
+    "O caso mudou a indústria: desde então, usar um sêmpou exige autorização de quem tem os direitos.",
+    "O dísco seguinte de Bíz Márqui se chamou Ól Sémpols Clíerd, ou seja, todos os samples liberados."
+   ],
+   "titulo": "ALL SAMPLES CLEARED",
+   "imgs": [
+    "rv_sabia_011/c06_quebracabeca",
+    "rv_sabia_011/c02_sampler"
+   ]
+  },
+  {
+   "capitulo": "Dois estilos",
+   "fala": [
+    "Com essas ferramentas, surgiram estilos diferentes.",
+    "O boom bap, de bumbo e caixa marcados e samples de discos antigos, marcou o rap de Nova York nos anos 80 e 90.",
+    "O trap ganhou força em Atlanta, nos anos 2000, puxado pelo grave da 808."
+   ],
+   "tts": [
+    "Com essas ferramentas, surgiram estilos diferentes.",
+    "O búm bép, de bumbo e caixa marcados e samples de discos antigos, marcou o rép de Nova York nos anos 80 e 90.",
+    "O tréap ganhou força em Atlânta, nos anos 2000, puxado pelo grave da oito zero oito."
+   ],
+   "titulo": "BOOM BAP E TRAP",
+   "imgs": [
+    "rv_sabia_012/c04_cena",
+    "rv_sabia_012/c06_fone"
+   ]
+  },
+  {
+   "capitulo": "No Brasil",
+   "fala": [
+    "No Brasil, a história se repete.",
+    "Segundo a Nova Brasil FM, Triunfo, de Emicida, nasceu de experiências com samples de jazz numa MPC60.",
+    "E AmarElo usa, com autorização, um trecho de Sujeito de Sorte, de Belchior."
+   ],
+   "tts": [
+    "No Brasil, a história se repete.",
+    "Segundo a Nova Brasil FM, Triunfo, de Emicida, nasceu de experiências com samples de jazz numa eme pê cê sessenta.",
+    "E Amarelo usa, com autorização, um trecho de Sujeito de Sorte, de Belquiór."
+   ],
+   "titulo": "DO MPC AO BELCHIOR",
+   "imgs": [
+    "rv_sabia_011/c03_vinis",
+    "rv_sabia_012/c02_notebook"
+   ]
+  },
+  {
+   "capitulo": "Peça por peça",
+   "fala": [
+    "Um lado B esquecido, uma máquina que fracassou, uma bronca de mãe e um processo na Justiça: cada som de uma batida de rap carrega uma história."
+   ],
+   "tts": [
+    "Um lado B esquecido, uma máquina que fracassou, uma bronca de mãe e um processo na Justiça: cada som de uma batida de rép carrega uma história."
+   ],
+   "titulo": "UMA BATIDA, VÁRIAS HISTÓRIAS",
+   "imgs": [
+    "rv_sabia_011/c06_quebracabeca",
+    "rv_sabia_012/c05_onda"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E pra você, qual desses sons não pode faltar numa batida?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "E pra você, qual desses sons não pode faltar numa batida?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_sabia_012/c06_fone",
+    "rv_sabia_011/c03_vinis"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Amen break: BBC News; NPR; Wikipedia (Amen break); Mixmag; WFAE",
+  "TR-808 e MPC60: Smithsonian Magazine; MusicTech; Sound On Sound; Red Bull Music Academy; Wikipedia",
+  "Scratch e beatbox: NPR; Britannica; Red Bull Music Academy; Rolling Stone",
+  "Grand Upright v. Warner (1991): Cambridge University Press (Popular Music); Hastings Law Journal; Wikipedia",
+  "Brasil: Nova Brasil FM; GRAMMY.com (AmarElo)"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "7 SEGUNDOS",
+   "QUE MUDARAM",
+   "A MÚSICA"
+  ],
+  "img": "rv_sabia_012/c03_caixa808"
+ }
+}

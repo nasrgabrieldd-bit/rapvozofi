@@ -1,0 +1,136 @@
+{
+ "id": "rv_raiz_014",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Ele misturou samba e rap quando ninguém fazia isso",
+ "cenas": [
+  {
+   "fala": [
+    "Um rapper de Heliópolis misturou samba e rap quando quase ninguém fazia isso."
+   ],
+   "tts": [
+    "Um répper de Heliópolis misturou samba e rép quando quase ninguém fazia isso."
+   ],
+   "titulo": "SAMBA COM RAP",
+   "imgs": [
+    "rv_raiz_014/c02_pandeiro"
+   ]
+  },
+  {
+   "fala": [
+    "É Rappin' Hood, nascido Antônio Luiz Júnior, em 1971, no bairro de Heliópolis, em São Paulo."
+   ],
+   "tts": [
+    "É Rappin' Hood, nascido Antônio Luiz Júnior, em 1971, no bairro de Heliópolis, em São Paulo."
+   ],
+   "titulo": "RAPPIN' HOOD",
+   "imgs": [
+    "rv_raiz_014/c01_hood"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1992, ele formou a Posse Mente Zulu, com Johnny MC e DJ Akeen."
+   ],
+   "tts": [
+    "Em 1992, ele formou a Posse Mente Zulu, com Johnny emecê e di-djêi Akeen."
+   ],
+   "titulo": "POSSE MENTE ZULU · 1992",
+   "imgs": [
+    "rv_raiz_014/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "No mesmo ano, o grupo lançou Sou Negrão, um rap com levada de samba que virou um dos grandes sucessos do começo do rap nacional."
+   ],
+   "tts": [
+    "No mesmo ano, o grupo lançou Sou Negrão, um rép com levada de samba que virou um dos grandes sucessos do começo do rép nacional."
+   ],
+   "titulo": "SOU NEGRÃO",
+   "imgs": [
+    "rv_raiz_014/c04_cavaquinho"
+   ]
+  },
+  {
+   "fala": [
+    "A letra presta homenagem a artistas negros da música brasileira.",
+    "Anos depois, a faixa ganhou nova versão com a sambista Leci Brandão."
+   ],
+   "tts": [
+    "A letra presta homenagem a artistas negros da música brasileira.",
+    "Anos depois, a faixa ganhou nova versão com a sambista Leci Brandão."
+   ],
+   "titulo": "UMA HOMENAGEM",
+   "imgs": [
+    "rv_raiz_014/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2001, ele saiu do grupo e lançou o primeiro disco solo, Sujeito Homem, elogiado pela mistura de rap e samba."
+   ],
+   "tts": [
+    "Em 2001, ele saiu do grupo e lançou o primeiro dísco solo, Sujeito Homem, elogiado pela mistura de rép e samba."
+   ],
+   "titulo": "SUJEITO HOMEM · 2001",
+   "imgs": [
+    "rv_raiz_014/c06_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2005, veio Sujeito Homem 2, com participações de Caetano Veloso, Jair Rodrigues e Arlindo Cruz."
+   ],
+   "tts": [
+    "Em 2005, veio Sujeito Homem 2, com participações de Caetano Velôso, Jair Rodrigues e Arlindo Cruz."
+   ],
+   "titulo": "O VOLUME 2",
+   "imgs": [
+    "rv_raiz_014/c02_pandeiro",
+    "rv_raiz_014/c04_cavaquinho"
+   ]
+  },
+  {
+   "fala": [
+    "Ele ajudou a mostrar que o rap brasileiro podia ter cara própria, com pandeiro, cavaquinho e roda de samba."
+   ],
+   "tts": [
+    "Ele ajudou a mostrar que o rép brasileiro podia ter cara própria, com pandeiro, cavaquinho e roda de samba."
+   ],
+   "titulo": "PANDEIRO E MIC",
+   "imgs": [
+    "rv_raiz_014/c02_pandeiro",
+    "rv_raiz_014/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Rappin' Hood também apresentou programas de TV sobre a cultura de rua e segue na ativa há mais de trinta anos."
+   ],
+   "tts": [
+    "Rappin' Hood também apresentou programas de TV sobre a cultura de rua e segue na ativa há mais de trinta anos."
+   ],
+   "titulo": "NA TV",
+   "imgs": [
+    "rv_raiz_014/c01_hood",
+    "rv_raiz_014/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Você conhece Sou Negrão?"
+   ],
+   "tts": [
+    "Você conhece Sou Negrão?"
+   ],
+   "titulo": "VOCÊ CONHECE?",
+   "imgs": [
+    "rv_raiz_014/c01_hood"
+   ]
+  }
+ ],
+ "post": "Rappin' Hood (Antônio Luiz Júnior), de Heliópolis (SP), formou a Posse Mente Zulu em 1992 e lançou Sou Negrão, mistura de rap e samba regravada depois com Leci Brandão. Solo, lançou Sujeito Homem (2001) e Sujeito Homem 2 (2005), com Caetano Veloso, Jair Rodrigues e Arlindo Cruz.\nFontes: Wikipedia (Rappin' Hood), Folha de S.Paulo, Carta Capital, Africa Is a Country.\n#rappinhood #sambarap #possementezulu #rapnacional #raiz #rapvoz"
+}

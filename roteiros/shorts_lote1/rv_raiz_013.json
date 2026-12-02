@@ -1,0 +1,136 @@
+{
+ "id": "rv_raiz_013",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Nos anos 90, o hip-hop de SP se organizou em posses",
+ "cenas": [
+  {
+   "fala": [
+    "Nos anos 90, os jovens do hip-hop de São Paulo criaram suas próprias organizações: as posses."
+   ],
+   "tts": [
+    "Nos anos 90, os jovens do rip róp de São Paulo criaram suas próprias organizações: as posses."
+   ],
+   "titulo": "O HIP-HOP SE ORGANIZOU",
+   "imgs": [
+    "rv_raiz_013/c06_maos"
+   ]
+  },
+  {
+   "fala": [
+    "Posse era um coletivo de bairro que reunia MCs, DJs, dançarinos e grafiteiros, com reunião, estudo e ação na comunidade."
+   ],
+   "tts": [
+    "Posse era um coletivo de bairro que reunia emecês, di-djêi, dançarinos e grafiteiros, com reunião, estudo e ação na comunidade."
+   ],
+   "titulo": "O QUE ERA UMA POSSE",
+   "imgs": [
+    "rv_raiz_013/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Uma das primeiras foi o Sindicato Negro, formado em 1988 por rappers que se encontravam na Praça Roosevelt, no centro."
+   ],
+   "tts": [
+    "Uma das primeiras foi o Sindicato Negro, formado em 1988 por répers que se encontravam na Praça Roosevelt, no centro."
+   ],
+   "titulo": "SINDICATO NEGRO · 1988",
+   "imgs": [
+    "rv_raiz_013/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A ideia vinha da Zulu Nation, organização criada nos Estados Unidos por Afrika Bambaataa para trocar a violência das gangues pela cultura."
+   ],
+   "tts": [
+    "A ideia vinha da Zúlu Nêichon, organização criada nos Estados Unidos por África Bambatá para trocar a violência das gangues pela cultura."
+   ],
+   "titulo": "INSPIRAÇÃO NA ZULU NATION",
+   "imgs": [
+    "rv_raiz_013/c04_megafone"
+   ]
+  },
+  {
+   "fala": [
+    "As posses faziam fanzines, debates, oficinas e palestras sobre racismo, drogas e violência, muitas vezes dentro de escolas."
+   ],
+   "tts": [
+    "As posses faziam fanzines, debates, oficinas e palestras sobre racismo, drogas e violência, muitas vezes dentro de escolas."
+   ],
+   "titulo": "ZINES E PALESTRAS",
+   "imgs": [
+    "rv_raiz_013/c03_zine"
+   ]
+  },
+  {
+   "fala": [
+    "No começo dos anos 90, a Secretaria de Educação de São Paulo, comandada por Paulo Freire, abriu espaço para o hip-hop nas escolas públicas."
+   ],
+   "tts": [
+    "No começo dos anos 90, a Secretaria de Educação de São Paulo, comandada por Paulo Freire, abriu espaço para o rip róp nas escolas públicas."
+   ],
+   "titulo": "PAULO FREIRE",
+   "imgs": [
+    "rv_raiz_013/c05_livros"
+   ]
+  },
+  {
+   "fala": [
+    "Muitos grupos nasceram assim.",
+    "A Posse Mente Zulu, de 1992, revelou o rapper Rappin' Hood."
+   ],
+   "tts": [
+    "Muitos grupos nasceram assim.",
+    "A Posse Mente Zulu, de 1992, revelou o répper Rappin' Hood."
+   ],
+   "titulo": "POSSE MENTE ZULU",
+   "imgs": [
+    "rv_raiz_013/c04_megafone",
+    "rv_raiz_013/c06_maos"
+   ]
+  },
+  {
+   "fala": [
+    "Outras posses, como a Hausa, de São Bernardo do Campo, e a Aliança Negra, também marcaram época."
+   ],
+   "tts": [
+    "Outras posses, como a Hausa, de São Bernardo do Campo, e a Aliança Negra, também marcaram época."
+   ],
+   "titulo": "HAUSA, ALIANÇA NEGRA",
+   "imgs": [
+    "rv_raiz_013/c02_cena",
+    "rv_raiz_013/c03_zine"
+   ]
+  },
+  {
+   "fala": [
+    "Foi nas posses que muita gente aprendeu que o hip-hop era cultura, educação e organização, não só música."
+   ],
+   "tts": [
+    "Foi nas posses que muita gente aprendeu que o rip róp era cultura, educação e organização, não só música."
+   ],
+   "titulo": "A BASE DO MOVIMENTO",
+   "imgs": [
+    "rv_raiz_013/c06_maos",
+    "rv_raiz_013/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Tinha posse no seu bairro?"
+   ],
+   "tts": [
+    "Tinha posse no seu bairro?"
+   ],
+   "titulo": "NO SEU BAIRRO",
+   "imgs": [
+    "rv_raiz_013/c06_maos"
+   ]
+  }
+ ],
+ "post": "As posses eram coletivos de bairro do hip-hop paulista, com MCs, DJs, b-boys e grafiteiros. O Sindicato Negro (1988, Praça Roosevelt) é apontado como uma das primeiras. Inspiradas na Zulu Nation, faziam zines, debates e oficinas; com Paulo Freire na Secretaria de Educação, o hip-hop entrou nas escolas.\nFontes: Revista Aurora (PUC-SP), Wikipedia (Brazilian hip hop), USP, UFC.\n#posses #hiphopbrasil #sindicatonegro #zulunation #raiz #rapvoz"
+}

@@ -1,0 +1,344 @@
+{
+ "id": "yt_004",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "titulo_video": "Antes do rap nacional: Black Rio, Chic Show, rádio e o primeiro disco",
+ "gancho": "Os bailes que a ditadura vigiava e o rap que nasceu deles",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Dezessete de julho de 1976.",
+    "O Jornal do Brasil publica quatro páginas sobre os bailes de soul dos subúrbios do Rio.",
+    "A reportagem chamou a atenção do público e também da polícia política da ditadura."
+   ],
+   "tts": [
+    "Dezessete de julho de 1976.",
+    "O Jornal do Brasil publica quatro páginas sobre os bailes de sôul dos subúrbios do Rio.",
+    "A reportagem chamou a atenção do público e também da polícia política da ditadura."
+   ],
+   "titulo": "17 DE JULHO DE 1976",
+   "imgs": [
+    "rv_raiz_009/c06_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente volta ao tempo antes do rap nacional: os bailes black, as primeiras gravações com voz falada, o rádio e o disco que abriu a porta em 1988."
+   ],
+   "tts": [
+    "Neste vídeo, a gente volta ao tempo antes do rép nacional: os bailes black, as primeiras gravações com voz falada, o rádio e o dísco que abriu a porta em 1988."
+   ],
+   "titulo": "ANTES DO RAP NACIONAL",
+   "imgs": [
+    "rv_raiz_009/c01_cena",
+    "rv_raiz_012/c02_radio"
+   ]
+  },
+  {
+   "capitulo": "Black Rio",
+   "fala": [
+    "A reportagem era de Lena Frias, uma das poucas jornalistas negras do Jornal do Brasil, e tinha um título forte:",
+    "Black Rio, o orgulho importado de ser negro no Brasil.",
+    "O nome pegou e virou o nome do movimento."
+   ],
+   "tts": [
+    "A reportagem era de Lena Frias, uma das poucas jornalistas negras do Jornal do Brasil, e tinha um título forte:",
+    "Bléc Rio, o orgulho importado de ser negro no Brasil.",
+    "O nome pegou e virou o nome do movimento."
+   ],
+   "titulo": "O ORGULHO DE SER NEGRO",
+   "imgs": [
+    "rv_raiz_009/c06_cena",
+    "rv_raiz_009/c02_cabelo"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Documentos da época mostram que os bailes de soul passaram a ser vigiados pelo DOPS.",
+    "Segundo a pesquisa do historiador Lucas Pedretti, publicada pelo Arquivo Nacional, um dos temores era que os bailes virassem um braço dos Panteras Negras no Brasil."
+   ],
+   "tts": [
+    "Documentos da época mostram que os bailes de sôul passaram a ser vigiados pelo Dóps.",
+    "Segundo a pesquisa do historiador Lucas Pedretti, publicada pelo Arquivo Nacional, um dos temores era que os bailes virassem um braço dos Panteras Negras no Brasil."
+   ],
+   "titulo": "NA MIRA DO DOPS",
+   "imgs": [
+    "KIT:raiz/carimbo_arquivo",
+    "rv_raiz_009/c04_caixas"
+   ]
+  },
+  {
+   "capitulo": "São Paulo",
+   "fala": [
+    "Em São Paulo, o nome mais lembrado é o da Chic Show, de Luizão.",
+    "Os bailes começaram na Vila Madalena, passaram pela Barra Funda e se firmaram no ginásio do Palmeiras."
+   ],
+   "tts": [
+    "Em São Paulo, o nome mais lembrado é o da Chíque Chou, de Luizão.",
+    "Os bailes começaram na Vila Madalena, passaram pela Barra Funda e se firmaram no ginásio do Palmeiras."
+   ],
+   "titulo": "CHIC SHOW",
+   "imgs": [
+    "rv_raiz_009/c04_caixas"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No documentário sobre a Chic Show, Luizão descreve o Palmeiras daquela época como um clube quase proibido para negros.",
+    "Nos bailes, o salão era deles: sapato engraxado, roupa caprichada e cabelo black."
+   ],
+   "tts": [
+    "No documentário sobre a Chíque Chou, Luizão descreve o Palmeiras daquela época como um clube quase proibido para negros.",
+    "Nos bailes, o salão era deles: sapato engraxado, roupa caprichada e cabelo black."
+   ],
+   "titulo": "QUASE PROIBIDO PARA NEGROS",
+   "imgs": [
+    "rv_raiz_009/c05_sapato",
+    "rv_raiz_009/c02_cabelo"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O auge veio em 11 de novembro de 1978, quando a Chic Show levou James Brown ao ginásio do Palmeiras.",
+    "Outras equipes de som também marcaram época, como a Zimbabwe e a Cascata."
+   ],
+   "tts": [
+    "O auge veio em 11 de novembro de 1978, quando a Chíque Chou levou Djêims Bráun ao ginásio do Palmeiras.",
+    "Outras equipes de som também marcaram época, como a Zimbábue e a Cascata."
+   ],
+   "titulo": "11 DE NOVEMBRO DE 1978",
+   "imgs": [
+    "rv_raiz_009/c03_vinil",
+    "rv_raiz_009/c04_caixas"
+   ]
+  },
+  {
+   "capitulo": "A voz falada",
+   "fala": [
+    "Enquanto isso, a música brasileira já brincava com a voz falada.",
+    "Em 1964, Jair Rodrigues gravou Deixa Isso Pra Lá, com mais versos falados do que cantados.",
+    "Por isso, muita gente aponta a faixa como um primeiro rap brasileiro, antes mesmo de o gênero ter esse nome."
+   ],
+   "tts": [
+    "Enquanto isso, a música brasileira já brincava com a voz falada.",
+    "Em 1964, Jair Rodrigues gravou Deixa Isso Pra Lá, com mais versos falados do que cantados.",
+    "Por isso, muita gente aponta a faixa como um primeiro rép brasileiro, antes mesmo de o gênero ter esse nome."
+   ],
+   "titulo": "1964 · DEIXA ISSO PRA LÁ",
+   "imgs": [
+    "rv_raiz_012/c06_fita",
+    "rv_raiz_003/r3_02_recorte_radio"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 1980, o ator e apresentador Miele gravou o Melô do Tagarela, uma versão em português de Rapper's Delight, o sucesso do Sugarhill Gang lançado um ano antes.",
+    "Para muitos DJs, essa é a primeira gravação de rap feita no Brasil."
+   ],
+   "tts": [
+    "Em 1980, o ator e apresentador Miéle gravou o Melô do Tagarela, uma versão em português de Répers Dilait, o sucesso do Chúgar Ril Guéng lançado um ano antes.",
+    "Para muitos di-djêi, essa é a primeira gravação de rép feita no Brasil."
+   ],
+   "titulo": "1980 · MELÔ DO TAGARELA",
+   "imgs": [
+    "rv_raiz_009/c03_vinil",
+    "rv_raiz_012/c02_radio"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Nos bailes, as músicas americanas ganhavam apelidos e versões em português, os chamados melôs.",
+    "Segundo relatos reunidos em pesquisa da USP, os primeiros discos de rap brasileiros saíram justamente das grandes equipes de baile."
+   ],
+   "tts": [
+    "Nos bailes, as músicas americanas ganhavam apelidos e versões em português, os chamados melôs.",
+    "Segundo relatos reunidos em pesquisa da u ésse pê, os primeiros discos de rép brasileiros saíram justamente das grandes equipes de baile."
+   ],
+   "titulo": "OS MELÔS DOS BAILES",
+   "imgs": [
+    "rv_raiz_009/c06_cena",
+    "rv_raiz_009/c03_vinil"
+   ]
+  },
+  {
+   "capitulo": "A estação",
+   "fala": [
+    "Em meados dos anos 80, o vão livre da estação São Bento do metrô, no centro de São Paulo, virou ponto de encontro de quem dançava break e rimava.",
+    "Dali saiu a turma que ia gravar o primeiro disco."
+   ],
+   "tts": [
+    "Em meados dos anos 80, o vão livre da estação São Bento do metrô, no centro de São Paulo, virou ponto de encontro de quem dançava brêic e rimava.",
+    "Dali saiu a turma que ia gravar o primeiro dísco."
+   ],
+   "titulo": "SÃO BENTO",
+   "imgs": [
+    "rv_raiz_003/r3_01_cena_estacao",
+    "rv_raiz_003/r3_07_cena_centro"
+   ]
+  },
+  {
+   "capitulo": "O rádio",
+   "fala": [
+    "Antes da internet, o rap circulava pelo rádio.",
+    "O Movimento de Rua, do DJ Natanael Valêncio, na Rádio Imprensa, em São Paulo, é apontado como o primeiro programa inteiramente dedicado ao rap no país."
+   ],
+   "tts": [
+    "Antes da internet, o rép circulava pelo rádio.",
+    "O Movimento de Rua, do di-djêi Natanael Valêncio, na Rádio Imprensa, em São Paulo, é apontado como o primeiro programa inteiramente dedicado ao rép no país."
+   ],
+   "titulo": "MOVIMENTO DE RUA",
+   "imgs": [
+    "rv_raiz_012/c03_microfone"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Muita gente gravava os programas em fita cassete para ouvir de novo e passar aos amigos.",
+    "Mais tarde, o Espaço Rap, da 105 FM, virou um dos programas mais conhecidos do gênero."
+   ],
+   "tts": [
+    "Muita gente gravava os programas em fita cassete para ouvir de novo e passar aos amigos.",
+    "Mais tarde, o Espaço Rép, da cento e cinco éfe-ême, virou um dos programas mais conhecidos do gênero."
+   ],
+   "titulo": "GRAVADO EM FITA",
+   "imgs": [
+    "rv_raiz_012/c06_fita",
+    "rv_raiz_012/c04_torre"
+   ]
+  },
+  {
+   "capitulo": "O primeiro disco",
+   "fala": [
+    "Em 1988, chegou às lojas Hip-Hop Cultura de Rua, lembrado como o primeiro disco dedicado inteiramente ao rap no Brasil.",
+    "Eram oito faixas, com Thaíde e DJ Hum, MC Jack, Código 13 e O Credo."
+   ],
+   "tts": [
+    "Em 1988, chegou às lojas Hip-Hop Cultura de Rua, lembrado como o primeiro dísco dedicado inteiramente ao rép no Brasil.",
+    "Eram oito faixas, com Thaíde e di-djêi Rum, emecê Djék, Código 13 e O Credo."
+   ],
+   "titulo": "1988 · CULTURA DE RUA",
+   "imgs": [
+    "rv_raiz_003/r3_03_recorte_lp"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em entrevista à Agência Brasil, MC Who, do Credo, contou que tudo começou quando um diretor da gravadora Eldorado viu o grupo na capa de um jornal e perguntou se ele era um poeta da rua."
+   ],
+   "tts": [
+    "Em entrevista à Agência Brasil, emecê Rú, do Credo, contou que tudo começou quando um diretor da gravadora Eldorado viu o grupo na capa de um jornal e perguntou se ele era um poeta da rua."
+   ],
+   "titulo": "POETA DA RUA",
+   "imgs": [
+    "rv_raiz_003/r3_04_recorte_dupla",
+    "rv_raiz_003/r3_05_recorte_microfone"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Do disco saiu Corpo Fechado, de Thaíde e DJ Hum, até hoje lembrada como um clássico do rap nacional."
+   ],
+   "tts": [
+    "Do dísco saiu Corpo Fechado, de Thaíde e di-djêi Rum, até hoje lembrada como um clássico do rép nacional."
+   ],
+   "titulo": "CORPO FECHADO",
+   "imgs": [
+    "rv_raiz_003/r3_05_recorte_microfone",
+    "rv_raiz_003/r3_04_recorte_dupla"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Logo depois, a Zimbabwe, a equipe que tinha nascido nos bailes, lançou pelo próprio selo a coletânea Consciência Black.",
+    "Nela estavam as duas primeiras músicas gravadas pelos Racionais MC's:",
+    "Pânico na Zona Sul e Tempos Difíceis."
+   ],
+   "tts": [
+    "Logo depois, a Zimbábue, a equipe que tinha nascido nos bailes, lançou pelo próprio selo a coletânea Consciência Bléc.",
+    "Nela estavam as duas primeiras músicas gravadas pelos Racionais emecês:",
+    "Pânico na Zona Sul e Tempos Difíceis."
+   ],
+   "titulo": "CONSCIÊNCIA BLACK",
+   "imgs": [
+    "rv_raiz_003/r3_06_cena_loja",
+    "rv_raiz_009/c03_vinil"
+   ]
+  },
+  {
+   "capitulo": "Do baile ao disco",
+   "fala": [
+    "Do baile vigiado pela polícia política ao primeiro LP de rap, foram pouco mais de dez anos.",
+    "Nesse tempo, a juventude negra das grandes cidades abriu o caminho por onde o rap nacional ia passar."
+   ],
+   "tts": [
+    "Do baile vigiado pela polícia política ao primeiro LP de rép, foram pouco mais de dez anos.",
+    "Nesse tempo, a juventude negra das grandes cidades abriu o caminho por onde o rép nacional ia passar."
+   ],
+   "titulo": "PEÇA POR PEÇA",
+   "imgs": [
+    "rv_raiz_009/c01_cena",
+    "rv_raiz_003/r3_07_cena_centro"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E essa história segue viva.",
+    "Em julho de 2024, a Chic Show comemorou 50 anos com um festival no Allianz Parque, o estádio do Palmeiras, para mais de 40 mil pessoas."
+   ],
+   "tts": [
+    "E essa história segue viva.",
+    "Em julho de 2024, a Chíque Chou comemorou 50 anos com um festival no Aliânz Parque, o estádio do Palmeiras, para mais de 40 mil pessoas."
+   ],
+   "titulo": "2024 · 50 ANOS",
+   "imgs": [
+    "rv_raiz_009/c04_caixas",
+    "rv_raiz_009/c05_sapato"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Alguém da sua família frequentava os bailes black ou gravava rap do rádio em fita?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "Alguém da sua família frequentava os bailes black ou gravava rép do rádio em fita?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_raiz_009/c02_cabelo",
+    "rv_raiz_012/c02_radio"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Black Rio e DOPS: Jornal do Brasil (Lena Frias, 1976) via Revista USP e PUC-SP; Arquivo Nacional (Lucas Pedretti, Dançando na mira da ditadura); The Intercept Brasil; Outras Palavras",
+  "Chic Show: CartaCapital; Brasil de Fato; CNN Brasil; Billboard Brasil; Revista ModaPalavra (UDESC)",
+  "Voz falada e Melô do Tagarela: Billboard Brasil; The Vinyl Factory (DJ Nuts); Mr Bongo; TCC ECA-USP",
+  "Rádio: Red Bull Brasil; Vermelho; Revista Internacional de Folkcomunicação (UEPG)",
+  "Hip-Hop Cultura de Rua e Consciência Black: Agência Brasil; Gazeta de S. Paulo; Red Bull Brasil; Outras Palavras; Correio Braziliense"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "OS BAILES QUE",
+   "A DITADURA",
+   "VIGIAVA"
+  ],
+  "img": "rv_raiz_009/c06_cena"
+ }
+}

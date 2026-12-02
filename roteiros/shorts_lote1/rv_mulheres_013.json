@@ -1,0 +1,152 @@
+{
+ "id": "rv_mulheres_013",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Em 2019, ela ganhou um Grammy inédito para mulheres",
+ "cenas": [
+  {
+   "fala": [
+    "Em 2019, uma rapper do Bronx ganhou um Grammy que nenhuma mulher sozinha tinha ganhado antes."
+   ],
+   "tts": [
+    "Em 2019, uma répper do Bronx ganhou um Grémis que nenhuma mulher sozinha tinha ganhado antes."
+   ],
+   "titulo": "UM GRAMMY HISTÓRICO",
+   "imgs": [
+    "rv_mulheres_013/c03_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "É Cardi B, nascida e criada no Bronx, em Nova York."
+   ],
+   "tts": [
+    "É Cardi B, nascida e criada no Bronx, em Nova York."
+   ],
+   "titulo": "CARDI B",
+   "imgs": [
+    "rv_mulheres_013/c01_cardi"
+   ]
+  },
+  {
+   "fala": [
+    "Ela ficou conhecida primeiro nas redes sociais e na TV, antes de se dedicar de vez à música."
+   ],
+   "tts": [
+    "Ela ficou conhecida primeiro nas redes sociais e na TV, antes de se dedicar de vez à música."
+   ],
+   "titulo": "DAS REDES PARA A MÚSICA",
+   "imgs": [
+    "rv_mulheres_013/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2017, Bodak Yellow chegou ao primeiro lugar da Billboard Hot 100.",
+    "Foi a primeira rapper solo no topo desde Lauryn Hill, em 1998."
+   ],
+   "tts": [
+    "Em 2017, Bodak Yellow chegou ao primeiro lugar da Bílbórd Rót cem.",
+    "Foi a primeira répper solo no topo desde Lórin Ril, em 1998."
+   ],
+   "titulo": "BODAK YELLOW · 2017",
+   "imgs": [
+    "rv_mulheres_013/c04_salto"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2018, lançou o primeiro álbum, Invasion of Privacy."
+   ],
+   "tts": [
+    "Em 2018, lançou o primeiro álbum, Invasion of Privacy."
+   ],
+   "titulo": "INVASION OF PRIVACY",
+   "imgs": [
+    "rv_mulheres_013/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Uma das faixas, I Like It, com Bad Bunny e J Balvin, também chegou ao primeiro lugar da Billboard, misturando rap e ritmos latinos."
+   ],
+   "tts": [
+    "Uma das faixas, I Like It, com Bad Bunny e J Balvin, também chegou ao primeiro lugar da Bílbórd, misturando rép e ritmos latinos."
+   ],
+   "titulo": "I LIKE IT",
+   "imgs": [
+    "rv_mulheres_013/c04_salto",
+    "rv_mulheres_013/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Cardi B tem família da República Dominicana e de Trinidad e Tobago, e costuma levar essa mistura para a música e para as entrevistas."
+   ],
+   "tts": [
+    "Cardi B tem família da República Dominicana e de Trinidad e Tobago, e costuma levar essa mistura para a música e para as entrevistas."
+   ],
+   "titulo": "RAÍZES NO CARIBE",
+   "imgs": [
+    "rv_mulheres_013/c05_cena",
+    "rv_mulheres_013/c01_cardi"
+   ]
+  },
+  {
+   "fala": [
+    "No Grammy de 2019, o disco venceu como Melhor Álbum de Rap.",
+    "Cardi B foi a primeira artista solo mulher a ganhar nessa categoria."
+   ],
+   "tts": [
+    "No Grémis de 2019, o dísco venceu como Melhor Álbum de Rép.",
+    "Cardi B foi a primeira artista solo mulher a ganhar nessa categoria."
+   ],
+   "titulo": "GRAMMY · 2019",
+   "imgs": [
+    "rv_mulheres_013/c03_trofeu",
+    "rv_mulheres_013/c06_estrelas"
+   ]
+  },
+  {
+   "fala": [
+    "Na mesma noite, ela também se apresentou na cerimônia, num dos números mais comentados do evento."
+   ],
+   "tts": [
+    "Na mesma noite, ela também se apresentou na cerimônia, num dos números mais comentados do evento."
+   ],
+   "titulo": "O PALCO",
+   "imgs": [
+    "rv_mulheres_013/c05_cena",
+    "rv_mulheres_013/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Depois dela, outras rappers também venceram a categoria, como Doechii, em 2025."
+   ],
+   "tts": [
+    "Depois dela, outras répers também venceram a categoria, como Doechii, em 2025."
+   ],
+   "titulo": "ABRIU CAMINHO",
+   "imgs": [
+    "rv_mulheres_013/c06_estrelas",
+    "rv_mulheres_013/c04_salto"
+   ]
+  },
+  {
+   "fala": [
+    "Qual é a sua música preferida da Cardi B?"
+   ],
+   "tts": [
+    "Qual é a sua música preferida da Cardi B?"
+   ],
+   "titulo": "O QUE VOCÊ ACHA?",
+   "imgs": [
+    "rv_mulheres_013/c01_cardi"
+   ]
+  }
+ ],
+ "post": "Cardi B, do Bronx, chegou ao 1º lugar da Billboard Hot 100 com Bodak Yellow (2017), a primeira rapper solo no topo desde Lauryn Hill (1998). Com Invasion of Privacy, foi a primeira mulher solo a vencer o Grammy de Melhor Álbum de Rap, em 2019.\nFontes: GRAMMY.com, Billboard, Rolling Stone.\n#cardib #grammy #mulheresnorap #bronx #mulheresnomic #rapvoz"
+}

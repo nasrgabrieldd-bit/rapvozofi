@@ -1,0 +1,297 @@
+{
+ "id": "yt_023",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "titulo_video": "Saraus e slams: a poesia que nasceu no bar e na praça da periferia de São Paulo",
+ "gancho": "A poesia que fez o bar ficar em silêncio",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Imagine um bar de periferia lotado numa quarta-feira à noite.",
+    "De repente, ninguém fala.",
+    "Não é briga, nem jogo na TV.",
+    "É alguém lendo um poema no microfone."
+   ],
+   "tts": [
+    "Imagine um bar de periferia lotado numa quarta-feira à noite.",
+    "De repente, ninguém fala.",
+    "Não é briga, nem jogo na TV.",
+    "É alguém lendo um poema no microfone."
+   ],
+   "titulo": "SILÊNCIO NO BAR",
+   "imgs": [
+    "rv_quebrada_002/q2_01_cena_bar"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente conta como a poesia falada ocupou bares e praças de São Paulo, em dois formatos diferentes: o sarau, onde todo mundo lê, e o slam, onde a poesia vira competição.",
+    "E por que os dois são parentes próximos do rap."
+   ],
+   "tts": [
+    "Neste vídeo, a gente conta como a poesia falada ocupou bares e praças de São Paulo, em dois formatos diferentes: o sarau, onde todo mundo lê, e o slém, onde a poesia vira competição.",
+    "E por que os dois são parentes próximos do rép."
+   ],
+   "titulo": "SARAU × SLAM",
+   "imgs": [
+    "rv_quebrada_002/q2_04_recorte_microfone",
+    "rv_quebrada_007/c03_placas"
+   ]
+  },
+  {
+   "capitulo": "O bar que virou sarau",
+   "fala": [
+    "A primeira parada é Taboão da Serra, vizinha à capital.",
+    "Em outubro de 2001, num bar chamado Garajão, o poeta Sérgio Vaz criou o Sarau da Cooperifa, a Cooperativa Cultural da Periferia."
+   ],
+   "tts": [
+    "A primeira parada é Taboão da Serra, vizinha à capital.",
+    "Em outubro de 2001, num bar chamado Garajão, o poeta Sérgio Vaz criou o Sarau da Cooperífa, a Cooperativa Cultural da Periferia."
+   ],
+   "titulo": "OUTUBRO DE 2001",
+   "imgs": [
+    "rv_quebrada_002/q2_03_cena_mapa",
+    "rv_quebrada_002/q2_02_recorte_poeta"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Cerca de dois anos depois, o bar foi vendido, e o sarau se mudou para o Bar do Zé Batidão, na zona sul de São Paulo.",
+    "Foi ali que ele cresceu, com noites que reuniam centenas de pessoas."
+   ],
+   "tts": [
+    "Cerca de dois anos depois, o bar foi vendido, e o sarau se mudou para o Bar do Zé Batidão, na zona sul de São Paulo.",
+    "Foi ali que ele cresceu, com noites que reuniam centenas de pessoas."
+   ],
+   "titulo": "BAR DO ZÉ BATIDÃO",
+   "imgs": [
+    "rv_quebrada_002/q2_01_cena_bar",
+    "rv_quebrada_002/q2_05_cena_plateia"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A regra era o microfone aberto: morador, estudante, professor, poeta iniciante ou escritor conhecido.",
+    "O bar virou também lugar de lançamento de livros de autores da periferia."
+   ],
+   "tts": [
+    "A regra era o microfone aberto: morador, estudante, professor, poeta iniciante ou escritor conhecido.",
+    "O bar virou também lugar de lançamento de livros de autores da periferia."
+   ],
+   "titulo": "MICROFONE ABERTO",
+   "imgs": [
+    "rv_quebrada_002/q2_04_recorte_microfone",
+    "rv_quebrada_002/q2_06_recorte_livros"
+   ]
+  },
+  {
+   "capitulo": "Campo Limpo: o Sarau do Binho",
+   "fala": [
+    "No Campo Limpo, também na zona sul, o poeta Robinson Padial, o Binho, já fazia noites de poesia no próprio bar desde meados dos anos 90.",
+    "As pessoas começaram a levar os seus textos, até que Sérgio Vaz, frequentador, resumiu: isso é um sarau."
+   ],
+   "tts": [
+    "No Campo Limpo, também na zona sul, o poeta Róbinson Padiál, o Binho, já fazia noites de poesia no próprio bar desde meados dos anos 90.",
+    "As pessoas começaram a levar os seus textos, até que Sérgio Vaz, frequentador, resumiu: isso é um sarau."
+   ],
+   "titulo": "ISSO É UM SARAU",
+   "imgs": [
+    "rv_quebrada_009/c02_cena",
+    "rv_quebrada_009/c04_microfone"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2009, Binho criou a Bicicloteca, uma biblioteca em cima de uma bicicleta, que emprestava livros de graça nas ruas do bairro, com apoio do Programa VAI, da prefeitura."
+   ],
+   "tts": [
+    "Em 2009, Binho criou a Bicicloteca, uma biblioteca em cima de uma bicicleta, que emprestava livros de graça nas ruas do bairro, com apoio do Programa Vái, da prefeitura."
+   ],
+   "titulo": "2009 · BICICLOTECA",
+   "imgs": [
+    "rv_quebrada_009/c05_bicicleta"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2012, o bar foi fechado pela prefeitura.",
+    "O sarau não acabou: virou itinerante e passou a acontecer em praças, teatros e escolas."
+   ],
+   "tts": [
+    "Em 2012, o bar foi fechado pela prefeitura.",
+    "O sarau não acabou: virou itinerante e passou a acontecer em praças, teatros e escolas."
+   ],
+   "titulo": "SARAU ITINERANTE",
+   "imgs": [
+    "rv_quebrada_009/c06_cena",
+    "rv_quebrada_009/c03_livros"
+   ]
+  },
+  {
+   "capitulo": "Chicago, 1986: a poesia vira jogo",
+   "fala": [
+    "Enquanto isso, o outro formato tinha nascido bem longe.",
+    "Em 1986, em Chicago, o poeta e operário da construção Marc Kelly Smith criou o poetry slam, uma competição de poesia falada."
+   ],
+   "tts": [
+    "Enquanto isso, o outro formato tinha nascido bem longe.",
+    "Em 1986, em Chicágo, o poeta e operário da construção Márk Kéli Smíth criou o pôuetri slém, uma competição de poesia falada."
+   ],
+   "titulo": "GREEN MILL · 1986",
+   "imgs": [
+    "rv_quebrada_007/c03_placas",
+    "rv_quebrada_007/c04_papel"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em julho daquele ano, o evento ganhou casa fixa no Green Mill, um bar de jazz onde acontece até hoje.",
+    "O nome slam foi emprestado do esporte, como no grand slam do beisebol e do tênis."
+   ],
+   "tts": [
+    "Em julho daquele ano, o evento ganhou casa fixa no Grín Míl, um bar de jazz onde acontece até hoje.",
+    "O nome slém foi emprestado do esporte, como no grénd slém do beisebol e do tênis."
+   ],
+   "titulo": "SLAM VEM DO ESPORTE",
+   "imgs": [
+    "rv_quebrada_007/c03_placas",
+    "rv_quebrada_007/c06_trofeu"
+   ]
+  },
+  {
+   "capitulo": "2008: o slam chega ao Brasil",
+   "fala": [
+    "No Brasil, o slam chegou em dezembro de 2008, pelas mãos da atriz, MC e pesquisadora Roberta Estrela D'Alva, com o grupo de teatro hip-hop Núcleo Bartolomeu de Depoimentos.",
+    "O primeiro foi o ZAP!, sigla de Zona Autônoma da Palavra, no bairro da Pompeia."
+   ],
+   "tts": [
+    "No Brasil, o slém chegou em dezembro de 2008, pelas mãos da atriz, emecê e pesquisadora Roberta Estrela Dálva, com o grupo de teatro rip róp Núcleo Bartolomeu de Depoimentos.",
+    "O primeiro foi o Záp, sigla de Zona Autônoma da Palavra, no bairro da Pompeia."
+   ],
+   "titulo": "ZAP! · ZONA AUTÔNOMA DA PALAVRA",
+   "imgs": [
+    "rv_quebrada_007/c05_cena",
+    "rv_quebrada_002/q2_04_recorte_microfone"
+   ]
+  },
+  {
+   "capitulo": "Guilhermina: a poesia na rua",
+   "fala": [
+    "Em 2012, os poetas Emerson Alcalde e Vander Che levaram o formato para a rua.",
+    "Nasceu o Slam da Guilhermina, ao lado da estação Guilhermina-Esperança do metrô, na zona leste.",
+    "Alcalde se inspirou nas batalhas de MCs."
+   ],
+   "tts": [
+    "Em 2012, os poetas Emerson Alcalde e Vânder Chê levaram o formato para a rua.",
+    "Nasceu o Slém da Guilhermina, ao lado da estação Guilhermina Esperança do metrô, na zona leste.",
+    "Alcalde se inspirou nas batalhas de emecês."
+   ],
+   "titulo": "2012 · GUILHERMINA-ESPERANÇA",
+   "imgs": [
+    "rv_quebrada_007/c02_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "As regras são rígidas: poemas autorais de até três minutos, sem figurino, sem música e sem objeto de cena.",
+    "Quem julga são pessoas do público, que levantam placas com as notas."
+   ],
+   "tts": [
+    "As regras são rígidas: poemas autorais de até três minutos, sem figurino, sem música e sem objeto de cena.",
+    "Quem julga são pessoas do público, que levantam placas com as notas."
+   ],
+   "titulo": "3 MINUTOS · SÓ A VOZ",
+   "imgs": [
+    "rv_quebrada_007/c04_papel",
+    "rv_quebrada_007/c03_placas"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2015, o coletivo criou o Slam Interescolar, levando a disputa para as escolas públicas, um projeto reconhecido com o Prêmio Jabuti.",
+    "E o formato se espalhou pelo país, com campeonatos estaduais e o nacional, o Slam BR."
+   ],
+   "tts": [
+    "Em 2015, o coletivo criou o Slém Interescolar, levando a disputa para as escolas públicas, um projeto reconhecido com o Prêmio Jabuti.",
+    "E o formato se espalhou pelo país, com campeonatos estaduais e o nacional, o Slém bê érre."
+   ],
+   "titulo": "DA PRAÇA PARA A ESCOLA",
+   "imgs": [
+    "rv_quebrada_007/c06_trofeu",
+    "rv_quebrada_007/c01_cena"
+   ]
+  },
+  {
+   "capitulo": "Sarau, slam e rap",
+   "fala": [
+    "Sarau, slam e rap nasceram em lugares diferentes, mas dividem a mesma base: a palavra dita em voz alta, para um público que escuta e reage.",
+    "Não é por acaso que o slam de rua de São Paulo nasceu inspirado nas batalhas de MCs."
+   ],
+   "tts": [
+    "Sarau, slém e rép nasceram em lugares diferentes, mas dividem a mesma base: a palavra dita em voz alta, para um público que escuta e reage.",
+    "Não é por acaso que o slém de rua de São Paulo nasceu inspirado nas batalhas de emecês."
+   ],
+   "titulo": "A MESMA PALAVRA DITA",
+   "imgs": [
+    "rv_quebrada_002/q2_04_recorte_microfone",
+    "rv_quebrada_009/c04_microfone"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Do Garajão ao Zé Batidão, do bar do Binho à praça da Guilhermina, a poesia da periferia criou os próprios palcos, sem esperar convite."
+   ],
+   "tts": [
+    "Do Garajão ao Zé Batidão, do bar do Binho à praça da Guilhermina, a poesia da periferia criou os próprios palcos, sem esperar convite."
+   ],
+   "titulo": "BARES · PRAÇAS · ESCOLAS",
+   "imgs": [
+    "rv_quebrada_002/q2_05_cena_plateia",
+    "rv_quebrada_007/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E na sua quebrada, tem sarau ou slam?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "E na sua quebrada, tem sarau ou slém?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "E NA SUA QUEBRADA?",
+   "imgs": [
+    "rv_quebrada_002/q2_07_recorte_calendario",
+    "rv_quebrada_009/c01_cena"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Cooperifa: Le Monde Diplomatique Brasil; Outras Palavras; Câmara Municipal de SP (revista Apartes); revistas da USP",
+  "Sarau do Binho e Bicicloteca: Outras Palavras; Catraca Livre; Câmara Municipal de São Paulo; Redalyc",
+  "Origem do slam (Chicago, 1986): Roberta Estrela D'Alva, Synergies Brésil (2011); Aletria (UFMG); Wikipedia (Poetry slam)",
+  "ZAP! e slam no Brasil: teses da USP (2022 e 2023); Revista Grau Zero (Uneb); Revista Rebento (Unesp, 2019)",
+  "Slam da Guilhermina: Prefeitura de São Paulo; Revista Ponto Urbe (USP); Sesc SP; Revista Boitatá (UEL)"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "A POESIA QUE",
+   "CALOU O BAR",
+   "DA PERIFERIA"
+  ],
+  "img": "rv_quebrada_002/q2_01_cena_bar"
+ }
+}

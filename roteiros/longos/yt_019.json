@@ -1,0 +1,274 @@
+{
+ "id": "yt_019",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "titulo_video": "O rap no Grammy: do boicote de 1989 aos recordes de Kendrick Lamar",
+ "gancho": "Do boicote de 1989 ao recorde de 2026",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "O primeiro Grammy de rap da história foi entregue para cadeiras vazias.",
+    "Trinta e sete anos depois, um rapper virou o artista de rap mais premiado da história do Grammy.",
+    "Este vídeo é sobre tudo o que aconteceu entre essas duas noites."
+   ],
+   "tts": [
+    "O primeiro Grémis de rép da história foi entregue para cadeiras vazias.",
+    "Trinta e sete anos depois, um répper virou o artista de rép mais premiado da história do Grémis.",
+    "Este vídeo é sobre tudo o que aconteceu entre essas duas noites."
+   ],
+   "titulo": "CADEIRAS VAZIAS",
+   "imgs": [
+    "rv_sabia_010/c04_cadeiras"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente conta a história do rap no Grammy, do protesto de 1989 aos recordes de 2025 e 2026."
+   ],
+   "tts": [
+    "Neste vídeo, a gente conta a história do rép no Grémis, do protesto de 1989 aos recordes de 2025 e 2026."
+   ],
+   "titulo": "DO BOICOTE AOS RECORDES",
+   "imgs": [
+    "rv_sabia_010/c03_trofeu",
+    "rv_sabia_010/c05_tv"
+   ]
+  },
+  {
+   "capitulo": "1989",
+   "fala": [
+    "Em 1989, o Grammy criou a primeira categoria de rap, melhor performance de rap.",
+    "Mas a organização decidiu que esse prêmio ficaria fora da transmissão na TV."
+   ],
+   "tts": [
+    "Em 1989, o Grémis criou a primeira categoria de rép, melhor performance de rép.",
+    "Mas a organização decidiu que esse prêmio ficaria fora da transmissão na TV."
+   ],
+   "titulo": "A PRIMEIRA CATEGORIA",
+   "imgs": [
+    "rv_sabia_010/c05_tv"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em protesto, vários indicados não foram à cerimônia.",
+    "Os vencedores foram DJ Jazzy Jeff e The Fresh Prince, com Parents Just Don't Understand, e também ficaram de fora.",
+    "O Fresh Prince era Will Smith, antes da fama no cinema."
+   ],
+   "tts": [
+    "Em protesto, vários indicados não foram à cerimônia.",
+    "Os vencedores foram di-djêi Djézi Djéf e De Fréch Prínss, com Pérents Djâst Dônt Ânderstend, e também ficaram de fora.",
+    "O Fréch Prínss era Uíl Smíf, antes da fama no cinema."
+   ],
+   "titulo": "O BOICOTE",
+   "imgs": [
+    "rv_sabia_010/c04_cadeiras",
+    "rv_sabia_010/c01_dupla"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Segundo o site oficial do Grammy, o boicote deu certo: no ano seguinte, as categorias de rap passaram a aparecer na transmissão."
+   ],
+   "tts": [
+    "Segundo o site oficial do Grémis, o boicote deu certo: no ano seguinte, as categorias de rép passaram a aparecer na transmissão."
+   ],
+   "titulo": "O RECADO FUNCIONOU",
+   "imgs": [
+    "rv_sabia_010/c05_tv"
+   ]
+  },
+  {
+   "capitulo": "Os anos 90",
+   "fala": [
+    "Em 1991, MC Hammer foi o primeiro rapper indicado a álbum do ano e gravação do ano.",
+    "Em 1993, o grupo Arrested Development virou o primeiro artista de rap a vencer como revelação."
+   ],
+   "tts": [
+    "Em 1991, emecê Rémer foi o primeiro répper indicado a álbum do ano e gravação do ano.",
+    "Em 1993, o grupo Arrésted Divélopment virou o primeiro artista de rép a vencer como revelação."
+   ],
+   "titulo": "1991 E 1993",
+   "imgs": [
+    "rv_sabia_010/c06_vinil",
+    "rv_sabia_010/c03_trofeu"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 1995, as mulheres levaram dois prêmios de rap na mesma noite:",
+    "Queen Latifah, com U.N.I.T.Y., e Salt-N-Pepa, com None of Your Business."
+   ],
+   "tts": [
+    "Em 1995, as mulheres levaram dois prêmios de rép na mesma noite:",
+    "Cuín Latífa, com Iunáiti, e Sólt en Pépa, com Nân ov Iór Bíznes."
+   ],
+   "titulo": "1995 · AS MULHERES",
+   "imgs": [
+    "rv_mulheres_010/c06_microfone",
+    "rv_mulheres_012/c03_trofeu"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 1996, finalmente surgiu a categoria de melhor álbum de rap.",
+    "O primeiro vencedor foi o grupo Naughty by Nature."
+   ],
+   "tts": [
+    "Em 1996, finalmente surgiu a categoria de melhor álbum de rép.",
+    "O primeiro vencedor foi o grupo Nóti bái Nêitcher."
+   ],
+   "titulo": "1996 · O ÁLBUM DE RAP",
+   "imgs": [
+    "rv_sabia_010/c06_vinil",
+    "rv_sabia_010/c03_trofeu"
+   ]
+  },
+  {
+   "capitulo": "Álbum do ano",
+   "fala": [
+    "Em 1999, Lauryn Hill venceu álbum do ano com The Miseducation of Lauryn Hill.",
+    "Foi a primeira vez que um disco de hip-hop levou o principal prêmio da noite."
+   ],
+   "tts": [
+    "Em 1999, Lórin Ríl venceu álbum do ano com De Missedukêichon óv Lórin Ríl.",
+    "Foi a primeira vez que um dísco de rip róp levou o principal prêmio da noite."
+   ],
+   "titulo": "1999 · LAURYN HILL",
+   "imgs": [
+    "rv_mulheres_002/m2_01_cena_palco",
+    "rv_mulheres_002/m2_03_recorte_lauryn"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2004, foi a vez da dupla OutKast, com Speakerboxxx/The Love Below.",
+    "Foi o segundo disco de hip-hop a vencer álbum do ano, e o primeiro de um grupo."
+   ],
+   "tts": [
+    "Em 2004, foi a vez da dupla Áutkést, com Spíker Bóks e De Lóv Bilôu.",
+    "Foi o segundo dísco de rip róp a vencer álbum do ano, e o primeiro de um grupo."
+   ],
+   "titulo": "2004 · OUTKAST",
+   "imgs": [
+    "rv_sabia_010/c01_dupla",
+    "rv_sabia_010/c03_trofeu"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2005, Queen Latifah virou a primeira rapper a apresentar a cerimônia do Grammy, dezesseis anos depois do boicote, segundo a Rolling Stone."
+   ],
+   "tts": [
+    "Em 2005, Cuín Latífa virou a primeira répper a apresentar a cerimônia do Grémis, dezesseis anos depois do boicote, segundo a Rôlin Stôun."
+   ],
+   "titulo": "2005 · A APRESENTADORA",
+   "imgs": [
+    "rv_mulheres_010/c01_latifah"
+   ]
+  },
+  {
+   "capitulo": "Os recordes",
+   "fala": [
+    "Em 2019, Cardi B virou a primeira mulher solo a vencer melhor álbum de rap.",
+    "Em 2025, Doechii foi a terceira mulher na categoria.",
+    "Na mesma noite, Kendrick Lamar levou gravação e canção do ano com Not Like Us."
+   ],
+   "tts": [
+    "Em 2019, Cárdi Bí virou a primeira mulher solo a vencer melhor álbum de rép.",
+    "Em 2025, Dôutchi foi a terceira mulher na categoria.",
+    "Na mesma noite, Kéndric Lamár levou gravação e canção do ano com Nót Láik Âs."
+   ],
+   "titulo": "2019 E 2025",
+   "imgs": [
+    "rv_mulheres_014/c03_trofeu",
+    "rv_sabia_010/c03_trofeu"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No Grammy de 1º de fevereiro de 2026, Kendrick venceu de novo gravação do ano, agora com Luther, ao lado de SZA.",
+    "Foi o primeiro rapper a ganhar esse prêmio dois anos seguidos."
+   ],
+   "tts": [
+    "No Grémis de 1º de fevereiro de 2026, Kéndric venceu de novo gravação do ano, agora com Lúter, ao lado de Ssíza.",
+    "Foi o primeiro répper a ganhar esse prêmio dois anos seguidos."
+   ],
+   "titulo": "1º DE FEVEREIRO DE 2026",
+   "imgs": [
+    "rv_sabia_010/c03_trofeu"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Com GNX, ele também venceu melhor álbum de rap e chegou a 27 Grammys na carreira.",
+    "Passou Jay-Z, que tinha 25, e virou o artista de rap mais premiado da história do prêmio."
+   ],
+   "tts": [
+    "Com djí én éks, ele também venceu melhor álbum de rép e chegou a 27 Grémis na carreira.",
+    "Passou Djêi Zí, que tinha 25, e virou o artista de rép mais premiado da história do prêmio."
+   ],
+   "titulo": "27 GRAMMYS",
+   "imgs": [
+    "rv_sabia_010/c03_trofeu",
+    "rv_sabia_010/c06_vinil"
+   ]
+  },
+  {
+   "capitulo": "O caminho",
+   "fala": [
+    "Das cadeiras vazias de 1989 ao recorde de 2026: o rap precisou protestar para aparecer na TV e, menos de quarenta anos depois, passou a dividir os principais prêmios da noite."
+   ],
+   "tts": [
+    "Das cadeiras vazias de 1989 ao recorde de 2026: o rép precisou protestar para aparecer na TV e, menos de quarenta anos depois, passou a dividir os principais prêmios da noite."
+   ],
+   "titulo": "DAS CADEIRAS AO TOPO",
+   "imgs": [
+    "rv_sabia_010/c04_cadeiras",
+    "rv_sabia_010/c03_trofeu"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E pra você, qual foi o Grammy de rap mais merecido da história?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "E pra você, qual foi o Grémis de rép mais merecido da história?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_sabia_010/c01_dupla",
+    "rv_sabia_010/c05_tv"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "1989: GRAMMY.com; Billboard; Rolling Stone",
+  "Anos 90 e 2000: Rolling Stone (Rap's Odd Grammy Past); Deseret News; GRAMMY.com; Stacker (via AOL); XXL",
+  "Melhor álbum de rap: GRAMMY.com; Time",
+  "Kendrick Lamar 2025 e 2026: Los Angeles Times; Variety; XXL; People; Billboard"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "DO BOICOTE",
+   "AO RECORDE",
+   "DO RAP NO GRAMMY"
+  ],
+  "img": "rv_sabia_010/c04_cadeiras"
+ }
+}

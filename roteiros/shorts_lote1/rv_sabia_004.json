@@ -1,0 +1,127 @@
+{
+ "id": "rv_sabia_004",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": false,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "A palavra hip-hop pode ter nascido de uma zoeira com um amigo que ia pro exército."
+   ],
+   "tts": [
+    "A palavra rip róp pode ter nascido de uma zoeira com um amigo que ia pro exército."
+   ],
+   "titulo": "DE ONDE VEIO A PALAVRA HIP-HOP?",
+   "imgs": [
+    "rv_sabia_004/c05_dicionario"
+   ]
+  },
+  {
+   "fala": [
+    "A versão mais conhecida envolve Keith Cowboy, MC do grupo Grandmaster Flash and the Furious Five, no Bronx, em Nova York."
+   ],
+   "tts": [
+    "A versão mais conhecida envolve Kíf Cáubói, emecê do grupo Grândméster Flésh end de Fiúrious Fáiv, no Bronx, em Nova York."
+   ],
+   "titulo": "KEITH COWBOY · FURIOUS FIVE",
+   "imgs": [
+    "rv_sabia_004/c02_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Numa festa, ele zoava um amigo, Billy, que tinha se alistado.",
+    "No microfone, imitava o ritmo de soldados marchando: hip, hop, hip, hop."
+   ],
+   "tts": [
+    "Numa festa, ele zoava um amigo, Billy, que tinha se alistado.",
+    "No microfone, imitava o ritmo de soldados marchando: hip, hop, hip, hop."
+   ],
+   "titulo": "HIP · HOP · HIP · HOP",
+   "imgs": [
+    "rv_sabia_004/c03_cena",
+    "rv_sabia_004/c04_botas"
+   ]
+  },
+  {
+   "fala": [
+    "O público curtiu, e Cowboy passou a usar essa cadência nos shows, como um jeito de puxar a resposta da plateia."
+   ],
+   "tts": [
+    "O público curtiu, e Cáubói passou a usar essa cadência nos shows, como um jeito de puxar a resposta da plateia."
+   ],
+   "titulo": "VIROU PARTE DO SHOW",
+   "imgs": [
+    "rv_sabia_004/c06_ondas"
+   ]
+  },
+  {
+   "fala": [
+    "Outros nomes da época, como Lovebug Starski e DJ Hollywood, também usavam a expressão quando esse som ainda era chamado de disco rap.",
+    "Segundo alguns relatos, Starski estava junto com Cowboy quando a expressão surgiu."
+   ],
+   "tts": [
+    "Outros nomes da época, como Lóvbâg Stárski e di-djêi Rólivud, também usavam a expressão quando esse som ainda era chamado de dísco rép.",
+    "Segundo alguns relatos, Starski estava junto com Cáubói quando a expressão surgiu."
+   ],
+   "titulo": "LOVEBUG STARSKI · DJ HOLLYWOOD",
+   "imgs": [
+    "rv_sabia_004/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No começo, parte do público da disco chamava aquela turma de hip hoppers quase como provocação."
+   ],
+   "tts": [
+    "No começo, parte do público da dísco chamava aquela turma de rip rópers quase como provocação."
+   ],
+   "titulo": "ERA QUASE UMA PROVOCAÇÃO",
+   "imgs": [
+    "rv_sabia_004/c01_cena",
+    "rv_sabia_004/c02_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Foi Afrika Bambaataa quem passou a usar a palavra para nomear a cultura inteira: o DJ, o MC, a dança e o grafite."
+   ],
+   "tts": [
+    "Foi África Bambatá quem passou a usar a palavra para nomear a cultura inteira: o di-djêi, o emecê, a dança e o grafite."
+   ],
+   "titulo": "AFRIKA BAMBAATAA",
+   "imgs": [
+    "rv_sabia_004/c06_ondas",
+    "rv_sabia_004/c05_dicionario"
+   ]
+  },
+  {
+   "fala": [
+    "Cowboy morreu em 1989, aos 28 anos.",
+    "A palavra que ele ajudou a espalhar virou o nome de uma cultura que hoje está no mundo todo."
+   ],
+   "tts": [
+    "Cáubói morreu em 1989, aos 28 anos.",
+    "A palavra que ele ajudou a espalhar virou o nome de uma cultura que hoje está no mundo todo."
+   ],
+   "titulo": "UMA PALAVRA, UMA CULTURA",
+   "imgs": [
+    "rv_sabia_004/c05_dicionario"
+   ]
+  },
+  {
+   "fala": [
+    "Você já conhecia essa origem da palavra hip-hop?"
+   ],
+   "tts": [
+    "Você já conhecia essa origem da palavra rip róp?"
+   ],
+   "titulo": "VOCÊ SABIA?",
+   "imgs": [
+    "rv_sabia_004/c04_botas"
+   ]
+  }
+ ],
+ "post": "A versão mais conhecida credita a palavra hip-hop a Keith Cowboy, do Grandmaster Flash and the Furious Five, que imitava a cadência de soldados marchando. Lovebug Starski e DJ Hollywood também usavam o termo, e Afrika Bambaataa passou a usá-lo para nomear a cultura inteira.\nFontes: Britannica, Dictionary.com, The Concise Guide to Hip-Hop Music (Macmillan), AllHipHop.\n#hiphop #origemdohiphop #oldschool #bronx #vocesabia #rapvoz"
+}

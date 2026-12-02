@@ -1,0 +1,128 @@
+{
+ "id": "rv_raiz_004",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "Em 1993, um disco da zona sul de São Paulo quis fazer um raio X do Brasil."
+   ],
+   "tts": [
+    "Em 1993, um dísco da zona sul de São Paulo quis fazer um raio X do Brasil."
+   ],
+   "titulo": "UM RAIO X DO BRASIL",
+   "imgs": [
+    "rv_raiz_004/c03_raiox"
+   ]
+  },
+  {
+   "fala": [
+    "O disco é Raio X do Brasil, dos Racionais MC's:",
+    "Mano Brown, Edi Rock, Ice Blue e KL Jay."
+   ],
+   "tts": [
+    "O dísco é Raio X do Brasil, dos Racionais emecês:",
+    "Mano Bráun, Édi Róck, Áice Blú e Cá Éle Djêi."
+   ],
+   "titulo": "RACIONAIS MC'S · 1993",
+   "imgs": [
+    "rv_raiz_004/c04_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Logo no começo, depois de uma vinheta de abertura, vem uma dedicatória falada: a toda a comunidade pobre da zona sul."
+   ],
+   "tts": [
+    "Logo no começo, depois de uma vinheta de abertura, vem uma dedicatória falada: a toda a comunidade pobre da zona sul."
+   ],
+   "titulo": "A TODA A COMUNIDADE POBRE DA ZONA SUL",
+   "imgs": [
+    "rv_raiz_004/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A primeira música é Fim de Semana no Parque, de Mano Brown.",
+    "Ela descreve um fim de semana na periferia, do ponto de vista de quem vive do lado de cá da ponte."
+   ],
+   "tts": [
+    "A primeira música é Fim de Semana no Parque, de Mano Bráun.",
+    "Ela descreve um fim de semana na periferia, do ponto de vista de quem vive do lado de cá da ponte."
+   ],
+   "titulo": "FIM DE SEMANA NO PARQUE",
+   "imgs": [
+    "rv_raiz_004/c01_cena",
+    "rv_raiz_004/c05_bicicleta"
+   ]
+  },
+  {
+   "fala": [
+    "A letra coloca lado a lado dois mundos da mesma cidade: o lazer de quem tem dinheiro e o domingo de quem mora no bairro."
+   ],
+   "tts": [
+    "A letra coloca lado a lado dois mundos da mesma cidade: o lazer de quem tem dinheiro e o domingo de quem mora no bairro."
+   ],
+   "titulo": "DA PONTE PRA CÁ",
+   "imgs": [
+    "rv_raiz_004/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Outra faixa marcante é Homem na Estrada, também de Mano Brown.",
+    "As duas viraram os maiores sucessos do disco e tocaram em festas e rádios do país."
+   ],
+   "tts": [
+    "Outra faixa marcante é Homem na Estrada, também de Mano Bráun.",
+    "As duas viraram os maiores sucessos do dísco e tocaram em festas e rádios do país."
+   ],
+   "titulo": "HOMEM NA ESTRADA",
+   "imgs": [
+    "rv_raiz_004/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O disco ainda traz Mano na Porta do Bar, Júri Racional e Fio da Navalha."
+   ],
+   "tts": [
+    "O dísco ainda traz Mano na Porta do Bar, Júri Racional e Fio da Navalha."
+   ],
+   "titulo": "MANO NA PORTA DO BAR · FIO DA NAVALHA",
+   "imgs": [
+    "rv_raiz_004/c04_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Anos depois, Fim de Semana no Parque virou tema de pesquisa acadêmica.",
+    "Em 2011, a revista Estudos Avançados, da USP, publicou um artigo só sobre essa música."
+   ],
+   "tts": [
+    "Anos depois, Fim de Semana no Parque virou tema de pesquisa acadêmica.",
+    "Em 2011, a revista Estudos Avançados, da USP, publicou um artigo só sobre essa música."
+   ],
+   "titulo": "VIROU ESTUDO NA USP",
+   "imgs": [
+    "rv_raiz_004/c03_raiox",
+    "rv_raiz_004/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E pra você, qual é a melhor faixa desse disco?"
+   ],
+   "tts": [
+    "E pra você, qual é a melhor faixa desse dísco?"
+   ],
+   "titulo": "QUAL É A SUA FAIXA?",
+   "imgs": [
+    "rv_raiz_004/c04_vinil"
+   ]
+  }
+ ],
+ "post": "Raio X do Brasil (1993), dos Racionais MC's, traz Fim de Semana no Parque e Homem na Estrada, duas faixas de Mano Brown que viraram os maiores sucessos do disco. Em 2011, a revista Estudos Avançados (USP) publicou um artigo sobre Fim de Semana no Parque.\nFontes: Estudos Avançados/USP (Walter Garcia, 2011), SciELO, Qobuz, Apple Music.\n#racionais #raioxdobrasil #fimdesemananoparque #manobrown #rapnacional #rapvoz"
+}

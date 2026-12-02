@@ -1,0 +1,25 @@
+import sys; sys.path.insert(0,'/home/claude/rv/yt'); from mk_yt import VY
+C='rv_mulheres_013/'; D='rv_mulheres_014/'; L='rv_mulheres_002/'; Y='yt_038/'
+VY('yt_038','mulheres_no_mic',[
+ (None,'2 DE FEVEREIRO DE 2025',[Y+'y03',D+'c03'],'Dois de fevereiro de 2025, Grammy, Los Angeles. Quem entrega o prêmio de melhor álbum de rap é Cardi B, a última mulher a ter vencido. E quem sobe para buscar é outra mulher: Doechii.'),
+ (None,'TRÊS EM TRINTA ANOS',[C+'c03',D+'c01'],'Neste vídeo, a gente conta como só três mulheres venceram essa categoria em quase trinta anos, e quem são as duas mais recentes: Cardi B e Doechii.'),
+ ('A categoria','1996 · O PRIMEIRO ÁLBUM DE RAP',[Y+'y03',L+'m2_05_recorte_vinil'],'O Grammy de melhor álbum de rap começou a ser entregue em 1996, com o grupo Naughty by Nature. No ano seguinte, os Fugees venceram com The Score, e Lauryn Hill virou a primeira mulher premiada na categoria, dentro de um grupo.'),
+ (None,'22 ANOS DE ESPERA',[L+'m2_03_recorte_lauryn',C+'c06'],'Depois disso, foram mais de vinte anos de vencedores homens, segundo a revista Time. A próxima mulher só apareceria em 2019.'),
+ ('O Bronx','CARDI B',[Y+'y01',C+'c01'],'Cardi B nasceu e cresceu no Bronx, em Nova York, filha de família da República Dominicana e de Trinidad e Tobago. Ficou conhecida primeiro nas redes sociais e na TV, antes de se dedicar de vez à música.'),
+ (None,'2017 · BODAK YELLOW',[C+'c04',C+'c02'],'Em 2017, Bodak Yellow chegou ao primeiro lugar da Billboard Hot 100. Foi a primeira rapper solo no topo da parada sem participações desde Lauryn Hill, em 1998.'),
+ (None,'2018 · INVASION OF PRIVACY',[C+'c05',C+'c03'],'Em 2018, saiu o primeiro álbum, Invasion of Privacy. A faixa I Like It, com Bad Bunny e J Balvin, também chegou ao primeiro lugar, misturando rap e ritmos latinos.'),
+ (None,'2019 · A PRIMEIRA SOLO',[Y+'y03',C+'c03'],'No Grammy de 2019, Invasion of Privacy venceu como melhor álbum de rap. Cardi B virou a primeira artista solo mulher a ganhar a categoria. E foi o primeiro Grammy da carreira dela.'),
+ ('Tampa','DOECHII',[Y+'y02',D+'c01'],'Agora, a Flórida. Doechii é rapper e cantora de Tampa. Ela ficou conhecida pela internet, com músicas e vídeos que circularam nas redes antes de assinar com a Top Dawg Entertainment, gravadora de Kendrick Lamar e SZA.'),
+ (None,'2024 · ALLIGATOR BITES NEVER HEAL',[D+'c02',D+'c05'],'Em 2024, ela lançou Alligator Bites Never Heal, misturando rap, R&B e house, com letras sobre saúde mental e autoconfiança. Faixas como Denial Is a River viralizaram nas redes.'),
+ (None,'A MÃO DE CARDI',[D+'c03',C+'c01'],'No Grammy de 2025, foi Cardi B quem anunciou a vitória de Doechii. Com isso, Doechii virou a terceira mulher a vencer a categoria, depois de Lauryn Hill e de Cardi B.'),
+ (None,'TRÊS NOMES',[D+'c05',D+'c06'],'No discurso, Doechii citou as três que venceram e falou diretamente para as meninas negras que assistiam: elas também podiam chegar lá.'),
+ ('2026','DE NOVO NA DISPUTA',[D+'c04',C+'c05'],'No Grammy de 2026, as duas voltaram a disputar. Doechii concorreu com Anxiety em gravação do ano e canção do ano, e Cardi B disputou melhor performance de rap com Outside.'),
+ ('A corrente','UMA PASSANDO PARA A OUTRA',[C+'c06',D+'c06'],'Do grupo de Lauryn à solo do Bronx e à rapper de Tampa: em quase trinta anos, só três mulheres levaram o prêmio. E, em 2025, uma delas entregou o troféu para a próxima.'),
+ (None,'E PRA VOCÊ?',[C+'c04',D+'c05'],'E pra você, quem vai ser a próxima mulher a vencer melhor álbum de rap? Conta aqui nos comentários.'),
+],None,'Cardi B e Doechii: as mulheres no topo do Grammy de melhor álbum de rap',
+'Só três mulheres venceram esse Grammy',
+['Grammy de melhor álbum de rap: GRAMMY.com; Time; Wikipedia (Grammy Award for Best Rap Album)',
+ 'Cardi B: GRAMMY.com; Billboard; Rolling Stone; Time',
+ 'Doechii: GRAMMY.com; The Fader; Essence; Elle; Marie Claire',
+ 'Grammy 2026: GRAMMY.com; NPR; NME'],
+extra={'mini':{'linhas':['SÓ TRÊS','MULHERES','VENCERAM'],'img':'rv_mulheres_014/c03_trofeu'}})

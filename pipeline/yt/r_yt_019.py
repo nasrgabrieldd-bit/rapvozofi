@@ -1,0 +1,26 @@
+import sys; sys.path.insert(0,'/home/claude/rv/yt'); from mk_yt import VY
+S='rv_sabia_010/'; L='rv_mulheres_002/'; Q='rv_mulheres_010/'; D='rv_mulheres_014/'; Y='yt_019/'
+VY('yt_019','voce_sabia',[
+ (None,'CADEIRAS VAZIAS',[S+'c04',Y+'y03'],'O primeiro Grammy de rap da história foi entregue para cadeiras vazias. Trinta e sete anos depois, um rapper virou o artista de rap mais premiado da história do Grammy. Este vídeo é sobre tudo o que aconteceu entre essas duas noites.'),
+ (None,'DO BOICOTE AOS RECORDES',[S+'c03',S+'c05'],'Neste vídeo, a gente conta a história do rap no Grammy, do protesto de 1989 aos recordes de 2025 e 2026.'),
+ ('1989','A PRIMEIRA CATEGORIA',[Y+'y02',S+'c05'],'Em 1989, o Grammy criou a primeira categoria de rap, melhor performance de rap. Mas a organização decidiu que esse prêmio ficaria fora da transmissão na TV.'),
+ (None,'O BOICOTE',[S+'c04',S+'c01'],'Em protesto, vários indicados não foram à cerimônia. Os vencedores foram DJ Jazzy Jeff e The Fresh Prince, com Parents Just Don\'t Understand, e também ficaram de fora. O Fresh Prince era Will Smith, antes da fama no cinema.'),
+ (None,'O RECADO FUNCIONOU',[S+'c05',Y+'y02'],'Segundo o site oficial do Grammy, o boicote deu certo: no ano seguinte, as categorias de rap passaram a aparecer na transmissão.'),
+ ('Os anos 90','1991 E 1993',[S+'c06',S+'c03'],'Em 1991, MC Hammer foi o primeiro rapper indicado a álbum do ano e gravação do ano. Em 1993, o grupo Arrested Development virou o primeiro artista de rap a vencer como revelação.'),
+ (None,'1995 · AS MULHERES',[Q+'c06','rv_mulheres_012/c03_trofeu'],'Em 1995, as mulheres levaram dois prêmios de rap na mesma noite: Queen Latifah, com U.N.I.T.Y., e Salt-N-Pepa, com None of Your Business.'),
+ (None,'1996 · O ÁLBUM DE RAP',[S+'c06',S+'c03'],'Em 1996, finalmente surgiu a categoria de melhor álbum de rap. O primeiro vencedor foi o grupo Naughty by Nature.'),
+ ('Álbum do ano','1999 · LAURYN HILL',[L+'m2_01_cena_palco',L+'m2_03_recorte_lauryn'],'Em 1999, Lauryn Hill venceu álbum do ano com The Miseducation of Lauryn Hill. Foi a primeira vez que um disco de hip-hop levou o principal prêmio da noite.'),
+ (None,'2004 · OUTKAST',[S+'c01',S+'c03'],'Em 2004, foi a vez da dupla OutKast, com Speakerboxxx/The Love Below. Foi o segundo disco de hip-hop a vencer álbum do ano, e o primeiro de um grupo.'),
+ (None,'2005 · A APRESENTADORA',[Q+'c01',Y+'y01'],'Em 2005, Queen Latifah virou a primeira rapper a apresentar a cerimônia do Grammy, dezesseis anos depois do boicote, segundo a Rolling Stone.'),
+ ('Os recordes','2019 E 2025',[D+'c03',S+'c03'],'Em 2019, Cardi B virou a primeira mulher solo a vencer melhor álbum de rap. Em 2025, Doechii foi a terceira mulher na categoria. Na mesma noite, Kendrick Lamar levou gravação e canção do ano com Not Like Us.'),
+ (None,'1º DE FEVEREIRO DE 2026',[Y+'y01',S+'c03'],'No Grammy de 1º de fevereiro de 2026, Kendrick venceu de novo gravação do ano, agora com Luther, ao lado de SZA. Foi o primeiro rapper a ganhar esse prêmio dois anos seguidos.'),
+ (None,'27 GRAMMYS',[S+'c03',S+'c06'],'Com GNX, ele também venceu melhor álbum de rap e chegou a 27 Grammys na carreira. Passou Jay-Z, que tinha 25, e virou o artista de rap mais premiado da história do prêmio.'),
+ ('O caminho','DAS CADEIRAS AO TOPO',[S+'c04',S+'c03'],'Das cadeiras vazias de 1989 ao recorde de 2026: o rap precisou protestar para aparecer na TV e, menos de quarenta anos depois, passou a dividir os principais prêmios da noite.'),
+ (None,'E PRA VOCÊ?',[S+'c01',S+'c05'],'E pra você, qual foi o Grammy de rap mais merecido da história? Conta aqui nos comentários.'),
+],None,'O rap no Grammy: do boicote de 1989 aos recordes de Kendrick Lamar',
+'Do boicote de 1989 ao recorde de 2026',
+['1989: GRAMMY.com; Billboard; Rolling Stone',
+ 'Anos 90 e 2000: Rolling Stone (Rap\'s Odd Grammy Past); Deseret News; GRAMMY.com; Stacker (via AOL); XXL',
+ 'Melhor álbum de rap: GRAMMY.com; Time',
+ 'Kendrick Lamar 2025 e 2026: Los Angeles Times; Variety; XXL; People; Billboard'],
+extra={'mini':{'linhas':['DO BOICOTE','AO RECORDE','DO RAP NO GRAMMY'],'img':'rv_sabia_010/c04_cadeiras'}})

@@ -1,0 +1,131 @@
+{
+ "id": "rv_quebrada_006",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Uma saída de metrô virou escola de rappers",
+ "cenas": [
+  {
+   "fala": [
+    "Uma saída de metrô na zona sul de São Paulo virou escola de rappers."
+   ],
+   "tts": [
+    "Uma saída de metrô na zona sul de São Paulo virou escola de répers."
+   ],
+   "titulo": "UMA SAÍDA DE METRÔ",
+   "imgs": [
+    "rv_quebrada_006/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 18 de fevereiro de 2006, um sábado, um pequeno grupo de jovens se reuniu num dos acessos da estação Santa Cruz."
+   ],
+   "tts": [
+    "Em 18 de fevereiro de 2006, um sábado, um pequeno grupo de jovens se reuniu num dos acessos da estação Santa Cruz."
+   ],
+   "titulo": "18 DE FEVEREIRO DE 2006",
+   "imgs": [
+    "rv_quebrada_006/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A ideia era simples: improvisar versos e disputar uma batalha de rimas.",
+    "Sem estrutura, sem patrocínio, só a roda e o microfone."
+   ],
+   "tts": [
+    "A ideia era simples: improvisar versos e disputar uma batalha de rimas.",
+    "Sem estrutura, sem patrocínio, só a roda e o microfone."
+   ],
+   "titulo": "SEM PALCO",
+   "imgs": [
+    "rv_quebrada_006/c04_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "A Batalha do Santa Cruz foi ganhando público, semana após semana, e virou um dos pontos de encontro mais importantes do hip-hop paulistano."
+   ],
+   "tts": [
+    "A Batalha do Santa Cruz foi ganhando público, semana após semana, e virou um dos pontos de encontro mais importantes do rip róp paulistano."
+   ],
+   "titulo": "A RODA CRESCEU",
+   "imgs": [
+    "rv_quebrada_006/c02_cena",
+    "rv_quebrada_006/c03_caixa"
+   ]
+  },
+  {
+   "fala": [
+    "Por ali passaram nomes que depois ganharam o Brasil, como Emicida, Rashid e Projota.",
+    "A rapper Drik Barbosa também treinou o freestyle naquela roda."
+   ],
+   "tts": [
+    "Por ali passaram nomes que depois ganharam o Brasil, como Emicida, Rachíd e Projóta.",
+    "A répper Drik Barbosa também treinou o frí stáil naquela roda."
+   ],
+   "titulo": "QUEM PASSOU POR LÁ",
+   "imgs": [
+    "rv_quebrada_006/c06_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "A batalha chegou até a universidade: um pesquisador da USP acompanhou a roda por três anos para estudar como funciona o improviso."
+   ],
+   "tts": [
+    "A batalha chegou até a universidade: um pesquisador da u ésse pê acompanhou a roda por três anos para estudar como funciona o improviso."
+   ],
+   "titulo": "VIROU PESQUISA",
+   "imgs": [
+    "rv_quebrada_006/c03_caixa",
+    "rv_quebrada_006/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Para muita gente da periferia, a batalha virou espaço de formação, convivência e acolhimento, não só de competição."
+   ],
+   "tts": [
+    "Para muita gente da periferia, a batalha virou espaço de formação, convivência e acolhimento, não só de competição."
+   ],
+   "titulo": "MAIS QUE DISPUTA",
+   "imgs": [
+    "rv_quebrada_006/c04_microfone",
+    "rv_quebrada_006/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2026, a Batalha do Santa Cruz completou 20 anos.",
+    "E um projeto de lei na Assembleia de São Paulo propõe dar à estação o nome da batalha."
+   ],
+   "tts": [
+    "Em 2026, a Batalha do Santa Cruz completou 20 anos.",
+    "E um projeto de lei na Assembleia de São Paulo propõe dar à estação o nome da batalha."
+   ],
+   "titulo": "20 ANOS",
+   "imgs": [
+    "rv_quebrada_006/c06_trofeu",
+    "rv_quebrada_006/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Você já foi numa batalha de rima?",
+    "Qual?"
+   ],
+   "tts": [
+    "Você já foi numa batalha de rima?",
+    "Qual?"
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_quebrada_006/c02_cena"
+   ]
+  }
+ ],
+ "post": "A Batalha do Santa Cruz começou em 18/02/2006, num acesso da estação Santa Cruz do metrô (zona sul de SP). Por ela passaram Emicida, Rashid, Projota e Drik Barbosa. Completou 20 anos em 2026, e um projeto de lei na Alesp propõe rebatizar a estação com o nome da batalha.\nFontes: Carta Capital (2026), BNews SP, Revista do Instituto de Estudos Brasileiros (USP, 2013).\n#batalhadosantacruz #freestyle #batalhaderima #quebrada #hiphopbrasil #rapvoz"
+}

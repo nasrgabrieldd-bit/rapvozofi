@@ -1,0 +1,278 @@
+{
+ "id": "yt_011",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "titulo_video": "Gabriel o Pensador: de Tô Feliz a Até Quando? e o Grammy Latino",
+ "gancho": "O rapper que transformou crítica em pergunta",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Até quando?",
+    "Essa pergunta virou refrão, primeiro lugar nas paradas e tema de aula.",
+    "Mas a carreira do rapper que a escreveu começou com uma fita demo e uma polêmica com o presidente da República."
+   ],
+   "tts": [
+    "Até quando?",
+    "Essa pergunta virou refrão, primeiro lugar nas paradas e tema de aula.",
+    "Mas a carreira do répper que a escreveu começou com uma fita demo e uma polêmica com o presidente da República."
+   ],
+   "titulo": "UM RAP FEITO DE PERGUNTAS",
+   "imgs": [
+    "rv_faixa_007/c06_interrogacao"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente conta a história de Gabriel o Pensador, o carioca que levou o rap para as rádios do Brasil inteiro nos anos 90, e de como as perguntas viraram a marca da obra dele."
+   ],
+   "tts": [
+    "Neste vídeo, a gente conta a história de Gabriel o Pensador, o carioca que levou o rép para as rádios do Brasil inteiro nos anos 90, e de como as perguntas viraram a marca da obra dele."
+   ],
+   "titulo": "GABRIEL O PENSADOR",
+   "imgs": [
+    "rv_faixa_007/c02_gabriel"
+   ]
+  },
+  {
+   "capitulo": "1992: a fita demo",
+   "fala": [
+    "Gabriel Contino nasceu no Rio de Janeiro, em 4 de março de 1974.",
+    "Na adolescência, ouvia o rap de grupos como Run-DMC e Public Enemy, e o reggae de Bob Marley."
+   ],
+   "tts": [
+    "Gabriel Contíno nasceu no Rio de Janeiro, em 4 de março de 1974.",
+    "Na adolescência, ouvia o rép de grupos como Rân di-em-cí e Pâblic Ênemi, e o régue de Bób Márli."
+   ],
+   "titulo": "GABRIEL CONTINO",
+   "imgs": [
+    "rv_faixa_007/c02_gabriel"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 1992, ele gravou uma fita demo com a música Tô Feliz, Matei o Presidente, uma crítica ao então presidente Fernando Collor.",
+    "A faixa começou a tocar no rádio, virou polêmica nacional e rendeu a Gabriel um contrato com a Sony Music."
+   ],
+   "tts": [
+    "Em 1992, ele gravou uma fita demo com a música Tô Feliz, Matei o Presidente, uma crítica ao então presidente Fernando Collor.",
+    "A faixa começou a tocar no rádio, virou polêmica nacional e rendeu a Gabriel um contrato com a Sôni Miúzic."
+   ],
+   "titulo": "TÔ FELIZ (MATEI O PRESIDENTE)",
+   "imgs": [
+    "rv_raiz_005/c05_toca_fitas"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Um detalhe curioso: a mãe dele, jornalista, tinha sido secretária de imprensa do próprio Collor."
+   ],
+   "tts": [
+    "Um detalhe curioso: a mãe dele, jornalista, tinha sido secretária de imprensa do próprio Collor."
+   ],
+   "titulo": "UMA CURIOSIDADE",
+   "imgs": [
+    "rv_faixa_007/c05_tv"
+   ]
+  },
+  {
+   "capitulo": "1993: o primeiro disco",
+   "fala": [
+    "O primeiro disco, que leva o nome dele, saiu em 1993.",
+    "Além de Tô Feliz, trazia Lôraburra e Retrato de um Playboy, músicas que misturavam crítica social e humor e levaram o rap a um público de classe média que ainda não ouvia o gênero."
+   ],
+   "tts": [
+    "O primeiro dísco, que leva o nome dele, saiu em 1993.",
+    "Além de Tô Feliz, trazia Lôra burra e Retrato de um Plêiboi, músicas que misturavam crítica social e humor e levaram o rép a um público de classe média que ainda não ouvia o gênero."
+   ],
+   "titulo": "LÔRABURRA · RETRATO DE UM PLAYBOY",
+   "imgs": [
+    "rv_faixa_007/c05_tv"
+   ]
+  },
+  {
+   "capitulo": "1995: Estudo Errado",
+   "fala": [
+    "No segundo disco, Ainda É Só o Começo, a faixa que mais chamou atenção foi Estudo Errado.",
+    "A música criticava o sistema de ensino do país, chegou ao primeiro lugar e gerou debate entre professores e escolas."
+   ],
+   "tts": [
+    "No segundo dísco, Ainda É Só o Começo, a faixa que mais chamou atenção foi Estudo Errado.",
+    "A música criticava o sistema de ensino do país, chegou ao primeiro lugar e gerou debate entre professores e escolas."
+   ],
+   "titulo": "UMA AULA EM FORMA DE RAP",
+   "imgs": []
+  },
+  {
+   "capitulo": "1997: Quebra-Cabeça",
+   "fala": [
+    "Em 1997 veio Quebra-Cabeça, o disco mais vendido da carreira dele, com mais de um milhão de cópias.",
+    "As letras falavam de alcoolismo, violência e saúde pública, mas o som era dançante e bem-humorado."
+   ],
+   "tts": [
+    "Em 1997 veio Quebra-Cabeça, o dísco mais vendido da carreira dele, com mais de um milhão de cópias.",
+    "As letras falavam de alcoolismo, violência e saúde pública, mas o som era dançante e bem-humorado."
+   ],
+   "titulo": "O DISCO MAIS VENDIDO",
+   "imgs": [
+    "rv_faixa_007/c03_relogio"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O primeiro sucesso do disco foi 2345meia78, que usa um trecho de Good Times, do grupo Chic.",
+    "É a mesma música que serviu de base para Rapper's Delight, o primeiro rap a entrar no Top 40 da Billboard, em 1980."
+   ],
+   "tts": [
+    "O primeiro sucesso do dísco foi dois três quatro cinco meia sete oito, que usa um trecho de Gúd Táims, do grupo Chíque.",
+    "É a mesma música que serviu de base para Répers Dilait, o primeiro rép a entrar no Tóp quarenta da Bílbórd, em 1980."
+   ],
+   "titulo": "2345MEIA78 + GOOD TIMES",
+   "imgs": [
+    "rv_bronx_003/c02_vinil12"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No mesmo disco estava Cachimbo da Paz, que virou uma das músicas mais lembradas da carreira dele."
+   ],
+   "tts": [
+    "No mesmo dísco estava Cachimbo da Paz, que virou uma das músicas mais lembradas da carreira dele."
+   ],
+   "titulo": "CACHIMBO DA PAZ",
+   "imgs": [
+    "rv_faixa_007/c04_cena"
+   ]
+  },
+  {
+   "capitulo": "2001: Até Quando?",
+   "fala": [
+    "Em 2001, no disco Seja Você Mesmo, Mas Não Seja Sempre o Mesmo, veio Até Quando?, composta com Itaal Shur e Tiago Mocotó.",
+    "A letra repete a pergunta do título para cutucar quem assiste às injustiças do dia a dia e não reage."
+   ],
+   "tts": [
+    "Em 2001, no dísco Seja Você Mesmo, Mas Não Seja Sempre o Mesmo, veio Até Quando?, composta com Itál Chur e Tiago Mocotó.",
+    "A letra repete a pergunta do título para cutucar quem assiste às injustiças do dia a dia e não reage."
+   ],
+   "titulo": "SEJA VOCÊ MESMO",
+   "imgs": [
+    "rv_faixa_007/c05_tv",
+    "rv_faixa_007/c06_interrogacao"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Ela passa por falta de escola, saúde precária e violência.",
+    "A mensagem central é que não basta esperar a mudança cair do céu.",
+    "A faixa chegou ao primeiro lugar das paradas brasileiras."
+   ],
+   "tts": [
+    "Ela passa por falta de escola, saúde precária e violência.",
+    "A mensagem central é que não basta esperar a mudança cair do céu.",
+    "A faixa chegou ao primeiro lugar das paradas brasileiras."
+   ],
+   "titulo": "ESCOLA · SAÚDE · VIOLÊNCIA",
+   "imgs": [
+    "rv_faixa_007/c04_cena",
+    "rv_faixa_007/c03_relogio"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Com o tempo, Até Quando? passou a ser usada em sala de aula e virou tema de estudos acadêmicos sobre linguagem e sociedade."
+   ],
+   "tts": [
+    "Com o tempo, Até Quando? passou a ser usada em sala de aula e virou tema de estudos acadêmicos sobre linguagem e sociedade."
+   ],
+   "titulo": "DA PARADA PARA A SALA DE AULA",
+   "imgs": [
+    "rv_faixa_007/c01_cena"
+   ]
+  },
+  {
+   "capitulo": "2024: o Grammy Latino",
+   "fala": [
+    "Mais de trinta anos depois da fita demo, veio o reconhecimento internacional.",
+    "Em 2023, Gabriel lançou Cachimbo da Paz 2, com Lulu Santos e o rapper Xamã.",
+    "E em 2024, a faixa venceu o Grammy Latino de melhor interpretação urbana em língua portuguesa."
+   ],
+   "tts": [
+    "Mais de trinta anos depois da fita demo, veio o reconhecimento internacional.",
+    "Em 2023, Gabriel lançou Cachimbo da Paz 2, com Lulu Santos e o répper Xamã.",
+    "E em 2024, a faixa venceu o Grémis Latino de melhor interpretação urbana em língua portuguesa."
+   ],
+   "titulo": "CACHIMBO DA PAZ 2",
+   "imgs": [
+    "rv_faixa_007/c02_gabriel"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Na premiação, Lulu Santos resumiu a parceria como uma faixa que mistura três gerações.",
+    "Para Xamã, a versão original tinha sido importante no começo da própria carreira."
+   ],
+   "tts": [
+    "Na premiação, Lulu Santos resumiu a parceria como uma faixa que mistura três gerações.",
+    "Para Xamã, a versão original tinha sido importante no começo da própria carreira."
+   ],
+   "titulo": "TRÊS GERAÇÕES",
+   "imgs": [
+    "KIT:por_tras_da_faixa/vinil_generico"
+   ]
+  },
+  {
+   "capitulo": "A pergunta que ficou",
+   "fala": [
+    "Da fita demo de 1992 ao Grammy Latino de 2024, a marca de Gabriel o Pensador foi transformar crítica em pergunta.",
+    "Em vez de dar a resposta pronta, a letra devolve a dúvida para quem escuta."
+   ],
+   "tts": [
+    "Da fita demo de 1992 ao Grémis Latino de 2024, a marca de Gabriel o Pensador foi transformar crítica em pergunta.",
+    "Em vez de dar a resposta pronta, a letra devolve a dúvida para quem escuta."
+   ],
+   "titulo": "PERGUNTAR TAMBÉM É RIMAR",
+   "imgs": [
+    "rv_faixa_007/c06_interrogacao"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E pra você, qual pergunta de Gabriel o Pensador ainda não tem resposta?",
+    "Deixa aqui nos comentários."
+   ],
+   "tts": [
+    "E pra você, qual pergunta de Gabriel o Pensador ainda não tem resposta?",
+    "Deixa aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_faixa_007/c06_interrogacao"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Trajetória e Tô Feliz (Matei o Presidente): Wikipedia; Infopédia; Apple Music (biografia); Qobuz (biografia); Sputnikmusic",
+  "Estudo Errado e Quebra-Cabeça: Qobuz (biografia); Wikipedia (paradas e vendas); Apple Music",
+  "Até Quando?: Wikipedia; Deezer (créditos); Revista Eventos Pedagógicos (Unemat); Cultura Genial",
+  "Grammy Latino 2024 (Cachimbo da Paz 2): Latin Grammy (site oficial); Billboard Brasil; IMDb"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "O RAPPER QUE",
+   "FEZ PERGUNTAS",
+   "AO BRASIL"
+  ],
+  "img": "rv_faixa_007/c02_gabriel"
+ }
+}

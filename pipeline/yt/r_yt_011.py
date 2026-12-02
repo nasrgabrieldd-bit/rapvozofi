@@ -1,0 +1,27 @@
+import sys; sys.path.insert(0,'/home/claude/rv/yt'); from mk_yt import VY
+G='rv_faixa_007/'; Y='yt_011/'; T='rv_raiz_005/'; C='rv_bronx_003/'; K='KIT:por_tras_da_faixa/'
+VY('yt_011','por_tras_da_faixa',[
+ (None,'UM RAP FEITO DE PERGUNTAS',[Y+'y06',G+'c06'],'Até quando? Essa pergunta virou refrão, primeiro lugar nas paradas e tema de aula. Mas a carreira do rapper que a escreveu começou com uma fita demo e uma polêmica com o presidente da República.'),
+ (None,'GABRIEL O PENSADOR',[G+'c02',Y+'y01'],'Neste vídeo, a gente conta a história de Gabriel o Pensador, o carioca que levou o rap para as rádios do Brasil inteiro nos anos 90, e de como as perguntas viraram a marca da obra dele.'),
+ ('1992: a fita demo','GABRIEL CONTINO',[Y+'y08',G+'c02'],'Gabriel Contino nasceu no Rio de Janeiro, em 4 de março de 1974. Na adolescência, ouvia o rap de grupos como Run-DMC e Public Enemy, e o reggae de Bob Marley.'),
+ (None,'TÔ FELIZ (MATEI O PRESIDENTE)',[T+'c05',Y+'y02'],'Em 1992, ele gravou uma fita demo com a música Tô Feliz, Matei o Presidente, uma crítica ao então presidente Fernando Collor. A faixa começou a tocar no rádio, virou polêmica nacional e rendeu a Gabriel um contrato com a Sony Music.'),
+ (None,'UMA CURIOSIDADE',[Y+'y05',G+'c05'],'Um detalhe curioso: a mãe dele, jornalista, tinha sido secretária de imprensa do próprio Collor.'),
+ ('1993: o primeiro disco','LÔRABURRA · RETRATO DE UM PLAYBOY',[Y+'y07',G+'c05'],'O primeiro disco, que leva o nome dele, saiu em 1993. Além de Tô Feliz, trazia Lôraburra e Retrato de um Playboy, músicas que misturavam crítica social e humor e levaram o rap a um público de classe média que ainda não ouvia o gênero.'),
+ ('1995: Estudo Errado','UMA AULA EM FORMA DE RAP',[Y+'y03',Y+'y09'],'No segundo disco, Ainda É Só o Começo, a faixa que mais chamou atenção foi Estudo Errado. A música criticava o sistema de ensino do país, chegou ao primeiro lugar e gerou debate entre professores e escolas.'),
+ ('1997: Quebra-Cabeça','O DISCO MAIS VENDIDO',[Y+'y04',G+'c03'],'Em 1997 veio Quebra-Cabeça, o disco mais vendido da carreira dele, com mais de um milhão de cópias. As letras falavam de alcoolismo, violência e saúde pública, mas o som era dançante e bem-humorado.'),
+ (None,'2345MEIA78 + GOOD TIMES',[C+'c02',Y+'y05'],'O primeiro sucesso do disco foi 2345meia78, que usa um trecho de Good Times, do grupo Chic. É a mesma música que serviu de base para Rapper\'s Delight, o primeiro rap a entrar no Top 40 da Billboard, em 1980.'),
+ (None,'CACHIMBO DA PAZ',[G+'c04',Y+'y01'],'No mesmo disco estava Cachimbo da Paz, que virou uma das músicas mais lembradas da carreira dele.'),
+ ('2001: Até Quando?','SEJA VOCÊ MESMO',[G+'c05',G+'c06'],'Em 2001, no disco Seja Você Mesmo, Mas Não Seja Sempre o Mesmo, veio Até Quando?, composta com Itaal Shur e Tiago Mocotó. A letra repete a pergunta do título para cutucar quem assiste às injustiças do dia a dia e não reage.'),
+ (None,'ESCOLA · SAÚDE · VIOLÊNCIA',[G+'c04',G+'c03'],'Ela passa por falta de escola, saúde precária e violência. A mensagem central é que não basta esperar a mudança cair do céu. A faixa chegou ao primeiro lugar das paradas brasileiras.'),
+ (None,'DA PARADA PARA A SALA DE AULA',[Y+'y03',G+'c01'],'Com o tempo, Até Quando? passou a ser usada em sala de aula e virou tema de estudos acadêmicos sobre linguagem e sociedade.'),
+ ('2024: o Grammy Latino','CACHIMBO DA PAZ 2',[Y+'y07',G+'c02'],'Mais de trinta anos depois da fita demo, veio o reconhecimento internacional. Em 2023, Gabriel lançou Cachimbo da Paz 2, com Lulu Santos e o rapper Xamã. E em 2024, a faixa venceu o Grammy Latino de melhor interpretação urbana em língua portuguesa.'),
+ (None,'TRÊS GERAÇÕES',[Y+'y02',K+'vinil_generico'],'Na premiação, Lulu Santos resumiu a parceria como uma faixa que mistura três gerações. Para Xamã, a versão original tinha sido importante no começo da própria carreira.'),
+ ('A pergunta que ficou','PERGUNTAR TAMBÉM É RIMAR',[Y+'y06',G+'c06'],'Da fita demo de 1992 ao Grammy Latino de 2024, a marca de Gabriel o Pensador foi transformar crítica em pergunta. Em vez de dar a resposta pronta, a letra devolve a dúvida para quem escuta.'),
+ (None,'E PRA VOCÊ?',[G+'c06',Y+'y04'],'E pra você, qual pergunta de Gabriel o Pensador ainda não tem resposta? Deixa aqui nos comentários.'),
+],None,'Gabriel o Pensador: de Tô Feliz a Até Quando? e o Grammy Latino',
+'O rapper que transformou crítica em pergunta',
+['Trajetória e Tô Feliz (Matei o Presidente): Wikipedia; Infopédia; Apple Music (biografia); Qobuz (biografia); Sputnikmusic',
+ 'Estudo Errado e Quebra-Cabeça: Qobuz (biografia); Wikipedia (paradas e vendas); Apple Music',
+ 'Até Quando?: Wikipedia; Deezer (créditos); Revista Eventos Pedagógicos (Unemat); Cultura Genial',
+ 'Grammy Latino 2024 (Cachimbo da Paz 2): Latin Grammy (site oficial); Billboard Brasil; IMDb'],
+extra={'mini':{'linhas':['O RAPPER QUE','FEZ PERGUNTAS','AO BRASIL'],'img':'rv_faixa_007/c02_gabriel'}})

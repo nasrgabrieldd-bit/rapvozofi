@@ -1,0 +1,249 @@
+{
+ "id": "yt_033",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "titulo_video": "Wild Style, Beat Street e Yo! MTV Raps: as telas que espalharam o hip-hop",
+ "gancho": "Como o hip-hop chegou pela fita e pela TV",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Antes da internet, aprender um passo de breaking era assim: alugar uma fita, apertar o pause, voltar, assistir de novo.",
+    "Foi pela tela do cinema e da TV que o hip-hop saiu do Bronx e chegou a lugares como São Paulo."
+   ],
+   "tts": [
+    "Antes da internet, aprender um passo de brêiquin era assim: alugar uma fita, apertar o pause, voltar, assistir de novo.",
+    "Foi pela tela do cinema e da TV que o rip róp saiu do Bronx e chegou a lugares como São Paulo."
+   ],
+   "titulo": "UMA FITA PAUSADA",
+   "imgs": [
+    "rv_bronx_013/c05_vhs",
+    "rv_bronx_015/c03_controle"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente conta como três telas espalharam o hip-hop pelo mundo: um filme independente, os filmes de Hollywood e um programa de TV."
+   ],
+   "tts": [
+    "Neste vídeo, a gente conta como três telas espalharam o rip róp pelo mundo: um filme independente, os filmes de Rólivud e um programa de TV."
+   ],
+   "titulo": "O HIP-HOP NA TELA",
+   "imgs": [
+    "rv_bronx_007/c02_claquete",
+    "rv_bronx_015/c01_tv"
+   ]
+  },
+  {
+   "capitulo": "O filme independente",
+   "fala": [
+    "Em 1983, chegou aos cinemas Wild Style, dirigido por Charlie Ahearn e filmado no próprio Bronx.",
+    "Em vez de atores famosos, o elenco era formado por quem fazia a cultura."
+   ],
+   "tts": [
+    "Em 1983, chegou aos cinemas Uáild Stáil, dirigido por Chárli Arérn e filmado no próprio Bronx.",
+    "Em vez de atores famosos, o elenco era formado por quem fazia a cultura."
+   ],
+   "titulo": "1983 · WILD STYLE",
+   "imgs": [
+    "rv_bronx_007/c02_claquete"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O protagonista, Zoro, era vivido pelo grafiteiro Lee Quiñones.",
+    "No elenco também estavam Fab 5 Freddy e a grafiteira Lady Pink.",
+    "A história mostra um artista dividido entre pintar trens escondido e ser descoberto pelas galerias."
+   ],
+   "tts": [
+    "O protagonista, Zôro, era vivido pelo grafiteiro Lí Kinhônes.",
+    "No elenco também estavam Féb Fáiv Frédi e a grafiteira Lêidi Pínk.",
+    "A história mostra um artista dividido entre pintar trens escondido e ser descoberto pelas galerias."
+   ],
+   "titulo": "ZORO E OS GRAFITEIROS",
+   "imgs": [
+    "rv_bronx_007/c05_spray",
+    "rv_bronx_007/c04_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Na tela aparecem grafite, DJ, MC e breaking ao mesmo tempo, com Grandmaster Flash, Cold Crush Brothers e a Rock Steady Crew.",
+    "Por isso, Wild Style é lembrado como o primeiro filme sobre a cultura hip-hop."
+   ],
+   "tts": [
+    "Na tela aparecem grafite, di-djêi, emecê e brêiquin ao mesmo tempo, com Grândméster Flésh, Côld Crâch Brâders e a Róck Stédi Crú.",
+    "Por isso, Uáild Stáil é lembrado como o primeiro filme sobre a cultura rip róp."
+   ],
+   "titulo": "OS QUATRO ELEMENTOS JUNTOS",
+   "imgs": [
+    "rv_bronx_007/c03_rolo",
+    "rv_bronx_007/c06_camera"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Ainda em 1983, parte do elenco viajou ao Japão para divulgar o filme e fez shows por lá.",
+    "O hip-hop do Bronx atravessava o mundo antes mesmo de chegar às grandes gravadoras."
+   ],
+   "tts": [
+    "Ainda em 1983, parte do elenco viajou ao Japão para divulgar o filme e fez shows por lá.",
+    "O rip róp do Bronx atravessava o mundo antes mesmo de chegar às grandes gravadoras."
+   ],
+   "titulo": "1983 · JAPÃO",
+   "imgs": [
+    "rv_bronx_007/c01_cena",
+    "rv_bronx_007/c06_camera"
+   ]
+  },
+  {
+   "capitulo": "Hollywood",
+   "fala": [
+    "Em junho de 1984, estreou Beat Street, dirigido por Stan Lathan.",
+    "O filme mostrava DJs, MCs, grafiteiros e dançarinos de Nova York, com nomes reais da cena, como a Rock Steady Crew."
+   ],
+   "tts": [
+    "Em junho de 1984, estreou Bít Strít, dirigido por Stén Lêifan.",
+    "O filme mostrava di-djêi, emecês, grafiteiros e dançarinos de Nova York, com nomes reais da cena, como a Róck Stédi Crú."
+   ],
+   "titulo": "1984 · BEAT STREET",
+   "imgs": [
+    "rv_bronx_013/c02_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No Brasil, Beat Street e Breakin', do mesmo ano, passaram nos cinemas e depois em fitas de vídeo que circulavam de mão em mão.",
+    "Por volta de 1985, os dançarinos começaram a se reunir na estação São Bento do metrô."
+   ],
+   "tts": [
+    "No Brasil, Bít Strít e Brêiquin, do mesmo ano, passaram nos cinemas e depois em fitas de vídeo que circulavam de mão em mão.",
+    "Por volta de 1985, os dançarinos começaram a se reunir na estação São Bento do metrô."
+   ],
+   "titulo": "NO BRASIL, EM FITA",
+   "imgs": [
+    "rv_bronx_013/c05_vhs",
+    "rv_bronx_013/c06_dancarino"
+   ]
+  },
+  {
+   "capitulo": "A televisão",
+   "fala": [
+    "A terceira tela era a da sala de casa.",
+    "Em 6 de agosto de 1988, estreou na MTV americana o Yo!",
+    "MTV Raps.",
+    "Até então, quase não havia espaço para clipes de rap na emissora."
+   ],
+   "tts": [
+    "A terceira tela era a da sala de casa.",
+    "Em 6 de agosto de 1988, estreou na eme tê vê americana o Yo!",
+    "eme tê vê Raps.",
+    "Até então, quase não havia espaço para clipes de rép na emissora."
+   ],
+   "titulo": "6 DE AGOSTO DE 1988",
+   "imgs": [
+    "rv_bronx_015/c01_tv"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O primeiro episódio teve o Run-DMC como apresentador e a participação de DJ Jazzy Jeff e The Fresh Prince.",
+    "Depois, o apresentador oficial passou a ser Fab 5 Freddy, o mesmo de Wild Style."
+   ],
+   "tts": [
+    "O primeiro episódio teve o Rân di-em-cí como apresentador e a participação de di-djêi Djézi Djéf e De Fréch Prínss.",
+    "Depois, o apresentador oficial passou a ser Féb Fáiv Frédi, o mesmo de Uáild Stáil."
+   ],
+   "titulo": "O PRIMEIRO EPISÓDIO",
+   "imgs": [
+    "rv_bronx_015/c02_cena",
+    "rv_bronx_015/c04_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Fab 5 Freddy levava as câmeras até os bairros dos rappers.",
+    "Em 1989, a audiência fez a MTV criar uma versão diária, com Ed Lover e Doctor Dré.",
+    "O programa ficou no ar até agosto de 1995."
+   ],
+   "tts": [
+    "Féb Fáiv Frédi levava as câmeras até os bairros dos répers.",
+    "Em 1989, a audiência fez a eme tê vê criar uma versão diária, com Éd Lâver e Dóctor Drê.",
+    "O programa ficou no ar até agosto de 1995."
+   ],
+   "titulo": "DA CÂMERA AO BAIRRO",
+   "imgs": [
+    "rv_bronx_015/c04_cena"
+   ]
+  },
+  {
+   "capitulo": "A versão brasileira",
+   "fala": [
+    "A MTV Brasil entrou no ar em outubro de 1990 e logo ganhou a própria versão do programa, o Yo!, que durou até 2005.",
+    "Entre os apresentadores estiveram Thaíde e KL Jay, dos Racionais."
+   ],
+   "tts": [
+    "A eme tê vê Brasil entrou no ar em outubro de 1990 e logo ganhou a própria versão do programa, o Yo!, que durou até 2005.",
+    "Entre os apresentadores estiveram Thaíde e Cá Éle Djêi, dos Racionais."
+   ],
+   "titulo": "1990 · YO! NA MTV BRASIL",
+   "imgs": [
+    "rv_bronx_015/c06_antena",
+    "rv_bronx_015/c05_vhs"
+   ]
+  },
+  {
+   "capitulo": "Três telas",
+   "fala": [
+    "Um filme feito no Bronx, os filmes que viraram fita e um programa de TV: foi assim que o hip-hop chegou a quem nunca tinha pisado numa festa de quarteirão."
+   ],
+   "tts": [
+    "Um filme feito no Bronx, os filmes que viraram fita e um programa de TV: foi assim que o rip róp chegou a quem nunca tinha pisado numa festa de quarteirão."
+   ],
+   "titulo": "DO CINEMA À SALA",
+   "imgs": [
+    "rv_bronx_015/c03_controle",
+    "rv_bronx_007/c02_claquete"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E pra você, qual filme ou programa te apresentou o hip-hop?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "E pra você, qual filme ou programa te apresentou o rip róp?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_bronx_015/c01_tv",
+    "rv_bronx_013/c05_vhs"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Wild Style: Britannica; The Criterion Collection; Rolling Stone; Biblioteca do Congresso",
+  "Beat Street e Breakin': AllMovie; Red Bull Brasil; Sesc SP; Rolling Stone Brasil",
+  "Yo! MTV Raps: NPR (2023); TV Guide; XXL; The Boombox",
+  "MTV Brasil e Yo!: Correio Braziliense; Rolling Stone Brasil; Wikipedia (Yo! MTV Raps)"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "O HIP-HOP",
+   "CHEGOU PELA",
+   "FITA E PELA TV"
+  ],
+  "img": "rv_bronx_013/c05_vhs"
+ }
+}

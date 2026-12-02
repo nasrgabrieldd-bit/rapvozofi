@@ -1,0 +1,125 @@
+{
+ "id": "rv_quebrada_015",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "Um médico e um rapper ensinando a salvar vidas",
+ "cenas": [
+  {
+   "fala": [
+    "Um neurologista e uma lenda do hip-hop criaram raps para ensinar crianças a salvar vidas."
+   ],
+   "tts": [
+    "Um neurologista e uma lenda do rip róp criaram raps para ensinar crianças a salvar vidas."
+   ],
+   "titulo": "RAP QUE SALVA VIDAS",
+   "imgs": [
+    "rv_quebrada_015/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "O médico é Olajide Williams, neurologista de Nova York, que trabalhava num hospital no Harlem."
+   ],
+   "tts": [
+    "O médico é Oladjíde Uíliams, neurologista de Nova York, que trabalhava num hospital no Rárlem."
+   ],
+   "titulo": "O MÉDICO",
+   "imgs": [
+    "rv_quebrada_015/c03_estetoscopio"
+   ]
+  },
+  {
+   "fala": [
+    "Ele percebia que muita gente chegava tarde ao hospital depois de um AVC, porque não reconhecia os sinais."
+   ],
+   "tts": [
+    "Ele percebia que muita gente chegava tarde ao hospital depois de um á vê cê, porque não reconhecia os sinais."
+   ],
+   "titulo": "O PROBLEMA",
+   "imgs": [
+    "rv_quebrada_015/c02_coracao"
+   ]
+  },
+  {
+   "fala": [
+    "Então procurou Doug E.",
+    "Fresh, pioneiro do beatbox, para transformar essa informação em música.",
+    "Uma das primeiras faixas se chama Stroke Ain't No Joke, algo como AVC não é brincadeira."
+   ],
+   "tts": [
+    "Então procurou Doug E.",
+    "Fresh, pioneiro do bít bócs, para transformar essa informação em música.",
+    "Uma das primeiras faixas se chama Strôuk Êint Nôu Djôuk, algo como á vê cê não é brincadeira."
+   ],
+   "titulo": "O PARCEIRO",
+   "imgs": [
+    "rv_quebrada_015/c06_doug"
+   ]
+  },
+  {
+   "fala": [
+    "Depois do plantão, o médico andava até o estúdio do rapper, e os dois passavam horas criando batidas e rimas."
+   ],
+   "tts": [
+    "Depois do plantão, o médico andava até o estúdio do répper, e os dois passavam horas criando batidas e rimas."
+   ],
+   "titulo": "MADRUGADAS NO ESTÚDIO",
+   "imgs": [
+    "rv_quebrada_015/c05_microfone",
+    "rv_quebrada_015/c06_doug"
+   ]
+  },
+  {
+   "fala": [
+    "Assim nasceu um programa para escolas do Harlem, com desenhos e músicas que ensinam as crianças a reconhecer um AVC e a pedir ajuda."
+   ],
+   "tts": [
+    "Assim nasceu um programa para escolas do Rárlem, com desenhos e músicas que ensinam as crianças a reconhecer um á vê cê e a pedir ajuda."
+   ],
+   "titulo": "NAS ESCOLAS",
+   "imgs": [
+    "rv_quebrada_015/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A parceria virou a organização Hip Hop Public Health, que também fala de alimentação, exercício e outros temas de saúde."
+   ],
+   "tts": [
+    "A parceria virou a organização Rip Róp Pâblic Rélf, que também fala de alimentação, exercício e outros temas de saúde."
+   ],
+   "titulo": "HIP HOP PUBLIC HEALTH",
+   "imgs": [
+    "rv_quebrada_015/c04_frutas"
+   ]
+  },
+  {
+   "fala": [
+    "Só o programa sobre AVC chegou a cerca de doze mil crianças em Nova York."
+   ],
+   "tts": [
+    "Só o programa sobre á vê cê chegou a cerca de doze mil crianças em Nova York."
+   ],
+   "titulo": "MILHARES DE CRIANÇAS",
+   "imgs": [
+    "rv_quebrada_015/c01_cena",
+    "rv_quebrada_015/c02_coracao"
+   ]
+  },
+  {
+   "fala": [
+    "E essa história começa assim:"
+   ],
+   "tts": [
+    "E essa história começa assim:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_quebrada_015/c05_microfone"
+   ]
+  }
+ ],
+ "post": "O neurologista Olajide Williams (Columbia University), que atendia no Harlem, e Doug E. Fresh criaram músicas e desenhos para ensinar crianças a reconhecer um AVC (Hip Hop Stroke, com a faixa Stroke Ain't No Joke). A parceria virou a Hip Hop Public Health; o programa de AVC chegou a cerca de 12 mil crianças.\nFontes: NPR (2023), American Heart Association, Columbia Neurology, NewYork-Presbyterian.\n#hiphoppublichealth #dougefresh #saude #educacao #quebrada #rapvoz"
+}

@@ -1,0 +1,139 @@
+{
+ "id": "rv_bronx_011",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "A mãe do hip-hop já cantava nos anos 50",
+ "cenas": [
+  {
+   "fala": [
+    "O primeiro grande sucesso do rap foi lançado por uma cantora que já tinha hits desde os anos 50."
+   ],
+   "tts": [
+    "O primeiro grande sucesso do rép foi lançado por uma cantora que já tinha hits desde os anos 50."
+   ],
+   "titulo": "A MÃE DO HIP-HOP",
+   "imgs": [
+    "rv_bronx_011/c01_sylvia"
+   ]
+  },
+  {
+   "fala": [
+    "É Sylvia Robinson.",
+    "Nos anos 50, ela fez sucesso na dupla Mickey e Sylvia, com a música Love Is Strange."
+   ],
+   "tts": [
+    "É Sílvia Róbinson.",
+    "Nos anos 50, ela fez sucesso na dupla Míqui e Sílvia, com a música Lâv Is Strêindj."
+   ],
+   "titulo": "SYLVIA ROBINSON",
+   "imgs": [
+    "rv_bronx_011/c01_sylvia"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1973, como cantora solo, voltou às paradas com Pillow Talk."
+   ],
+   "tts": [
+    "Em 1973, como cantora solo, voltou às paradas com Pílou Tóc."
+   ],
+   "titulo": "PILLOW TALK · 1973",
+   "imgs": [
+    "rv_bronx_011/c03_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1979, ela e o marido, Joe Robinson, fundaram a Sugar Hill Records, em Nova Jersey."
+   ],
+   "tts": [
+    "Em 1979, ela e o marido, Djôu Róbinson, fundaram a Chúgar Ril Records, em Nova Djérsei."
+   ],
+   "titulo": "SUGAR HILL RECORDS",
+   "imgs": [
+    "rv_bronx_011/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Naquele ano, Sylvia ouviu rap numa festa e percebeu que aquilo podia virar disco.",
+    "Quase ninguém na indústria apostava nisso, porque o rap ainda era coisa de festa de bairro."
+   ],
+   "tts": [
+    "Naquele ano, Sílvia ouviu rép numa festa e percebeu que aquilo podia virar dísco.",
+    "Quase ninguém na indústria apostava nisso, porque o rép ainda era coisa de festa de bairro."
+   ],
+   "titulo": "APOSTA NO RAP",
+   "imgs": [
+    "rv_bronx_011/c05_contrato"
+   ]
+  },
+  {
+   "fala": [
+    "Ela montou a Sugarhill Gang e lançou Rapper's Delight, o primeiro rap a entrar no Top 40 da Billboard."
+   ],
+   "tts": [
+    "Ela montou a Chúgar Ril Guéng e lançou Répers Dilait, o primeiro rép a entrar no Tóp quarenta da Bílbórd."
+   ],
+   "titulo": "RAPPER'S DELIGHT",
+   "imgs": [
+    "rv_bronx_011/c03_vinil",
+    "rv_bronx_011/c06_tocadiscos"
+   ]
+  },
+  {
+   "fala": [
+    "Depois, a gravadora lançou The Message, de Grandmaster Flash and the Furious Five, um dos raps mais importantes da história."
+   ],
+   "tts": [
+    "Depois, a gravadora lançou De Méssedj, de Grândméster Flésh end de Fiúrious Fáiv, um dos raps mais importantes da história."
+   ],
+   "titulo": "THE MESSAGE · 1982",
+   "imgs": [
+    "rv_bronx_011/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Numa época em que quase não havia mulheres no comando de gravadoras, Sylvia produzia, escolhia artistas e decidia o que ia para as rádios."
+   ],
+   "tts": [
+    "Numa época em que quase não havia mulheres no comando de gravadoras, Sílvia produzia, escolhia artistas e decidia o que ia para as rádios."
+   ],
+   "titulo": "PRODUTORA E EMPRESÁRIA",
+   "imgs": [
+    "rv_bronx_011/c05_contrato",
+    "rv_bronx_011/c01_sylvia"
+   ]
+  },
+  {
+   "fala": [
+    "Por isso, ficou conhecida como a mãe do hip-hop.",
+    "Ela morreu em 2011."
+   ],
+   "tts": [
+    "Por isso, ficou conhecida como a mãe do rip róp.",
+    "Ela morreu em 2011."
+   ],
+   "titulo": "MOTHER OF HIP-HOP",
+   "imgs": [
+    "rv_bronx_011/c06_tocadiscos"
+   ]
+  },
+  {
+   "fala": [
+    "Você conhecia a história dela?"
+   ],
+   "tts": [
+    "Você conhecia a história dela?"
+   ],
+   "titulo": "VOCÊ CONHECIA?",
+   "imgs": [
+    "rv_bronx_011/c01_sylvia"
+   ]
+  }
+ ],
+ "post": "Sylvia Robinson fez sucesso com Mickey & Sylvia (Love Is Strange, anos 50) e com Pillow Talk (1973). Em 1979, fundou com o marido Joe Robinson a Sugar Hill Records, que lançou Rapper's Delight e The Message (1982). Ficou conhecida como a mãe do hip-hop; morreu em 2011.\nFontes: Britannica, NPR, Billboard, Rolling Stone.\n#sylviarobinson #sugarhill #hiphop #rappersdelight #bronx #rapvoz"
+}

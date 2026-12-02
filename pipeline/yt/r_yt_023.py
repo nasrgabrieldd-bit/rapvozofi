@@ -1,0 +1,28 @@
+import sys; sys.path.insert(0,'/home/claude/rv/yt'); from mk_yt import VY
+C='rv_quebrada_002/'; B='rv_quebrada_009/'; G='rv_quebrada_007/'; Y='yt_023/'
+VY('yt_023','quebrada_que_transforma',[
+ (None,'SILÊNCIO NO BAR',[Y+'y01',C+'q2_01'],'Imagine um bar de periferia lotado numa quarta-feira à noite. De repente, ninguém fala. Não é briga, nem jogo na TV. É alguém lendo um poema no microfone.'),
+ (None,'SARAU × SLAM',[C+'q2_04',G+'c03'],'Neste vídeo, a gente conta como a poesia falada ocupou bares e praças de São Paulo, em dois formatos diferentes: o sarau, onde todo mundo lê, e o slam, onde a poesia vira competição. E por que os dois são parentes próximos do rap.'),
+ ('O bar que virou sarau','OUTUBRO DE 2001',[C+'q2_03',C+'q2_02'],'A primeira parada é Taboão da Serra, vizinha à capital. Em outubro de 2001, num bar chamado Garajão, o poeta Sérgio Vaz criou o Sarau da Cooperifa, a Cooperativa Cultural da Periferia.'),
+ (None,'BAR DO ZÉ BATIDÃO',[C+'q2_01',C+'q2_05'],'Cerca de dois anos depois, o bar foi vendido, e o sarau se mudou para o Bar do Zé Batidão, na zona sul de São Paulo. Foi ali que ele cresceu, com noites que reuniam centenas de pessoas.'),
+ (None,'MICROFONE ABERTO',[C+'q2_04',C+'q2_06'],'A regra era o microfone aberto: morador, estudante, professor, poeta iniciante ou escritor conhecido. O bar virou também lugar de lançamento de livros de autores da periferia.'),
+ ('Campo Limpo: o Sarau do Binho','ISSO É UM SARAU',[B+'c02',B+'c04'],'No Campo Limpo, também na zona sul, o poeta Robinson Padial, o Binho, já fazia noites de poesia no próprio bar desde meados dos anos 90. As pessoas começaram a levar os seus textos, até que Sérgio Vaz, frequentador, resumiu: isso é um sarau.'),
+ (None,'2009 · BICICLOTECA',[Y+'y03',B+'c05'],'Em 2009, Binho criou a Bicicloteca, uma biblioteca em cima de uma bicicleta, que emprestava livros de graça nas ruas do bairro, com apoio do Programa VAI, da prefeitura.'),
+ (None,'SARAU ITINERANTE',[B+'c06',B+'c03'],'Em 2012, o bar foi fechado pela prefeitura. O sarau não acabou: virou itinerante e passou a acontecer em praças, teatros e escolas.'),
+ ('Chicago, 1986: a poesia vira jogo','GREEN MILL · 1986',[G+'c03',G+'c04'],'Enquanto isso, o outro formato tinha nascido bem longe. Em 1986, em Chicago, o poeta e operário da construção Marc Kelly Smith criou o poetry slam, uma competição de poesia falada.'),
+ (None,'SLAM VEM DO ESPORTE',[G+'c03',G+'c06'],'Em julho daquele ano, o evento ganhou casa fixa no Green Mill, um bar de jazz onde acontece até hoje. O nome slam foi emprestado do esporte, como no grand slam do beisebol e do tênis.'),
+ ('2008: o slam chega ao Brasil','ZAP! · ZONA AUTÔNOMA DA PALAVRA',[G+'c05',C+'q2_04'],'No Brasil, o slam chegou em dezembro de 2008, pelas mãos da atriz, MC e pesquisadora Roberta Estrela D\'Alva, com o grupo de teatro hip-hop Núcleo Bartolomeu de Depoimentos. O primeiro foi o ZAP!, sigla de Zona Autônoma da Palavra, no bairro da Pompeia.'),
+ ('Guilhermina: a poesia na rua','2012 · GUILHERMINA-ESPERANÇA',[Y+'y02',G+'c02'],'Em 2012, os poetas Emerson Alcalde e Vander Che levaram o formato para a rua. Nasceu o Slam da Guilhermina, ao lado da estação Guilhermina-Esperança do metrô, na zona leste. Alcalde se inspirou nas batalhas de MCs.'),
+ (None,'3 MINUTOS · SÓ A VOZ',[G+'c04',G+'c03'],'As regras são rígidas: poemas autorais de até três minutos, sem figurino, sem música e sem objeto de cena. Quem julga são pessoas do público, que levantam placas com as notas.'),
+ (None,'DA PRAÇA PARA A ESCOLA',[G+'c06',G+'c01'],'Em 2015, o coletivo criou o Slam Interescolar, levando a disputa para as escolas públicas, um projeto reconhecido com o Prêmio Jabuti. E o formato se espalhou pelo país, com campeonatos estaduais e o nacional, o Slam BR.'),
+ ('Sarau, slam e rap','A MESMA PALAVRA DITA',[C+'q2_04',B+'c04'],'Sarau, slam e rap nasceram em lugares diferentes, mas dividem a mesma base: a palavra dita em voz alta, para um público que escuta e reage. Não é por acaso que o slam de rua de São Paulo nasceu inspirado nas batalhas de MCs.'),
+ (None,'BARES · PRAÇAS · ESCOLAS',[C+'q2_05',G+'c01'],'Do Garajão ao Zé Batidão, do bar do Binho à praça da Guilhermina, a poesia da periferia criou os próprios palcos, sem esperar convite.'),
+ (None,'E NA SUA QUEBRADA?',[C+'q2_07',B+'c01'],'E na sua quebrada, tem sarau ou slam? Conta aqui nos comentários.'),
+],None,'Saraus e slams: a poesia que nasceu no bar e na praça da periferia de São Paulo',
+'A poesia que fez o bar ficar em silêncio',
+['Cooperifa: Le Monde Diplomatique Brasil; Outras Palavras; Câmara Municipal de SP (revista Apartes); revistas da USP',
+ 'Sarau do Binho e Bicicloteca: Outras Palavras; Catraca Livre; Câmara Municipal de São Paulo; Redalyc',
+ 'Origem do slam (Chicago, 1986): Roberta Estrela D\'Alva, Synergies Brésil (2011); Aletria (UFMG); Wikipedia (Poetry slam)',
+ 'ZAP! e slam no Brasil: teses da USP (2022 e 2023); Revista Grau Zero (Uneb); Revista Rebento (Unesp, 2019)',
+ 'Slam da Guilhermina: Prefeitura de São Paulo; Revista Ponto Urbe (USP); Sesc SP; Revista Boitatá (UEL)'],
+extra={'mini':{'linhas':['A POESIA QUE','CALOU O BAR','DA PERIFERIA'],'img':'rv_quebrada_002/q2_01_cena_bar'}})

@@ -1,0 +1,120 @@
+{
+ "id": "rv_mulheres_003",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": true,
+ "titulo_video": "A primeira rapper no Hall da Fama do Rock (LOOP)",
+ "cenas": [
+  {
+   "fala": [
+    "Ela foi a primeira rapper mulher a entrar no Hall da Fama do Rock and Roll, nos Estados Unidos."
+   ],
+   "tts": [
+    "Ela foi a primeira répper mulher a entrar no Ról da Fama do Róck end Rôl, nos Estados Unidos."
+   ],
+   "titulo": "A 1ª RAPPER NO HALL DA FAMA DO ROCK",
+   "imgs": [
+    "rv_mulheres_003/m3_01_cena_arena",
+    "rv_mulheres_003/m3_02_recorte_missy"
+   ]
+  },
+  {
+   "fala": [
+    "Missy Elliott, nascida em Portsmouth, na Virgínia, foi homenageada em 3 de novembro de 2023, numa cerimônia no Barclays Center, no Brooklyn, em Nova York."
+   ],
+   "tts": [
+    "Míssi Éliot, nascida em Pórtsmuf, na Virgínia, foi homenageada em 3 de novembro de 2023, numa cerimônia no Bárcleis Cênter, no Brúclin, em Nova York."
+   ],
+   "titulo": "03/11/2023 · BROOKLYN, NY",
+   "imgs": [
+    "rv_mulheres_003/m3_03_cena_portsmouth"
+   ]
+  },
+  {
+   "fala": [
+    "Quem fez a apresentação foi outra pioneira do rap, Queen Latifah.",
+    "No discurso, ela disse que nada soou igual depois que Missy apareceu."
+   ],
+   "tts": [
+    "Quem fez a apresentação foi outra pioneira do rép, Cuín Latífa.",
+    "No discurso, ela disse que nada soou igual depois que Míssi apareceu."
+   ],
+   "titulo": "APRESENTADA POR QUEEN LATIFAH",
+   "imgs": [
+    "rv_mulheres_003/m3_04_recorte_latifah"
+   ]
+  },
+  {
+   "fala": [
+    "A cerimônia daquele ano também homenageou nomes como Willie Nelson, Sheryl Crow e Kate Bush."
+   ],
+   "tts": [
+    "A cerimônia daquele ano também homenageou nomes como Uíli Nélson, Chéril Crôu e Kêit Búch."
+   ],
+   "titulo": "TURMA DE 2023",
+   "imgs": [
+    "rv_mulheres_003/m3_05_recorte_guitarra_mic"
+   ]
+  },
+  {
+   "fala": [
+    "Missy é rapper, compositora e produtora.",
+    "Ficou conhecida pela parceria com o produtor Timbaland e por clipes cheios de efeitos, figurinos e coreografias fora do comum."
+   ],
+   "tts": [
+    "Míssi é répper, compositora e produtora.",
+    "Ficou conhecida pela parceria com o produtor Tímbalend e por clipes cheios de efeitos, figurinos e coreografias fora do comum."
+   ],
+   "titulo": "RAPPER · COMPOSITORA · PRODUTORA",
+   "imgs": [
+    "rv_mulheres_003/m3_02_recorte_missy"
+   ]
+  },
+  {
+   "fala": [
+    "Na festa de 2023, ela foi a última atração da noite e fechou a cerimônia com uma sequência de sucessos, como Get Ur Freak On e The Rain."
+   ],
+   "tts": [
+    "Na festa de 2023, ela foi a última atração da noite e fechou a cerimônia com uma sequência de sucessos, como Guét iór Frík Ón e De Rêin."
+   ],
+   "titulo": "ELA FECHOU A NOITE",
+   "imgs": [
+    "rv_mulheres_003/m3_01_cena_arena"
+   ]
+  },
+  {
+   "fala": [
+    "E tinha alguém especial na plateia: a mãe dela.",
+    "Segundo a própria Missy, foi a primeira vez que a mãe a viu se apresentar ao vivo.",
+    "Missy contou isso nas redes sociais depois da cerimônia."
+   ],
+   "tts": [
+    "E tinha alguém especial na plateia: a mãe dela.",
+    "Segundo a própria Míssi, foi a primeira vez que a mãe a viu se apresentar ao vivo.",
+    "Míssi contou isso nas redes sociais depois da cerimônia."
+   ],
+   "titulo": "A MÃE NA PLATEIA (PELA 1ª VEZ)",
+   "imgs": [
+    "rv_mulheres_003/m3_06_recorte_palmas"
+   ]
+  },
+  {
+   "fala": [
+    "Uma noite de estreias, então.",
+    "A primeira vez da mãe na plateia.",
+    "E a primeira vez de outra coisa também:"
+   ],
+   "tts": [
+    "Uma noite de estreias, então.",
+    "A primeira vez da mãe na plateia.",
+    "E a primeira vez de outra coisa também:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_mulheres_003/m3_01_cena_arena",
+    "rv_mulheres_003/m3_02_recorte_missy"
+   ]
+  }
+ ],
+ "post": "Em 03/11/2023, Missy Elliott se tornou a primeira rapper mulher no Rock & Roll Hall of Fame, apresentada por Queen Latifah.\nFontes: XXL, Essence, CBS News, Rock & Roll Hall of Fame, AP.\n#missyelliott #mulheresnorap #hiphop #rockhall #rapvoz"
+}

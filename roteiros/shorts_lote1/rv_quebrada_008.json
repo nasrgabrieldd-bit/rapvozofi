@@ -1,0 +1,141 @@
+{
+ "id": "rv_quebrada_008",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "Um jornal sobre música negra virou projeto social",
+ "cenas": [
+  {
+   "fala": [
+    "Um jornal sobre música negra virou um dos projetos sociais mais conhecidos do Rio."
+   ],
+   "tts": [
+    "Um jornal sobre música negra virou um dos projetos sociais mais conhecidos do Rio."
+   ],
+   "titulo": "UM JORNAL QUE VIROU MOVIMENTO",
+   "imgs": [
+    "rv_quebrada_008/c06_mapa"
+   ]
+  },
+  {
+   "fala": [
+    "Em janeiro de 1993, um grupo de amigos criou no centro do Rio o AfroReggae Notícias, um jornal sobre cultura negra e reggae."
+   ],
+   "tts": [
+    "Em janeiro de 1993, um grupo de amigos criou no centro do Rio o Áfro Régue Notícias, um jornal sobre cultura negra e régue."
+   ],
+   "titulo": "AFROREGGAE NOTÍCIAS · 1993",
+   "imgs": [
+    "rv_quebrada_008/c06_mapa",
+    "rv_quebrada_008/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em agosto daquele ano, uma chacina matou 21 moradores em Vigário Geral, na zona norte da cidade.",
+    "O Rio inteiro ficou em choque."
+   ],
+   "tts": [
+    "Em agosto daquele ano, uma chacina matou 21 moradores em Vigário Geral, na zona norte da cidade.",
+    "O Rio inteiro ficou em choque."
+   ],
+   "titulo": "AGOSTO DE 1993",
+   "imgs": [
+    "rv_quebrada_008/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo decidiu entrar na comunidade.",
+    "Começou com oficinas de percussão, dança e capoeira para crianças e jovens."
+   ],
+   "tts": [
+    "O grupo decidiu entrar na comunidade.",
+    "Começou com oficinas de percussão, dança e capoeira para crianças e jovens."
+   ],
+   "titulo": "DA DOR PARA A OFICINA",
+   "imgs": [
+    "rv_quebrada_008/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A ideia era simples e forte: usar a arte para dar outro caminho para a juventude, longe da violência."
+   ],
+   "tts": [
+    "A ideia era simples e forte: usar a arte para dar outro caminho para a juventude, longe da violência."
+   ],
+   "titulo": "TAMBOR NO LUGAR DO MEDO",
+   "imgs": [
+    "rv_quebrada_008/c03_tambores",
+    "rv_quebrada_008/c05_baquetas"
+   ]
+  },
+  {
+   "fala": [
+    "Das oficinas nasceram várias bandas.",
+    "A mais conhecida é a Banda AfroReggae, que misturou percussão, rap, rock e reggae e rodou o mundo."
+   ],
+   "tts": [
+    "Das oficinas nasceram várias bandas.",
+    "A mais conhecida é a Banda Áfro Régue, que misturou percussão, rép, rock e régue e rodou o mundo."
+   ],
+   "titulo": "BANDA AFROREGGAE",
+   "imgs": [
+    "rv_quebrada_008/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Um dos criadores e coordenadores do grupo é José Júnior, que virou porta-voz do projeto ao longo dos anos."
+   ],
+   "tts": [
+    "Um dos criadores e coordenadores do grupo é José Júnior, que virou porta-voz do projeto ao longo dos anos."
+   ],
+   "titulo": "JOSÉ JÚNIOR",
+   "imgs": [
+    "rv_quebrada_008/c02_cena",
+    "rv_quebrada_008/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em Vigário Geral, o grupo abriu o Centro Cultural Waly Salomão, com estúdios, biblioteca e salas de ensaio."
+   ],
+   "tts": [
+    "Em Vigário Geral, o grupo abriu o Centro Cultural Uáli Salomão, com estúdios, biblioteca e salas de ensaio."
+   ],
+   "titulo": "CENTRO CULTURAL",
+   "imgs": [
+    "rv_quebrada_008/c01_cena",
+    "rv_quebrada_008/c06_mapa"
+   ]
+  },
+  {
+   "fala": [
+    "Com mais de trinta anos de história, o AfroReggae levou o mesmo trabalho para outras comunidades do Rio."
+   ],
+   "tts": [
+    "Com mais de trinta anos de história, o Áfro Régue levou o mesmo trabalho para outras comunidades do Rio."
+   ],
+   "titulo": "MAIS DE 30 ANOS",
+   "imgs": [
+    "rv_quebrada_008/c03_tambores"
+   ]
+  },
+  {
+   "fala": [
+    "E essa história sempre volta para o mesmo começo:"
+   ],
+   "tts": [
+    "E essa história sempre volta para o mesmo começo:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_quebrada_008/c06_mapa"
+   ]
+  }
+ ],
+ "post": "O AfroReggae nasceu em janeiro de 1993 como o jornal AfroReggae Notícias, no centro do Rio. Depois da chacina de Vigário Geral (agosto de 1993, 21 mortos), o grupo passou a atuar na comunidade com oficinas de percussão, dança e capoeira. Criou a Banda AfroReggae e o Centro Cultural Waly Salomão.\nFontes: Revista Geonorte (UFAM), Rio Times, Diário do Rio, Brasil de Fato, Human Rights Watch.\n#afroreggae #vigariogeral #quebrada #percussao #transformacaosocial #rapvoz"
+}

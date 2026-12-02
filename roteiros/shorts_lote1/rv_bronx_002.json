@@ -1,0 +1,125 @@
+{
+ "id": "rv_bronx_002",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": true,
+ "titulo_video": "O prêmio que nunca tinha ido pro rap (LOOP)",
+ "cenas": [
+  {
+   "fala": [
+    "Durante décadas, o Pulitzer de Música, um dos prêmios mais respeitados dos Estados Unidos, só tinha premiado obras de música clássica e de jazz."
+   ],
+   "tts": [
+    "Durante décadas, o Púlitzer de Música, um dos prêmios mais respeitados dos Estados Unidos, só tinha premiado obras de música clássica e de jazz."
+   ],
+   "titulo": "ESSE PRÊMIO NUNCA TINHA IDO PRO RAP",
+   "imgs": [
+    "rv_bronx_002/b2_01_cena_salao"
+   ]
+  },
+  {
+   "fala": [
+    "Até que, em 16 de abril de 2018, o vencedor foi um disco de rap:",
+    "DAMN., de Kendrick Lamar."
+   ],
+   "tts": [
+    "Até que, em 16 de abril de 2018, o vencedor foi um disco de rép:",
+    "Dém., de Kéndrick Lamár."
+   ],
+   "titulo": "16/04/2018 · DAMN.",
+   "imgs": [
+    "rv_bronx_002/b2_02_recorte_kendrick",
+    "rv_bronx_002/b2_03_recorte_envelope"
+   ]
+  },
+  {
+   "fala": [
+    "Kendrick é de Compton, na Califórnia.",
+    "O álbum saiu em 2017 e, antes do Pulitzer, já tinha ganhado o Grammy de Melhor Álbum de Rap."
+   ],
+   "tts": [
+    "Kendrick é de Cómpton, na Califórnia.",
+    "O álbum saiu em 2017 e, antes do Púlitzer, já tinha ganhado o Grémis de Melhor Álbum de Rép."
+   ],
+   "titulo": "COMPTON, CALIFÓRNIA",
+   "imgs": [
+    "rv_bronx_002/b2_04_cena_compton"
+   ]
+  },
+  {
+   "fala": [
+    "O anúncio saiu numa segunda-feira, junto com os vencedores de jornalismo, literatura e teatro."
+   ],
+   "tts": [
+    "O anúncio saiu numa segunda-feira, junto com os vencedores de jornalismo, literatura e teatro."
+   ],
+   "titulo": "SEGUNDA-FEIRA, 16 DE ABRIL",
+   "imgs": [
+    "rv_bronx_002/b2_03_recorte_envelope"
+   ]
+  },
+  {
+   "fala": [
+    "Foi a primeira vez na história do prêmio que uma obra de fora da música clássica e do jazz venceu na categoria."
+   ],
+   "tts": [
+    "Foi a primeira vez na história do prêmio que uma obra de fora da música clássica e do jazz venceu na categoria."
+   ],
+   "titulo": "1ª VEZ FORA DO CLÁSSICO E DO JAZZ",
+   "imgs": [
+    "rv_bronx_002/b2_05_recorte_partitura"
+   ]
+  },
+  {
+   "fala": [
+    "Na justificativa, o conselho do Pulitzer descreveu o disco como uma coleção de canções que retrata a complexidade da vida afro-americana atual."
+   ],
+   "tts": [
+    "Na justificativa, o conselho do Púlitzer descreveu o disco como uma coleção de canções que retrata a complexidade da vida afro-americana atual."
+   ],
+   "titulo": "\"A VIDA AFRO-AMERICANA ATUAL\"",
+   "imgs": [
+    "rv_bronx_002/b2_02_recorte_kendrick"
+   ]
+  },
+  {
+   "fala": [
+    "Pra entender o tamanho disso: o hip-hop nasceu nos anos 70, em festas de bairro do Bronx, longe das salas de concerto."
+   ],
+   "tts": [
+    "Pra entender o tamanho disso: o rip róp nasceu nos anos 70, em festas de bairro do Bronx, longe das salas de concerto."
+   ],
+   "titulo": "ANOS 70 · BRONX",
+   "imgs": [
+    "KIT:do_bronx_pro_mundo/recorte_fachada_tijolos",
+    "KIT:do_bronx_pro_mundo/recorte_toca_discos_01"
+   ]
+  },
+  {
+   "fala": [
+    "Quatro décadas depois, um disco de rap estava ao lado de óperas e sinfonias na lista de vencedores de um dos prêmios mais tradicionais do país."
+   ],
+   "tts": [
+    "Quatro décadas depois, um disco de rép estava ao lado de óperas e sinfonias na lista de vencedores de um dos prêmios mais tradicionais do país."
+   ],
+   "titulo": "DO BRONX PRO PULITZER",
+   "imgs": [
+    "rv_bronx_002/b2_01_cena_salao",
+    "rv_bronx_002/b2_05_recorte_partitura"
+   ]
+  },
+  {
+   "fala": [
+    "E quando alguém conta essa história, é sempre do mesmo jeito:"
+   ],
+   "tts": [
+    "E quando alguém conta essa história, é sempre do mesmo jeito:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_bronx_002/b2_01_cena_salao"
+   ]
+  }
+ ],
+ "post": "Em 16/04/2018, DAMN., de Kendrick Lamar, ganhou o Pulitzer de Música. Foi a primeira vez que o prêmio saiu da música clássica e do jazz.\nFontes: NPR, Fortune, CBS News/AP, History.com.\n#kendricklamar #pulitzer #hiphop #rap #historiadorap #rapvoz"
+}

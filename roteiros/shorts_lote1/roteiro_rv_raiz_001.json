@@ -1,0 +1,228 @@
+{
+ "id": "rv_raiz_001",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "cenas": [
+  {
+   "fala": [
+    "Esse lugar é chamado de berço do hip hop paulistano.",
+    "E ele é uma estação de metrô."
+   ],
+   "tts": [
+    "Esse lugar é chamado de berço do rip róp paulistano.",
+    "E ele é uma estação de metrô."
+   ],
+   "titulo": "O BERÇO DO HIP HOP DE SP É UMA ESTAÇÃO DE METRÔ",
+   "cena": "c01_cena",
+   "recortes": [],
+   "mov": "zoom"
+  },
+  {
+   "fala": [
+    "Começo dos anos 80.",
+    "Filmes e clipes que chegavam dos Estados Unidos mostravam uma dança nova: o breaking."
+   ],
+   "tts": [
+    "Começo dos anos oitenta.",
+    "Filmes e clipes que chegavam dos Estados Unidos mostravam uma dança nova: o brêiquin."
+   ],
+   "titulo": "ANOS 80",
+   "cena": "c02_cena",
+   "recortes": [
+    {
+     "img": "c02_tv",
+     "x": 610,
+     "y": 980,
+     "w": 380,
+     "rot": -6,
+     "de": "direita"
+    }
+   ],
+   "mov": "zoom"
+  },
+  {
+   "fala": [
+    "No centro de São Paulo, jovens viam os filmes no cinema e repetiam os passos na calçada."
+   ],
+   "tts": [
+    "No centro de São Paulo, jovens viam os filmes no cinema e repetiam os passos na calçada."
+   ],
+   "titulo": "",
+   "cena": null,
+   "fundo_extra": "jornal",
+   "troca": [
+    "c03_dancarino_1",
+    "c03_dancarino_2",
+    "c03_dancarino_3"
+   ],
+   "mov": "troca"
+  },
+  {
+   "fala": [
+    "A roda ficava na esquina da rua 24 de Maio com a Dom José de Barros."
+   ],
+   "tts": [
+    "A roda ficava na esquina da rua vinte e quatro de maio com a Dom José de Barros."
+   ],
+   "titulo": "R. 24 DE MAIO × R. DOM JOSÉ DE BARROS",
+   "cena": "c04_cena",
+   "recortes": [],
+   "mov": "zoom",
+   "marca": "circulo"
+  },
+  {
+   "fala": [
+    "Ali dançava o grupo Funk & Cia, de Nelson Triunfo, chamado por muita gente de pai do hip hop brasileiro."
+   ],
+   "tts": [
+    "Ali dançava o grupo Fânqui e Cia, de Nelson Triunfo, chamado por muita gente de pai do rip róp brasileiro."
+   ],
+   "titulo": "NELSON TRIUNFO · \"PAI DO HIP HOP BRASILEIRO\"",
+   "cena": null,
+   "fundo_extra": "jornal",
+   "recortes": [
+    {
+     "img": "c05_nelson_triunfo",
+     "x": 511,
+     "y": 900,
+     "w": 560,
+     "rot": 2,
+     "de": "baixo"
+    }
+   ],
+   "mov": "recorte",
+   "marca": "estrela"
+  },
+  {
+   "fala": [
+    "Quando o grupo deixou a 24 de Maio, os dançarinos procuraram outro chão.",
+    "E encontraram o largo da estação São Bento."
+   ],
+   "tts": [
+    "Quando o grupo deixou a vinte e quatro de maio, os dançarinos procuraram outro chão.",
+    "E encontraram o largo da estação São Bento."
+   ],
+   "titulo": "ESTAÇÃO SÃO BENTO",
+   "cena": "c06_cena",
+   "recortes": [],
+   "mov": "zoom",
+   "marca": "seta"
+  },
+  {
+   "fala": [
+    "O espaço era amplo.",
+    "Dava pra abrir a roda, ligar a caixa de som e o toca-discos."
+   ],
+   "tts": [
+    "O espaço era amplo.",
+    "Dava pra abrir a roda, ligar a caixa de som e o toca-discos."
+   ],
+   "titulo": "",
+   "cena": "c07_cena",
+   "recortes": [
+    {
+     "img": "KIT:caixa_de_som",
+     "x": 230,
+     "y": 1180,
+     "w": 300,
+     "rot": -4,
+     "de": "esquerda",
+     "t": 0.45
+    },
+    {
+     "img": "KIT:toca_discos",
+     "x": 790,
+     "y": 1190,
+     "w": 320,
+     "rot": 5,
+     "de": "direita",
+     "t": 0.7
+    }
+   ],
+   "mov": "zoom"
+  },
+  {
+   "fala": [
+    "Foi ali que se juntaram os quatro elementos do hip hop: a dança, o DJ, o MC e o grafite."
+   ],
+   "tts": [
+    "Foi ali que se juntaram os quatro elementos do rip róp: a dança, o di-djêi, o emecê e o grafite."
+   ],
+   "titulo": "DANÇA · DJ · MC · GRAFITE",
+   "cena": null,
+   "fundo_extra": "jornal",
+   "grade": [
+    "c08_tenis",
+    "KIT:toca_discos",
+    "KIT:microfone",
+    "c08_spray"
+   ],
+   "rotulos": [
+    "DANÇA",
+    "DJ",
+    "MC",
+    "GRAFITE"
+   ],
+   "mov": "grade"
+  },
+  {
+   "fala": [
+    "Por lá passaram nomes como Thaíde e DJ Hum.",
+    "E jovens de periferias diferentes trocavam passos, discos e ideias."
+   ],
+   "tts": [
+    "Por lá passaram nomes como Thaíde e di-djêi Hum.",
+    "E jovens de periferias diferentes trocavam passos, discos e ideias."
+   ],
+   "titulo": "THAÍDE · DJ HUM",
+   "cena": null,
+   "fundo_extra": "jornal",
+   "recortes": [
+    {
+     "img": "c09_thaide_djhum",
+     "x": 511,
+     "y": 880,
+     "w": 760,
+     "rot": -2,
+     "de": "esquerda"
+    }
+   ],
+   "mov": "recorte",
+   "fita": true
+  },
+  {
+   "fala": [
+    "Em 2024, uma lei estadual reconheceu o hip hop como patrimônio cultural imaterial de São Paulo."
+   ],
+   "tts": [
+    "Em dois mil e vinte e quatro, uma lei estadual reconheceu o rip róp como patrimônio cultural imaterial de São Paulo."
+   ],
+   "titulo": "LEI 17.896/2024 · PATRIMÔNIO CULTURAL IMATERIAL",
+   "cena": "c10_cena",
+   "recortes": [],
+   "mov": "zoom",
+   "carimbo": true
+  },
+  {
+   "fala": [
+    "Tudo isso começou com uma roda no chão de uma estação."
+   ],
+   "tts": [
+    "Tudo isso começou com uma roda no chão de uma estação."
+   ],
+   "titulo": "DA RAIZ AO RITMO.",
+   "cena": "c01_cena",
+   "recortes": [],
+   "mov": "zoom",
+   "final": true
+  }
+ ],
+ "fontes": [
+  "Brasil de Fato, 14/03/2026",
+  "Alesp, 06/08/2024 e texto da Lei 17.896/2024",
+  "Revista Pesquisa FAPESP, dez/2023",
+  "Rolling Stone Brasil, 13/08/2013",
+  "Sesc SP, 01/11/2017",
+  "Prefeitura de SP (Biblioteca Mário de Andrade)"
+ ]
+}

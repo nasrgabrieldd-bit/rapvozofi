@@ -1,0 +1,328 @@
+{
+ "id": "yt_001",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "titulo_video": "Racionais MC's de 1988 a 1997: do Consciência Black ao Sobrevivendo no Inferno",
+ "gancho": "Antes do milhão, duas faixas numa coletânea",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Antes de vender mais de um milhão de cópias, os Racionais MC's eram só duas faixas perdidas no meio de uma coletânea."
+   ],
+   "tts": [
+    "Antes de vender mais de um milhão de cópias, os Racionais emecês eram só duas faixas perdidas no meio de uma coletânea."
+   ],
+   "titulo": "DUAS MÚSICAS · UMA COLETÂNEA",
+   "imgs": [
+    "rv_raiz_005/c02_lp",
+    "rv_raiz_005/c03_racionais_jovens"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Este vídeo conta os nove anos que separam essa estreia discreta do disco mais famoso do rap nacional.",
+    "São quatro lançamentos, um por capítulo, e cada um deu um passo diferente."
+   ],
+   "tts": [
+    "Este vídeo conta os nove anos que separam essa estreia discreta do dísco mais famoso do rép nacional.",
+    "São quatro lançamentos, um por capítulo, e cada um deu um passo diferente."
+   ],
+   "titulo": "1988 → 1997",
+   "imgs": [
+    "rv_raiz_006/c04_racionais",
+    "rv_raiz_007/c02_cd"
+   ]
+  },
+  {
+   "capitulo": "1988: a coletânea",
+   "fala": [
+    "Em 1988, o selo Zimbabwe Records, especializado em música negra, lançou a coletânea Consciência Black, volume um.",
+    "Foi no mesmo ano de Hip-Hop Cultura de Rua, lembrado como o primeiro disco de rap do Brasil."
+   ],
+   "tts": [
+    "Em 1988, o selo Zimbábue Récords, especializado em música negra, lançou a coletânea Consciência Bléc, volume um.",
+    "Foi no mesmo ano de Hip-Hop Cultura de Rua, lembrado como o primeiro dísco de rép do Brasil."
+   ],
+   "titulo": "CONSCIÊNCIA BLACK · VOL. 1",
+   "imgs": [
+    "rv_raiz_005/c02_lp",
+    "rv_raiz_005/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O grupo juntava Mano Brown e Ice Blue, da zona sul de São Paulo, com Edi Rock e KL Jay, da zona norte.",
+    "Na coletânea, eles gravaram as duas primeiras músicas da carreira:",
+    "Pânico na Zona Sul e Tempos Difíceis."
+   ],
+   "tts": [
+    "O grupo juntava Mano Bráun e Áice Blú, da zona sul de São Paulo, com Édi Róck e Cá Éle Djêi, da zona norte.",
+    "Na coletânea, eles gravaram as duas primeiras músicas da carreira:",
+    "Pânico na Zona Sul e Tempos Difíceis."
+   ],
+   "titulo": "ZONA SUL + ZONA NORTE",
+   "imgs": [
+    "rv_raiz_005/c03_racionais_jovens"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "As letras falavam de violência, racismo e pobreza na periferia de um jeito direto, quase de reportagem.",
+    "Num país que costumava dizer que racismo não existia, isso soava como um choque."
+   ],
+   "tts": [
+    "As letras falavam de violência, racismo e pobreza na periferia de um jeito direto, quase de reportagem.",
+    "Num país que costumava dizer que racismo não existia, isso soava como um choque."
+   ],
+   "titulo": "SEM RODEIO",
+   "imgs": [
+    "rv_raiz_005/c04_cena",
+    "rv_raiz_005/c05_toca_fitas"
+   ]
+  },
+  {
+   "capitulo": "1990: o primeiro trabalho próprio",
+   "fala": [
+    "O primeiro disco só do grupo foi Holocausto Urbano, também pela Zimbabwe.",
+    "Ele trazia de volta as duas faixas da coletânea e somava músicas novas sobre racismo e a vida no bairro."
+   ],
+   "tts": [
+    "O primeiro dísco só do grupo foi Holocausto Urbano, também pela Zimbábue.",
+    "Ele trazia de volta as duas faixas da coletânea e somava músicas novas sobre racismo e a vida no bairro."
+   ],
+   "titulo": "HOLOCAUSTO URBANO",
+   "imgs": [
+    "rv_raiz_006/c02_lp",
+    "rv_raiz_006/c04_racionais"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Sem estrutura de grande gravadora, o disco circulou nos bailes, nas lojas de disco e de mão em mão.",
+    "Segundo o material de divulgação do próprio grupo, foram cerca de 50 mil cópias vendidas."
+   ],
+   "tts": [
+    "Sem estrutura de grande gravadora, o dísco circulou nos bailes, nas lojas de dísco e de mão em mão.",
+    "Segundo o material de divulgação do próprio grupo, foram cerca de 50 mil cópias vendidas."
+   ],
+   "titulo": "50 MIL CÓPIAS",
+   "imgs": [
+    "rv_raiz_006/c05_radio",
+    "rv_raiz_006/c06_cena"
+   ]
+  },
+  {
+   "capitulo": "1992: escolha o seu caminho",
+   "fala": [
+    "Em 1992 veio Escolha o Seu Caminho, um disco curto com duas faixas que viraram referência:",
+    "Voz Ativa e Negro Limitado.",
+    "As duas falavam de consciência negra e de juventude, cobrando atitude de quem ouvia."
+   ],
+   "tts": [
+    "Em 1992 veio Escolha o Seu Caminho, um dísco curto com duas faixas que viraram referência:",
+    "Voz Ativa e Negro Limitado.",
+    "As duas falavam de consciência negra e de juventude, cobrando atitude de quem ouvia."
+   ],
+   "titulo": "VOZ ATIVA · NEGRO LIMITADO",
+   "imgs": [
+    "rv_raiz_005/c06_microfone",
+    "rv_raiz_006/c03_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Naquele ano, o grupo já era a principal atração de shows de rap ao ar livre no centro de São Paulo, como o do Vale do Anhangabaú.",
+    "A periferia já sabia quem eram os Racionais.",
+    "Faltava o resto do país."
+   ],
+   "tts": [
+    "Naquele ano, o grupo já era a principal atração de shows de rép ao ar livre no centro de São Paulo, como o do Vale do Anhangabaú.",
+    "A periferia já sabia quem eram os Racionais.",
+    "Faltava o resto do país."
+   ],
+   "titulo": "VALE DO ANHANGABAÚ",
+   "imgs": [
+    "rv_raiz_006/c01_cena"
+   ]
+  },
+  {
+   "capitulo": "1993: o raio X",
+   "fala": [
+    "Em 1993 saiu Raio X do Brasil.",
+    "O disco abre com uma vinheta e uma dedicatória falada a toda a comunidade pobre da zona sul.",
+    "Depois começa Fim de Semana no Parque."
+   ],
+   "tts": [
+    "Em 1993 saiu Raio X do Brasil.",
+    "O dísco abre com uma vinheta e uma dedicatória falada a toda a comunidade pobre da zona sul.",
+    "Depois começa Fim de Semana no Parque."
+   ],
+   "titulo": "RAIO X DO BRASIL",
+   "imgs": [
+    "rv_raiz_004/c03_raiox",
+    "rv_raiz_004/c04_vinil"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A música coloca lado a lado o lazer de quem tem dinheiro e o domingo de quem mora na periferia.",
+    "E cita bairros da zona sul pelo nome, como Parque Santo Antônio e Jardim Ingá.",
+    "Lugares que quase nunca apareciam numa música de sucesso passaram a ser cantados."
+   ],
+   "tts": [
+    "A música coloca lado a lado o lazer de quem tem dinheiro e o domingo de quem mora na periferia.",
+    "E cita bairros da zona sul pelo nome, como Parque Santo Antônio e Jardim Ingá.",
+    "Lugares que quase nunca apareciam numa música de sucesso passaram a ser cantados."
+   ],
+   "titulo": "NOMES DE BAIRROS",
+   "imgs": [
+    "rv_raiz_004/c01_cena",
+    "rv_raiz_004/c05_bicicleta"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A base usa trechos de músicas de Jorge Ben, um sinal de que o rap paulistano também conversava com a música brasileira."
+   ],
+   "tts": [
+    "A base usa trechos de músicas de Jorge Ben, um sinal de que o rép paulistano também conversava com a música brasileira."
+   ],
+   "titulo": "JORGE BEN NO SAMPLE",
+   "imgs": [
+    "rv_raiz_004/c04_vinil",
+    "rv_raiz_004/c06_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A festa de lançamento aconteceu na quadra da escola de samba Rosas de Ouro, com cerca de 10 mil pessoas.",
+    "Fim de Semana no Parque e Homem na Estrada, as duas de Mano Brown, tocaram em bailes e rádios.",
+    "Segundo KL Jay, o disco vendeu 200 mil cópias."
+   ],
+   "tts": [
+    "A festa de lançamento aconteceu na quadra da escola de samba Rosas de Ouro, com cerca de 10 mil pessoas.",
+    "Fim de Semana no Parque e Homem na Estrada, as duas de Mano Bráun, tocaram em bailes e rádios.",
+    "Segundo Cá Éle Djêi, o dísco vendeu 200 mil cópias."
+   ],
+   "titulo": "10 MIL NA ROSAS DE OURO",
+   "imgs": [
+    "rv_raiz_004/c02_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Anos depois, em 2011, a revista Estudos Avançados, da USP, dedicou um artigo inteiro a uma cena de Fim de Semana no Parque."
+   ],
+   "tts": [
+    "Anos depois, em 2011, a revista Estudos Avançados, da u ésse pê, dedicou um artigo inteiro a uma cena de Fim de Semana no Parque."
+   ],
+   "titulo": "ESTUDOS AVANÇADOS · 2011",
+   "imgs": [
+    "rv_raiz_004/c03_raiox",
+    "rv_raiz_002/r2_07_cena_sala_aula"
+   ]
+  },
+  {
+   "capitulo": "1997: o próprio selo",
+   "fala": [
+    "O passo seguinte foi sair da gravadora.",
+    "Em dezembro de 1997, os Racionais lançaram Sobrevivendo no Inferno pela Cosa Nostra, um selo criado pelo próprio grupo."
+   ],
+   "tts": [
+    "O passo seguinte foi sair da gravadora.",
+    "Em dezembro de 1997, os Racionais lançaram Sobrevivendo no Inferno pela Cósa Nóstra, um selo criado pelo próprio grupo."
+   ],
+   "titulo": "COSA NOSTRA",
+   "imgs": [
+    "rv_raiz_007/c04_disco",
+    "rv_raiz_007/c02_cd"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Mesmo independente, o disco vendeu cerca de 200 mil cópias no primeiro mês e, com o tempo, passou de um milhão e meio.",
+    "A história de Diário de um Detento, uma das faixas desse disco, a gente contou em outro vídeo aqui do canal."
+   ],
+   "tts": [
+    "Mesmo independente, o dísco vendeu cerca de 200 mil cópias no primeiro mês e, com o tempo, passou de um milhão e meio.",
+    "A história de Diário de um Detento, uma das faixas desse dísco, a gente contou em outro vídeo aqui do canal."
+   ],
+   "titulo": "200 MIL NO PRIMEIRO MÊS",
+   "imgs": [
+    "rv_raiz_007/c06_grafico",
+    "rv_raiz_007/c05_cena"
+   ]
+  },
+  {
+   "capitulo": "O que mudou em nove anos",
+   "fala": [
+    "Em nove anos, o grupo saiu de duas faixas numa coletânea para um disco lançado pelo próprio selo, que depois chegaria até a lista de leitura de um vestibular."
+   ],
+   "tts": [
+    "Em nove anos, o grupo saiu de duas faixas numa coletânea para um dísco lançado pelo próprio selo, que depois chegaria até a lista de leitura de um vestibular."
+   ],
+   "titulo": "DE DUAS FAIXAS A UM SELO",
+   "imgs": [
+    "rv_raiz_007/c03_cena",
+    "rv_raiz_005/c03_racionais_jovens"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O tamanho mudou, mas o ponto de vista ficou o mesmo: contar a periferia a partir de dentro, com nome de bairro, de rua e de gente."
+   ],
+   "tts": [
+    "O tamanho mudou, mas o ponto de vista ficou o mesmo: contar a periferia a partir de dentro, com nome de bairro, de rua e de gente."
+   ],
+   "titulo": "A MESMA ZONA SUL",
+   "imgs": [
+    "rv_raiz_004/c06_cena",
+    "rv_raiz_002/r2_04_cena_periferia"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E você, ficaria com qual fase dos Racionais: a da Zimbabwe, com Pânico na Zona Sul e Fim de Semana no Parque, ou a da Cosa Nostra?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "E você, ficaria com qual fase dos Racionais: a da Zimbábue, com Pânico na Zona Sul e Fim de Semana no Parque, ou a da Cósa Nóstra?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_raiz_005/c02_lp",
+    "rv_raiz_004/c04_vinil"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Consciência Black e Holocausto Urbano: Apple Music (biografia); Red Bull Music Academy; release do grupo (1998, acervo Fundação Perseu Abramo)",
+  "Escolha o Seu Caminho: Wikipedia (Racionais MC's); Apple Music; O Povo (21/08/2020)",
+  "Raio X do Brasil: Estudos Avançados 25(71), 2011, Walter Garcia (USP/SciELO); Le Monde Diplomatique Brasil; Qobuz; Wikipedia",
+  "Sobrevivendo no Inferno: G1; Companhia das Letras; Metrópoles"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "DE DUAS FAIXAS",
+   "A 1,5 MILHÃO",
+   "DE DISCOS"
+  ],
+  "img": "rv_raiz_004/c03_raiox"
+ }
+}

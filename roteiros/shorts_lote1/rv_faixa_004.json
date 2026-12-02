@@ -1,0 +1,127 @@
+{
+ "id": "rv_faixa_004",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "Um rap de quase sete minutos virou uma das faixas mais estudadas da música brasileira."
+   ],
+   "tts": [
+    "Um rép de quase sete minutos virou uma das faixas mais estudadas da música brasileira."
+   ],
+   "titulo": "QUASE 7 MINUTOS · DUAS VOZES",
+   "imgs": [
+    "rv_faixa_004/c04_brown"
+   ]
+  },
+  {
+   "fala": [
+    "A música é Negro Drama, dos Racionais MC's.",
+    "Ela está em Nada Como um Dia Após o Outro Dia, o álbum duplo que o grupo lançou em 2002."
+   ],
+   "tts": [
+    "A música é Negro Drama, dos Racionais emecês.",
+    "Ela está em Nada Como um Dia Após o Outro Dia, o álbum duplo que o grupo lançou em 2002."
+   ],
+   "titulo": "NEGRO DRAMA · 2002",
+   "imgs": [
+    "rv_faixa_004/c06_cd"
+   ]
+  },
+  {
+   "fala": [
+    "Cada disco do álbum tem um nome: o primeiro se chama Chora Agora, e o segundo, Ri Depois."
+   ],
+   "tts": [
+    "Cada dísco do álbum tem um nome: o primeiro se chama Chora Agora, e o segundo, Ri Depois."
+   ],
+   "titulo": "CHORA AGORA · RI DEPOIS",
+   "imgs": [
+    "rv_faixa_004/c06_cd",
+    "rv_faixa_004/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Negro Drama é assinada por Edi Rock e Mano Brown.",
+    "Os dois se revezam no microfone ao longo da faixa, com a voz grave de Edi Rock abrindo a música."
+   ],
+   "tts": [
+    "Negro Drama é assinada por Édi Róck e Mano Bráun.",
+    "Os dois se revezam no microfone ao longo da faixa, com a voz grave de Édi Róck abrindo a música."
+   ],
+   "titulo": "EDI ROCK + MANO BROWN",
+   "imgs": [
+    "rv_faixa_004/c04_brown",
+    "rv_faixa_004/c03_piano"
+   ]
+  },
+  {
+   "fala": [
+    "A letra fala da experiência de ser negro e periférico no Brasil: o racismo, a falta de oportunidade e as poucas saídas que aparecem para quem nasce na quebrada."
+   ],
+   "tts": [
+    "A letra fala da experiência de ser negro e periférico no Brasil: o racismo, a falta de oportunidade e as poucas saídas que aparecem para quem nasce na quebrada."
+   ],
+   "titulo": "O DRAMA DE NASCER NEGRO NO BRASIL",
+   "imgs": [
+    "rv_faixa_004/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E fala também do que vem depois do sucesso: a origem continua ali, e a fama não faz o preconceito sumir."
+   ],
+   "tts": [
+    "E fala também do que vem depois do sucesso: a origem continua ali, e a fama não faz o preconceito sumir."
+   ],
+   "titulo": "SUCESSO NÃO APAGA O PASSADO",
+   "imgs": [
+    "rv_faixa_004/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O álbum saiu cinco anos depois de Sobrevivendo no Inferno e trouxe outros clássicos, como Vida Loka partes um e dois e Jesus Chorou."
+   ],
+   "tts": [
+    "O álbum saiu cinco anos depois de Sobrevivendo no Inferno e trouxe outros clássicos, como Vida Lóca partes um e dois e Jesus Chorou."
+   ],
+   "titulo": "OUTROS CLÁSSICOS DO DISCO",
+   "imgs": [
+    "rv_faixa_004/c03_piano",
+    "rv_faixa_004/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2004, a revista Estudos Avançados, da USP, publicou um artigo que trata Negro Drama como uma das músicas centrais do disco.",
+    "Depois vieram outros estudos em universidades do país."
+   ],
+   "tts": [
+    "Em 2004, a revista Estudos Avançados, da USP, publicou um artigo que trata Negro Drama como uma das músicas centrais do dísco.",
+    "Depois vieram outros estudos em universidades do país."
+   ],
+   "titulo": "ESTUDADA NA UNIVERSIDADE",
+   "imgs": [
+    "rv_faixa_004/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Pra você, Negro Drama é a melhor faixa dos Racionais?"
+   ],
+   "tts": [
+    "Pra você, Negro Drama é a melhor faixa dos Racionais?"
+   ],
+   "titulo": "PRA VOCÊ, É A MELHOR?",
+   "imgs": [
+    "rv_faixa_004/c04_brown"
+   ]
+  }
+ ],
+ "post": "Negro Drama (Edi Rock e Mano Brown) está em Nada Como um Dia Após o Outro Dia (2002), álbum duplo dos Racionais MC's dividido em Chora Agora e Ri Depois. A faixa tem quase 7 minutos e virou objeto de estudos acadêmicos.\nFontes: Estudos Avançados/USP (2004), SciELO, Revista Darandina/UFJF, Outras Palavras, IstoÉ/Estadão.\n#racionais #negrodrama #manobrown #edirock #rapnacional #rapvoz"
+}

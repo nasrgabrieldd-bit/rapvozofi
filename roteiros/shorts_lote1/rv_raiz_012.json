@@ -1,0 +1,140 @@
+{
+ "id": "rv_raiz_012",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Antes do streaming, o rap chegava pelo rádio",
+ "cenas": [
+  {
+   "fala": [
+    "Antes do streaming, o rap nacional chegava na casa das pessoas por um caminho: o rádio."
+   ],
+   "tts": [
+    "Antes do streaming, o rép nacional chegava na casa das pessoas por um caminho: o rádio."
+   ],
+   "titulo": "RAP NO AR",
+   "imgs": [
+    "rv_raiz_012/c02_radio"
+   ]
+  },
+  {
+   "fala": [
+    "Um dos marcos foi o Movimento de Rua, apontado como o primeiro programa de rádio inteiramente dedicado ao rap no Brasil."
+   ],
+   "tts": [
+    "Um dos marcos foi o Movimento de Rua, apontado como o primeiro programa de rádio inteiramente dedicado ao rép no Brasil."
+   ],
+   "titulo": "MOVIMENTO DE RUA",
+   "imgs": [
+    "rv_raiz_012/c03_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Quem comandava era o DJ Natanael Valêncio, na Rádio Imprensa, em São Paulo."
+   ],
+   "tts": [
+    "Quem comandava era o di-djêi Natanael Valêncio, na Rádio Imprensa, em São Paulo."
+   ],
+   "titulo": "NATANAEL VALÊNCIO",
+   "imgs": [
+    "rv_raiz_012/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Muita gente gravava o programa em fita cassete para ouvir de novo e passar para os amigos.",
+    "Era assim que as músicas circulavam pelos bairros."
+   ],
+   "tts": [
+    "Muita gente gravava o programa em fita cassete para ouvir de novo e passar para os amigos.",
+    "Era assim que as músicas circulavam pelos bairros."
+   ],
+   "titulo": "A FITA GRAVADA",
+   "imgs": [
+    "rv_raiz_012/c06_fita"
+   ]
+  },
+  {
+   "fala": [
+    "O rádio virou vitrine para grupos que não tinham espaço na TV nem nas grandes gravadoras."
+   ],
+   "tts": [
+    "O rádio virou vitrine para grupos que não tinham espaço na TV nem nas grandes gravadoras."
+   ],
+   "titulo": "VITRINE PARA OS NOVOS",
+   "imgs": [
+    "rv_raiz_012/c03_microfone",
+    "rv_raiz_012/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Nos anos 90, o rap foi ganhando horário em outras emissoras, e alguns programas viraram fenômeno de audiência."
+   ],
+   "tts": [
+    "Nos anos 90, o rép foi ganhando horário em outras emissoras, e alguns programas viraram fenômeno de audiência."
+   ],
+   "titulo": "A TORRE NA PERIFERIA",
+   "imgs": [
+    "rv_raiz_012/c04_torre"
+   ]
+  },
+  {
+   "fala": [
+    "Um deles é o Espaço Rap, da 105 FM, que começou como um especial e cresceu até ocupar horas da programação."
+   ],
+   "tts": [
+    "Um deles é o Espaço Rép, da 105 FM, que começou como um especial e cresceu até ocupar horas da programação."
+   ],
+   "titulo": "ESPAÇO RAP",
+   "imgs": [
+    "rv_raiz_012/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Nesses programas, os ouvintes ligavam para mandar recado, pedir música e mandar salve para a quebrada.",
+    "O rádio virou ponto de encontro."
+   ],
+   "tts": [
+    "Nesses programas, os ouvintes ligavam para mandar recado, pedir música e mandar salve para a quebrada.",
+    "O rádio virou ponto de encontro."
+   ],
+   "titulo": "O SALVE",
+   "imgs": [
+    "rv_raiz_012/c02_radio",
+    "rv_raiz_012/c06_fita"
+   ]
+  },
+  {
+   "fala": [
+    "Antes da internet, foi o rádio que fez o rap nacional atravessar a cidade e chegar a outros estados."
+   ],
+   "tts": [
+    "Antes da internet, foi o rádio que fez o rép nacional atravessar a cidade e chegar a outros estados."
+   ],
+   "titulo": "TUDO COMEÇOU NO AR",
+   "imgs": [
+    "rv_raiz_012/c01_cena",
+    "rv_raiz_012/c04_torre"
+   ]
+  },
+  {
+   "fala": [
+    "Você ouvia rap no rádio?",
+    "Qual programa?"
+   ],
+   "tts": [
+    "Você ouvia rép no rádio?",
+    "Qual programa?"
+   ],
+   "titulo": "VOCÊ OUVIA?",
+   "imgs": [
+    "rv_raiz_012/c02_radio"
+   ]
+  }
+ ],
+ "post": "O Movimento de Rua, do DJ Natanael Valêncio, na Rádio Imprensa (SP), é apontado como o primeiro programa 100% dedicado ao rap no Brasil. Nos anos 90, o rap ganhou espaço em outras emissoras, como no Espaço Rap, da 105 FM.\nFontes: Red Bull Brasil, Vermelho, Revista Internacional de Folkcomunicação (UEPG).\n#radio #rapnacional #movimentoderua #espacorap #raiz #rapvoz"
+}

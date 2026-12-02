@@ -1,0 +1,324 @@
+{
+ "id": "yt_031",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "titulo_video": "Run-DMC: Walk This Way, My Adidas e o dia em que o rap derrubou o muro do rock",
+ "gancho": "O clipe em que o rap derrubou o muro do rock",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Duas bandas ensaiam em salas vizinhas, separadas por uma parede.",
+    "De um lado, guitarra.",
+    "Do outro, toca-discos e microfone.",
+    "Até que o muro vem abaixo.",
+    "Esse clipe de 1986 mudou o lugar do rap na música americana."
+   ],
+   "tts": [
+    "Duas bandas ensaiam em salas vizinhas, separadas por uma parede.",
+    "De um lado, guitarra.",
+    "Do outro, toca-discos e microfone.",
+    "Até que o muro vem abaixo.",
+    "Esse clipe de 1986 mudou o lugar do rép na música americana."
+   ],
+   "titulo": "UM MURO NO CLIPE",
+   "imgs": [
+    "rv_bronx_005/c06_tv",
+    "rv_bronx_005/c04_guitarra"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente conta como o Run-DMC, um trio do Queens, juntou rap e rock, colecionou recordes e entrou para o Hall da Fama do Rock."
+   ],
+   "tts": [
+    "Neste vídeo, a gente conta como o Rân di-em-cí, um trio do Cuíns, juntou rép e rock, colecionou recordes e entrou para o Ról da Fama do Róck."
+   ],
+   "titulo": "RUN-DMC",
+   "imgs": [
+    "rv_bronx_005/c02_trio",
+    "rv_bronx_005/c03_tenis"
+   ]
+  },
+  {
+   "capitulo": "Hollis, Queens",
+   "fala": [
+    "O grupo nasceu em Hollis, um bairro de classe média do Queens, em Nova York.",
+    "Joseph Simmons, o Run, e Darryl McDaniels, o DMC, rimavam.",
+    "Jason Mizell, o Jam Master Jay, comandava os toca-discos."
+   ],
+   "tts": [
+    "O grupo nasceu em Rólis, um bairro de classe média do Cuíns, em Nova York.",
+    "Djôzef Símons, o Rân, e Dárel Mac Déniels, o di-em-cí, rimavam.",
+    "Djêisson Mizél, o Djém Méster Djêi, comandava os toca-discos."
+   ],
+   "titulo": "TRÊS AMIGOS",
+   "imgs": [
+    "rv_bronx_005/c02_trio"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Quem empurrou o trio para o disco foi Russell Simmons, irmão de Run, que mais tarde seria um dos fundadores da gravadora Def Jam.",
+    "O primeiro sucesso, It's Like That, saiu em 1983."
+   ],
+   "tts": [
+    "Quem empurrou o trio para o dísco foi Râssel Símons, irmão de Rân, que mais tarde seria um dos fundadores da gravadora Déf Djém.",
+    "O primeiro sucesso, It's Like That, saiu em 1983."
+   ],
+   "titulo": "O IRMÃO EMPRESÁRIO",
+   "imgs": [
+    "rv_bronx_005/c05_cena",
+    "rv_bronx_005/c02_trio"
+   ]
+  },
+  {
+   "capitulo": "O rock antes do rock",
+   "fala": [
+    "A mistura com o rock começou antes do famoso clipe.",
+    "Rock Box, de 1984, já tinha guitarra elétrica, e foi o primeiro vídeo de rap a ganhar espaço na MTV."
+   ],
+   "tts": [
+    "A mistura com o rock começou antes do famoso clipe.",
+    "Róck Bóks, de 1984, já tinha guitarra elétrica, e foi o primeiro vídeo de rép a ganhar espaço na eme tê vê."
+   ],
+   "titulo": "1984 · ROCK BOX",
+   "imgs": [
+    "rv_bronx_005/c04_guitarra"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No ano seguinte, o disco King of Rock levou a ideia mais longe, já no título: o rap também podia ser rei do rock.",
+    "Em julho de 1985, o trio tocou no Live Aid, na Filadélfia."
+   ],
+   "tts": [
+    "No ano seguinte, o dísco Kíng óv Róck levou a ideia mais longe, já no título: o rép também podia ser rei do rock.",
+    "Em julho de 1985, o trio tocou no Láiv Êid, na Filadélfia."
+   ],
+   "titulo": "1985 · KING OF ROCK",
+   "imgs": [
+    "rv_bronx_005/c04_guitarra",
+    "rv_bronx_005/c01_cena"
+   ]
+  },
+  {
+   "capitulo": "Walk This Way",
+   "fala": [
+    "Walk This Way era um sucesso do Aerosmith, de 1975.",
+    "Jam Master Jay já usava a batida do começo dela nas festas, sem a letra."
+   ],
+   "tts": [
+    "Uóc Dís Uêi era um sucesso do Érosmif, de 1975.",
+    "Djém Méster Djêi já usava a batida do começo dela nas festas, sem a letra."
+   ],
+   "titulo": "UM SUCESSO DE 1975",
+   "imgs": [
+    "rv_bronx_005/c04_guitarra",
+    "rv_bronx_005/c05_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O produtor Rick Rubin sugeriu gravar a música inteira, com o vocalista Steven Tyler e o guitarrista Joe Perry, do próprio Aerosmith.",
+    "A faixa entrou no disco Raising Hell, lançado em maio de 1986."
+   ],
+   "tts": [
+    "O produtor Rík Rúbin sugeriu gravar a música inteira, com o vocalista Stíven Táiler e o guitarrista Djôu Péri, do próprio Érosmif.",
+    "A faixa entrou no dísco Rêizin Rél, lançado em maio de 1986."
+   ],
+   "titulo": "A IDEIA DE RICK RUBIN",
+   "imgs": [
+    "rv_bronx_005/c05_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Walk This Way chegou ao quarto lugar da Billboard Hot 100.",
+    "Segundo a Billboard, foi o primeiro top 10 de um artista de rap na parada principal.",
+    "O clipe do muro derrubado tocou sem parar na MTV."
+   ],
+   "tts": [
+    "Uóc Dís Uêi chegou ao quarto lugar da Bílbórd Rót cem.",
+    "Segundo a Bílbórd, foi o primeiro top 10 de um artista de rép na parada principal.",
+    "O clipe do muro derrubado tocou sem parar na eme tê vê."
+   ],
+   "titulo": "4º LUGAR NA BILLBOARD",
+   "imgs": [
+    "rv_bronx_005/c01_cena",
+    "rv_bronx_005/c06_tv"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A parceria levou o Run-DMC para o público do rock e também ajudou a colocar o Aerosmith de volta nas paradas."
+   ],
+   "tts": [
+    "A parceria levou o Rân di-em-cí para o público do rock e também ajudou a colocar o Érosmif de volta nas paradas."
+   ],
+   "titulo": "DE VOLTA ÀS PARADAS",
+   "imgs": [
+    "rv_bronx_005/c04_guitarra",
+    "rv_bronx_005/c02_trio"
+   ]
+  },
+  {
+   "capitulo": "Raising Hell",
+   "fala": [
+    "Raising Hell chegou ao terceiro lugar da Billboard 200, o primeiro álbum de rap no top 10 dessa parada.",
+    "Também foi o primeiro disco de rap com certificado de platina, e depois de multiplatina."
+   ],
+   "tts": [
+    "Rêizin Rél chegou ao terceiro lugar da Bílbórd duzentos, o primeiro álbum de rép no top 10 dessa parada.",
+    "Também foi o primeiro dísco de rép com certificado de platina, e depois de multiplatina."
+   ],
+   "titulo": "O PRIMEIRO DISCO DE PLATINA",
+   "imgs": [
+    "rv_bronx_005/c03_tenis",
+    "rv_bronx_005/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 19 de julho de 1986, num show no Madison Square Garden, o trio pediu que o público levantasse os tênis durante My Adidas.",
+    "Um executivo da Adidas estava na plateia."
+   ],
+   "tts": [
+    "Em 19 de julho de 1986, num show no Médison Skuér Gárden, o trio pediu que o público levantasse os tênis durante Mái Adídas.",
+    "Um executivo da Adidas estava na plateia."
+   ],
+   "titulo": "19 DE JULHO DE 1986",
+   "imgs": [
+    "rv_bronx_005/c03_tenis"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Pouco depois, a marca fechou com o Run-DMC um contrato de um milhão de dólares, segundo o Hall da Fama do Rock.",
+    "Foi o primeiro acordo do tipo entre artistas de hip-hop e uma marca esportiva."
+   ],
+   "tts": [
+    "Pouco depois, a marca fechou com o Rân di-em-cí um contrato de um milhão de dólares, segundo o Ról da Fama do Róck.",
+    "Foi o primeiro acordo do tipo entre artistas de rip róp e uma marca esportiva."
+   ],
+   "titulo": "UM CONTRATO DE 1 MILHÃO",
+   "imgs": [
+    "rv_bronx_005/c03_tenis",
+    "rv_bronx_005/c06_tv"
+   ]
+  },
+  {
+   "capitulo": "Os recordes",
+   "fala": [
+    "O Hall da Fama do Rock resume o Run-DMC como um grupo de primeiras vezes: primeiros rappers com disco de ouro, platina e multiplatina, na MTV, na capa da Rolling Stone e indicados ao Grammy."
+   ],
+   "tts": [
+    "O Ról da Fama do Róck resume o Rân di-em-cí como um grupo de primeiras vezes: primeiros répers com dísco de ouro, platina e multiplatina, na eme tê vê, na capa da Rôlin Stôun e indicados ao Grémis."
+   ],
+   "titulo": "UM GRUPO DE PRIMEIRAS VEZES",
+   "imgs": [
+    "rv_bronx_005/c02_trio",
+    "rv_bronx_005/c01_cena"
+   ]
+  },
+  {
+   "capitulo": "O fim e o Hall",
+   "fala": [
+    "Em 2002, Jam Master Jay morreu em Nova York, e o Run-DMC encerrou as atividades como grupo."
+   ],
+   "tts": [
+    "Em 2002, Djém Méster Djêi morreu em Nova York, e o Rân di-em-cí encerrou as atividades como grupo."
+   ],
+   "titulo": "2002 · O FIM DO GRUPO",
+   "imgs": [
+    "rv_bronx_005/c05_cena",
+    "rv_bronx_005/c02_trio"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2009, o trio entrou para o Hall da Fama do Rock, apresentado por Eminem.",
+    "Foi o segundo grupo de rap a receber essa honra, depois de Grandmaster Flash and the Furious Five."
+   ],
+   "tts": [
+    "Em 2009, o trio entrou para o Ról da Fama do Róck, apresentado por Éminem.",
+    "Foi o segundo grupo de rép a receber essa honra, depois de Grândméster Flésh and the Fiúrios Fáiv."
+   ],
+   "titulo": "2009 · HALL DA FAMA",
+   "imgs": [
+    "rv_bronx_006/c05_trofeu",
+    "rv_bronx_005/c02_trio"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2016, o Run-DMC recebeu o Grammy pelo conjunto da obra.",
+    "E em 2018, Raising Hell entrou para o Registro Nacional de Gravações da Biblioteca do Congresso dos Estados Unidos."
+   ],
+   "tts": [
+    "Em 2016, o Rân di-em-cí recebeu o Grémis pelo conjunto da obra.",
+    "E em 2018, Rêizin Rél entrou para o Registro Nacional de Gravações da Biblioteca do Congresso dos Estados Unidos."
+   ],
+   "titulo": "2016 E 2018",
+   "imgs": [
+    "rv_bronx_005/c01_cena",
+    "rv_bronx_005/c03_tenis"
+   ]
+  },
+  {
+   "capitulo": "O muro caiu",
+   "fala": [
+    "Do bairro de Hollis ao Hall da Fama do Rock: o muro do clipe virou a imagem de um momento em que o rap deixou de ser visto como moda passageira."
+   ],
+   "tts": [
+    "Do bairro de Rólis ao Ról da Fama do Róck: o muro do clipe virou a imagem de um momento em que o rép deixou de ser visto como moda passageira."
+   ],
+   "titulo": "RAP E ROCK",
+   "imgs": [
+    "rv_bronx_005/c06_tv"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E pra você, essa mistura de rap com rock deu certo?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "E pra você, essa mistura de rép com rock deu certo?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_bronx_005/c04_guitarra",
+    "rv_bronx_005/c02_trio"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Run-DMC e recordes: Rock & Roll Hall of Fame (perfil e ensaio de 2009); NPR; Britannica; Billboard",
+  "Raising Hell e Walk This Way: Billboard; XXL; Apple Music; Wikipedia (Raising Hell, Run-DMC)",
+  "My Adidas: Rock & Roll Hall of Fame; Wikipedia (My Adidas); Billboard",
+  "Hall da Fama 2009 e Grammy 2016: Rock & Roll Hall of Fame; Britannica; EBSCO Research Starters"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "O DIA EM QUE",
+   "O RAP DERRUBOU",
+   "O MURO DO ROCK"
+  ],
+  "img": "rv_bronx_005/c04_guitarra"
+ }
+}

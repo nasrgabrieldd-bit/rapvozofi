@@ -1,0 +1,238 @@
+{
+ "id": "yt_020",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "titulo_video": "O rap nos palcos: Hamilton, LL Cool J no Kennedy Center e Jay-Z no Hall dos Compositores",
+ "gancho": "Do quarteirão à Broadway: o rap nos palcos formais",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Casa Branca, 2009, num evento de poesia.",
+    "Um compositor anuncia que vai apresentar um rap sobre um dos fundadores dos Estados Unidos.",
+    "A plateia ri.",
+    "Seis anos depois, essa ideia estava na Broadway."
+   ],
+   "tts": [
+    "Casa Branca, 2009, num evento de poesia.",
+    "Um compositor anuncia que vai apresentar um rép sobre um dos fundadores dos Estados Unidos.",
+    "A plateia ri.",
+    "Seis anos depois, essa ideia estava na Bródwei."
+   ],
+   "titulo": "2009 · CASA BRANCA",
+   "imgs": [
+    "rv_sabia_009/c03_microfone"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente conta como o rap chegou a três lugares que pareciam fechados para ele: os teatros da Broadway, a gala do Kennedy Center e o Hall da Fama dos Compositores."
+   ],
+   "tts": [
+    "Neste vídeo, a gente conta como o rép chegou a três lugares que pareciam fechados para ele: os teatros da Bródwei, a gala do Kennedy Center e o Ról da Fama dos Compositores."
+   ],
+   "titulo": "O RAP NOS PALCOS",
+   "imgs": [
+    "rv_sabia_009/c06_mascara",
+    "rv_sabia_013/c03_medalha"
+   ]
+  },
+  {
+   "capitulo": "Broadway",
+   "fala": [
+    "O compositor era Lin-Manuel Miranda.",
+    "A ideia veio quando ele leu, nas férias, a biografia de Alexander Hamilton escrita pelo historiador Ron Chernow.",
+    "Hamilton foi um dos fundadores dos Estados Unidos."
+   ],
+   "tts": [
+    "O compositor era Lin Manuél Miranda.",
+    "A ideia veio quando ele leu, nas férias, a biografia de Aléksander Rámilton escrita pelo historiador Rón Tchérnou.",
+    "Rámilton foi um dos fundadores dos Estados Unidos."
+   ],
+   "titulo": "HAMILTON",
+   "imgs": [
+    "rv_sabia_009/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O musical estreou na Broadway em agosto de 2015, misturando rap, R&B e canções de teatro.",
+    "Os fundadores do país eram interpretados por atores negros, latinos e asiáticos."
+   ],
+   "tts": [
+    "O musical estreou na Bródwei em agosto de 2015, misturando rép, ár en bí e canções de teatro.",
+    "Os fundadores do país eram interpretados por atores negros, latinos e asiáticos."
+   ],
+   "titulo": "AGOSTO DE 2015",
+   "imgs": [
+    "rv_sabia_009/c05_cena",
+    "rv_sabia_009/c04_nota"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2016, Hamilton recebeu 16 indicações ao Tony, um recorde, e ganhou 11 prêmios.",
+    "No mesmo ano, levou o Prêmio Pulitzer de Teatro.",
+    "Em 2020, uma gravação com o elenco original chegou ao streaming."
+   ],
+   "tts": [
+    "Em 2016, Rámilton recebeu 16 indicações ao Tôni, um recorde, e ganhou 11 prêmios.",
+    "No mesmo ano, levou o Prêmio Púlitzer de Teatro.",
+    "Em 2020, uma gravação com o elenco original chegou ao streaming."
+   ],
+   "titulo": "2016 · 16 INDICAÇÕES",
+   "imgs": [
+    "rv_sabia_009/c02_pena",
+    "rv_sabia_009/c06_mascara"
+   ]
+  },
+  {
+   "capitulo": "Kennedy Center",
+   "fala": [
+    "O segundo palco é o Kennedy Center, em Washington.",
+    "Todo ano, ele homenageia artistas que marcaram a cultura americana, numa gala de terno e gravata.",
+    "Em dezembro de 2017, pela primeira vez, o homenageado foi um rapper:",
+    "LL Cool J."
+   ],
+   "tts": [
+    "O segundo palco é o Kennedy Center, em Uóchinton.",
+    "Todo ano, ele homenageia artistas que marcaram a cultura americana, numa gala de terno e gravata.",
+    "Em dezembro de 2017, pela primeira vez, o homenageado foi um répper:",
+    "Éle Éle Kúl Djêi."
+   ],
+   "titulo": "DEZEMBRO DE 2017",
+   "imgs": [
+    "rv_sabia_013/c01_ll"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "LL Cool J é do Queens, e o nome vem de Ladies Love Cool James.",
+    "Ainda adolescente, ele lançou o primeiro disco, Radio, em 1985, pela Def Jam, uma gravadora que estava nascendo."
+   ],
+   "tts": [
+    "Éle Éle Kúl Djêi é do Cuíns, e o nome vem de Lêidis Lóv Cúl Djêims.",
+    "Ainda adolescente, ele lançou o primeiro dísco, Rêidio, em 1985, pela Déf Djém, uma gravadora que estava nascendo."
+   ],
+   "titulo": "LADIES LOVE COOL JAMES",
+   "imgs": [
+    "rv_sabia_013/c04_boombox",
+    "rv_sabia_013/c05_gravata"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Seis anos depois, em dezembro de 2023, Queen Latifah virou a primeira rapper mulher homenageada pelo Kennedy Center.",
+    "Na cerimônia, Missy Elliott lembrou a importância de Ladies First."
+   ],
+   "tts": [
+    "Seis anos depois, em dezembro de 2023, Cuín Latífa virou a primeira répper mulher homenageada pelo Kennedy Center.",
+    "Na cerimônia, Míssi Éliot lembrou a importância de Lêidis Fêrst."
+   ],
+   "titulo": "2023 · A PRIMEIRA MULHER",
+   "imgs": [
+    "rv_mulheres_010/c01_latifah",
+    "rv_sabia_013/c03_medalha"
+   ]
+  },
+  {
+   "capitulo": "Os compositores",
+   "fala": [
+    "O terceiro palco é o Hall da Fama dos Compositores, que homenageia quem escreve as músicas.",
+    "Em 15 de junho de 2017, Jay-Z virou o primeiro rapper a entrar, num jantar de gala em Nova York."
+   ],
+   "tts": [
+    "O terceiro palco é o Ról da Fama dos Compositores, que homenageia quem escreve as músicas.",
+    "Em 15 de junho de 2017, Djêi Zí virou o primeiro répper a entrar, num jantar de gala em Nova York."
+   ],
+   "titulo": "15 DE JUNHO DE 2017",
+   "imgs": [
+    "rv_sabia_014/c02_caneta"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Para entrar, é preciso ter escrito o primeiro sucesso pelo menos vinte anos antes.",
+    "O primeiro disco de Jay-Z, Reasonable Doubt, é de 1996.",
+    "Ele entrou na mesma turma de Berry Gordy, fundador da Motown."
+   ],
+   "tts": [
+    "Para entrar, é preciso ter escrito o primeiro sucesso pelo menos vinte anos antes.",
+    "O primeiro dísco de Djêi Zí, Rízonabou Dáut, é de 1996.",
+    "Ele entrou na mesma turma de Béri Górdi, fundador da Móutaun."
+   ],
+   "titulo": "20 ANOS DE ESPERA",
+   "imgs": [
+    "rv_sabia_014/c05_trofeu",
+    "rv_sabia_014/c03_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O curioso é que Jay-Z ficou conhecido por dizer que cria as letras de cabeça, sem escrever no papel.",
+    "Dois anos depois, em 2019, Missy Elliott virou a primeira artista mulher do hip-hop no mesmo Hall da Fama."
+   ],
+   "tts": [
+    "O curioso é que Djêi Zí ficou conhecido por dizer que cria as letras de cabeça, sem escrever no papel.",
+    "Dois anos depois, em 2019, Míssi Éliot virou a primeira artista mulher do rip róp no mesmo Ról da Fama."
+   ],
+   "titulo": "A LETRA DE CABEÇA",
+   "imgs": [
+    "rv_sabia_014/c04_cabeca",
+    "rv_sabia_014/c06_lampada"
+   ]
+  },
+  {
+   "capitulo": "Três portas",
+   "fala": [
+    "Um musical na Broadway, uma gala em Washington e um jantar de compositores: em menos de uma década, o rap entrou nos lugares mais formais da cultura americana sem deixar de ser rap."
+   ],
+   "tts": [
+    "Um musical na Bródwei, uma gala em Uóchinton e um jantar de compositores: em menos de uma década, o rép entrou nos lugares mais formais da cultura americana sem deixar de ser rép."
+   ],
+   "titulo": "DO QUARTEIRÃO AO TEATRO",
+   "imgs": [
+    "rv_sabia_009/c01_cena",
+    "rv_sabia_013/c06_estrela"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E pra você, qual rapper merecia ser homenageado como compositor?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "E pra você, qual répper merecia ser homenageado como compositor?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_sabia_014/c02_caneta",
+    "rv_sabia_009/c03_microfone"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Hamilton: Pulitzer.org; Tony Awards; Britannica",
+  "Kennedy Center Honors: Kennedy Center; Rolling Stone; NPR; CBS News; Washington Examiner",
+  "Hall da Fama dos Compositores: Songwriters Hall of Fame; CBS News; NPR; NME; Houston Press"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "O RAP",
+   "CHEGOU À",
+   "BROADWAY"
+  ],
+  "img": "rv_sabia_009/c06_mascara"
+ }
+}

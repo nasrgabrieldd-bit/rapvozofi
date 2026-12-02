@@ -1,0 +1,132 @@
+{
+ "id": "rv_mulheres_011",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Ela lançou o 1º álbum de rap solo feminino aos 17",
+ "cenas": [
+  {
+   "fala": [
+    "A primeira mulher a lançar um álbum inteiro de rap solo tinha só dezessete anos."
+   ],
+   "tts": [
+    "A primeira mulher a lançar um álbum inteiro de rép solo tinha só dezessete anos."
+   ],
+   "titulo": "A PRIMEIRA DE MUITAS",
+   "imgs": [
+    "rv_mulheres_011/c01_lyte"
+   ]
+  },
+  {
+   "fala": [
+    "É MC Lyte, nascida Lana Moorer, no Brooklyn, em Nova York."
+   ],
+   "tts": [
+    "É emecê Láit, nascida Lâna Múrer, no Brúclin, em Nova York."
+   ],
+   "titulo": "MC LYTE",
+   "imgs": [
+    "rv_mulheres_011/c01_lyte"
+   ]
+  },
+  {
+   "fala": [
+    "Aos dezesseis, ela lançou o primeiro single, uma faixa sobre o vício em drogas que chamou atenção pela maturidade da letra."
+   ],
+   "tts": [
+    "Aos dezesseis, ela lançou o primeiro single, uma faixa sobre o vício em drogas que chamou atenção pela maturidade da letra."
+   ],
+   "titulo": "O PRIMEIRO SINGLE",
+   "imgs": [
+    "rv_mulheres_011/c04_boombox"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1988, veio Lyte as a Rock, o primeiro álbum completo lançado por uma rapper solo."
+   ],
+   "tts": [
+    "Em 1988, veio Láit és a Róck, o primeiro álbum completo lançado por uma répper solo."
+   ],
+   "titulo": "LYTE AS A ROCK · 1988",
+   "imgs": [
+    "rv_mulheres_011/c03_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "No ano seguinte, o disco Eyes on This fez dela a primeira rapper solo a entrar na Billboard 200, a principal parada de álbuns dos Estados Unidos."
+   ],
+   "tts": [
+    "No ano seguinte, o dísco Áis ón Dís fez dela a primeira répper solo a entrar na Bílbórd duzentos, a principal parada de álbuns dos Estados Unidos."
+   ],
+   "titulo": "BILLBOARD 200",
+   "imgs": [
+    "rv_mulheres_011/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1993, a música Ruffneck virou o primeiro single de uma rapper solo a ganhar disco de ouro e também rendeu a primeira indicação ao Grammy para uma rapper solo."
+   ],
+   "tts": [
+    "Em 1993, a música Râfnéc virou o primeiro single de uma répper solo a ganhar dísco de ouro e também rendeu a primeira indicação ao Grémis para uma répper solo."
+   ],
+   "titulo": "RUFFNECK · 1993",
+   "imgs": [
+    "rv_mulheres_011/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2014, ela se tornou a primeira mulher a se apresentar com hip-hop na Casa Branca."
+   ],
+   "tts": [
+    "Em 2014, ela se tornou a primeira mulher a se apresentar com rip róp na Casa Branca."
+   ],
+   "titulo": "NA CASA BRANCA",
+   "imgs": [
+    "rv_mulheres_011/c04_boombox",
+    "rv_mulheres_011/c06_estrelas"
+   ]
+  },
+  {
+   "fala": [
+    "Além da música, ela trabalhou como atriz e locutora e virou uma das vozes mais respeitadas do hip-hop americano."
+   ],
+   "tts": [
+    "Além da música, ela trabalhou como atriz e locutora e virou uma das vozes mais respeitadas do rip róp americano."
+   ],
+   "titulo": "ATRIZ E LOCUTORA",
+   "imgs": [
+    "rv_mulheres_011/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E em 2026, MC Lyte entrou para o Hall da Fama do Rock, reconhecida por abrir caminho para gerações de rappers."
+   ],
+   "tts": [
+    "E em 2026, emecê Láit entrou para o Ról da Fama do Róck, reconhecida por abrir caminho para gerações de répers."
+   ],
+   "titulo": "HALL DA FAMA · 2026",
+   "imgs": [
+    "rv_mulheres_011/c06_estrelas"
+   ]
+  },
+  {
+   "fala": [
+    "Você conhecia a pioneira MC Lyte?"
+   ],
+   "tts": [
+    "Você conhecia a pioneira emecê Láit?"
+   ],
+   "titulo": "VOCÊ CONHECIA?",
+   "imgs": [
+    "rv_mulheres_011/c01_lyte"
+   ]
+  }
+ ],
+ "post": "MC Lyte (Lana Moorer, Brooklyn) lançou Lyte as a Rock (1988), o primeiro álbum completo de uma rapper solo. Eyes on This (1989) foi o primeiro de uma rapper solo na Billboard 200, e Ruffneck (1993) o primeiro single de ouro e a primeira indicação ao Grammy de uma rapper solo. Entrou no Rock & Roll Hall of Fame em 2026.\nFontes: Rock & Roll Hall of Fame, GRAMMY.com, Wikipedia (Ruffneck), Qobuz.\n#mclyte #mulheresnorap #hiphop #pioneira #mulheresnomic #rapvoz"
+}

@@ -1,0 +1,152 @@
+{
+ "id": "rv_sabia_006",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "Dá para fazer uma bateria só com a boca?",
+ "cenas": [
+  {
+   "fala": [
+    "Dá para fazer bumbo, caixa e chimbal só com a boca.",
+    "E isso tem nome: beatbox."
+   ],
+   "tts": [
+    "Dá para fazer bumbo, caixa e chimbal só com a boca.",
+    "E isso tem nome: bít bócs."
+   ],
+   "titulo": "UMA BATERIA DENTRO DA BOCA",
+   "imgs": [
+    "rv_sabia_006/c01_boca"
+   ]
+  },
+  {
+   "fala": [
+    "Fazer percussão com a voz é coisa antiga, presente em tradições musicais de vários lugares do mundo."
+   ],
+   "tts": [
+    "Fazer percussão com a voz é coisa antiga, presente em tradições musicais de vários lugares do mundo."
+   ],
+   "titulo": "IMITAR COM A VOZ É ANTIGO",
+   "imgs": [
+    "rv_sabia_006/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Mas o nome beatbox vem do começo dos anos 80.",
+    "Era como muita gente chamava as baterias eletrônicas, as máquinas que faziam batida."
+   ],
+   "tts": [
+    "Mas o nome bít bócs vem do começo dos anos 80.",
+    "Era como muita gente chamava as baterias eletrônicas, as máquinas que faziam batida."
+   ],
+   "titulo": "O NOME VEM DA MÁQUINA",
+   "imgs": [
+    "rv_sabia_006/c03_bateria"
+   ]
+  },
+  {
+   "fala": [
+    "Nas ruas de Nova York, quem não tinha dinheiro para comprar uma dessas máquinas fazia a batida com a boca.",
+    "Virou a bateria eletrônica humana."
+   ],
+   "tts": [
+    "Nas ruas de Nova York, quem não tinha dinheiro para comprar uma dessas máquinas fazia a batida com a boca.",
+    "Virou a bateria eletrônica humana."
+   ],
+   "titulo": "A MÁQUINA HUMANA",
+   "imgs": [
+    "rv_sabia_006/c03_bateria",
+    "rv_sabia_006/c01_boca"
+   ]
+  },
+  {
+   "fala": [
+    "A base é simples.",
+    "Um B com os lábios fechados vira o bumbo.",
+    "Um T seco vira o chimbal.",
+    "Um K puxado faz a caixa.",
+    "O resto é treino e muita repetição."
+   ],
+   "tts": [
+    "A base é simples.",
+    "Um B com os lábios fechados vira o bumbo.",
+    "Um T seco vira o chimbal.",
+    "Um K puxado faz a caixa.",
+    "O resto é treino e muita repetição."
+   ],
+   "titulo": "B · T · K",
+   "imgs": [
+    "rv_sabia_006/c01_boca",
+    "rv_sabia_006/c04_ondas"
+   ]
+  },
+  {
+   "fala": [
+    "Um dos pioneiros foi Doug E.",
+    "Fresh, que ficou conhecido como The Original Human Beatbox, o primeiro beatbox humano."
+   ],
+   "tts": [
+    "Um dos pioneiros foi Doug E.",
+    "Fresh, que ficou conhecido como Di Orídjinal Riúman Bít Bócs, o primeiro bít bócs humano."
+   ],
+   "titulo": "DOUG E. FRESH",
+   "imgs": [
+    "rv_sabia_006/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1985, ele lançou The Show, com MC Ricky D, que depois virou Slick Rick.",
+    "A faixa tem beatbox do começo ao fim."
+   ],
+   "tts": [
+    "Em 1985, ele lançou De Chôu, com emecê Ríqui Dí, que depois virou Slíck Ríck.",
+    "A faixa tem bít bócs do começo ao fim."
+   ],
+   "titulo": "THE SHOW · 1985",
+   "imgs": [
+    "rv_sabia_006/c04_ondas"
+   ]
+  },
+  {
+   "fala": [
+    "Outros nomes ajudaram a espalhar a técnica, como Buffy, do grupo Fat Boys, e Biz Markie."
+   ],
+   "tts": [
+    "Outros nomes ajudaram a espalhar a técnica, como Bâfi, do grupo Fét Bóis, e Bíz Márqui."
+   ],
+   "titulo": "FAT BOYS · BIZ MARKIE",
+   "imgs": [
+    "rv_sabia_006/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Hoje, o beatbox tem campeonatos pelo mundo, com competidores que imitam até baixo, scratch e efeitos eletrônicos."
+   ],
+   "tts": [
+    "Hoje, o bít bócs tem campeonatos pelo mundo, com competidores que imitam até baixo, iscrétch e efeitos eletrônicos."
+   ],
+   "titulo": "HOJE TEM CAMPEONATO",
+   "imgs": [
+    "rv_sabia_006/c06_cena",
+    "rv_sabia_006/c04_ondas"
+   ]
+  },
+  {
+   "fala": [
+    "E tudo começa com uma pergunta:"
+   ],
+   "tts": [
+    "E tudo começa com uma pergunta:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_sabia_006/c01_boca"
+   ]
+  }
+ ],
+ "post": "O nome beatbox vem das baterias eletrônicas do começo dos anos 80. Em Nova York, MCs passaram a imitar essas máquinas com a boca. Doug E. Fresh ficou conhecido como The Original Human Beatbox e lançou The Show (1985) com MC Ricky D (Slick Rick). Buffy (Fat Boys) e Biz Markie também foram pioneiros.\nFontes: Britannica, NPR, Rolling Stone.\n#beatbox #dougefresh #hiphop #vocesabia #historiadorap #rapvoz"
+}

@@ -1,0 +1,125 @@
+{
+ "id": "rv_quebrada_004",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": true,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "Uma batalha de rima que começou com vinte pessoas numa calçada virou referência no país."
+   ],
+   "tts": [
+    "Uma batalha de rima que começou com vinte pessoas numa calçada virou referência no país."
+   ],
+   "titulo": "20 PESSOAS NUMA CALÇADA",
+   "imgs": [
+    "rv_quebrada_004/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Era 24 de agosto de 2007.",
+    "O primeiro Duelo de MCs aconteceu na Praça da Estação, no centro de BH."
+   ],
+   "tts": [
+    "Era 24 de agosto de 2007.",
+    "O primeiro Duelo de emecês aconteceu na Praça da Estação, no centro de BH."
+   ],
+   "titulo": "24/08/2007 · PRAÇA DA ESTAÇÃO",
+   "imgs": [
+    "rv_quebrada_004/c06_mapa",
+    "rv_quebrada_004/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Quem organizava era o coletivo Família de Rua, um grupo de amigos ligados à cultura hip-hop da cidade."
+   ],
+   "tts": [
+    "Quem organizava era o coletivo Família de Rua, um grupo de amigos ligados à cultura rip róp da cidade."
+   ],
+   "titulo": "FAMÍLIA DE RUA",
+   "imgs": [
+    "rv_quebrada_004/c03_caixa"
+   ]
+  },
+  {
+   "fala": [
+    "Pouco tempo depois, o duelo se mudou para debaixo do Viaduto Santa Tereza, um dos cartões-postais de Belo Horizonte, inaugurado em 1929."
+   ],
+   "tts": [
+    "Pouco tempo depois, o duelo se mudou para debaixo do Viaduto Santa Tereza, um dos cartões-postais de Belo Horizonte, inaugurado em 1929."
+   ],
+   "titulo": "DEBAIXO DO VIADUTO SANTA TEREZA",
+   "imgs": [
+    "rv_quebrada_004/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ali, toda sexta à noite, dois MCs ficavam frente a frente, rimando de improviso, com o público reagindo a cada rima."
+   ],
+   "tts": [
+    "Ali, toda sexta à noite, dois emecês ficavam frente a frente, rimando de improviso, com o público reagindo a cada rima."
+   ],
+   "titulo": "TODA SEXTA À NOITE",
+   "imgs": [
+    "rv_quebrada_004/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2013, a imprensa contava cerca de mil e quinhentas pessoas por noite debaixo do viaduto."
+   ],
+   "tts": [
+    "Em 2013, a imprensa contava cerca de mil e quinhentas pessoas por noite debaixo do viaduto."
+   ],
+   "titulo": "CERCA DE 1.500 PESSOAS",
+   "imgs": [
+    "rv_quebrada_004/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2012, o evento ganhou uma versão nacional, com seletivas em várias cidades e uma grande final em BH, reunindo MCs de todo o Brasil.",
+    "O primeiro campeão nacional, em 2012, foi o belo-horizontino Douglas Din."
+   ],
+   "tts": [
+    "Em 2012, o evento ganhou uma versão nacional, com seletivas em várias cidades e uma grande final em BH, reunindo emecês de todo o Brasil.",
+    "O primeiro campeão nacional, em 2012, foi o belo-horizontino Dáglas Dín."
+   ],
+   "titulo": "DUELO DE MCS NACIONAL",
+   "imgs": [
+    "rv_quebrada_004/c05_microfones",
+    "rv_quebrada_004/c06_mapa"
+   ]
+  },
+  {
+   "fala": [
+    "Além das rimas, o duelo virou tema de pesquisas na UFMG sobre ocupação do espaço público e cultura de rua."
+   ],
+   "tts": [
+    "Além das rimas, o duelo virou tema de pesquisas na UFMG sobre ocupação do espaço público e cultura de rua."
+   ],
+   "titulo": "OCUPAR A CIDADE",
+   "imgs": [
+    "rv_quebrada_004/c02_cena",
+    "rv_quebrada_004/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E é por isso que essa história sempre começa assim:"
+   ],
+   "tts": [
+    "E é por isso que essa história sempre começa assim:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_quebrada_004/c01_cena"
+   ]
+  }
+ ],
+ "post": "O Duelo de MCs começou em 24/08/2007 na Praça da Estação, em BH, com cerca de 20 pessoas, organizado pelo coletivo Família de Rua. Depois foi para o Viaduto Santa Tereza e, em 2012, ganhou uma edição nacional.\nFontes: UFMG (Centro Cultural e UFMG Online), Estado de Minas, Jornal de Brasília, Brasil de Fato, Prefeitura de BH.\n#duelodemcs #familiaderua #bh #batalhaderima #viadutosantatereza #rapvoz"
+}

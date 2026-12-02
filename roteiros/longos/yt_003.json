@@ -1,0 +1,322 @@
+{
+ "id": "yt_003",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "titulo_video": "Estação São Bento: o passeio pelo centro de SP onde o hip-hop brasileiro nasceu",
+ "gancho": "Próxima estação: São Bento",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Próxima estação:",
+    "São Bento.",
+    "Para quem pega o metrô no centro de São Paulo, é só mais uma parada.",
+    "Para o hip-hop brasileiro, é um dos endereços mais importantes da história."
+   ],
+   "tts": [
+    "Próxima estação:",
+    "São Bento.",
+    "Para quem pega o metrô no centro de São Paulo, é só mais uma parada.",
+    "Para o rip róp brasileiro, é um dos endereços mais importantes da história."
+   ],
+   "titulo": "PRÓXIMA ESTAÇÃO: SÃO BENTO",
+   "imgs": [
+    "rv_raiz_001/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente vai fazer um passeio por quatro pontos do centro de São Paulo: uma esquina, uma estação de metrô, uma galeria e um prédio do Sesc.",
+    "Juntos, eles contam como o hip-hop chegou e criou raízes na cidade."
+   ],
+   "tts": [
+    "Neste vídeo, a gente vai fazer um passeio por quatro pontos do centro de São Paulo: uma esquina, uma estação de metrô, uma galeria e um prédio do Sesc.",
+    "Juntos, eles contam como o rip róp chegou e criou raízes na cidade."
+   ],
+   "titulo": "UM PASSEIO PELO CENTRO",
+   "imgs": [
+    "rv_raiz_001/c10_cena",
+    "rv_raiz_015/c01_cena"
+   ]
+  },
+  {
+   "capitulo": "Primeira parada: o cinema e a fita",
+   "fala": [
+    "Antes do chão, vieram as imagens.",
+    "Em 1984, filmes americanos como Beat Street, dirigido por Stan Lathan, mostravam DJs, MCs, grafiteiros e dançarinos de Nova York, com nomes reais da cena."
+   ],
+   "tts": [
+    "Antes do chão, vieram as imagens.",
+    "Em 1984, filmes americanos como Bít Strít, dirigido por Stén Lêifan, mostravam di-djêi, emecês, grafiteiros e dançarinos de Nova York, com nomes reais da cena."
+   ],
+   "titulo": "1984 · BEAT STREET",
+   "imgs": [
+    "rv_bronx_013/c05_vhs",
+    "rv_bronx_013/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No Brasil, esses filmes passaram no cinema e depois circularam em fitas de vídeo.",
+    "Os jovens assistiam várias vezes, pausando e voltando a fita para copiar cada passo de dança."
+   ],
+   "tts": [
+    "No Brasil, esses filmes passaram no cinema e depois circularam em fitas de vídeo.",
+    "Os jovens assistiam várias vezes, pausando e voltando a fita para copiar cada passo de dança."
+   ],
+   "titulo": "PAUSA · VOLTA · REPETE",
+   "imgs": [
+    "rv_bronx_013/c03_pipoca",
+    "rv_bronx_013/c05_vhs"
+   ]
+  },
+  {
+   "capitulo": "Segunda parada: a esquina da 24 de Maio",
+   "fala": [
+    "A primeira roda famosa ficava na esquina da rua 24 de Maio com a Dom José de Barros, bem no centro.",
+    "Ali dançava o grupo Funk e Cia, liderado por Nelson Triunfo."
+   ],
+   "tts": [
+    "A primeira roda famosa ficava na esquina da rua 24 de Maio com a Dom José de Barros, bem no centro.",
+    "Ali dançava o grupo Fânqui e Cia, liderado por Nélson Triunfo."
+   ],
+   "titulo": "24 DE MAIO × DOM JOSÉ DE BARROS",
+   "imgs": [
+    "rv_raiz_001/c04_cena",
+    "rv_raiz_001/c03_dancarino_1"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Nelson é pernambucano, chegou a São Paulo em 1977 e já dançava soul e funk nas ruas antes do break virar febre.",
+    "Muita gente o chama de pai do hip-hop brasileiro."
+   ],
+   "tts": [
+    "Nelson é pernambucano, chegou a São Paulo em 1977 e já dançava sôul e funk nas ruas antes do brêic virar febre.",
+    "Muita gente o chama de pai do rip róp brasileiro."
+   ],
+   "titulo": "NELSON TRIUNFO",
+   "imgs": [
+    "rv_raiz_001/c05_nelson_triunfo"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E as mulheres também estavam lá desde o começo.",
+    "Registros de 1984 mostram o grupo feminino Buffalo Girls dançando ao lado do Funk e Cia na 24 de Maio."
+   ],
+   "tts": [
+    "E as mulheres também estavam lá desde o começo.",
+    "Registros de 1984 mostram o grupo feminino Bâfalo Gârls dançando ao lado do Fânqui e Cia na 24 de Maio."
+   ],
+   "titulo": "BUFFALO GIRLS",
+   "imgs": [
+    "rv_raiz_001/c03_dancarino_2",
+    "rv_raiz_001/c03_dancarino_3"
+   ]
+  },
+  {
+   "capitulo": "Terceira parada: o largo São Bento",
+   "fala": [
+    "Quando o grupo de Nelson deixou a 24 de Maio, os dançarinos foram procurar outro lugar.",
+    "Encontraram o largo da estação São Bento: um espaço amplo, com chão liso, perfeito para abrir a roda e ligar a caixa de som."
+   ],
+   "tts": [
+    "Quando o grupo de Nelson deixou a 24 de Maio, os dançarinos foram procurar outro lugar.",
+    "Encontraram o largo da estação São Bento: um espaço amplo, com chão liso, perfeito para abrir a roda e ligar a caixa de som."
+   ],
+   "titulo": "UM CHÃO LISO",
+   "imgs": [
+    "rv_raiz_001/c06_cena",
+    "rv_raiz_001/c02_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Na São Bento, a partir de meados dos anos 80, os quatro elementos do hip-hop se encontraram: a dança, o DJ, o MC e o grafite.",
+    "Jovens de periferias diferentes atravessavam a cidade para trocar passos, discos e ideias."
+   ],
+   "tts": [
+    "Na São Bento, a partir de meados dos anos 80, os quatro elementos do rip róp se encontraram: a dança, o di-djêi, o emecê e o grafite.",
+    "Jovens de periferias diferentes atravessavam a cidade para trocar passos, discos e ideias."
+   ],
+   "titulo": "OS QUATRO ELEMENTOS",
+   "imgs": [
+    "rv_raiz_001/c07_cena",
+    "rv_raiz_001/c08_spray"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Nem sempre eles eram bem recebidos.",
+    "A memória dessa época lembra que muitos dançarinos, quase todos jovens negros e da periferia, eram vistos com desconfiança só por ocupar o centro."
+   ],
+   "tts": [
+    "Nem sempre eles eram bem recebidos.",
+    "A memória dessa época lembra que muitos dançarinos, quase todos jovens negros e da periferia, eram vistos com desconfiança só por ocupar o centro."
+   ],
+   "titulo": "NEM SEMPRE BEM-VINDOS",
+   "imgs": [
+    "rv_raiz_001/c06_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Da roda saiu o primeiro registro em disco da cultura hip-hop no Brasil.",
+    "Em 1988, a coletânea Hip-Hop Cultura de Rua reuniu Thaíde e DJ Hum, Código 13, MC Jack e O Credo, todos ligados à cena da São Bento."
+   ],
+   "tts": [
+    "Da roda saiu o primeiro registro em dísco da cultura rip róp no Brasil.",
+    "Em 1988, a coletânea Hip-Hop Cultura de Rua reuniu Thaíde e di-djêi Rum, Código 13, emecê Djék e O Credo, todos ligados à cena da São Bento."
+   ],
+   "titulo": "1988 · O PRIMEIRO DISCO",
+   "imgs": [
+    "rv_raiz_001/c09_thaide_djhum",
+    "rv_raiz_001/c02_tv"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Nesse disco estava Corpo Fechado, de Thaíde, lembrada até hoje como um dos primeiros clássicos do rap nacional."
+   ],
+   "tts": [
+    "Nesse dísco estava Corpo Fechado, de Thaíde, lembrada até hoje como um dos primeiros clássicos do rép nacional."
+   ],
+   "titulo": "CORPO FECHADO",
+   "imgs": [
+    "rv_raiz_001/c09_thaide_djhum"
+   ]
+  },
+  {
+   "capitulo": "Quarta parada: a Galeria do Rock",
+   "fala": [
+    "A poucos quarteirões dali fica a Galeria do Rock, inaugurada em 1963 com o nome de Grandes Galerias, entre a avenida São João e a rua 24 de Maio."
+   ],
+   "tts": [
+    "A poucos quarteirões dali fica a Galeria do Rock, inaugurada em 1963 com o nome de Grandes Galerias, entre a avenida São João e a rua 24 de Maio."
+   ],
+   "titulo": "GALERIA DO ROCK · 1963",
+   "imgs": [
+    "rv_raiz_015/c01_cena",
+    "rv_raiz_015/c06_escada"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O subsolo virou o andar do hip-hop, com lojas de discos de rap, roupas de rua, bonés, tênis e salões de tranças.",
+    "Por décadas, foi ali que muita gente comprou o primeiro disco de rap nacional."
+   ],
+   "tts": [
+    "O subsolo virou o andar do rip róp, com lojas de discos de rép, roupas de rua, bonés, tênis e salões de tranças.",
+    "Por décadas, foi ali que muita gente comprou o primeiro dísco de rép nacional."
+   ],
+   "titulo": "O SUBSOLO DO HIP-HOP",
+   "imgs": [
+    "rv_raiz_015/c05_vinil",
+    "rv_raiz_015/c03_bone"
+   ]
+  },
+  {
+   "capitulo": "Quarenta anos depois",
+   "fala": [
+    "Em 2024, uma lei estadual reconheceu o hip-hop como patrimônio cultural imaterial do estado de São Paulo."
+   ],
+   "tts": [
+    "Em 2024, uma lei estadual reconheceu o rip róp como patrimônio cultural imaterial do estado de São Paulo."
+   ],
+   "titulo": "PATRIMÔNIO DE SÃO PAULO",
+   "imgs": [
+    "rv_raiz_001/c10_cena",
+    "rv_raiz_001/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E em julho de 2025, bem na esquina da 24 de Maio com a Dom José de Barros, o Sesc 24 de Maio abriu a exposição Hip-Hop 80 SP, São Paulo na Onda do Break, com curadoria dos Gêmeos, de Rooneyoyo e de nomes como KL Jay, Thaíde, Sharylaine e Rose MC."
+   ],
+   "tts": [
+    "E em julho de 2025, bem na esquina da 24 de Maio com a Dom José de Barros, o Sésqui vinte e quatro de Maio abriu a exposição Rip Róp oitenta Ésse Pê, São Paulo na Onda do Brêik, com curadoria dos Gêmeos, de Rúnei-iô-iô e de nomes como Cá Éle Djêi, Thaíde, Charilêine e Rôuze emecê."
+   ],
+   "titulo": "HIP-HOP 80’SP",
+   "imgs": [
+    "rv_bronx_013/c06_dancarino",
+    "rv_bronx_013/c02_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A mostra reuniu cerca de 3 mil peças, entre fotos, roupas e discos, e até um vagão de metrô cenográfico.",
+    "Ficou em cartaz até março de 2026 e recebeu perto de 200 mil visitantes."
+   ],
+   "tts": [
+    "A mostra reuniu cerca de 3 mil peças, entre fotos, roupas e discos, e até um vagão de metrô cenográfico.",
+    "Ficou em cartaz até março de 2026 e recebeu perto de 200 mil visitantes."
+   ],
+   "titulo": "3 MIL PEÇAS · UM VAGÃO",
+   "imgs": [
+    "rv_raiz_001/c02_cena",
+    "rv_bronx_013/c05_vhs"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Uma esquina, uma estação, uma galeria e um prédio cultural, todos a poucos minutos a pé um do outro.",
+    "O hip-hop paulistano não nasceu num estúdio: nasceu no chão do centro da cidade."
+   ],
+   "tts": [
+    "Uma esquina, uma estação, uma galeria e um prédio cultural, todos a poucos minutos a pé um do outro.",
+    "O rip róp paulistano não nasceu num estúdio: nasceu no chão do centro da cidade."
+   ],
+   "titulo": "O CENTRO COMO PALCO",
+   "imgs": [
+    "rv_raiz_001/c07_cena",
+    "rv_raiz_015/c04_tenis"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E você, já passou pela São Bento sabendo dessa história?",
+    "Conta aqui embaixo qual lugar da sua cidade é ponto de encontro do hip-hop."
+   ],
+   "tts": [
+    "E você, já passou pela São Bento sabendo dessa história?",
+    "Conta aqui embaixo qual lugar da sua cidade é ponto de encontro do rip róp."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_raiz_001/c01_cena"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "24 de Maio e São Bento: Brasil de Fato (14/03/2026); Revista Pesquisa FAPESP (dez/2023); Rolling Stone Brasil (2013)",
+  "Beat Street e VHS: AllMovie; Red Bull Brasil; Sesc SP",
+  "Hip-Hop Cultura de Rua (1988): Gazeta SP; Agência Brasil (10/11/2023); monografia ECA-USP",
+  "Galeria do Rock: Catraca Livre; Guia da Semana; Visite São Paulo (SPTuris)",
+  "Patrimônio imaterial: Alesp (06/08/2024) e Lei 17.896/2024",
+  "Exposição Hip-Hop 80’sp: CNN Brasil; e-flux; Carta Capital; Brasil de Fato (26/03/2026)"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "A ESTAÇÃO DE METRÔ",
+   "ONDE NASCEU O",
+   "HIP-HOP BRASILEIRO"
+  ],
+  "img": "rv_raiz_001/c06_cena"
+ }
+}

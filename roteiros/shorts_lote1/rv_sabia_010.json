@@ -1,0 +1,157 @@
+{
+ "id": "rv_sabia_010",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "O primeiro Grammy de rap teve boicote",
+ "cenas": [
+  {
+   "fala": [
+    "O primeiro Grammy de rap da história terminou com os vencedores fora da cerimônia."
+   ],
+   "tts": [
+    "O primeiro Grémis de rép da história terminou com os vencedores fora da cerimônia."
+   ],
+   "titulo": "O PRIMEIRO GRAMMY DE RAP",
+   "imgs": [
+    "rv_sabia_010/c03_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "Foi em 1989.",
+    "Pela primeira vez, o Grammy criou uma categoria para o rap:",
+    "Melhor Performance de Rap."
+   ],
+   "tts": [
+    "Foi em 1989.",
+    "Pela primeira vez, o Grémis criou uma categoria para o rép:",
+    "Melhor Performance de Rép."
+   ],
+   "titulo": "1989 · CATEGORIA NOVA",
+   "imgs": [
+    "rv_sabia_010/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Só que a organização decidiu que esse prêmio não seria entregue durante a transmissão na televisão."
+   ],
+   "tts": [
+    "Só que a organização decidiu que esse prêmio não seria entregue durante a transmissão na televisão."
+   ],
+   "titulo": "FORA DA TV",
+   "imgs": [
+    "rv_sabia_010/c05_tv"
+   ]
+  },
+  {
+   "fala": [
+    "Em protesto, vários indicados não foram à cerimônia.",
+    "As cadeiras ficaram vazias."
+   ],
+   "tts": [
+    "Em protesto, vários indicados não foram à cerimônia.",
+    "As cadeiras ficaram vazias."
+   ],
+   "titulo": "O BOICOTE",
+   "imgs": [
+    "rv_sabia_010/c04_cadeiras"
+   ]
+  },
+  {
+   "fala": [
+    "Os indicados eram DJ Jazzy Jeff e The Fresh Prince, J.J.",
+    "Fad, Kool Moe Dee, LL Cool J e Salt-N-Pepa.",
+    "Todos nomes que já faziam sucesso nas rádios e na MTV."
+   ],
+   "tts": [
+    "Os indicados eram di-djêi Djézi Djéf e De Fréch Prínss, J.J.",
+    "Fad, Kúl Môu Dí, Éle Éle Kúl Djêi e Sólt en Pépa.",
+    "Todos nomes que já faziam sucesso nas rádios e na eme tê vê."
+   ],
+   "titulo": "OS CINCO INDICADOS",
+   "imgs": [
+    "rv_sabia_010/c06_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Os vencedores foram DJ Jazzy Jeff e The Fresh Prince, com Parents Just Don't Understand, uma faixa bem-humorada sobre pais que não entendem os filhos."
+   ],
+   "tts": [
+    "Os vencedores foram di-djêi Djézi Djéf e De Fréch Prínss, com Pérents Djâst Dônt Ânderstend, uma faixa bem-humorada sobre pais que não entendem os filhos."
+   ],
+   "titulo": "OS VENCEDORES",
+   "imgs": [
+    "rv_sabia_010/c01_dupla"
+   ]
+  },
+  {
+   "fala": [
+    "A faixa vencedora estava no disco He's the DJ, I'm the Rapper, de 1988, que vendeu milhões de cópias nos Estados Unidos."
+   ],
+   "tts": [
+    "A faixa vencedora estava no dísco Rís de di-djêi, Áim de Répper, de 1988, que vendeu milhões de cópias nos Estados Unidos."
+   ],
+   "titulo": "UM DISCO DE MILHÕES",
+   "imgs": [
+    "rv_sabia_010/c06_vinil",
+    "rv_sabia_010/c01_dupla"
+   ]
+  },
+  {
+   "fala": [
+    "O Fresh Prince era Will Smith, que pouco depois viraria estrela da TV e do cinema."
+   ],
+   "tts": [
+    "O Fréch Prínss era Uíl Smíf, que pouco depois viraria estrela da TV e do cinema."
+   ],
+   "titulo": "O FRESH PRINCE",
+   "imgs": [
+    "rv_sabia_010/c01_dupla",
+    "rv_sabia_010/c06_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "O protesto deixou um recado claro: o rap já vendia milhões e queria ser tratado como qualquer outro gênero."
+   ],
+   "tts": [
+    "O protesto deixou um recado claro: o rép já vendia milhões e queria ser tratado como qualquer outro gênero."
+   ],
+   "titulo": "UM RECADO",
+   "imgs": [
+    "rv_sabia_010/c04_cadeiras",
+    "rv_sabia_010/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Com o tempo, o rap ganhou mais categorias e passou a ser apresentado na transmissão principal do Grammy."
+   ],
+   "tts": [
+    "Com o tempo, o rép ganhou mais categorias e passou a ser apresentado na transmissão principal do Grémis."
+   ],
+   "titulo": "DEPOIS DISSO",
+   "imgs": [
+    "rv_sabia_010/c03_trofeu",
+    "rv_sabia_010/c05_tv"
+   ]
+  },
+  {
+   "fala": [
+    "E tudo começa com uma pergunta:"
+   ],
+   "tts": [
+    "E tudo começa com uma pergunta:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_sabia_010/c03_trofeu"
+   ]
+  }
+ ],
+ "post": "Em 1989, o Grammy criou a categoria Melhor Performance de Rap, mas não a incluiu na transmissão de TV. Vários indicados boicotaram a cerimônia. Os vencedores foram DJ Jazzy Jeff & The Fresh Prince (Will Smith), com Parents Just Don't Understand.\nFontes: GRAMMY.com, Billboard, Rolling Stone.\n#grammy #willsmith #djjazzyjeff #rap #vocesabia #rapvoz"
+}

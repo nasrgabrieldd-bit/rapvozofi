@@ -1,0 +1,301 @@
+{
+ "id": "yt_017",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "titulo_video": "Os cinco elementos do hip-hop: do Bronx de 1973 às leis brasileiras",
+ "gancho": "Os cinco elementos do hip-hop viraram lei no Brasil",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2023, um decreto do governo federal listou, com todas as letras, os elementos da cultura hip-hop no Brasil:",
+    "DJ, breaking, MC, grafite e conhecimento.",
+    "Essa lista nasceu numa festa de bairro em Nova York, cinquenta anos antes."
+   ],
+   "tts": [
+    "Em 2023, um decreto do governo federal listou, com todas as letras, os elementos da cultura rip róp no Brasil:",
+    "di-djêi, brêiquin, emecê, grafite e conhecimento.",
+    "Essa lista nasceu numa festa de bairro em Nova York, cinquenta anos antes."
+   ],
+   "titulo": "CINCO ELEMENTOS",
+   "imgs": [
+    "rv_sabia_005/c06_livros",
+    "rv_sabia_005/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente conta de onde vem cada um desses elementos, quem organizou a cultura desse jeito e como essa ideia chegou às leis brasileiras."
+   ],
+   "tts": [
+    "Neste vídeo, a gente conta de onde vem cada um desses elementos, quem organizou a cultura desse jeito e como essa ideia chegou às leis brasileiras."
+   ],
+   "titulo": "DO BRONX AO DIÁRIO OFICIAL",
+   "imgs": [
+    "rv_sabia_005/c01_cena",
+    "rv_sabia_005/c02_tocadiscos"
+   ]
+  },
+  {
+   "capitulo": "O DJ",
+   "fala": [
+    "Onze de agosto de 1973, 1520 Sedgwick Avenue, no Bronx.",
+    "Cindy Campbell organizou uma festa de volta às aulas no salão do prédio, e quem tocava era o irmão dela, Kool Herc."
+   ],
+   "tts": [
+    "Onze de agosto de 1973, 1520 Sédjuik Ávenu, no Bronx.",
+    "Síndi Kémbel organizou uma festa de volta às aulas no salão do prédio, e quem tocava era o irmão dela, Kúl Rérc."
+   ],
+   "titulo": "11 DE AGOSTO DE 1973",
+   "imgs": [
+    "rv_bronx_001/c02_cindy"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Herc percebeu que a pista enchia no trecho instrumental das músicas, o break.",
+    "Com duas cópias do mesmo disco, ele passou a emendar esse pedaço, um atrás do outro.",
+    "O DJ virou o centro da festa."
+   ],
+   "tts": [
+    "Rérc percebeu que a pista enchia no trecho instrumental das músicas, o brêic.",
+    "Com duas cópias do mesmo dísco, ele passou a emendar esse pedaço, um atrás do outro.",
+    "O di-djêi virou o centro da festa."
+   ],
+   "titulo": "O TRECHO QUE NÃO ACABAVA",
+   "imgs": [
+    "rv_bronx_010/c04_carrossel",
+    "rv_sabia_005/c02_tocadiscos"
+   ]
+  },
+  {
+   "capitulo": "O MC",
+   "fala": [
+    "No começo, o MC era o mestre de cerimônias: animava a pista, mandava recados e chamava o público.",
+    "Com o tempo, as frases viraram rimas cada vez mais longas, e o MC ganhou o próprio palco."
+   ],
+   "tts": [
+    "No começo, o emecê era o mestre de cerimônias: animava a pista, mandava recados e chamava o público.",
+    "Com o tempo, as frases viraram rimas cada vez mais longas, e o emecê ganhou o próprio palco."
+   ],
+   "titulo": "O DONO DO MICROFONE",
+   "imgs": [
+    "rv_sabia_005/c03_microfone",
+    "rv_bronx_001/c05_caixas"
+   ]
+  },
+  {
+   "capitulo": "O breaking",
+   "fala": [
+    "Quem esperava o break para dançar ganhou um nome: b-boys e b-girls.",
+    "Os passos no chão, os giros e as paradas no meio do movimento viraram o breaking."
+   ],
+   "tts": [
+    "Quem esperava o brêic para dançar ganhou um nome: bi-bóis e bi-gârls.",
+    "Os passos no chão, os giros e as paradas no meio do movimento viraram o brêiquin."
+   ],
+   "titulo": "DANÇAR NO BREAK",
+   "imgs": [
+    "rv_bronx_012/c02_dancarino"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Meio século depois, o breaking estreou nas Olimpíadas de Paris, em 2024.",
+    "O ouro ficou com a japonesa Ami e com o canadense Phil Wizard.",
+    "Mas a modalidade não está no programa de Los Angeles, em 2028."
+   ],
+   "tts": [
+    "Meio século depois, o brêiquin estreou nas Olimpíadas de Paris, em 2024.",
+    "O ouro ficou com a japonesa Âmi e com o canadense Fíl Uízard.",
+    "Mas a modalidade não está no programa de Los Ânjeles, em 2028."
+   ],
+   "titulo": "PARIS 2024",
+   "imgs": [
+    "rv_sabia_005/c04_dancarino",
+    "rv_bronx_012/c02_dancarino"
+   ]
+  },
+  {
+   "capitulo": "O grafite",
+   "fala": [
+    "O quarto elemento já estava nas paredes e nos vagões de Nova York.",
+    "Em 1971, o jornal The New York Times fez uma reportagem sobre TAKI 183, um jovem que espalhava a própria assinatura pela cidade."
+   ],
+   "tts": [
+    "O quarto elemento já estava nas paredes e nos vagões de Nova York.",
+    "Em 1971, o jornal De Niú Iórk Táims fez uma reportagem sobre Táki cento e oitenta e três, um jovem que espalhava a própria assinatura pela cidade."
+   ],
+   "titulo": "ASSINATURAS NO METRÔ",
+   "imgs": [
+    "rv_sabia_005/c05_spray"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No Brasil, a Lei 12.408, de 25 de maio de 2011, mudou a Lei de Crimes Ambientais: o grafite feito com autorização do dono do imóvel, ou do poder público, deixou de ser crime.",
+    "A pichação continua sendo."
+   ],
+   "tts": [
+    "No Brasil, a Lei 12.408, de 25 de maio de 2011, mudou a Lei de Crimes Ambientais: o grafite feito com autorização do dono do imóvel, ou do poder público, deixou de ser crime.",
+    "A pichação continua sendo."
+   ],
+   "titulo": "BRASIL · 2011",
+   "imgs": [
+    "rv_sabia_005/c05_spray",
+    "rv_bronx_007/c05_spray"
+   ]
+  },
+  {
+   "capitulo": "A Zulu Nation",
+   "fala": [
+    "E quem juntou tudo isso numa ideia só?",
+    "A organização mais citada é a Universal Zulu Nation, criada no Bronx em 1973.",
+    "Por isso, 12 de novembro é lembrado como o Dia Mundial do Hip-Hop."
+   ],
+   "tts": [
+    "E quem juntou tudo isso numa ideia só?",
+    "A organização mais citada é a Iunivérsal Zúlu Nêichon, criada no Bronx em 1973.",
+    "Por isso, 12 de novembro é lembrado como o Dia Mundial do Hip-Hop."
+   ],
+   "titulo": "12 DE NOVEMBRO DE 1973",
+   "imgs": [
+    "rv_sabia_005/c01_cena",
+    "rv_sabia_005/c06_livros"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A Zulu Nation reuniu jovens que tinham passado por gangues do Bronx, como os Black Spades, em torno de festas, música e dança.",
+    "O lema falava em paz, união, amor e diversão."
+   ],
+   "tts": [
+    "A Zúlu Nêichon reuniu jovens que tinham passado por gangues do Bronx, como os Bléck Spêids, em torno de festas, música e dança.",
+    "O lema falava em paz, união, amor e diversão."
+   ],
+   "titulo": "DA GANGUE À ORGANIZAÇÃO",
+   "imgs": [
+    "rv_bronx_001/c03_cena",
+    "rv_sabia_005/c02_tocadiscos"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Foi nesse ambiente que surgiu a ideia do quinto elemento, o conhecimento: saber de onde a cultura vem e entender o mundo em volta.",
+    "A ideia nasceu dentro da própria Zulu Nation."
+   ],
+   "tts": [
+    "Foi nesse ambiente que surgiu a ideia do quinto elemento, o conhecimento: saber de onde a cultura vem e entender o mundo em volta.",
+    "A ideia nasceu dentro da própria Zúlu Nêichon."
+   ],
+   "titulo": "O QUINTO ELEMENTO",
+   "imgs": [
+    "rv_sabia_005/c06_livros",
+    "rv_sabia_005/c03_microfone"
+   ]
+  },
+  {
+   "capitulo": "No Brasil",
+   "fala": [
+    "A Zulu Nation tem núcleos em vários países.",
+    "Um deles é a Zulu Nation Brasil, fundada por King Nino Brown, que saiu do Recife ainda criança e cresceu no ABC paulista.",
+    "A entidade trabalha com a Casa do Hip Hop de Diadema."
+   ],
+   "tts": [
+    "A Zúlu Nêichon tem núcleos em vários países.",
+    "Um deles é a Zúlu Nêichon Brasil, fundada por Kíng Nino Bráun, que saiu do Recife ainda criança e cresceu no ABC paulista.",
+    "A entidade trabalha com a Casa do Hip Hop de Diadema."
+   ],
+   "titulo": "ZULU NATION BRASIL",
+   "imgs": [
+    "rv_sabia_005/c06_livros",
+    "rv_sabia_005/c04_dancarino"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A Casa do Hip Hop de Diadema foi criada em 29 de julho de 1999 e é apontada como a primeira casa pública de hip-hop do Brasil, com oficinas, encontros e um acervo sobre a cultura."
+   ],
+   "tts": [
+    "A Casa do Hip Hop de Diadema foi criada em 29 de julho de 1999 e é apontada como a primeira casa pública de rip róp do Brasil, com oficinas, encontros e um acervo sobre a cultura."
+   ],
+   "titulo": "29 DE JULHO DE 1999",
+   "imgs": [
+    "rv_sabia_005/c04_dancarino",
+    "rv_sabia_005/c03_microfone"
+   ]
+  },
+  {
+   "capitulo": "Na lei",
+   "fala": [
+    "Em 2023, o decreto federal reconheceu a cultura hip-hop como manifestação da cultura nacional.",
+    "E em julho de 2026, a Câmara dos Deputados aprovou um projeto de lei com o mesmo reconhecimento, que depois seguiu para o Senado."
+   ],
+   "tts": [
+    "Em 2023, o decreto federal reconheceu a cultura rip róp como manifestação da cultura nacional.",
+    "E em julho de 2026, a Câmara dos Deputados aprovou um projeto de lei com o mesmo reconhecimento, que depois seguiu para o Senado."
+   ],
+   "titulo": "2023 E 2026",
+   "imgs": [
+    "rv_sabia_005/c06_livros",
+    "rv_sabia_005/c05_spray"
+   ]
+  },
+  {
+   "capitulo": "Cinco em um",
+   "fala": [
+    "De uma festa de volta às aulas no Bronx a um decreto em Brasília: os cinco elementos atravessaram meio século e continuam sendo a forma mais comum de explicar o que é o hip-hop."
+   ],
+   "tts": [
+    "De uma festa de volta às aulas no Bronx a um decreto em Brasília: os cinco elementos atravessaram meio século e continuam sendo a forma mais comum de explicar o que é o rip róp."
+   ],
+   "titulo": "DA FESTA À LEI",
+   "imgs": [
+    "rv_sabia_005/c01_cena",
+    "rv_sabia_005/c02_tocadiscos"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E pra você, qual desses cinco elementos fez você entrar no hip-hop?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "E pra você, qual desses cinco elementos fez você entrar no rip róp?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_sabia_005/c06_livros",
+    "rv_sabia_005/c04_dancarino"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Festa de 1973: NPR; Rock & Roll Hall of Fame (ensaio de DJ Kool Herc); History.com; Howard University Magazine",
+  "Elementos e conhecimento: Dictionary.com; Rolling Stone Brasil; Anais ANPUH",
+  "Breaking em Paris 2024: Comitê Olímpico do Canadá; NBC; CBC; The Japan Times",
+  "Grafite: Lei 12.408/2011 (Planalto e Câmara dos Deputados); ConJur; Migalhas",
+  "Zulu Nation: State Press; Pressbooks Foundations of Hip-Hop; Brasil de Fato; Assembleia Legislativa de SP",
+  "Casa do Hip Hop de Diadema: ABC do ABC; Diário do Grande ABC",
+  "Decreto 11.784/2023 (Planalto); PL 3839/2024: Senado Federal; Agência Brasil; Congresso em Foco"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "OS CINCO",
+   "ELEMENTOS QUE",
+   "VIRARAM LEI"
+  ],
+  "img": "rv_sabia_005/c06_livros"
+ }
+}

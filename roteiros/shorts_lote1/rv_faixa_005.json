@@ -1,0 +1,130 @@
+{
+ "id": "rv_faixa_005",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um rap de 8 minutos sobre um rei africano",
+ "cenas": [
+  {
+   "fala": [
+    "Um rap de oito minutos leva o nome de um rei que a escola não ensina."
+   ],
+   "tts": [
+    "Um rép de oito minutos leva o nome de um rei que a escola não ensina."
+   ],
+   "titulo": "UM REI QUE A ESCOLA NÃO ENSINOU",
+   "imgs": [
+    "rv_faixa_005/c02_rei"
+   ]
+  },
+  {
+   "fala": [
+    "A música é Mandume, do Emicida.",
+    "Ela está no disco Sobre Crianças, Quadris, Pesadelos e Lições de Casa, lançado em agosto de 2015."
+   ],
+   "tts": [
+    "A música é Mandume, do Emicida.",
+    "Ela está no dísco Sobre Crianças, Quadris, Pesadelos e Lições de Casa, lançado em agosto de 2015."
+   ],
+   "titulo": "EMICIDA · 2015",
+   "imgs": [
+    "rv_faixa_005/c06_emicida"
+   ]
+  },
+  {
+   "fala": [
+    "O título homenageia Mandume ya Ndemufayo, último rei do povo Kwanyama, que viveu entre 1894 e 1917."
+   ],
+   "tts": [
+    "O título homenageia Mandúme iá Ndemufáio, último rei do povo Cuaniâma, que viveu entre 1894 e 1917."
+   ],
+   "titulo": "MANDUME YA NDEMUFAYO",
+   "imgs": [
+    "rv_faixa_005/c02_rei",
+    "rv_faixa_005/c05_coroa"
+   ]
+  },
+  {
+   "fala": [
+    "O reino dele ficava no sul de Angola, perto da fronteira com a Namíbia.",
+    "Mandume ficou conhecido por resistir à ocupação colonial na região."
+   ],
+   "tts": [
+    "O reino dele ficava no sul de Angola, perto da fronteira com a Namíbia.",
+    "Mandume ficou conhecido por resistir à ocupação colonial na região."
+   ],
+   "titulo": "SUL DE ANGOLA",
+   "imgs": [
+    "rv_faixa_005/c03_mapa"
+   ]
+  },
+  {
+   "fala": [
+    "Na música, Emicida divide o microfone com Drik Barbosa, Amiri, Rico Dalasam, Muzzike e Raphão Alaafin.",
+    "Cada um traz um verso com a própria história."
+   ],
+   "tts": [
+    "Na música, Emicida divide o microfone com Drik Barbosa, Amíri, Rico Dalasã, Muzíque e Rafão Alafín.",
+    "Cada um traz um verso com a própria história."
+   ],
+   "titulo": "SEIS VOZES NUMA FAIXA",
+   "imgs": [
+    "rv_faixa_005/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A letra fala de desigualdade, racismo e ancestralidade.",
+    "O próprio Emicida resumiu assim: a história de Mandume fala sobre resistir e vencer."
+   ],
+   "tts": [
+    "A letra fala de desigualdade, racismo e ancestralidade.",
+    "O próprio Emicida resumiu assim: a história de Mandume fala sobre resistir e vencer."
+   ],
+   "titulo": "RESISTIR E VENCER",
+   "imgs": [
+    "rv_faixa_005/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "São oito minutos e quinze segundos, uma das faixas mais longas do disco, sem refrão grudento e sem pressa."
+   ],
+   "tts": [
+    "São oito minutos e quinze segundos, uma das faixas mais longas do dísco, sem refrão grudento e sem pressa."
+   ],
+   "titulo": "8 MINUTOS E 15 SEGUNDOS",
+   "imgs": [
+    "rv_faixa_005/c05_coroa",
+    "rv_faixa_005/c06_emicida"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2016, o clipe saiu como um filme de moda da marca LAB, apresentada na São Paulo Fashion Week, com os rappers da faixa no elenco."
+   ],
+   "tts": [
+    "Em 2016, o clipe saiu como um filme de moda da marca Léb, apresentada na São Paulo Féchon Uíc, com os répers da faixa no elenco."
+   ],
+   "titulo": "VIROU FILME DE MODA",
+   "imgs": [
+    "rv_faixa_005/c04_cena",
+    "rv_faixa_005/c02_rei"
+   ]
+  },
+  {
+   "fala": [
+    "Você já conhecia a história do rei que dá nome a essa música?"
+   ],
+   "tts": [
+    "Você já conhecia a história do rei que dá nome a essa música?"
+   ],
+   "titulo": "VOCÊ CONHECIA?",
+   "imgs": [
+    "rv_faixa_005/c02_rei"
+   ]
+  }
+ ],
+ "post": "Mandume (Emicida, 2015, disco Sobre Crianças, Quadris, Pesadelos e Lições de Casa) tem 8min15s e participações de Drik Barbosa, Amiri, Rico Dalasam, Muzzike e Raphão Alaafin. O título homenageia Mandume ya Ndemufayo (1894–1917), último rei do povo Kwanyama, no sul de Angola.\nFontes: Catraca Livre, Rolling Stone Brasil, VICE Brasil, MusicBrainz.\n#emicida #mandume #rapnacional #historiadorap #ancestralidade #rapvoz"
+}

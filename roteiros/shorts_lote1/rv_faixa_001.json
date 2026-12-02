@@ -1,0 +1,136 @@
+{
+ "id": "rv_faixa_001",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "Esse rap de 2019 começa com uma voz gravada em 1976."
+   ],
+   "tts": [
+    "Esse rép de 2019 começa com uma voz gravada em 1976."
+   ],
+   "titulo": "2019 ← 1976",
+   "imgs": [
+    "KIT:por_tras_da_faixa/vinil_generico",
+    "rv_faixa_001/c01_vinil_antigo"
+   ]
+  },
+  {
+   "fala": [
+    "O rap é \"AmarElo\", do Emicida, lançado em junho de 2019 com Majur e Pabllo Vittar."
+   ],
+   "tts": [
+    "O rép é Amarelo, do Emicida, lançado em junho de 2019 com Majur e Pablo Vitar."
+   ],
+   "titulo": "\"AMARELO\" · EMICIDA · 2019",
+   "imgs": [
+    "rv_faixa_001/c02_emicida"
+   ]
+  },
+  {
+   "fala": [
+    "E a voz do começo é do cearense Belchior, num trecho de \"Sujeito de Sorte\"."
+   ],
+   "tts": [
+    "E a voz do começo é do cearense Belquiór, num trecho de Sujeito de Sorte."
+   ],
+   "titulo": "BELCHIOR · \"SUJEITO DE SORTE\"",
+   "imgs": [
+    "rv_faixa_001/c03_belchior"
+   ]
+  },
+  {
+   "fala": [
+    "Essa música está no disco \"Alucinação\", de 1976, o disco que consolidou a carreira dele."
+   ],
+   "tts": [
+    "Essa música está no disco Alucinação, de 1976, o disco que consolidou a carreira dele."
+   ],
+   "titulo": "\"ALUCINAÇÃO\" · 1976",
+   "imgs": [
+    "rv_faixa_001/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O trecho escolhido fala de atravessar um ano difícil e seguir em frente."
+   ],
+   "tts": [
+    "O trecho escolhido fala de atravessar um ano difícil e seguir em frente."
+   ],
+   "titulo": "PERSISTÊNCIA",
+   "imgs": [
+    "KIT:por_tras_da_faixa/forma_de_onda"
+   ]
+  },
+  {
+   "fala": [
+    "Emicida pega uma ideia escrita 43 anos antes e faz dela o ponto de partida da música."
+   ],
+   "tts": [
+    "Emicida pega uma ideia escrita 43 anos antes e faz dela o ponto de partida da música."
+   ],
+   "titulo": "1976 → 2019 = 43 ANOS",
+   "imgs": [
+    "KIT:por_tras_da_faixa/seta_01"
+   ]
+  },
+  {
+   "fala": [
+    "No meio da faixa, Majur e Pabllo cantam \"Permita que eu fale\", um texto escrito pelo próprio Emicida."
+   ],
+   "tts": [
+    "No meio da faixa, Majur e Pabllo cantam Permita que eu fale, um texto escrito pelo próprio Emicida."
+   ],
+   "titulo": "\"PERMITA QUE EU FALE\"",
+   "imgs": [
+    "KIT:por_tras_da_faixa/caderno_pautado"
+   ]
+  },
+  {
+   "fala": [
+    "\"AmarElo\" virou o nome do disco inteiro.",
+    "E em 2020 esse álbum deu ao Emicida o primeiro Grammy Latino da carreira."
+   ],
+   "tts": [
+    "Amarelo virou o nome do disco inteiro.",
+    "E em 2020 esse álbum deu ao Emicida o primeiro Grémis Latino da carreira."
+   ],
+   "titulo": "GRAMMY LATINO 2020",
+   "imgs": [
+    "rv_faixa_001/c05_gramofone"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2026, ele ganhou de novo, com \"Emicida Racional VL 2\"."
+   ],
+   "tts": [
+    "Em 2026, ele ganhou de novo, com Emicida Racional vê éle dois."
+   ],
+   "titulo": "GRAMMY LATINO 2026",
+   "imgs": [
+    "rv_faixa_001/c05_gramofone"
+   ]
+  },
+  {
+   "fala": [
+    "Uma voz de 1976 abrindo um rap de 2019.",
+    "Ouve de novo, agora sabendo."
+   ],
+   "tts": [
+    "Uma voz de 1976 abrindo um rép de 2019.",
+    "Ouve de novo, agora sabendo."
+   ],
+   "titulo": "A HISTÓRIA QUE MORA NO SOM.",
+   "imgs": [
+    "rv_faixa_001/c02_emicida",
+    "rv_faixa_001/c03_belchior"
+   ]
+  }
+ ],
+ "post": "\"AmarElo\", do Emicida, abre com uma voz gravada 43 anos antes: Belchior, em \"Sujeito de Sorte\", do disco \"Alucinação\" (1976).\n\nFontes: Rolling Stone Brasil (2019), Uai (2019), Brasil de Fato (2021), Recording Academy (2020)\n\n#rapnacional #emicida #belchior #amarelo #rapvoz"
+}

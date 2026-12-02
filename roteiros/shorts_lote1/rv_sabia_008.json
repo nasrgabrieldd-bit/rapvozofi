@@ -1,0 +1,148 @@
+{
+ "id": "rv_sabia_008",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "Uma bronca de mãe criou o scratch",
+ "cenas": [
+  {
+   "fala": [
+    "Um dos sons mais famosos do hip-hop nasceu porque uma mãe mandou o filho abaixar o volume."
+   ],
+   "tts": [
+    "Um dos sons mais famosos do rip róp nasceu porque uma mãe mandou o filho abaixar o volume."
+   ],
+   "titulo": "UM ERRO VIROU TÉCNICA",
+   "imgs": [
+    "rv_sabia_008/c01_mao"
+   ]
+  },
+  {
+   "fala": [
+    "Foi no Bronx, em Nova York, por volta de 1975.",
+    "Um garoto de uns doze anos treinava discotecagem no quarto."
+   ],
+   "tts": [
+    "Foi no Bronx, em Nova York, por volta de 1975.",
+    "Um garoto de uns doze anos treinava discotecagem no quarto."
+   ],
+   "titulo": "BRONX · METADE DOS ANOS 70",
+   "imgs": [
+    "rv_sabia_008/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O nome dele era Theodore Livingston, que ficaria conhecido como Grand Wizzard Theodore."
+   ],
+   "tts": [
+    "O nome dele era Tíodor Lívingston, que ficaria conhecido como Grând Uízard Tíodor."
+   ],
+   "titulo": "GRAND WIZZARD THEODORE",
+   "imgs": [
+    "rv_sabia_008/c05_theodore"
+   ]
+  },
+  {
+   "fala": [
+    "A música estava alta.",
+    "A mãe bateu na porta e reclamou.",
+    "Enquanto ouvia a bronca, ele segurou o disco com a mão e, sem perceber, ficou mexendo o vinil para frente e para trás."
+   ],
+   "tts": [
+    "A música estava alta.",
+    "A mãe bateu na porta e reclamou.",
+    "Enquanto ouvia a bronca, ele segurou o dísco com a mão e, sem perceber, ficou mexendo o vinil para frente e para trás."
+   ],
+   "titulo": "A MÃE BATEU NA PORTA",
+   "imgs": [
+    "rv_sabia_008/c03_tocadiscos"
+   ]
+  },
+  {
+   "fala": [
+    "O atrito da agulha produziu um som arranhado, ritmado.",
+    "Ele gostou do que ouviu e começou a treinar aquilo de propósito."
+   ],
+   "tts": [
+    "O atrito da agulha produziu um som arranhado, ritmado.",
+    "Ele gostou do que ouviu e começou a treinar aquilo de propósito."
+   ],
+   "titulo": "UM SOM NOVO",
+   "imgs": [
+    "rv_sabia_008/c04_ondas"
+   ]
+  },
+  {
+   "fala": [
+    "Estava criado o scratch, arranhar o disco no tempo da música.",
+    "Theodore também ficou conhecido por soltar a agulha no ponto exato do vinil, sem errar."
+   ],
+   "tts": [
+    "Estava criado o iscrétch, arranhar o dísco no tempo da música.",
+    "Tíodor também ficou conhecido por soltar a agulha no ponto exato do vinil, sem errar."
+   ],
+   "titulo": "NASCEU O SCRATCH",
+   "imgs": [
+    "rv_sabia_008/c03_tocadiscos",
+    "rv_sabia_008/c04_ondas"
+   ]
+  },
+  {
+   "fala": [
+    "Para fazer o scratch, o DJ move o disco para frente e para trás com uma mão, enquanto a outra usa o mixer para cortar e soltar o som.",
+    "A combinação dos dois movimentos cria o ritmo."
+   ],
+   "tts": [
+    "Para fazer o iscrétch, o di-djêi move o dísco para frente e para trás com uma mão, enquanto a outra usa o mixer para cortar e soltar o som.",
+    "A combinação dos dois movimentos cria o ritmo."
+   ],
+   "titulo": "COMO SE FAZ",
+   "imgs": [
+    "rv_sabia_008/c04_ondas",
+    "rv_sabia_008/c06_lampada"
+   ]
+  },
+  {
+   "fala": [
+    "Ele aprendeu muito com Grandmaster Flash, um dos pioneiros das técnicas de DJ no Bronx."
+   ],
+   "tts": [
+    "Ele aprendeu muito com Grândméster Flésh, um dos pioneiros das técnicas de di-djêi no Bronx."
+   ],
+   "titulo": "A ESCOLA DE FLASH",
+   "imgs": [
+    "rv_sabia_008/c06_lampada"
+   ]
+  },
+  {
+   "fala": [
+    "Com o tempo, o scratch virou instrumento.",
+    "Hoje existem campeonatos de DJ em que o toca-discos é tocado como uma bateria ou uma guitarra."
+   ],
+   "tts": [
+    "Com o tempo, o iscrétch virou instrumento.",
+    "Hoje existem campeonatos de di-djêi em que o toca-discos é tocado como uma bateria ou uma guitarra."
+   ],
+   "titulo": "VIROU INSTRUMENTO",
+   "imgs": [
+    "rv_sabia_008/c01_mao",
+    "rv_sabia_008/c05_theodore"
+   ]
+  },
+  {
+   "fala": [
+    "E tudo começou com uma pergunta:"
+   ],
+   "tts": [
+    "E tudo começou com uma pergunta:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_sabia_008/c03_tocadiscos"
+   ]
+  }
+ ],
+ "post": "O scratch é atribuído a Grand Wizzard Theodore (Theodore Livingston), no Bronx, por volta de 1975: ao segurar o disco enquanto a mãe reclamava do volume, ele percebeu o som do vinil indo e voltando e passou a treinar a técnica. Ele também é lembrado pela precisão em soltar a agulha.\nFontes: NPR, Britannica, Red Bull Music Academy.\n#scratch #grandwizzardtheodore #dj #hiphop #vocesabia #rapvoz"
+}

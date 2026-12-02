@@ -1,0 +1,143 @@
+{
+ "id": "rv_sabia_007",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "O que significa MC, afinal?",
+ "cenas": [
+  {
+   "fala": [
+    "Você chama de MC quem canta rap.",
+    "Mas o nome nasceu para outra função."
+   ],
+   "tts": [
+    "Você chama de emecê quem canta rép.",
+    "Mas o nome nasceu para outra função."
+   ],
+   "titulo": "MC NÃO É SÓ QUEM RIMA",
+   "imgs": [
+    "rv_sabia_007/c02_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "MC vem do inglês master of ceremonies, mestre de cerimônias.",
+    "É quem conduz um evento e fala com o público."
+   ],
+   "tts": [
+    "emecê vem do inglês méster óv sérimônis, mestre de cerimônias.",
+    "É quem conduz um evento e fala com o público."
+   ],
+   "titulo": "MASTER OF CEREMONIES",
+   "imgs": [
+    "rv_sabia_007/c03_cerimonia"
+   ]
+  },
+  {
+   "fala": [
+    "Nas festas do Bronx dos anos 70, o centro das atenções era o DJ.",
+    "O MC pegava o microfone para animar a pista, chamar os dançarinos e mandar recados."
+   ],
+   "tts": [
+    "Nas festas do Bronx dos anos 70, o centro das atenções era o di-djêi.",
+    "O emecê pegava o microfone para animar a pista, chamar os dançarinos e mandar recados."
+   ],
+   "titulo": "AS FESTAS DO BRONX",
+   "imgs": [
+    "rv_sabia_007/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Um dos primeiros foi Coke La Rock, que fazia isso nas festas do DJ Kool Herc."
+   ],
+   "tts": [
+    "Um dos primeiros foi Côuk La Róck, que fazia isso nas festas do di-djêi Kúl Rérc."
+   ],
+   "titulo": "COKE LA ROCK",
+   "imgs": [
+    "rv_sabia_007/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Com o tempo, essas frases de animação ganharam rima e ritmo.",
+    "E o MC foi deixando de ser coadjuvante do DJ para virar a estrela do show."
+   ],
+   "tts": [
+    "Com o tempo, essas frases de animação ganharam rima e ritmo.",
+    "E o emecê foi deixando de ser coadjuvante do di-djêi para virar a estrela do show."
+   ],
+   "titulo": "AS FRASES VIRARAM RIMA",
+   "imgs": [
+    "rv_sabia_007/c05_letras"
+   ]
+  },
+  {
+   "fala": [
+    "Depois surgiram outras leituras para a sigla, como move the crowd, mexer com a multidão, que até virou nome de música de Eric B. e Rakim, em 1987."
+   ],
+   "tts": [
+    "Depois surgiram outras leituras para a sigla, como múv de cráud, mexer com a multidão, que até virou nome de música de Érik Bí e Rakím, em 1987."
+   ],
+   "titulo": "MOVE THE CROWD?",
+   "imgs": [
+    "rv_sabia_007/c06_caderno"
+   ]
+  },
+  {
+   "fala": [
+    "Mas o sentido original é mestre de cerimônias, o mesmo usado em casamentos, formaturas e programas de auditório."
+   ],
+   "tts": [
+    "Mas o sentido original é mestre de cerimônias, o mesmo usado em casamentos, formaturas e programas de auditório."
+   ],
+   "titulo": "O SENTIDO ORIGINAL",
+   "imgs": [
+    "rv_sabia_007/c03_cerimonia",
+    "rv_sabia_007/c02_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Hoje, MC e rapper viraram quase sinônimos.",
+    "Mas, dentro do hip-hop, muita gente ainda chama de MC quem domina o palco, improvisa e conduz o público, e não só quem grava música."
+   ],
+   "tts": [
+    "Hoje, emecê e répper viraram quase sinônimos.",
+    "Mas, dentro do rip róp, muita gente ainda chama de emecê quem domina o palco, improvisa e conduz o público, e não só quem grava música."
+   ],
+   "titulo": "MC OU RAPPER?",
+   "imgs": [
+    "rv_sabia_007/c05_letras",
+    "rv_sabia_007/c06_caderno"
+   ]
+  },
+  {
+   "fala": [
+    "No Brasil, o termo pegou no rap e também no funk, onde o MC é quem canta."
+   ],
+   "tts": [
+    "No Brasil, o termo pegou no rép e também no funk, onde o emecê é quem canta."
+   ],
+   "titulo": "NO BRASIL, EMECÊ",
+   "imgs": [
+    "rv_sabia_007/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E tudo começa quando alguém pergunta:"
+   ],
+   "tts": [
+    "E tudo começa quando alguém pergunta:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_sabia_007/c02_microfone"
+   ]
+  }
+ ],
+ "post": "MC é a sigla de master of ceremonies, mestre de cerimônias. Nas festas do Bronx nos anos 70, o MC animava o público enquanto o DJ tocava. Coke La Rock, parceiro de Kool Herc, é apontado como um dos primeiros. Outras leituras, como move the crowd, vieram depois.\nFontes: Britannica, Merriam-Webster, NPR.\n#mc #mestredecerimonias #hiphop #vocesabia #historiadorap #rapvoz"
+}

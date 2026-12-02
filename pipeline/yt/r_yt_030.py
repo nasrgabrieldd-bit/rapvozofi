@@ -1,0 +1,27 @@
+import sys; sys.path.insert(0,'/home/claude/rv/yt'); from mk_yt import VY
+M='rv_bronx_004/'; F='rv_bronx_006/'; Y='yt_030/'; K='KIT:do_bronx_pro_mundo/'
+VY('yt_030','do_bronx_pro_mundo',[
+ (None,'O DJ QUE VIROU CIENTISTA',[F+'c04',F+'c02'],'Antes de tocar numa festa, ele já era fascinado por eletrônica. Esse garoto do Bronx transformou o toca-discos num instrumento musical e, décadas depois, recebeu um prêmio das mãos do rei da Suécia.'),
+ (None,'GRANDMASTER FLASH',[F+'c01',Y+'y04'],'Neste vídeo, a gente conta a história de Grandmaster Flash: as técnicas que ele inventou, a música que mudou o rumo do rap e os prêmios que colocaram o hip-hop ao lado dos maiores nomes da música.'),
+ ('Um garoto e os fios','JOSEPH SADDLER',[Y+'y01',F+'c03'],'Joseph Saddler nasceu em 1º de janeiro de 1958, em Barbados, segundo a biografia do Prêmio Polar, e cresceu no South Bronx, em Nova York. Desde criança era fascinado por eletrônica e estudou numa escola técnica pública, a Samuel Gompers.'),
+ (None,'TÉCNICA COMO CIÊNCIA',[F+'c02',K+'recorte_toca_discos_01'],'Nas festas do Bronx dos anos 70, ele percebia que, na troca de um disco para outro, o ritmo da pista se perdia. E resolveu tratar o problema como um técnico resolveria.'),
+ ('A quick mix theory','DOIS DISCOS · UM RITMO',[F+'c04',F+'c02'],'Assim nasceu o que ele chamou de quick mix theory: usar duas cópias do mesmo disco para emendar e esticar o trecho da bateria sem perder o ritmo, para os dançarinos e os MCs.'),
+ (None,'A TEORIA DO RELÓGIO',[F+'c04',K+'recorte_toca_discos_02'],'Para achar o ponto certo no vinil sem olhar, ele marcava os discos como se fossem o mostrador de um relógio, a chamada clock theory. E criou também um sistema para ouvir o disco no fone antes de soltar na pista.'),
+ (None,'O MESTRE DE THEODORE',[F+'c03',F+'c06'],'Flash ainda foi mentor de Grand Wizzard Theodore, o garoto que é apontado como inventor do scratch.'),
+ ('The Furious Five','CINCO MCS',[M+'c03',F+'c03'],'Ao lado dele, cinco MCs: Melle Mel, Kid Creole, Rahiem, Cowboy e Scorpio. Juntos, viraram Grandmaster Flash and the Furious Five.'),
+ (None,'1981 · WHEELS OF STEEL',[F+'c02',M+'c04'],'Em 1981, Flash lançou The Adventures of Grandmaster Flash on the Wheels of Steel, uma faixa montada ao vivo nos toca-discos, com trechos de vários discos misturados em tempo real.'),
+ ('The Message','JULHO DE 1982',[Y+'y03',M+'c04'],'Em julho de 1982, a Sugar Hill Records lançou The Message, com o nome do grupo na capa. Até ali, o rap gravado era quase todo de festa. Melle Mel contou que o grupo estava acostumado com isso e não queria gravar uma música tão pesada.'),
+ (None,'UMA CRÔNICA DA CIDADE',[M+'c05',M+'c01'],'A letra, de Duke Bootee e Melle Mel, descreve a pressão de viver na pobreza de uma grande cidade: barulho, dívidas, violência e falta de saída. Um detalhe curioso: apesar do nome na capa, Flash não participa da gravação.'),
+ (None,'2002 · BIBLIOTECA DO CONGRESSO',[M+'c04',M+'c05'],'The Message mostrou que o rap podia ser crônica da realidade. Em 2002, foi a primeira gravação de hip-hop incluída no Registro Nacional de Gravações da Biblioteca do Congresso dos Estados Unidos.'),
+ ('O Hall da Fama','12 DE MARÇO DE 2007',[Y+'y02',F+'c05'],'Em 12 de março de 2007, Grandmaster Flash and the Furious Five entraram para o Hall da Fama do Rock. Foi a primeira vez que um grupo de rap recebeu essa honra, e quem apresentou o grupo na cerimônia foi Jay-Z.'),
+ ('O Nobel da música','PRÊMIO POLAR · 2019',[Y+'y05',F+'c05'],'Em 2019, veio outro marco. Grandmaster Flash foi o primeiro artista de hip-hop a receber o Prêmio Polar, da Suécia, criado em 1989 por Stig Anderson, empresário do ABBA, e conhecido como o Nobel da música.'),
+ (None,'ESTOCOLMO · JUNHO DE 2019',[F+'c01',Y+'y04'],'A cerimônia aconteceu em junho de 2019, em Estocolmo, e Flash recebeu o prêmio das mãos do rei Carl Gustaf. O júri destacou que ele mostrou que toca-discos e mesas de som podem ser instrumentos musicais.'),
+ ('O instrumento que não existia','DO FIO AO PRÊMIO',[F+'c04',M+'c06'],'Do garoto fascinado por eletrônica ao palco em Estocolmo, a trajetória de Grandmaster Flash mostra como uma técnica de DJ virou linguagem musical. Hoje, quase tudo o que um DJ faz numa festa passa por ideias que nasceram ali.'),
+ (None,'E PRA VOCÊ?',[F+'c01',M+'c03'],'E pra você, o DJ é tão importante quanto o MC no hip-hop? Conta aqui nos comentários.'),
+],None,'Grandmaster Flash: o DJ que inventou técnicas, gravou The Message e entrou no Hall da Fama',
+'O DJ que virou cientista dos toca-discos',
+['Biografia e técnicas: Polar Music Prize (biografia oficial); Wikipedia; DJcity (entrevista)',
+ 'The Message: NPR; USA Today; Rolling Stone; The Source; Georgia Tech (Hip Hop 2020)',
+ 'Hall da Fama do Rock 2007: Rock & Roll Hall of Fame; Billboard; Britannica',
+ 'Prêmio Polar 2019: Polar Music Prize; AP (Daily Herald); The Guardian; GRAMMY.com; Digital Music News'],
+extra={'mini':{'linhas':['O DJ QUE','VIROU CIENTISTA','DO TOCA-DISCOS'],'img':'rv_bronx_006/c04_mao'}})

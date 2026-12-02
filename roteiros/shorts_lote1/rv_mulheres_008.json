@@ -1,0 +1,135 @@
+{
+ "id": "rv_mulheres_008",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Antes do rap, ela dançava no carnaval",
+ "cenas": [
+  {
+   "fala": [
+    "Antes do rap, ela dançava no carnaval da cidade onde nasceu, no interior de São Paulo."
+   ],
+   "tts": [
+    "Antes do rép, ela dançava no carnaval da cidade onde nasceu, no interior de São Paulo."
+   ],
+   "titulo": "DO CARNAVAL PARA O RAP",
+   "imgs": [
+    "rv_mulheres_008/c01_tassia"
+   ]
+  },
+  {
+   "fala": [
+    "É Tássia Reis, rapper, cantora e compositora nascida em Jacareí, em 1989."
+   ],
+   "tts": [
+    "É Tássia Reis, répper, cantora e compositora nascida em Jacareí, em 1989."
+   ],
+   "titulo": "TÁSSIA REIS",
+   "imgs": [
+    "rv_mulheres_008/c01_tassia"
+   ]
+  },
+  {
+   "fala": [
+    "Ela começou na dança, em projetos da cidade, e foi por meio do hip-hop que se encontrou como artista."
+   ],
+   "tts": [
+    "Ela começou na dança, em projetos da cidade, e foi por meio do rip róp que se encontrou como artista."
+   ],
+   "titulo": "A DANÇA ABRIU A PORTA",
+   "imgs": [
+    "rv_mulheres_008/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2014, lançou o primeiro EP, com o próprio nome, misturando rap, jazz e R&B."
+   ],
+   "tts": [
+    "Em 2014, lançou o primeiro EP, com o próprio nome, misturando rép, jazz e ár en bí."
+   ],
+   "titulo": "O PRIMEIRO EP · 2014",
+   "imgs": [
+    "rv_mulheres_008/c06_caderno"
+   ]
+  },
+  {
+   "fala": [
+    "O primeiro disco cheio, Outra Esfera, saiu em 2016 e foi apontado entre os melhores do ano.",
+    "Dele vieram faixas como No Seu Radinho e Se Avexe Não."
+   ],
+   "tts": [
+    "O primeiro dísco cheio, Outra Esfera, saiu em 2016 e foi apontado entre os melhores do ano.",
+    "Dele vieram faixas como No Seu Radinho e Se Avexe Não."
+   ],
+   "titulo": "OUTRA ESFERA · 2016",
+   "imgs": [
+    "rv_mulheres_008/c05_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Na mesma época, ela também fez parte do coletivo Rimas & Melodias, com outras rappers e cantoras de São Paulo."
+   ],
+   "tts": [
+    "Na mesma época, ela também fez parte do coletivo Rimas & Melodias, com outras répers e cantoras de São Paulo."
+   ],
+   "titulo": "RIMAS & MELODIAS",
+   "imgs": [
+    "rv_mulheres_008/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2019, veio Próspera, eleito um dos melhores discos do ano pela Associação Paulista de Críticos de Arte."
+   ],
+   "tts": [
+    "Em 2019, veio Próspera, eleito um dos melhores discos do ano pela Associação Paulista de Críticos de Arte."
+   ],
+   "titulo": "PRÓSPERA · 2019",
+   "imgs": [
+    "rv_mulheres_008/c04_teclado"
+   ]
+  },
+  {
+   "fala": [
+    "Com esse trabalho, ela tocou no Lollapalooza e em festivais fora do país, como o Roskilde, na Dinamarca."
+   ],
+   "tts": [
+    "Com esse trabalho, ela tocou no Lolapalúza e em festivais fora do país, como o Róskilde, na Dinamarca."
+   ],
+   "titulo": "PALCOS FORA DO BRASIL",
+   "imgs": [
+    "rv_mulheres_008/c02_cena",
+    "rv_mulheres_008/c04_teclado"
+   ]
+  },
+  {
+   "fala": [
+    "As letras falam de autoestima, racismo, amor e de quebrar padrões, com uma voz que muita gente chama de doce, mas um recado que não é nada suave."
+   ],
+   "tts": [
+    "As letras falam de autoestima, racismo, amor e de quebrar padrões, com uma voz que muita gente chama de doce, mas um recado que não é nada suave."
+   ],
+   "titulo": "VOZ DOCE, RECADO FIRME",
+   "imgs": [
+    "rv_mulheres_008/c05_vinil",
+    "rv_mulheres_008/c06_caderno"
+   ]
+  },
+  {
+   "fala": [
+    "Qual música da Tássia Reis você mostraria para alguém?"
+   ],
+   "tts": [
+    "Qual música da Tássia Reis você mostraria para alguém?"
+   ],
+   "titulo": "VOCÊ CONHECE?",
+   "imgs": [
+    "rv_mulheres_008/c01_tassia"
+   ]
+  }
+ ],
+ "post": "Tássia Reis nasceu em Jacareí (SP) em 1989 e começou na dança. Lançou o EP Tássia Reis (2014), o disco Outra Esfera (2016), com No Seu Radinho e Se Avexe Não, e Próspera (2019), eleito um dos melhores do ano pela APCA. Integrou o coletivo Rimas & Melodias e tocou no Lollapalooza e no Roskilde.\nFontes: Rolling Stone Brasil, Folha de Pernambuco, Wikipedia (Tássia Reis), SXSW.\n#tassiareis #mulheresnorap #rapnacional #mulheresnomic #rapvoz"
+}

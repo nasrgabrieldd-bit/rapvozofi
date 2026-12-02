@@ -1,0 +1,244 @@
+{
+ "id": "yt_007",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "titulo_video": "Rappin' Hood, Leci Brandão e o samba no rap brasileiro",
+ "gancho": "Quando o samba entrou no rap brasileiro",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2026, uma sambista e um rapper dividiram um show inteiro pela primeira vez, depois de quase trinta anos de parceria.",
+    "Ela é Leci Brandão.",
+    "Ele é Rappin' Hood, um dos primeiros a misturar samba e rap no Brasil."
+   ],
+   "tts": [
+    "Em 2026, uma sambista e um répper dividiram um show inteiro pela primeira vez, depois de quase trinta anos de parceria.",
+    "Ela é Léci Brandão.",
+    "Ele é Répin Rúd, um dos primeiros a misturar samba e rép no Brasil."
+   ],
+   "titulo": "UM SHOW INÉDITO",
+   "imgs": [
+    "rv_raiz_014/c02_pandeiro"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente conta a história de Rappin' Hood e de como o samba entrou no rap brasileiro, de Heliópolis aos palcos dos festivais."
+   ],
+   "tts": [
+    "Neste vídeo, a gente conta a história de Répin Rúd e de como o samba entrou no rép brasileiro, de Heliópolis aos palcos dos festivais."
+   ],
+   "titulo": "SAMBA NO RAP",
+   "imgs": [
+    "rv_raiz_014/c01_hood",
+    "rv_raiz_014/c04_cavaquinho"
+   ]
+  },
+  {
+   "capitulo": "Heliópolis",
+   "fala": [
+    "Rappin' Hood é Antônio Luiz Júnior, nascido em 7 de novembro de 1971, no bairro de Heliópolis, em São Paulo.",
+    "Ainda criança, foi diagnosticado com vitiligo.",
+    "Por volta dos catorze anos, começou a escrever as primeiras músicas e teve aulas de trompete."
+   ],
+   "tts": [
+    "Répin Rúd é Antônio Luiz Júnior, nascido em 7 de novembro de 1971, no bairro de Heliópolis, em São Paulo.",
+    "Ainda criança, foi diagnosticado com vitiligo.",
+    "Por volta dos catorze anos, começou a escrever as primeiras músicas e teve aulas de trompete."
+   ],
+   "titulo": "ANTÔNIO LUIZ JÚNIOR",
+   "imgs": [
+    "rv_raiz_014/c03_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A carreira começou oficialmente em 1989, depois de vencer uma batalha de rap.",
+    "O nome artístico é um trocadilho com Robin Hood, o arqueiro das lendas inglesas."
+   ],
+   "tts": [
+    "A carreira começou oficialmente em 1989, depois de vencer uma batalha de rép.",
+    "O nome artístico é um trocadilho com Róbin Rúd, o arqueiro das lendas inglesas."
+   ],
+   "titulo": "UM NOME DE ARQUEIRO",
+   "imgs": [
+    "rv_raiz_014/c05_microfone",
+    "rv_raiz_014/c01_hood"
+   ]
+  },
+  {
+   "capitulo": "A posse",
+   "fala": [
+    "Em 1992, ele formou a Posse Mente Zulu, com Johnny MC e DJ Akeen.",
+    "No mesmo ano, o grupo lançou Sou Negrão, um rap com levada de samba que virou um dos grandes sucessos do começo do rap nacional."
+   ],
+   "tts": [
+    "Em 1992, ele formou a Pósse Mente Zúlu, com Djôni emecê e di-djêi Akín.",
+    "No mesmo ano, o grupo lançou Sou Negrão, um rép com levada de samba que virou um dos grandes sucessos do começo do rép nacional."
+   ],
+   "titulo": "1992 · POSSE MENTE ZULU",
+   "imgs": [
+    "rv_raiz_013/c02_cena",
+    "rv_raiz_014/c06_vinil"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A letra é uma grande homenagem a artistas negros da música brasileira, de Clementina de Jesus a Jovelina Pérola Negra e Dona Ivone Lara.",
+    "Um tributo inteiro em forma de rap."
+   ],
+   "tts": [
+    "A letra é uma grande homenagem a artistas negros da música brasileira, de Clementina de Jesus a Jovelina Pérola Negra e Dona Ivone Lara.",
+    "Um tributo inteiro em forma de rép."
+   ],
+   "titulo": "UMA LISTA DE HOMENAGENS",
+   "imgs": [
+    "rv_raiz_014/c02_pandeiro",
+    "rv_raiz_014/c04_cavaquinho"
+   ]
+  },
+  {
+   "capitulo": "A parceira",
+   "fala": [
+    "Em 1999, Rappin' Hood e Leci Brandão estavam na mesma gravadora, a Trama.",
+    "Segundo ele, em entrevista à Billboard Brasil, cantar com a sambista foi o início de tudo na carreira."
+   ],
+   "tts": [
+    "Em 1999, Répin Rúd e Léci Brandão estavam na mesma gravadora, a Trama.",
+    "Segundo ele, em entrevista à Bílbórd Brasil, cantar com a sambista foi o início de tudo na carreira."
+   ],
+   "titulo": "1999 · LECI BRANDÃO",
+   "imgs": [
+    "rv_raiz_014/c04_cavaquinho"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2001, ele deixou a posse e lançou o primeiro disco solo, Sujeito Homem, pela Trama, elogiado pela mistura de rap e samba.",
+    "O disco trouxe uma nova versão de Sou Negrão, com Leci Brandão."
+   ],
+   "tts": [
+    "Em 2001, ele deixou a posse e lançou o primeiro dísco solo, Sujeito Homem, pela Trama, elogiado pela mistura de rép e samba.",
+    "O dísco trouxe uma nova versão de Sou Negrão, com Léci Brandão."
+   ],
+   "titulo": "2001 · SUJEITO HOMEM",
+   "imgs": [
+    "rv_raiz_014/c06_vinil",
+    "rv_raiz_014/c02_pandeiro"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2005, veio Sujeito Homem 2, com participações de Caetano Veloso, Jair Rodrigues e Arlindo Cruz.",
+    "O rap paulistano dividia faixa com nomes consagrados da música brasileira."
+   ],
+   "tts": [
+    "Em 2005, veio Sujeito Homem 2, com participações de Caetano Velôso, Jair Rodrigues e Arlindo Cruz.",
+    "O rép paulistano dividia faixa com nomes consagrados da música brasileira."
+   ],
+   "titulo": "2005 · SUJEITO HOMEM 2",
+   "imgs": [
+    "rv_raiz_014/c04_cavaquinho"
+   ]
+  },
+  {
+   "capitulo": "A raiz",
+   "fala": [
+    "Essa ponte não é por acaso.",
+    "Pesquisas sobre o rap brasileiro mostram que muitos rappers se colocam como herdeiros tanto do improviso do partido-alto e dos repentistas quanto do rap americano."
+   ],
+   "tts": [
+    "Essa ponte não é por acaso.",
+    "Pesquisas sobre o rép brasileiro mostram que muitos répers se colocam como herdeiros tanto do improviso do partido-alto e dos repentistas quanto do rép americano."
+   ],
+   "titulo": "PARTIDO-ALTO E REPENTE",
+   "imgs": [
+    "rv_raiz_014/c05_microfone"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No Rio, Marcelo D2 seguiu um caminho parecido, misturando hip-hop e samba e homenageando os partideiros.",
+    "Cada cidade encontrou o próprio jeito de juntar a roda de samba com a batida do rap."
+   ],
+   "tts": [
+    "No Rio, Marcelo dê dois seguiu um caminho parecido, misturando rip róp e samba e homenageando os partideiros.",
+    "Cada cidade encontrou o próprio jeito de juntar a roda de samba com a batida do rép."
+   ],
+   "titulo": "NO RIO, NO MESMO CAMINHO",
+   "imgs": [
+    "rv_raiz_014/c03_cena",
+    "rv_raiz_014/c02_pandeiro"
+   ]
+  },
+  {
+   "capitulo": "Juntos no palco",
+   "fala": [
+    "Em 2026, no festival Doce Maravilha, Leci Brandão e Rappin' Hood fizeram o primeiro show inteiro juntos.",
+    "Um dos momentos mais comemorados foi justamente Sou Negrão."
+   ],
+   "tts": [
+    "Em 2026, no festival Doce Maravilha, Léci Brandão e Répin Rúd fizeram o primeiro show inteiro juntos.",
+    "Um dos momentos mais comemorados foi justamente Sou Negrão."
+   ],
+   "titulo": "2026 · DOCE MARAVILHA",
+   "imgs": [
+    "rv_raiz_014/c01_hood"
+   ]
+  },
+  {
+   "capitulo": "Pandeiro e microfone",
+   "fala": [
+    "De Heliópolis ao palco de um festival, com pandeiro, cavaquinho e microfone:",
+    "Rappin' Hood ajudou a mostrar que o rap brasileiro podia ter cara própria."
+   ],
+   "tts": [
+    "De Heliópolis ao palco de um festival, com pandeiro, cavaquinho e microfone:",
+    "Répin Rúd ajudou a mostrar que o rép brasileiro podia ter cara própria."
+   ],
+   "titulo": "DO QUINTAL AO FESTIVAL",
+   "imgs": [
+    "rv_raiz_014/c04_cavaquinho",
+    "rv_raiz_014/c05_microfone"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E pra você, samba e rap combinam?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "E pra você, samba e rép combinam?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_raiz_014/c02_pandeiro",
+    "rv_raiz_014/c06_vinil"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Rappin' Hood: Wikipedia; Folha de S.Paulo; CartaCapital; Vermelho",
+  "Sou Negrão e Leci Brandão: Billboard Brasil; Africa Is a Country",
+  "Partido-alto, repente e rap: Revista do IEB (USP); artigo acadêmico via Dialnet"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "QUANDO O",
+   "SAMBA ENTROU",
+   "NO RAP"
+  ],
+  "img": "rv_raiz_014/c02_pandeiro"
+ }
+}

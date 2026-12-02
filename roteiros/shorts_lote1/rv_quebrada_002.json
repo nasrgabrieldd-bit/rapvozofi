@@ -1,0 +1,143 @@
+{
+ "id": "rv_quebrada_002",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": false,
+ "titulo_video": "O bar que virou casa da poesia",
+ "cenas": [
+  {
+   "fala": [
+    "Durante anos, toda quarta-feira, um bar da periferia de São Paulo ficava em silêncio.",
+    "Não era falta de gente.",
+    "Era poesia."
+   ],
+   "tts": [
+    "Durante anos, toda quarta-feira, um bar da periferia de São Paulo ficava em silêncio.",
+    "Não era falta de gente.",
+    "Era poesia."
+   ],
+   "titulo": "TODA QUARTA, ESSE BAR FICAVA EM SILÊNCIO",
+   "imgs": [
+    "rv_quebrada_002/q2_01_cena_bar"
+   ]
+  },
+  {
+   "fala": [
+    "Esse é o Sarau da Cooperifa, a Cooperativa Cultural da Periferia, criada pelo poeta Sérgio Vaz."
+   ],
+   "tts": [
+    "Esse é o Sarau da Cooperifa, a Cooperativa Cultural da Periferia, criada pelo poeta Sérgio Vaz."
+   ],
+   "titulo": "SARAU DA COOPERIFA",
+   "imgs": [
+    "rv_quebrada_002/q2_02_recorte_poeta"
+   ]
+  },
+  {
+   "fala": [
+    "Tudo começou em outubro de 2001, num bar chamado Garajão, em Taboão da Serra, cidade vizinha à capital paulista."
+   ],
+   "tts": [
+    "Tudo começou em outubro de 2001, num bar chamado Garajão, em Taboão da Serra, cidade vizinha à capital paulista."
+   ],
+   "titulo": "OUTUBRO DE 2001 · TABOÃO DA SERRA",
+   "imgs": [
+    "rv_quebrada_002/q2_03_cena_mapa"
+   ]
+  },
+  {
+   "fala": [
+    "Cerca de dois anos depois, o bar foi vendido, e o sarau precisou de uma casa nova."
+   ],
+   "tts": [
+    "Cerca de dois anos depois, o bar foi vendido, e o sarau precisou de uma casa nova."
+   ],
+   "titulo": "O BAR FOI VENDIDO",
+   "imgs": [
+    "KIT:quebrada_que_transforma/recorte_rua_bairro"
+   ]
+  },
+  {
+   "fala": [
+    "A mudança foi para o Bar do Zé Batidão, na Zona Sul de São Paulo.",
+    "Foi ali que o sarau cresceu."
+   ],
+   "tts": [
+    "A mudança foi para o Bar do Zé Batidão, na Zona Sul de São Paulo.",
+    "Foi ali que o sarau cresceu."
+   ],
+   "titulo": "BAR DO ZÉ BATIDÃO · ZONA SUL",
+   "imgs": [
+    "rv_quebrada_002/q2_01_cena_bar"
+   ]
+  },
+  {
+   "fala": [
+    "O microfone fica aberto para quem quiser ler: morador, estudante, professor, poeta iniciante ou escritor conhecido."
+   ],
+   "tts": [
+    "O microfone fica aberto para quem quiser ler: morador, estudante, professor, poeta iniciante ou escritor conhecido."
+   ],
+   "titulo": "MICROFONE ABERTO",
+   "imgs": [
+    "rv_quebrada_002/q2_04_recorte_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Com o tempo, as noites passaram a reunir centenas de pessoas, e o bar virou também palco de lançamento de livros de autores da periferia."
+   ],
+   "tts": [
+    "Com o tempo, as noites passaram a reunir centenas de pessoas, e o bar virou também palco de lançamento de livros de autores da periferia."
+   ],
+   "titulo": "CENTENAS DE PESSOAS · LIVROS DA QUEBRADA",
+   "imgs": [
+    "rv_quebrada_002/q2_05_cena_plateia",
+    "rv_quebrada_002/q2_06_recorte_livros"
+   ]
+  },
+  {
+   "fala": [
+    "A Cooperifa é apontada como um dos primeiros marcos do movimento de saraus literários das periferias paulistanas."
+   ],
+   "tts": [
+    "A Cooperifa é apontada como um dos primeiros marcos do movimento de saraus literários das periferias paulistanas."
+   ],
+   "titulo": "UM DOS PRIMEIROS SARAUS DA PERIFERIA",
+   "imgs": [
+    "rv_quebrada_002/q2_07_recorte_calendario"
+   ]
+  },
+  {
+   "fala": [
+    "E faz sentido falar disso aqui: rap e poesia falada são parentes próximos.",
+    "Os dois nascem da palavra dita em voz alta."
+   ],
+   "tts": [
+    "E faz sentido falar disso aqui: rép e poesia falada são parentes próximos.",
+    "Os dois nascem da palavra dita em voz alta."
+   ],
+   "titulo": "RAP + POESIA = PALAVRA",
+   "imgs": [
+    "rv_quebrada_002/q2_04_recorte_microfone",
+    "KIT:quebrada_que_transforma/rabisco_pincel_preto"
+   ]
+  },
+  {
+   "fala": [
+    "Tem sarau na sua quebrada?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "Tem sarau na sua quebrada?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "TEM SARAU NA SUA QUEBRADA?",
+   "imgs": [
+    "rv_quebrada_002/q2_04_recorte_microfone",
+    "KIT:quebrada_que_transforma/rabisco_pincel_preto"
+   ]
+  }
+ ],
+ "post": "O Sarau da Cooperifa nasceu em 2001, em Taboão da Serra, e cresceu no Bar do Zé Batidão, na Zona Sul de São Paulo. Uma história de poesia, microfone aberto e periferia.\nFontes: Le Monde Diplomatique Brasil, Outras Palavras, Câmara Municipal de SP (revista Apartes), JB, revistas da USP.\n#cooperifa #sarau #poesia #periferia #rapnacional #rapvoz"
+}

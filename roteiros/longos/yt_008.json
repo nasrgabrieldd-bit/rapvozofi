@@ -1,0 +1,354 @@
+{
+ "id": "yt_008",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "titulo_video": "AmarElo, do Emicida: Belchior, Ismália e Principia, as vozes do passado dentro do disco",
+ "gancho": "Três séculos dentro de um disco de rap",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Quantos séculos cabem num disco de rap?",
+    "No AmarElo, do Emicida, cabem pelo menos três: um poema do começo do século vinte, uma canção de 1976 e um coro de igreja de São Paulo."
+   ],
+   "tts": [
+    "Quantos séculos cabem num dísco de rép?",
+    "No Amarelo, do Emicida, cabem pelo menos três: um poema do começo do século vinte, uma canção de 1976 e um coro de igreja de São Paulo."
+   ],
+   "titulo": "QUANTOS SÉCULOS CABEM NUM DISCO?",
+   "imgs": [
+    "rv_faixa_009/c02_livro",
+    "rv_faixa_001/c01_vinil_antigo"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente vai abrir três faixas desse álbum, Principia, AmarElo e Ismália, para entender como Emicida juntou vozes de outras épocas e transformou isso num projeto sobre afeto, fé e memória."
+   ],
+   "tts": [
+    "Neste vídeo, a gente vai abrir três faixas desse álbum, Princípia, Amarelo e Ismália, para entender como Emicida juntou vozes de outras épocas e transformou isso num projeto sobre afeto, fé e memória."
+   ],
+   "titulo": "TRÊS FAIXAS · TRÊS TEMPOS",
+   "imgs": [
+    "rv_faixa_001/c02_emicida"
+   ]
+  },
+  {
+   "capitulo": "Principia: a fé no plural",
+   "fala": [
+    "O disco começa com Principia.",
+    "A letra passa por referências de várias tradições, como Buda, salmos e milagres, sem escolher uma religião só.",
+    "A ideia é falar de fé como algo que une, e não como algo que separa."
+   ],
+   "tts": [
+    "O dísco começa com Princípia.",
+    "A letra passa por referências de várias tradições, como Buda, salmos e milagres, sem escolher uma religião só.",
+    "A ideia é falar de fé como algo que une, e não como algo que separa."
+   ],
+   "titulo": "A FAIXA DE ABERTURA",
+   "imgs": [
+    "rv_faixa_009/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No coro estão as Pastoras do Rosário, senhoras da Igreja de Nossa Senhora do Rosário dos Homens Pretos da Penha de França, na zona leste de São Paulo.",
+    "Uma igreja ligada à história das irmandades negras da cidade."
+   ],
+   "tts": [
+    "No coro estão as Pastoras do Rosário, senhoras da Igreja de Nossa Senhora do Rosário dos Homens Pretos da Penha de França, na zona leste de São Paulo.",
+    "Uma igreja ligada à história das irmandades negras da cidade."
+   ],
+   "titulo": "AS PASTORAS DO ROSÁRIO",
+   "imgs": [
+    "rv_faixa_009/c06_maos"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A cantora Fabiana Cozza aproxima a faixa do samba, e no final o pastor Henrique Vieira declama um texto sobre o amor.",
+    "É nesse texto que aparece a imagem que dá nome ao disco: o amarelo como elo, uma corrente de afeto que liga as pessoas."
+   ],
+   "tts": [
+    "A cantora Fabiana Cóza aproxima a faixa do samba, e no final o pastor Henrique Vieira declama um texto sobre o amor.",
+    "É nesse texto que aparece a imagem que dá nome ao dísco: o amarelo como elo, uma corrente de afeto que liga as pessoas."
+   ],
+   "titulo": "FABIANA COZZA · HENRIQUE VIEIRA",
+   "imgs": [
+    "rv_faixa_009/c05_microfone",
+    "rv_faixa_009/c04_coracao"
+   ]
+  },
+  {
+   "capitulo": "AmarElo: a voz de 1976",
+   "fala": [
+    "A faixa título vai buscar uma voz bem mais antiga.",
+    "Ela começa com um trecho de Sujeito de Sorte, do cearense Belchior, gravada no disco Alucinação, de 1976."
+   ],
+   "tts": [
+    "A faixa título vai buscar uma voz bem mais antiga.",
+    "Ela começa com um trecho de Sujeito de Sorte, do cearense Belquiór, gravada no dísco Alucinação, de 1976."
+   ],
+   "titulo": "UMA VOZ DE 1976",
+   "imgs": [
+    "rv_faixa_001/c03_belchior",
+    "KIT:por_tras_da_faixa/vinil_generico"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O trecho fala de alguém que passou por um período muito difícil e decidiu seguir em frente.",
+    "Emicida usa essa ideia como ponto de partida, mais de quarenta anos depois, para falar de dor, de recomeço e de vontade de viver."
+   ],
+   "tts": [
+    "O trecho fala de alguém que passou por um período muito difícil e decidiu seguir em frente.",
+    "Emicida usa essa ideia como ponto de partida, mais de quarenta anos depois, para falar de dor, de recomeço e de vontade de viver."
+   ],
+   "titulo": "ATRAVESSAR O ANO RUIM",
+   "imgs": [
+    "rv_faixa_001/c04_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A música saiu como single em junho de 2019, com Majur e Pabllo Vittar.",
+    "No meio da faixa, as duas cantam um texto escrito pelo próprio Emicida, que funciona quase como um pedido de licença para existir."
+   ],
+   "tts": [
+    "A música saiu como single em junho de 2019, com Majur e Pablo Vitar.",
+    "No meio da faixa, as duas cantam um texto escrito pelo próprio Emicida, que funciona quase como um pedido de licença para existir."
+   ],
+   "titulo": "MAJUR + PABLLO VITTAR",
+   "imgs": [
+    "rv_faixa_001/c02_emicida",
+    "rv_faixa_001/c01_vinil_antigo"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O uso de Belchior não é só homenagem.",
+    "É uma ponte entre a música popular brasileira dos anos 70 e o rap de agora, mostrando que as duas tradições falam de coisas parecidas: sobreviver e manter a esperança."
+   ],
+   "tts": [
+    "O uso de Belquiór não é só homenagem.",
+    "É uma ponte entre a música popular brasileira dos anos 70 e o rép de agora, mostrando que as duas tradições falam de coisas parecidas: sobreviver e manter a esperança."
+   ],
+   "titulo": "BELCHIOR NO SAMPLE",
+   "imgs": [
+    "rv_faixa_001/c03_belchior",
+    "rv_faixa_001/c05_gramofone"
+   ]
+  },
+  {
+   "capitulo": "Ismália: o poema da torre",
+   "fala": [
+    "A terceira porta é a mais antiga.",
+    "Ismália é um poema de Alphonsus de Guimaraens, poeta mineiro do simbolismo, que viveu entre 1870 e 1921."
+   ],
+   "tts": [
+    "A terceira porta é a mais antiga.",
+    "Ismália é um poema de Alfônsus de Guimarães, poeta mineiro do simbolismo, que viveu entre 1870 e 1921."
+   ],
+   "titulo": "UM POEMA DO SIMBOLISMO",
+   "imgs": [
+    "rv_faixa_002/f2_02_recorte_livro_antigo",
+    "rv_faixa_002/f2_01_cena_torre"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No poema, uma moça sobe numa torre e vê duas luas, uma no céu e outra refletida no mar.",
+    "Ela tenta alcançar as duas, e a história termina em queda."
+   ],
+   "tts": [
+    "No poema, uma moça sobe numa torre e vê duas luas, uma no céu e outra refletida no mar.",
+    "Ela tenta alcançar as duas, e a história termina em queda."
+   ],
+   "titulo": "DUAS LUAS",
+   "imgs": [
+    "rv_faixa_002/f2_03_recorte_luas",
+    "rv_faixa_002/f2_01_cena_torre"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Na faixa, a cantora baiana Larissa Luz divide a música com Emicida, e a atriz Fernanda Montenegro declama o poema original.",
+    "A voz de uma das maiores atrizes do país dentro de um rap."
+   ],
+   "tts": [
+    "Na faixa, a cantora baiana Larissa Luz divide a música com Emicida, e a atriz Fernanda Montenegro declama o poema original.",
+    "A voz de uma das maiores atrizes do país dentro de um rép."
+   ],
+   "titulo": "FERNANDA MONTENEGRO",
+   "imgs": [
+    "rv_faixa_002/f2_05_cena_estudio",
+    "rv_faixa_002/f2_06_recorte_fernanda"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Emicida pega essa imagem de alguém que mira o céu e termina no chão e transforma em metáfora sobre racismo e desigualdade: a promessa de subir que, para muita gente, nunca se cumpre."
+   ],
+   "tts": [
+    "Emicida pega essa imagem de alguém que mira o céu e termina no chão e transforma em metáfora sobre racismo e desigualdade: a promessa de subir que, para muita gente, nunca se cumpre."
+   ],
+   "titulo": "A QUEDA COMO METÁFORA",
+   "imgs": [
+    "rv_faixa_002/f2_07_recorte_asas",
+    "rv_faixa_002/f2_04_recorte_emicida"
+   ]
+  },
+  {
+   "capitulo": "Do estúdio ao Theatro Municipal",
+   "fala": [
+    "O álbum saiu no fim de 2019, e o show de lançamento aconteceu em novembro, mês da consciência negra, no Theatro Municipal de São Paulo."
+   ],
+   "tts": [
+    "O álbum saiu no fim de 2019, e o show de lançamento aconteceu em novembro, mês da consciência negra, no Theatro Municipal de São Paulo."
+   ],
+   "titulo": "NOVEMBRO DE 2019",
+   "imgs": [
+    "rv_faixa_001/c04_cena",
+    "rv_faixa_009/c03_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O lugar não foi escolhido por acaso.",
+    "Em 7 de julho de 1978, em plena ditadura, as escadarias desse mesmo teatro receberam o ato público de lançamento do Movimento Negro Unificado, um marco da luta antirracista no Brasil."
+   ],
+   "tts": [
+    "O lugar não foi escolhido por acaso.",
+    "Em 7 de julho de 1978, em plena ditadura, as escadarias desse mesmo teatro receberam o ato público de lançamento do Movimento Negro Unificado, um marco da luta antirracista no Brasil."
+   ],
+   "titulo": "AS ESCADARIAS DE 1978",
+   "imgs": [
+    "rv_faixa_009/c03_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Esse show virou o centro do documentário AmarElo, É Tudo Pra Ontem, dirigido por Fred Ouro Preto e lançado pela Netflix em 8 de dezembro de 2020.",
+    "O filme mistura o espetáculo com a história da cultura negra brasileira no último século."
+   ],
+   "tts": [
+    "Esse show virou o centro do documentário Amarelo, É Tudo Pra Ontem, dirigido por Fred Ouro Preto e lançado pela Nétflix em 8 de dezembro de 2020.",
+    "O filme mistura o espetáculo com a história da cultura negra brasileira no último século."
+   ],
+   "titulo": "É TUDO PRA ONTEM",
+   "imgs": [
+    "rv_faixa_001/c02_emicida",
+    "rv_faixa_002/f2_05_cena_estudio"
+   ]
+  },
+  {
+   "capitulo": "O que o disco deixou",
+   "fala": [
+    "Em novembro de 2020, AmarElo venceu o Grammy Latino de melhor álbum de rock ou música alternativa em língua portuguesa.",
+    "Foi o primeiro Grammy Latino da carreira do Emicida."
+   ],
+   "tts": [
+    "Em novembro de 2020, Amarelo venceu o Grémis Latino de melhor álbum de rock ou música alternativa em língua portuguesa.",
+    "Foi o primeiro Grémis Latino da carreira do Emicida."
+   ],
+   "titulo": "GRAMMY LATINO 2020",
+   "imgs": [
+    "rv_faixa_001/c05_gramofone"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E a história não parou ali: em 2026, ele voltou a vencer o prêmio, agora com Emicida Racional VL 2."
+   ],
+   "tts": [
+    "E a história não parou ali: em 2026, ele voltou a vencer o prêmio, agora com Emicida Racional vê éle dois."
+   ],
+   "titulo": "2026 · DE NOVO",
+   "imgs": [
+    "rv_faixa_001/c05_gramofone",
+    "rv_faixa_001/c02_emicida"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Na turnê de despedida do disco, durante Principia, Emicida e o pastor Henrique Vieira distribuíram girassóis para o público.",
+    "Um gesto simples que resume a proposta do álbum: transformar a música num encontro."
+   ],
+   "tts": [
+    "Na turnê de despedida do dísco, durante Princípia, Emicida e o pastor Henrique Vieira distribuíram girassóis para o público.",
+    "Um gesto simples que resume a proposta do álbum: transformar a música num encontro."
+   ],
+   "titulo": "GIRASSÓIS",
+   "imgs": [
+    "rv_faixa_009/c06_maos",
+    "rv_faixa_009/c04_coracao"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Um poeta simbolista, um cantor cearense e um coro de igreja da zona leste.",
+    "AmarElo mostra que o rap pode ser uma conversa entre tempos, em que o passado não fica para trás, mas ajuda a explicar o agora."
+   ],
+   "tts": [
+    "Um poeta simbolista, um cantor cearense e um coro de igreja da zona leste.",
+    "Amarelo mostra que o rép pode ser uma conversa entre tempos, em que o passado não fica para trás, mas ajuda a explicar o agora."
+   ],
+   "titulo": "PASSADO · PRESENTE",
+   "imgs": [
+    "rv_faixa_002/f2_02_recorte_livro_antigo",
+    "rv_faixa_001/c03_belchior"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Qual dessas três faixas mais mexe com você:",
+    "Principia, AmarElo ou Ismália?",
+    "E que outra voz do passado você queria ouvir num rap?",
+    "Escreve aqui embaixo."
+   ],
+   "tts": [
+    "Qual dessas três faixas mais mexe com você:",
+    "Princípia, Amarelo ou Ismália?",
+    "E que outra voz do passado você queria ouvir num rép?",
+    "Escreve aqui embaixo."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_faixa_001/c02_emicida"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "AmarElo e Belchior: Rolling Stone Brasil (2019); Uai (2019); Brasil de Fato (2021)",
+  "Ismália: Estado de Minas (10/11/2019); Billboard Brasil; Outras Palavras; Revista Ecos (Unemat)",
+  "Principia: Estado de Minas; A Gazeta; Revista Música em Foco (Unesp); Alma Preta",
+  "Theatro Municipal e documentário: Rolling Stone Brasil; A Gazeta; Netflix (8/12/2020)",
+  "MNU 1978: Carta Capital; Le Monde Diplomatique Brasil; Agência Brasil (2023)",
+  "Grammy Latino 2020: GRAMMY.com; Jovem Pan; A Tarde"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "BELCHIOR, UM POEMA",
+   "E UM CORO DE IGREJA",
+   "DENTRO DO AMARELO"
+  ],
+  "img": "rv_faixa_002/f2_01_cena_torre"
+ }
+}

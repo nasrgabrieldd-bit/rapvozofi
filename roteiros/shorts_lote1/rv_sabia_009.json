@@ -1,0 +1,154 @@
+{
+ "id": "rv_sabia_009",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "Um musical de rap ganhou 11 prêmios Tony",
+ "cenas": [
+  {
+   "fala": [
+    "Um dos musicais mais famosos da Broadway conta a vida de um político americano em forma de rap."
+   ],
+   "tts": [
+    "Um dos musicais mais famosos da Bródwei conta a vida de um político americano em forma de rép."
+   ],
+   "titulo": "UM MUSICAL DE RAP",
+   "imgs": [
+    "rv_sabia_009/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "É Hamilton, criado por Lin-Manuel Miranda.",
+    "Ele conta a vida de Alexander Hamilton, um dos fundadores dos Estados Unidos."
+   ],
+   "tts": [
+    "É Rámilton, criado por Lin Manuél Miranda.",
+    "Ele conta a vida de Aléksander Rámilton, um dos fundadores dos Estados Unidos."
+   ],
+   "titulo": "HAMILTON",
+   "imgs": [
+    "rv_sabia_009/c02_pena"
+   ]
+  },
+  {
+   "fala": [
+    "A ideia surgiu quando Miranda leu, nas férias, a biografia de Hamilton escrita pelo historiador Ron Chernow."
+   ],
+   "tts": [
+    "A ideia surgiu quando Miranda leu, nas férias, a biografia de Rámilton escrita pelo historiador Rón Tchérnou."
+   ],
+   "titulo": "UM LIVRO NAS FÉRIAS",
+   "imgs": [
+    "rv_sabia_009/c06_mascara"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2009, ele apresentou a primeira música do projeto num evento de poesia na Casa Branca.",
+    "Muita gente riu da ideia.",
+    "Depois, ninguém riu mais."
+   ],
+   "tts": [
+    "Em 2009, ele apresentou a primeira música do projeto num evento de poesia na Casa Branca.",
+    "Muita gente riu da ideia.",
+    "Depois, ninguém riu mais."
+   ],
+   "titulo": "CASA BRANCA · 2009",
+   "imgs": [
+    "rv_sabia_009/c03_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "O musical estreou na Broadway em agosto de 2015, misturando rap, R&B e canções de teatro."
+   ],
+   "tts": [
+    "O musical estreou na Bródwei em agosto de 2015, misturando rép, ár en bí e canções de teatro."
+   ],
+   "titulo": "BROADWAY · 2015",
+   "imgs": [
+    "rv_sabia_009/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Os fundadores dos Estados Unidos são interpretados por atores negros, latinos e asiáticos.",
+    "A proposta era contar a história do país com a cara do país de hoje."
+   ],
+   "tts": [
+    "Os fundadores dos Estados Unidos são interpretados por atores negros, latinos e asiáticos.",
+    "A proposta era contar a história do país com a cara do país de hoje."
+   ],
+   "titulo": "ELENCO DIVERSO",
+   "imgs": [
+    "rv_sabia_009/c06_mascara",
+    "rv_sabia_009/c02_pena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2016, Hamilton recebeu 16 indicações ao Tony, um recorde, e ganhou 11 prêmios."
+   ],
+   "tts": [
+    "Em 2016, Rámilton recebeu 16 indicações ao Tôni, um recorde, e ganhou 11 prêmios."
+   ],
+   "titulo": "16 INDICAÇÕES, 11 PRÊMIOS",
+   "imgs": [
+    "rv_sabia_009/c04_nota"
+   ]
+  },
+  {
+   "fala": [
+    "No mesmo ano, também levou o Prêmio Pulitzer de Teatro."
+   ],
+   "tts": [
+    "No mesmo ano, também levou o Prêmio Púlitzer de Teatro."
+   ],
+   "titulo": "PULITZER",
+   "imgs": [
+    "rv_sabia_009/c04_nota",
+    "rv_sabia_009/c03_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2020, uma gravação do espetáculo com o elenco original estreou no streaming, levando o musical para quem nunca tinha pisado na Broadway."
+   ],
+   "tts": [
+    "Em 2020, uma gravação do espetáculo com o elenco original estreou no streaming, levando o musical para quem nunca tinha pisado na Bródwei."
+   ],
+   "titulo": "NO STREAMING · 2020",
+   "imgs": [
+    "rv_sabia_009/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O musical mostrou que a rima pode contar uma história longa, com personagens, conflito e muito ritmo."
+   ],
+   "tts": [
+    "O musical mostrou que a rima pode contar uma história longa, com personagens, conflito e muito ritmo."
+   ],
+   "titulo": "RIMA COMO NARRATIVA",
+   "imgs": [
+    "rv_sabia_009/c01_cena",
+    "rv_sabia_009/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E tudo começa com uma pergunta:"
+   ],
+   "tts": [
+    "E tudo começa com uma pergunta:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_sabia_009/c02_pena"
+   ]
+  }
+ ],
+ "post": "Hamilton, de Lin-Manuel Miranda, conta a vida de Alexander Hamilton com rap e R&B. A ideia veio da biografia de Ron Chernow; a primeira música foi apresentada na Casa Branca em 2009. Estreou na Broadway em agosto de 2015, teve recorde de 16 indicações ao Tony (venceu 11) e ganhou o Pulitzer de Teatro em 2016.\nFontes: Pulitzer.org, Tony Awards, Britannica.\n#hamilton #broadway #linmanuelmiranda #rap #vocesabia #rapvoz"
+}

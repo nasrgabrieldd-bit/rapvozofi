@@ -1,0 +1,144 @@
+{
+ "id": "rv_sabia_012",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "Boom bap ou trap? Dá para ouvir a diferença",
+ "cenas": [
+  {
+   "fala": [
+    "Boom bap e trap são dois jeitos de fazer batida de rap.",
+    "Dá para reconhecer em segundos."
+   ],
+   "tts": [
+    "Boom bap e trap são dois jeitos de fazer batida de rép.",
+    "Dá para reconhecer em segundos."
+   ],
+   "titulo": "BOOM BAP OU TRAP?",
+   "imgs": [
+    "rv_sabia_012/c01_mpc"
+   ]
+  },
+  {
+   "fala": [
+    "Boom bap é uma onomatopeia.",
+    "O boom é o bumbo, grave e cheio.",
+    "O bap é a caixa, seca e forte."
+   ],
+   "tts": [
+    "Boom bap é uma onomatopeia.",
+    "O boom é o bumbo, grave e cheio.",
+    "O bap é a caixa, seca e forte."
+   ],
+   "titulo": "O NOME DIZ TUDO",
+   "imgs": [
+    "rv_sabia_012/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O estilo marcou o rap de Nova York nos anos 80 e 90.",
+    "A base costuma ser feita com samples de discos antigos de soul, funk e jazz."
+   ],
+   "tts": [
+    "O estilo marcou o rép de Nova York nos anos 80 e 90.",
+    "A base costuma ser feita com samples de discos antigos de sôul, funk e jazz."
+   ],
+   "titulo": "NOVA YORK · ANOS 90",
+   "imgs": [
+    "rv_sabia_012/c01_mpc",
+    "rv_sabia_012/c06_fone"
+   ]
+  },
+  {
+   "fala": [
+    "O andamento é mais tranquilo, perto de noventa batidas por minuto, com a caixa batendo forte no tempo dois e no quatro."
+   ],
+   "tts": [
+    "O andamento é mais tranquilo, perto de noventa batidas por minuto, com a caixa batendo forte no tempo dois e no quatro."
+   ],
+   "titulo": "MAIS LENTO, MAIS CHEIO",
+   "imgs": [
+    "rv_sabia_012/c05_onda"
+   ]
+  },
+  {
+   "fala": [
+    "O trap nasceu no sul dos Estados Unidos, principalmente em Atlanta, nos anos 2000."
+   ],
+   "tts": [
+    "O trap nasceu no sul dos Estados Unidos, principalmente em Atlanta, nos anos 2000."
+   ],
+   "titulo": "O TRAP",
+   "imgs": [
+    "rv_sabia_012/c03_caixa808"
+   ]
+  },
+  {
+   "fala": [
+    "A marca do trap é o grave da bateria eletrônica 808, longo e pesado, que às vezes faz a linha de baixo inteira."
+   ],
+   "tts": [
+    "A marca do trap é o grave da bateria eletrônica 808, longo e pesado, que às vezes faz a linha de baixo inteira."
+   ],
+   "titulo": "A 808",
+   "imgs": [
+    "rv_sabia_012/c03_caixa808",
+    "rv_sabia_012/c02_notebook"
+   ]
+  },
+  {
+   "fala": [
+    "Outro detalhe é o chimbal, aquele chiado rápido, que acelera em rajadas e quebra o ritmo."
+   ],
+   "tts": [
+    "Outro detalhe é o chimbal, aquele chiado rápido, que acelera em rajadas e quebra o ritmo."
+   ],
+   "titulo": "O CHIMBAL ACELERADO",
+   "imgs": [
+    "rv_sabia_012/c06_fone"
+   ]
+  },
+  {
+   "fala": [
+    "O andamento costuma ser mais rápido, mas com a caixa espaçada, o que dá a sensação de uma batida em câmera lenta."
+   ],
+   "tts": [
+    "O andamento costuma ser mais rápido, mas com a caixa espaçada, o que dá a sensação de uma batida em câmera lenta."
+   ],
+   "titulo": "A SENSAÇÃO DE METADE",
+   "imgs": [
+    "rv_sabia_012/c02_notebook",
+    "rv_sabia_012/c05_onda"
+   ]
+  },
+  {
+   "fala": [
+    "No rap brasileiro, os dois convivem.",
+    "Tem artista que é só boom bap, tem quem é só trap, e tem quem mistura tudo na mesma faixa."
+   ],
+   "tts": [
+    "No rép brasileiro, os dois convivem.",
+    "Tem artista que é só boom bap, tem quem é só trap, e tem quem mistura tudo na mesma faixa."
+   ],
+   "titulo": "NO BRASIL, OS DOIS",
+   "imgs": [
+    "rv_sabia_012/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E a dúvida sempre começa assim:"
+   ],
+   "tts": [
+    "E a dúvida sempre começa assim:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_sabia_012/c01_mpc"
+   ]
+  }
+ ],
+ "post": "Boom bap vem da onomatopeia do bumbo (boom) e da caixa (bap) e marcou o rap de Nova York nos anos 80 e 90, com samples e andamento perto de 90 BPM. O trap surgiu no sul dos EUA, sobretudo em Atlanta, nos anos 2000, com grave da 808 e chimbal acelerado.\nFontes: Britannica, Rolling Stone, NPR.\n#boombap #trap #beatmaker #producao #vocesabia #rapvoz"
+}

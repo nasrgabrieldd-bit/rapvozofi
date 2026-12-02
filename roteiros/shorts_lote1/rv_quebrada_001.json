@@ -1,0 +1,143 @@
+{
+ "id": "rv_quebrada_001",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": false,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "Uma organização que hoje diz estar em mais de 5 mil favelas começou com gente do hip hop."
+   ],
+   "tts": [
+    "Uma organização que hoje diz estar em mais de 5 mil favelas começou com gente do rip róp."
+   ],
+   "titulo": "+5 MIL FAVELAS. COMEÇOU NO HIP HOP.",
+   "imgs": [
+    "rv_quebrada_001/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Fim dos anos 90, Rio de Janeiro.",
+    "Jovens de várias favelas, muitos ligados ao rap e ao break, começam a se reunir."
+   ],
+   "tts": [
+    "Fim dos anos 90, Rio de Janeiro.",
+    "Jovens de várias favelas, muitos ligados ao rép e ao brêiqui, começam a se reunir."
+   ],
+   "titulo": "RIO DE JANEIRO · FIM DOS ANOS 90",
+   "imgs": [
+    "rv_quebrada_001/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Entre eles estavam Celso Athayde, MV Bill e Nega Gizza."
+   ],
+   "tts": [
+    "Entre eles estavam Celso Ataíde, eme vê Bil e Nêga Guíza."
+   ],
+   "titulo": "CELSO ATHAYDE · MV BILL · NEGA GIZZA",
+   "imgs": [
+    "rv_quebrada_001/c03_celso_athayde",
+    "rv_quebrada_001/c03_mv_bill",
+    "rv_quebrada_001/c03_nega_gizza"
+   ]
+  },
+  {
+   "fala": [
+    "A ideia era que o hip hop não ficasse só na denúncia.",
+    "Que ele também propusesse saídas."
+   ],
+   "tts": [
+    "A ideia era que o rip róp não ficasse só na denúncia.",
+    "Que ele também propusesse saídas."
+   ],
+   "titulo": "DENUNCIAR → PROPOR",
+   "imgs": [
+    "rv_quebrada_001/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Assim nasceu a CUFA, a Central Única das Favelas."
+   ],
+   "tts": [
+    "Assim nasceu a Cúfa, a Central Única das Favelas."
+   ],
+   "titulo": "CUFA · CENTRAL ÚNICA DAS FAVELAS",
+   "imgs": [
+    "rv_quebrada_001/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O hip hop virou a porta de entrada: oficinas de break, grafite, música e audiovisual."
+   ],
+   "tts": [
+    "O rip róp virou a porta de entrada: oficinas de brêiqui, grafite, música e audiovisual."
+   ],
+   "titulo": "BREAK · GRAFITE · MÚSICA · AUDIOVISUAL",
+   "imgs": [
+    "rv_quebrada_001/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E foi a CUFA que criou uma liga de basquete de rua, juntando esporte e cultura hip hop nas quadras."
+   ],
+   "tts": [
+    "E foi a Cúfa que criou uma liga de basquete de rua, juntando esporte e cultura rip róp nas quadras."
+   ],
+   "titulo": "BASQUETE DE RUA",
+   "imgs": [
+    "rv_quebrada_001/c07_cena",
+    "rv_quebrada_001/c07_bola"
+   ]
+  },
+  {
+   "fala": [
+    "Depois vieram projetos de esporte, empreendedorismo e ação humanitária em várias cidades do país."
+   ],
+   "tts": [
+    "Depois vieram projetos de esporte, empreendedorismo e ação humanitária em várias cidades do país."
+   ],
+   "titulo": "ESPORTE · EMPREENDEDORISMO · AÇÃO HUMANITÁRIA",
+   "imgs": [
+    "rv_quebrada_001/c08_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Hoje, segundo a própria CUFA, ela está em mais de 5 mil favelas.",
+    "E o lema resume tudo:",
+    "Favela é Potência."
+   ],
+   "tts": [
+    "Hoje, segundo a própria Cúfa, ela está em mais de 5 mil favelas.",
+    "E o lema resume tudo:",
+    "Favela é Potência."
+   ],
+   "titulo": "\"FAVELA É POTÊNCIA\"",
+   "imgs": [
+    "rv_quebrada_001/c09_mapa"
+   ]
+  },
+  {
+   "fala": [
+    "Tudo começou com gente que fazia rap e queria mais do que rimar.",
+    "Do microfone às quadras de basquete, a ideia continua a mesma: a favela propondo as próprias saídas."
+   ],
+   "tts": [
+    "Tudo começou com gente que fazia rép e queria mais do que rimar.",
+    "Do microfone às quadras de basquete, a ideia continua a mesma: a favela propondo as próprias saídas."
+   ],
+   "titulo": "TERRITÓRIO, CULTURA, FUTURO.",
+   "imgs": [
+    "rv_quebrada_001/c01_cena"
+   ]
+  }
+ ],
+ "post": "A CUFA, Central Única das Favelas, nasceu no fim dos anos 90 no Rio, da união de jovens de favela ligados ao hip hop, entre eles Celso Athayde, MV Bill e Nega Gizza.\n\nFontes: dissertação PUC-Rio, Ashoka, Devex, site da CUFA\n\n#cufa #hiphop #favelaepotencia #quebrada #rapvoz"
+}

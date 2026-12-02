@@ -1,0 +1,135 @@
+{
+ "id": "rv_faixa_009",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um rap com pastor, coral católico e agogô",
+ "cenas": [
+  {
+   "fala": [
+    "Uma faixa de rap junta pastor, coral de igreja católica e agogô de candomblé."
+   ],
+   "tts": [
+    "Uma faixa de rép junta pastor, coral de igreja católica e agogô de candomblé."
+   ],
+   "titulo": "UMA MÚSICA PARA COMEÇAR",
+   "imgs": [
+    "rv_faixa_009/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "É Principia, a música que abre AmarElo, disco do Emicida lançado em 2019."
+   ],
+   "tts": [
+    "É Princípia, a música que abre Amarelo, dísco do Emicida lançado em 2019."
+   ],
+   "titulo": "PRINCIPIA · AMARELO · 2019",
+   "imgs": [
+    "rv_faixa_009/c02_livro"
+   ]
+  },
+  {
+   "fala": [
+    "A letra cita Buda, salmos e milagres.",
+    "É uma canção sobre fé, mas sem escolher uma religião só."
+   ],
+   "tts": [
+    "A letra cita Buda, salmos e milagres.",
+    "É uma canção sobre fé, mas sem escolher uma religião só."
+   ],
+   "titulo": "FÉ NO PLURAL",
+   "imgs": [
+    "rv_faixa_009/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No coro estão as Pastoras do Rosário, senhoras da Igreja do Rosário dos Homens Pretos da Penha de França, em São Paulo."
+   ],
+   "tts": [
+    "No coro estão as Pastoras do Rosário, senhoras da Igreja do Rosário dos Homens Pretos da Penha de França, em São Paulo."
+   ],
+   "titulo": "PASTORAS DO ROSÁRIO",
+   "imgs": [
+    "rv_faixa_009/c06_maos"
+   ]
+  },
+  {
+   "fala": [
+    "A cantora Fabiana Cozza também participa, levando a faixa para perto do samba e da canção brasileira."
+   ],
+   "tts": [
+    "A cantora Fabiana Cóza também participa, levando a faixa para perto do samba e da canção brasileira."
+   ],
+   "titulo": "FABIANA COZZA",
+   "imgs": [
+    "rv_faixa_009/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "E no fim, o pastor Henrique Vieira declama um texto sobre o amor, quase como um sermão."
+   ],
+   "tts": [
+    "E no fim, o pastor Henrique Vieira declama um texto sobre o amor, quase como um sermão."
+   ],
+   "titulo": "PASTOR HENRIQUE VIEIRA",
+   "imgs": [
+    "rv_faixa_009/c04_coracao"
+   ]
+  },
+  {
+   "fala": [
+    "É ali que aparece a ideia que dá nome ao disco: o amarelo como elo, o amor que liga as pessoas."
+   ],
+   "tts": [
+    "É ali que aparece a ideia que dá nome ao dísco: o amarelo como elo, o amor que liga as pessoas."
+   ],
+   "titulo": "AMARELO É ELO",
+   "imgs": [
+    "rv_faixa_009/c04_coracao",
+    "rv_faixa_009/c06_maos"
+   ]
+  },
+  {
+   "fala": [
+    "AmarElo virou um dos discos mais celebrados do Emicida, ganhou o Grammy Latino e virou documentário na Netflix."
+   ],
+   "tts": [
+    "Amarelo virou um dos discos mais celebrados do Emicida, ganhou o Grémis Latino e virou documentário na Nétflix."
+   ],
+   "titulo": "GRAMMY LATINO",
+   "imgs": [
+    "rv_faixa_009/c02_livro",
+    "rv_faixa_009/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Na turnê de despedida do disco, durante Principia, Emicida e o pastor distribuíram girassóis para o público."
+   ],
+   "tts": [
+    "Na turnê de despedida do dísco, durante Princípia, Emicida e o pastor distribuíram girassóis para o público."
+   ],
+   "titulo": "GIRASSÓIS NO SHOW",
+   "imgs": [
+    "rv_faixa_009/c06_maos"
+   ]
+  },
+  {
+   "fala": [
+    "Que música você colocaria para abrir um disco sobre amor?"
+   ],
+   "tts": [
+    "Que música você colocaria para abrir um dísco sobre amor?"
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_faixa_009/c04_coracao"
+   ]
+  }
+ ],
+ "post": "Principia (Emicida, part. Fabiana Cozza, Pastor Henrique Vieira e Pastoras do Rosário) abre o disco AmarElo (2019). A faixa reúne referências de várias religiões e termina com um texto sobre o amor declamado por Henrique Vieira. AmarElo ganhou o Grammy Latino.\nFontes: Estado de Minas (UAI), A Gazeta, Revista Música em Foco (Unesp), Alma Preta.\n#emicida #principia #amarelo #rapnacional #historiadorap #rapvoz"
+}

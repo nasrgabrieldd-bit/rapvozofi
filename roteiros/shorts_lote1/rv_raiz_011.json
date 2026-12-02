@@ -1,0 +1,135 @@
+{
+ "id": "rv_raiz_011",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Brasília era a capital do rock. Até ele chegar",
+ "cenas": [
+  {
+   "fala": [
+    "Brasília já foi chamada de capital do rock.",
+    "Um rapper ajudou a mudar essa história."
+   ],
+   "tts": [
+    "Brasília já foi chamada de capital do rock.",
+    "Um répper ajudou a mudar essa história."
+   ],
+   "titulo": "O POETA DO RAP",
+   "imgs": [
+    "rv_raiz_011/c02_gog"
+   ]
+  },
+  {
+   "fala": [
+    "É GOG, nome artístico de Genival Oliveira Gonçalves, nascido em Sobradinho e criado no Guará, no Distrito Federal."
+   ],
+   "tts": [
+    "É Gógue, nome artístico de Genival Oliveira Gonçalves, nascido em Sobradinho e criado no Guará, no Distrito Federal."
+   ],
+   "titulo": "GOG",
+   "imgs": [
+    "rv_raiz_011/c02_gog"
+   ]
+  },
+  {
+   "fala": [
+    "O primeiro grupo dele, Os Magrellos, foi o primeiro grupo de rap a gravar um disco em Brasília, com o DJ Raffa."
+   ],
+   "tts": [
+    "O primeiro grupo dele, Os Magrélos, foi o primeiro grupo de rép a gravar um dísco em Brasília, com o di-djêi Ráfa."
+   ],
+   "titulo": "OS MAGRELLOS",
+   "imgs": [
+    "rv_raiz_011/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1992, GOG lançou o primeiro disco da carreira solo e virou referência para o rap feito fora do eixo Rio-São Paulo."
+   ],
+   "tts": [
+    "Em 1992, Gógue lançou o primeiro dísco da carreira solo e virou referência para o rép feito fora do eixo Rio-São Paulo."
+   ],
+   "titulo": "1992 · CARREIRA SOLO",
+   "imgs": [
+    "rv_raiz_011/c04_lp"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1994, escreveu Brasília Periferia, com uma frase que viajou o país: a ideia de que a periferia é igual em qualquer canto do Brasil."
+   ],
+   "tts": [
+    "Em 1994, escreveu Brasília Periferia, com uma frase que viajou o país: a ideia de que a periferia é igual em qualquer canto do Brasil."
+   ],
+   "titulo": "BRASÍLIA PERIFERIA",
+   "imgs": [
+    "rv_raiz_011/c06_mapa"
+   ]
+  },
+  {
+   "fala": [
+    "Outra música, Brasil com P, virou clássico e chegou a ser usada até em provas e estudos de linguagem."
+   ],
+   "tts": [
+    "Outra música, Brasil com Pê, virou clássico e chegou a ser usada até em provas e estudos de linguagem."
+   ],
+   "titulo": "BRASIL COM P",
+   "imgs": [
+    "rv_raiz_011/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Desde o começo, ganhou o apelido de Poeta do Rap Nacional, pelas letras longas, cheias de jogos de palavras e crítica social."
+   ],
+   "tts": [
+    "Desde o começo, ganhou o apelido de Poeta do Rép Nacional, pelas letras longas, cheias de jogos de palavras e crítica social."
+   ],
+   "titulo": "O POETA",
+   "imgs": [
+    "rv_raiz_011/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2024, abriu a Casa GOG, um espaço cultural em Brasília voltado para arte e educação."
+   ],
+   "tts": [
+    "Em 2024, abriu a Casa Gógue, um espaço cultural em Brasília voltado para arte e educação."
+   ],
+   "titulo": "CASA GOG",
+   "imgs": [
+    "rv_raiz_011/c03_cena",
+    "rv_raiz_011/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E em novembro de 2026, recebeu da Câmara Legislativa o título de Cidadão Benemérito de Brasília."
+   ],
+   "tts": [
+    "E em novembro de 2026, recebeu da Câmara Legislativa o título de Cidadão Benemérito de Brasília."
+   ],
+   "titulo": "CIDADÃO BENEMÉRITO",
+   "imgs": [
+    "rv_raiz_011/c06_mapa",
+    "rv_raiz_011/c02_gog"
+   ]
+  },
+  {
+   "fala": [
+    "Qual música do GOG você conhece?"
+   ],
+   "tts": [
+    "Qual música do Gógue você conhece?"
+   ],
+   "titulo": "VOCÊ CONHECE?",
+   "imgs": [
+    "rv_raiz_011/c02_gog"
+   ]
+  }
+ ],
+ "post": "GOG (Genival Oliveira Gonçalves), nascido em Sobradinho (DF), é pioneiro do rap de Brasília. Seu primeiro grupo, Os Magrellos, foi o primeiro a gravar disco de rap na cidade. Lançou o primeiro disco solo em 1992 e é autor de Brasília Periferia e Brasil com P. Em nov/2026 recebeu o título de Cidadão Benemérito de Brasília.\nFontes: Outras Palavras, Correio Braziliense, Brasil de Fato, Correio da Manhã.\n#gog #brasilia #rapnacional #raiz #poetadorap #rapvoz"
+}

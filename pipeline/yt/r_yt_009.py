@@ -1,0 +1,28 @@
+import sys; sys.path.insert(0,'/home/claude/rv/yt'); from mk_yt import VY
+P='rv_faixa_010/'; B='rv_faixa_011/'; M='rv_faixa_005/'; S='rv_quebrada_006/'; Y='yt_009/'
+VY('yt_009','por_tras_da_faixa',[
+ (None,'ANTES DO AMARELO',[M+'c06',P+'c02'],'Antes de AmarElo, antes do Theatro Municipal e antes do Grammy Latino, Emicida já tinha lançado um disco que juntou uma revolta numa mansão, um rei angolano e um bando de passarinhos.'),
+ (None,'SOBRE CRIANÇAS, QUADRIS…',[P+'c06',B+'c05'],'Neste vídeo, a gente conta a primeira década da carreira do Emicida, até chegar ao disco Sobre Crianças, Quadris, Pesadelos e Lições de Casa, de 2015, e abre três faixas dele: Boa Esperança, Mandume e Passarinhos.'),
+ ('Das batalhas à mixtape','LEANDRO ROQUE DE OLIVEIRA',[S+'c04',S+'c02'],'Emicida é Leandro Roque de Oliveira, nascido em São Paulo em 17 de agosto de 1985. Ele ganhou visibilidade nas batalhas de freestyle da cidade, como a do Santa Cruz, onde ficou conhecido pelos improvisos.'),
+ (None,'2009 · A PRIMEIRA MIXTAPE',[S+'c03',M+'c06'],'Em 2009 veio a primeira mixtape, com um título enorme: Pra Quem Já Mordeu um Cachorro por Comida, Até que Eu Cheguei Longe. O trabalho chamou a atenção da crítica, do público e de produtores da cidade inteira.'),
+ (None,'LABORATÓRIO FANTASMA',[B+'c05',P+'c05'],'Para cuidar da própria carreira, ele criou com o irmão, Evandro Fióti, o Laboratório Fantasma, que funciona ao mesmo tempo como gravadora, selo e escritório.'),
+ ('O primeiro álbum','21 DE AGOSTO DE 2013',[P+'c06',M+'c01'],'O primeiro álbum de estúdio, O Glorioso Retorno de Quem Nunca Esteve Aqui, saiu em 21 de agosto de 2013. Teve participações de Pitty, Tulipa Ruiz e Wilson das Neves, e o single Crisântemo trazia a voz da mãe dele, Dona Jacira.'),
+ ('A viagem à África','ANGOLA · CABO VERDE',[Y+'y02',M+'c03'],'O passo seguinte nasceu de uma viagem. Emicida foi a Angola e Cabo Verde, e muitas faixas do disco seguinte trazem essa conexão com o continente africano. Sobre Crianças, Quadris, Pesadelos e Lições de Casa saiu em agosto de 2015.'),
+ ('Boa Esperança','UM CLIPE QUE PAROU O PAÍS',[Y+'y01',B+'c01'],'O primeiro single foi Boa Esperança, com J. Ghetto. No clipe, empregados de uma mansão, depois de sofrerem humilhações dos patrões, se rebelam. O vídeo fez o Brasil inteiro discutir racismo e trabalho doméstico.'),
+ (None,'A OCUPAÇÃO MAUÁ',[B+'c02',B+'c04'],'O roteiro nasceu de conversas com empregadas domésticas que moravam na Ocupação Mauá, no centro de São Paulo. A direção foi de Kátia Lund, codiretora de Cidade de Deus, e de João Wainer.'),
+ (None,'DONA JACIRA',[B+'c03',B+'c06'],'Quem lidera o motim no vídeo é Dona Jacira, que trabalhou como empregada doméstica. Depois, saiu um minidocumentário com relatos de trabalhadoras reais sobre as situações que inspiraram o clipe.'),
+ ('Mandume','O ÚLTIMO REI KWANYAMA',[M+'c02',M+'c05'],'A segunda faixa é Mandume, uma das mais longas do disco, com oito minutos e quinze segundos. O título homenageia Mandume ya Ndemufayo, último rei do povo Kwanyama, que viveu entre 1894 e 1917, no sul de Angola, perto da fronteira com a Namíbia.'),
+ (None,'SEIS VOZES · UM REI',[M+'c04',M+'c03'],'Mandume ficou conhecido por resistir à ocupação colonial na região. Na música, Emicida divide o microfone com Drik Barbosa, Amiri, Rico Dalasam, Muzzike e Raphão Alaafin, cada um com um verso sobre a própria história.'),
+ (None,'2016 · SÃO PAULO FASHION WEEK',[M+'c04',M+'c06'],'Em 2016, o clipe saiu como um filme de moda da marca LAB, apresentada na São Paulo Fashion Week, com os rappers da faixa no elenco.'),
+ ('Passarinhos','JULHO DE 2015',[Y+'y03',P+'c02'],'E a terceira é a mais leve: Passarinhos, com Vanessa da Mata, lançada em julho de 2015. Uma balada com violão, que compara as pessoas da cidade grande a passarinhos cansados, presos numa gaiola.'),
+ (None,'50 MILHÕES · PAJARITOS',[P+'c03',P+'c01'],'A mensagem é de cuidado: mesmo no meio do caos, dá para se proteger e voar junto. A música chegou às rádios comerciais, o clipe passou de 50 milhões de visualizações, e em 2020 ganhou uma versão em espanhol com a banda chilena Moral Distraída.'),
+ ('Revolta, memória e cuidado','TRÊS FAIXAS · UM DISCO',[B+'c06',M+'c05'],'Revolta em Boa Esperança, memória em Mandume e cuidado em Passarinhos. Três caminhos dentro de um disco só, que preparou o terreno para o que viria quatro anos depois com AmarElo.'),
+ (None,'E PRA VOCÊ?',[P+'c05',B+'c05'],'Dessas três, qual é a sua: Boa Esperança, Mandume ou Passarinhos? Conta aqui nos comentários. E se ainda não viu, tem um vídeo aqui no canal só sobre o AmarElo.'),
+],None,'Emicida antes de AmarElo: Boa Esperança, Mandume e Passarinhos',
+'Uma revolta, um rei e um bando de passarinhos',
+['Trajetória, mixtape e Laboratório Fantasma: Rolling Stone Brasil; Deezer (biografia oficial); Qobuz; Wikipedia',
+ 'O Glorioso Retorno de Quem Nunca Esteve Aqui: Wikipedia; Qobuz; Deezer',
+ 'Boa Esperança: Rolling Stone Brasil; Vermelho; Brasil 247; O Imparcial; Outras Palavras',
+ 'Mandume: Catraca Livre; Rolling Stone Brasil; VICE Brasil; MusicBrainz',
+ 'Passarinhos: Rolling Stone Brasil; Wikipedia (Sobre Crianças, Quadris, Pesadelos e Lições de Casa); MusicBrainz'],
+extra={'mini':{'linhas':['A REVOLTA, O REI','E OS PASSARINHOS','DO EMICIDA'],'img':'rv_faixa_005/c02_rei'}})

@@ -1,0 +1,144 @@
+{
+ "id": "rv_quebrada_007",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "Uma praça na saída do metrô virou campeonato de poesia",
+ "cenas": [
+  {
+   "fala": [
+    "Toda última sexta-feira do mês, uma praça da zona leste vira campeonato de poesia."
+   ],
+   "tts": [
+    "Toda última sexta-feira do mês, uma praça da zona leste vira campeonato de poesia."
+   ],
+   "titulo": "POESIA NA SAÍDA DO METRÔ",
+   "imgs": [
+    "rv_quebrada_007/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "É o Slam da Guilhermina, criado em 2012 ao lado da estação Guilhermina-Esperança do metrô, em São Paulo."
+   ],
+   "tts": [
+    "É o Islém da Guilhermina, criado em 2012 ao lado da estação Guilhermina Esperança do metrô, em São Paulo."
+   ],
+   "titulo": "SLAM DA GUILHERMINA · 2012",
+   "imgs": [
+    "rv_quebrada_007/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Os fundadores foram os poetas Emerson Alcalde e Vander Che.",
+    "Alcalde se inspirou nas batalhas de MCs para levar a poesia para a rua."
+   ],
+   "tts": [
+    "Os fundadores foram os poetas Emerson Alcalde e Vânder Chê.",
+    "Alcalde se inspirou nas batalhas de emecês para levar a poesia para a rua."
+   ],
+   "titulo": "EMERSON ALCALDE E VANDER CHE",
+   "imgs": [
+    "rv_quebrada_007/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ele é apontado como o segundo slam do Brasil, depois do ZAP!, e o primeiro a acontecer na rua."
+   ],
+   "tts": [
+    "Ele é apontado como o segundo islém do Brasil, depois do Záp, e o primeiro a acontecer na rua."
+   ],
+   "titulo": "O 2º SLAM DO BRASIL",
+   "imgs": [
+    "rv_quebrada_007/c02_cena",
+    "rv_quebrada_007/c04_papel"
+   ]
+  },
+  {
+   "fala": [
+    "Cada poeta apresenta poemas autorais de até três minutos, sem figurino, sem música e sem objeto de cena.",
+    "Só a voz e o texto."
+   ],
+   "tts": [
+    "Cada poeta apresenta poemas autorais de até três minutos, sem figurino, sem música e sem objeto de cena.",
+    "Só a voz e o texto."
+   ],
+   "titulo": "AS REGRAS",
+   "imgs": [
+    "rv_quebrada_007/c04_papel"
+   ]
+  },
+  {
+   "fala": [
+    "Quem julga são pessoas do público, que levantam placas com as notas.",
+    "A plateia participa o tempo todo."
+   ],
+   "tts": [
+    "Quem julga são pessoas do público, que levantam placas com as notas.",
+    "A plateia participa o tempo todo."
+   ],
+   "titulo": "A PLATEIA DÁ NOTA",
+   "imgs": [
+    "rv_quebrada_007/c03_placas"
+   ]
+  },
+  {
+   "fala": [
+    "Como a praça fica na saída do metrô, muita gente que volta do trabalho para e acaba ficando para ouvir."
+   ],
+   "tts": [
+    "Como a praça fica na saída do metrô, muita gente que volta do trabalho para e acaba ficando para ouvir."
+   ],
+   "titulo": "QUEM PASSA, PARA",
+   "imgs": [
+    "rv_quebrada_007/c01_cena",
+    "rv_quebrada_007/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2012, havia só dois slams em São Paulo.",
+    "Depois dessas primeiras rodas, o formato se espalhou por bairros, cidades e estados do país."
+   ],
+   "tts": [
+    "Em 2012, havia só dois slams em São Paulo.",
+    "Depois dessas primeiras rodas, o formato se espalhou por bairros, cidades e estados do país."
+   ],
+   "titulo": "DE DOIS PARA CENTENAS",
+   "imgs": [
+    "rv_quebrada_007/c03_placas",
+    "rv_quebrada_007/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2015, o coletivo criou o Slam Interescolar, que leva a disputa para as escolas públicas.",
+    "O projeto foi reconhecido com o Prêmio Jabuti."
+   ],
+   "tts": [
+    "Em 2015, o coletivo criou o Islém Interescolar, que leva a disputa para as escolas públicas.",
+    "O projeto foi reconhecido com o Prêmio Jabuti."
+   ],
+   "titulo": "SLAM INTERESCOLAR",
+   "imgs": [
+    "rv_quebrada_007/c06_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "E toda edição começa com a mesma pergunta:"
+   ],
+   "tts": [
+    "E toda edição começa com a mesma pergunta:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_quebrada_007/c01_cena"
+   ]
+  }
+ ],
+ "post": "O Slam da Guilhermina nasceu em 2012, criado por Emerson Alcalde e Vander Che, na praça ao lado da estação Guilhermina-Esperança (zona leste de SP). É apontado como o 2º slam do Brasil e o primeiro de rua. Acontece toda última sexta do mês. Em 2015, o coletivo criou o Slam Interescolar.\nFontes: Prefeitura de São Paulo, Revista Ponto Urbe (USP), Sesc SP, Revista Boitatá (UEL).\n#slamdaguilhermina #slam #poesia #quebrada #zonaleste #rapvoz"
+}

@@ -1,0 +1,145 @@
+{
+ "id": "rv_bronx_003",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "O primeiro rap no Top 40 da Billboard foi gravado por um grupo montado às pressas."
+   ],
+   "tts": [
+    "O primeiro rép no Tóp quarenta da Bílbórd foi gravado por um grupo montado às pressas."
+   ],
+   "titulo": "O 1º RAP NO TOP 40",
+   "imgs": [
+    "rv_bronx_003/c04_trio"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1979, a cantora e produtora Sylvia Robinson, dona da Sugar Hill Records, em Nova Jersey, queria lançar um disco de rap."
+   ],
+   "tts": [
+    "Em 1979, a cantora e produtora Sílvia Róbinson, dona da Chúgar Ril Récords, em Nova Djérsei, queria lançar um dísco de rép."
+   ],
+   "titulo": "NOVA JERSEY · 1979",
+   "imgs": [
+    "rv_bronx_003/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ela fez testes e escolheu três rapazes:",
+    "Big Bank Hank, Master Gee e Wonder Mike.",
+    "Assim nasceu a Sugarhill Gang."
+   ],
+   "tts": [
+    "Ela fez testes e escolheu três rapazes:",
+    "Big Bénk Rénk, Méster Dji e Uânder Máik.",
+    "Assim nasceu a Chúgar Ril Guéng."
+   ],
+   "titulo": "HANK · MASTER GEE · WONDER MIKE",
+   "imgs": [
+    "rv_bronx_003/c04_trio"
+   ]
+  },
+  {
+   "fala": [
+    "A música, Rapper's Delight, foi gravada de uma vez só, no verão de 1979.",
+    "A versão longa tem quase 15 minutos de rima."
+   ],
+   "tts": [
+    "A música, Répers Dilait, foi gravada de uma vez só, no verão de 1979.",
+    "A versão longa tem quase 15 minutos de rima."
+   ],
+   "titulo": "GRAVADA NUMA TACADA SÓ",
+   "imgs": [
+    "rv_bronx_003/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O baixo vinha de Good Times, do grupo Chic, um dos sucessos da disco naquele ano.",
+    "No começo, os autores da base nem apareciam nos créditos."
+   ],
+   "tts": [
+    "O baixo vinha de Gud Táims, do grupo Chíque, um dos sucessos da dísco naquele ano.",
+    "No começo, os autores da base nem apareciam nos créditos."
+   ],
+   "titulo": "A BASE DE GOOD TIMES",
+   "imgs": [
+    "rv_bronx_003/c02_vinil12",
+    "rv_bronx_003/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Depois, Nile Rodgers e Bernard Edwards, do Chic, passaram a constar como compositores da faixa."
+   ],
+   "tts": [
+    "Depois, Náil Rádjers e Bérnard Éduards, do Chíque, passaram a constar como compositores da faixa."
+   ],
+   "titulo": "NILE RODGERS · BERNARD EDWARDS",
+   "imgs": [
+    "rv_bronx_003/c02_vinil12"
+   ]
+  },
+  {
+   "fala": [
+    "O single saiu em setembro de 1979 e, na virada para 1980, entrou no Top 40 da Billboard.",
+    "Era a primeira vez que um rap chegava lá."
+   ],
+   "tts": [
+    "O single saiu em setembro de 1979 e, na virada para 1980, entrou no Tóp quarenta da Bílbórd.",
+    "Era a primeira vez que um rép chegava lá."
+   ],
+   "titulo": "SET/1979 → TOP 40",
+   "imgs": [
+    "rv_bronx_003/c05_radio"
+   ]
+  },
+  {
+   "fala": [
+    "Um detalhe importante: não foi o primeiro rap gravado.",
+    "Meses antes, a Fatback Band tinha lançado King Tim III.",
+    "Mas foi Rapper's Delight que levou o rap para o grande público."
+   ],
+   "tts": [
+    "Um detalhe importante: não foi o primeiro rép gravado.",
+    "Meses antes, a Fétbéck Bénd tinha lançado King Tim Terceiro.",
+    "Mas foi Répers Dilait que levou o rép para o grande público."
+   ],
+   "titulo": "NÃO FOI O 1º RAP GRAVADO",
+   "imgs": [
+    "rv_bronx_003/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2011, a gravação entrou no Registro Nacional de Gravações da Biblioteca do Congresso dos Estados Unidos."
+   ],
+   "tts": [
+    "Em 2011, a gravação entrou no Registro Nacional de Gravações da Biblioteca do Congresso dos Estados Unidos."
+   ],
+   "titulo": "BIBLIOTECA DO CONGRESSO · 2011",
+   "imgs": [
+    "rv_bronx_003/c02_vinil12"
+   ]
+  },
+  {
+   "fala": [
+    "Você conhecia a história do primeiro hit do rap?"
+   ],
+   "tts": [
+    "Você conhecia a história do primeiro hit do rép?"
+   ],
+   "titulo": "VOCÊ CONHECIA?",
+   "imgs": [
+    "rv_bronx_003/c04_trio"
+   ]
+  }
+ ],
+ "post": "Rapper's Delight, da Sugarhill Gang, saiu em setembro de 1979 pela Sugar Hill Records, de Sylvia Robinson, e foi o primeiro rap a entrar no Top 40 da Billboard. A base vem de Good Times, do Chic. Em 2011, entrou no Registro Nacional de Gravações dos EUA.\nFontes: Britannica, NPR, Library of Congress (via XXL), History.com, Billboard.\n#rappersdelight #sugarhillgang #hiphop #historiadorap #oldschool #rapvoz"
+}

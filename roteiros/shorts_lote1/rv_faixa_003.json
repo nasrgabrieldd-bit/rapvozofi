@@ -1,0 +1,133 @@
+{
+ "id": "rv_faixa_003",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "Uma das letras mais famosas do rap nacional não nasceu num estúdio.",
+    "Ela saiu de um caderno, escrito dentro de um presídio."
+   ],
+   "tts": [
+    "Uma das letras mais famosas do rép nacional não nasceu num estúdio.",
+    "Ela saiu de um caderno, escrito dentro de um presídio."
+   ],
+   "titulo": "ESSA LETRA NASCEU NUM CADERNO DE PRESO",
+   "imgs": [
+    "rv_faixa_003/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A música é Diário de um Detento, dos Racionais MC's.",
+    "Ela está no disco Sobrevivendo no Inferno, lançado em 1997."
+   ],
+   "tts": [
+    "A música é Diário de um Detento, dos Racionais emecês.",
+    "Ela está no dísco Sobrevivendo no Inferno, lançado em 1997."
+   ],
+   "titulo": "RACIONAIS MC'S · 1997",
+   "imgs": [
+    "rv_faixa_003/c05_racionais"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1996, Mano Brown visitou a Casa de Detenção de São Paulo, o Carandiru.",
+    "Lá, ele conheceu um detento chamado Jocenir, que escrevia poemas e anotações num caderno."
+   ],
+   "tts": [
+    "Em 1996, Mano Bráun visitou a Casa de Detenção de São Paulo, o Carandirú.",
+    "Lá, ele conheceu um detento chamado Jocenír, que escrevia poemas e anotações num caderno."
+   ],
+   "titulo": "1996 · VISITA AO CARANDIRU",
+   "imgs": [
+    "rv_faixa_003/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Brown ficou impressionado com os escritos e pediu para levar alguns textos com ele.",
+    "Um deles virou a base da letra."
+   ],
+   "tts": [
+    "Bráun ficou impressionado com os escritos e pediu para levar alguns textos com ele.",
+    "Um deles virou a base da letra."
+   ],
+   "titulo": "UM CADERNO DE POEMAS",
+   "imgs": [
+    "rv_faixa_003/c02_caderno"
+   ]
+  },
+  {
+   "fala": [
+    "Por isso, a faixa é assinada pelos dois.",
+    "É a visão de quem estava lá dentro, contada em primeira pessoa, como num diário."
+   ],
+   "tts": [
+    "Por isso, a faixa é assinada pelos dois.",
+    "É a visão de quem estava lá dentro, contada em primeira pessoa, como num diário."
+   ],
+   "titulo": "JOCENIR + MANO BROWN",
+   "imgs": [
+    "rv_faixa_003/c06_fita",
+    "rv_faixa_003/c05_racionais"
+   ]
+  },
+  {
+   "fala": [
+    "A narrativa acompanha os dias de outubro de 1992 que levam ao massacre do Carandiru, quando 111 presos foram mortos dentro da Casa de Detenção."
+   ],
+   "tts": [
+    "A narrativa acompanha os dias de outubro de 1992 que levam ao massacre do Carandirú, quando 111 presos foram mortos dentro da Casa de Detenção."
+   ],
+   "titulo": "1º E 2 DE OUTUBRO DE 1992",
+   "imgs": [
+    "rv_faixa_003/c03_cena",
+    "rv_faixa_003/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Quando o disco saiu, a música tocou nas rádios do país e levou essa história para muita gente que nunca tinha pisado num presídio."
+   ],
+   "tts": [
+    "Quando o dísco saiu, a música tocou nas rádios do país e levou essa história para muita gente que nunca tinha pisado num presídio."
+   ],
+   "titulo": "TOCOU NO BRASIL INTEIRO",
+   "imgs": [
+    "rv_faixa_003/c07_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E o caderno não parou na música.",
+    "Depois de deixar a prisão, Jocenir publicou em 2001 o livro Diário de um Detento, com o relato do tempo que passou no cárcere."
+   ],
+   "tts": [
+    "E o caderno não parou na música.",
+    "Depois de deixar a prisão, Jocenír publicou em 2001 o livro Diário de um Detento, com o relato do tempo que passou no cárcere."
+   ],
+   "titulo": "VIROU LIVRO EM 2001",
+   "imgs": [
+    "rv_faixa_003/c04_cartas"
+   ]
+  },
+  {
+   "fala": [
+    "Você já sabia que essa letra tinha nascido de um caderno?"
+   ],
+   "tts": [
+    "Você já sabia que essa letra tinha nascido de um caderno?"
+   ],
+   "titulo": "VOCÊ JÁ SABIA?",
+   "imgs": [
+    "rv_faixa_003/c02_caderno",
+    "rv_faixa_003/c05_racionais"
+   ]
+  }
+ ],
+ "post": "Diário de um Detento (Racionais MC's, Sobrevivendo no Inferno, 1997) nasceu dos escritos de Jocenir, preso no Carandiru. Mano Brown conheceu o caderno em 1996 e a faixa saiu assinada pelos dois. Em 2001, Jocenir lançou o livro com o mesmo nome.\nFontes: Revista Seta (IEL/Unicamp), Anais ANPUH 2011, Outras Palavras, Companhia das Letras, Nova Brasil FM.\n#racionais #diariodeumdetento #manobrown #rapnacional #historiadorap #rapvoz"
+}

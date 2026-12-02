@@ -1,0 +1,131 @@
+{
+ "id": "rv_bronx_006",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um DJ levou o hip-hop ao Hall da Fama do Rock",
+ "cenas": [
+  {
+   "fala": [
+    "O primeiro grupo de hip-hop no Hall da Fama do Rock era liderado por um DJ."
+   ],
+   "tts": [
+    "O primeiro grupo de rip róp no Ról da Fama do Róck era liderado por um di-djêi."
+   ],
+   "titulo": "O 1º DO HIP-HOP NO HALL DA FAMA",
+   "imgs": [
+    "rv_bronx_006/c01_flash"
+   ]
+  },
+  {
+   "fala": [
+    "O DJ é Grandmaster Flash.",
+    "Ele nasceu em Barbados e cresceu no Bronx, em Nova York."
+   ],
+   "tts": [
+    "O di-djêi é Grândméster Flésh.",
+    "Ele nasceu em Barbádos e cresceu no Bronx, em Nova York."
+   ],
+   "titulo": "GRANDMASTER FLASH",
+   "imgs": [
+    "rv_bronx_006/c01_flash",
+    "rv_bronx_006/c02_tocadiscos"
+   ]
+  },
+  {
+   "fala": [
+    "Nos anos 70, Flash ajudou a criar técnicas que todo DJ usa até hoje, como emendar a batida de dois discos sem perder o ritmo, marcando o vinil para achar o trecho certo."
+   ],
+   "tts": [
+    "Nos anos 70, Flash ajudou a criar técnicas que todo di-djêi usa até hoje, como emendar a batida de dois discos sem perder o ritmo, marcando o vinil para achar o trecho certo."
+   ],
+   "titulo": "A MÃO MAIS RÁPIDA DO BRONX",
+   "imgs": [
+    "rv_bronx_006/c04_mao"
+   ]
+  },
+  {
+   "fala": [
+    "Ao lado dele, cinco MCs:",
+    "Melle Mel, Kid Creole, Rahiem, Cowboy e Scorpio.",
+    "Juntos, viraram Grandmaster Flash and the Furious Five."
+   ],
+   "tts": [
+    "Ao lado dele, cinco emecês:",
+    "Méli Mél, Kid Criôul, Raím, Cáubói e Escórpio.",
+    "Juntos, viraram Grândméster Flésh end de Fiúrious Fáiv."
+   ],
+   "titulo": "THE FURIOUS FIVE",
+   "imgs": [
+    "rv_bronx_006/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1981, Flash lançou The Adventures of Grandmaster Flash on the Wheels of Steel, uma faixa montada ao vivo nos toca-discos."
+   ],
+   "tts": [
+    "Em 1981, Flash lançou Di Advêntchers óv Grândméster Flésh ón de Uíls óv Stíl, uma faixa montada ao vivo nos toca-discos."
+   ],
+   "titulo": "WHEELS OF STEEL · 1981",
+   "imgs": [
+    "rv_bronx_006/c02_tocadiscos"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1982, veio The Message, um rap sobre a vida dura na cidade que mudou o que se esperava de uma letra de hip-hop."
+   ],
+   "tts": [
+    "Em 1982, veio De Méssedj, um rép sobre a vida dura na cidade que mudou o que se esperava de uma letra de rip róp."
+   ],
+   "titulo": "THE MESSAGE · 1982",
+   "imgs": [
+    "rv_bronx_006/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 12 de março de 2007, o grupo entrou para o Hall da Fama do Rock.",
+    "Foi a primeira vez que um grupo de hip-hop recebeu essa honra."
+   ],
+   "tts": [
+    "Em 12 de março de 2007, o grupo entrou para o Ról da Fama do Róck.",
+    "Foi a primeira vez que um grupo de rip róp recebeu essa honra."
+   ],
+   "titulo": "12 DE MARÇO DE 2007",
+   "imgs": [
+    "rv_bronx_006/c05_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "Quem fez a apresentação na cerimônia foi Jay-Z.",
+    "Era o reconhecimento de que o hip-hop já fazia parte da história da música popular."
+   ],
+   "tts": [
+    "Quem fez a apresentação na cerimônia foi Djêi Zí.",
+    "Era o reconhecimento de que o rip róp já fazia parte da história da música popular."
+   ],
+   "titulo": "APRESENTADOS POR JAY-Z",
+   "imgs": [
+    "rv_bronx_006/c05_trofeu",
+    "rv_bronx_006/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Você sabia que esse marco veio pelas mãos de um DJ?"
+   ],
+   "tts": [
+    "Você sabia que esse marco veio pelas mãos de um di-djêi?"
+   ],
+   "titulo": "VOCÊ SABIA?",
+   "imgs": [
+    "rv_bronx_006/c04_mao"
+   ]
+  }
+ ],
+ "post": "Grandmaster Flash and the Furious Five foi o primeiro grupo de hip-hop a entrar no Rock & Roll Hall of Fame, em 12/03/2007, apresentado por Jay-Z. Flash, nascido em Barbados e criado no Bronx, ajudou a criar técnicas de mixagem e lançou Wheels of Steel (1981). The Message saiu em 1982.\nFontes: Rock & Roll Hall of Fame, Billboard, Britannica.\n#grandmasterflash #themessage #hiphop #dj #rockhalloffame #rapvoz"
+}

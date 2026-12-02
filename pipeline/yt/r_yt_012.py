@@ -1,0 +1,27 @@
+import sys; sys.path.insert(0,'/home/claude/rv/yt'); from mk_yt import VY
+F='rv_faixa_008/'; Y='yt_012/'
+VY('yt_012','por_tras_da_faixa',[
+ (None,'18 DE JUNHO DE 2019',[Y+'y03',F+'c01'],'Dezoito de junho de 2019, Cannes, na França. No maior festival de criatividade da publicidade, o júri de música entrega dois grandes prêmios. Um vai para This Is America, de Childish Gambino. O outro, para um rapper de Salvador.'),
+ (None,'BACO EXU DO BLUES',[F+'c02',F+'c06'],'Neste vídeo, a gente conta a história de Bluesman, o disco e o filme de Baco Exu do Blues que deram ao Brasil um prêmio inédito em Cannes.'),
+ ('Salvador','DIOGO MONCORVO',[Y+'y01',F+'c02'],'Baco Exu do Blues é o nome artístico de Diogo Moncorvo, nascido em Salvador em 1996, filho de pais professores. Segundo a CartaCapital, antes do rapper veio o poeta, influenciado pela mãe.'),
+ (None,'2016 · SULICÍDIO',[F+'c04',F+'c05'],'Em 2016, ele chamou atenção com Sulicídio, parceria com o pernambucano Diomedes Chinaski. A faixa cobrava espaço para o rap feito fora do eixo Rio–São Paulo e recebeu respostas de outros artistas.'),
+ (None,'2017 · ESÚ',[F+'c04',F+'c03'],'Em setembro de 2017, saiu o primeiro disco, Esú. O trabalho concorreu ao Prêmio APCA de disco do ano, e Baco também foi indicado como artista revelação.'),
+ ('Bluesman','NOVEMBRO DE 2018',[F+'c03',F+'c06'],'Em novembro de 2018, veio o segundo álbum, Bluesman. Em entrevista à Folha de S. Paulo, Baco resumiu a ideia: fazer um disco de blues, mas sem cantar blues.'),
+ (None,'TUDO É BLUES',[F+'c03',F+'c04'],'Na faixa-título, ele defende que samba, rock, jazz, funk e soul são, no fundo, blues. A ideia é que a música negra tem uma raiz comum, e que ele é herdeiro dela.'),
+ ('O filme','23 DE NOVEMBRO DE 2018',[F+'c06',F+'c05'],'Junto com o disco, saiu um curta-metragem com o mesmo nome, lançado no YouTube em 23 de novembro de 2018. O filme reúne três músicas do álbum e tem direção de Douglas Bernardt.'),
+ (None,'JULGADO ANTES DE SER OUVIDO',[F+'c05',Y+'y02'],'O curta fala de como o homem negro é visto pela sociedade e julgado antes de ser ouvido. Segundo a Folha de S. Paulo, o protagonista foi Kelson Succi, morador do Complexo do Alemão, no Rio.'),
+ (None,'QUEM FEZ O FILME',[F+'c01',F+'c06'],'O projeto foi criado pela agência AKQA São Paulo, com a produtora Stink Films, a Coala.lab e a Satelite Audio. A agência também cuidou da capa do disco e do evento de lançamento.'),
+ ('Cannes','391 INSCRITOS',[Y+'y03',F+'c01'],'Em Cannes, a categoria de entretenimento para música recebeu 391 inscrições. Só 14 trabalhos levaram leões, e apenas dois ganharam o Grand Prix, o prêmio máximo.'),
+ (None,'UM GRAND PRIX INÉDITO',[F+'c06',F+'c02'],'Bluesman foi premiado pelo engajamento do público e pela construção de comunidade. Foi o primeiro Grand Prix do Brasil nessa categoria e, segundo o Meio & Mensagem, o décimo segundo da publicidade brasileira na história do festival.'),
+ (None,'FEITO COM CLASSE',[Y+'y02',F+'c05'],'A presidente do júri, a britânica Paulette Long, disse que o trabalho era brilhante e feito com classe. No mesmo ano, a AKQA ainda levou outro Grand Prix, com uma campanha para a Nike.'),
+ ('Depois de Cannes','2022 · QUANTAS VEZES',[F+'c04',F+'c02'],'Depois de Bluesman, Baco lançou Quantas Vezes Você Já Foi Amado, em 2022. Segundo a revista Elle, o disco passou de 2 milhões de streams no Spotify em menos de 24 horas. Ele também foi indicado ao Grammy Latino.'),
+ (None,'2025 · HASOS',[F+'c06',F+'c03'],'Em novembro de 2025, ele lançou o quarto álbum de estúdio, Hasos, sigla de uma frase em latim que pode ser traduzida como a humildade mata o orgulho. A turnê começou em Salvador, em 2026, e passou pela Europa.'),
+ ('Tudo é blues','DE SALVADOR A CANNES',[Y+'y01',F+'c02'],'De poemas escritos em Salvador a um prêmio em Cannes: Bluesman mostrou que um disco de rap pode virar filme, debate e prêmio internacional ao mesmo tempo.'),
+ (None,'E PRA VOCÊ?',[F+'c03',F+'c04'],'E pra você, toda música que nasceu da música negra é blues? Conta aqui nos comentários.'),
+],None,'Baco Exu do Blues: Bluesman, o curta e o Grand Prix inédito em Cannes',
+'O disco de rap que levou um prêmio inédito em Cannes',
+['Cannes Lions 2019: Meio & Mensagem; IstoÉ Dinheiro; AKQA; WPP; Bizcommunity; LBB Online; Folha de S. Paulo (via TNH1)',
+ 'Biografia e discos: CartaCapital; Rolling Stone Brasil; Estadão; Revista Bakhtiniana (PUC-SP); Elle Brasil',
+ 'Bluesman e o curta: Meio & Mensagem; The Rio Times; Folha de S. Paulo',
+ 'Hasos e turnê 2026: Billboard Brasil; Correio; A Tarde; Alma Preta'],
+extra={'mini':{'linhas':['O DISCO DE RAP','QUE VENCEU','EM CANNES'],'img':'rv_faixa_008/c06_moldura'}})

@@ -1,0 +1,130 @@
+{
+ "id": "rv_raiz_005",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "Antes de qualquer disco próprio, os Racionais MC's apareceram pela primeira vez numa coletânea de 1988."
+   ],
+   "tts": [
+    "Antes de qualquer dísco próprio, os Racionais emecês apareceram pela primeira vez numa coletânea de 1988."
+   ],
+   "titulo": "A 1ª GRAVAÇÃO DOS RACIONAIS",
+   "imgs": [
+    "rv_raiz_005/c02_lp"
+   ]
+  },
+  {
+   "fala": [
+    "O disco se chamava Consciência Black, volume um.",
+    "Era uma coletânea lançada pela Zimbabwe Records, um selo especializado em música negra.",
+    "Foi o mesmo ano de Hip-Hop Cultura de Rua, lembrado como o primeiro disco de rap do Brasil."
+   ],
+   "tts": [
+    "O dísco se chamava Consciência Bléc, volume um.",
+    "Era uma coletânea lançada pela Zimbábue Récords, um selo especializado em música negra.",
+    "Foi o mesmo ano de Hip-Hop Cultura de Rua, lembrado como o primeiro dísco de rép do Brasil."
+   ],
+   "titulo": "CONSCIÊNCIA BLACK · VOL. 1",
+   "imgs": [
+    "rv_raiz_005/c02_lp",
+    "rv_raiz_005/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ali estavam as duas primeiras músicas gravadas pelo grupo:",
+    "Pânico na Zona Sul e Tempos Difíceis."
+   ],
+   "tts": [
+    "Ali estavam as duas primeiras músicas gravadas pelo grupo:",
+    "Pânico na Zona Sul e Tempos Difíceis."
+   ],
+   "titulo": "PÂNICO NA ZONA SUL",
+   "imgs": [
+    "rv_raiz_005/c03_racionais_jovens"
+   ]
+  },
+  {
+   "fala": [
+    "As letras retratavam a vida na periferia da zona sul de São Paulo: violência policial, racismo, pobreza e crime, tudo contado sem rodeio.",
+    "Para a época, era um discurso direto e polêmico: o grupo falava abertamente de racismo num país que costumava dizer que o problema não existia."
+   ],
+   "tts": [
+    "As letras retratavam a vida na periferia da zona sul de São Paulo: violência policial, racismo, pobreza e crime, tudo contado sem rodeio.",
+    "Para a época, era um discurso direto e polêmico: o grupo falava abertamente de racismo num país que costumava dizer que o problema não existia."
+   ],
+   "titulo": "O COTIDIANO DA PERIFERIA",
+   "imgs": [
+    "rv_raiz_005/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo já era formado por Mano Brown, Ice Blue, Edi Rock e KL Jay."
+   ],
+   "tts": [
+    "O grupo já era formado por Mano Bráun, Áice Blú, Édi Róck e Cá Éle Djêi."
+   ],
+   "titulo": "MANO BROWN · ICE BLUE · EDI ROCK · KL JAY",
+   "imgs": [
+    "rv_raiz_005/c03_racionais_jovens"
+   ]
+  },
+  {
+   "fala": [
+    "Pânico na Zona Sul chamou atenção e colocou o nome dos Racionais em circulação na cena do rap paulistano."
+   ],
+   "tts": [
+    "Pânico na Zona Sul chamou atenção e colocou o nome dos Racionais em circulação na cena do rép paulistano."
+   ],
+   "titulo": "DA FITA PRO PALCO",
+   "imgs": [
+    "rv_raiz_005/c05_toca_fitas"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1990, as duas músicas voltaram no primeiro trabalho próprio do grupo, Holocausto Urbano, junto com faixas novas.",
+    "O grupo seguiu na Zimbabwe até meados dos anos 90."
+   ],
+   "tts": [
+    "Em 1990, as duas músicas voltaram no primeiro trabalho próprio do grupo, Holocausto Urbano, junto com faixas novas.",
+    "O grupo seguiu na Zimbábue até meados dos anos 90."
+   ],
+   "titulo": "HOLOCAUSTO URBANO · 1990",
+   "imgs": [
+    "rv_raiz_005/c06_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Mais de trinta anos depois, os Racionais ainda tocam Pânico na Zona Sul e Tempos Difíceis nos shows, lembrando de onde tudo começou."
+   ],
+   "tts": [
+    "Mais de trinta anos depois, os Racionais ainda tocam Pânico na Zona Sul e Tempos Difíceis nos shows, lembrando de onde tudo começou."
+   ],
+   "titulo": "O COMEÇO DE TUDO",
+   "imgs": [
+    "rv_raiz_005/c01_cena",
+    "rv_raiz_005/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Você sabia que os Racionais começaram numa coletânea?"
+   ],
+   "tts": [
+    "Você sabia que os Racionais começaram numa coletânea?"
+   ],
+   "titulo": "VOCÊ CONHECIA?",
+   "imgs": [
+    "rv_raiz_005/c02_lp"
+   ]
+  }
+ ],
+ "post": "Os Racionais MC's estrearam na coletânea Consciência Black, Vol. 1 (Zimbabwe, 1988), com Pânico na Zona Sul e Tempos Difíceis. As duas voltaram em Holocausto Urbano (1990), o primeiro trabalho próprio do grupo.\nFontes: Apple Music (biografia), IstoÉ/Estadão, Red Bull Music Academy, Revista Música Popular (Unicamp).\n#racionais #conscienciablack #panicnazonasul #manobrown #rapnacional #rapvoz"
+}

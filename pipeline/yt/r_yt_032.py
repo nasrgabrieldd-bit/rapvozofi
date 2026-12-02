@@ -1,0 +1,27 @@
+import sys; sys.path.insert(0,'/home/claude/rv/yt'); from mk_yt import VY
+R='rv_bronx_012/'; S='rv_sabia_002/'; W='rv_bronx_007/'; V='rv_bronx_013/'; Y='yt_032/'
+VY('yt_032','do_bronx_pro_mundo',[
+ (None,'LOS ANGELES · 1984',[Y+'y03',R+'c02'],'Los Angeles, agosto de 1984. Na festa de encerramento das Olimpíadas, Lionel Richie canta All Night Long, e entre os dançarinos do show há um grupo de breaking. Quarenta anos depois, o breaking virou modalidade olímpica. E a mesma Los Angeles deixou a dança fora dos Jogos de 2028.'),
+ (None,'DO PAPELÃO ÀS OLIMPÍADAS',[R+'c04',S+'s2_04_recorte_medalha'],'Neste vídeo, a gente conta como o breaking saiu das festas de rua do Bronx, passou pelo cinema e pelos campeonatos e chegou ao pódio olímpico.'),
+ ('As festas','DANÇAR NO BREAK',[S+'s2_05_cena_festa_bronx',Y+'y02'],'Nos anos 70, nas festas do Bronx, os DJs esticavam o trecho instrumental das músicas, o break. Quem dançava nesse trecho ganhou o nome de b-boy e b-girl. Bastava um pedaço de papelão no chão e um rádio.'),
+ (None,'O NOME QUE INCOMODA',[R+'c05',S+'s2_06_recorte_papelao'],'A imprensa chamou a dança de breakdance. Mas, segundo a equipe olímpica dos Estados Unidos, muita gente da cultura considera esse termo pejorativo e prefere breaking.'),
+ ('As crews','1977 · ROCK STEADY CREW',[R+'c03',R+'c02'],'Em 1977, nasceu no Bronx a Rock Steady Crew, que depois teria como líder Crazy Legs, um dos b-boys mais conhecidos do mundo. As jaquetas com o nome da crew viraram símbolo de pertencimento.'),
+ (None,'1981 · LINCOLN CENTER',[R+'c06',R+'c02'],'Em 1981, uma batalha entre a Rock Steady e os Dynamic Rockers, no Lincoln Center, em Nova York, foi filmada e chamou a atenção da imprensa.'),
+ ('O cinema','1983 · WILD STYLE E FLASHDANCE',[W+'c02',W+'c06'],'Em 1983, o breaking chegou às telas. A Rock Steady apareceu em Wild Style, filme independente gravado no Bronx, e em Flashdance, um sucesso mundial.'),
+ (None,'BEAT STREET E BREAKIN\'',[V+'c05',V+'c06'],'Em 1984, vieram Beat Street e Breakin\'. No Brasil, esses filmes passaram nos cinemas e depois em fitas de vídeo. Os jovens pausavam e voltavam a fita para copiar cada passo.'),
+ (None,'DO BRONX À RAINHA',[R+'c03',R+'c06'],'A Rock Steady Crew rodou o mundo e chegou a se apresentar para a rainha Elizabeth Segunda, segundo o site oficial das Olimpíadas.'),
+ ('Os campeonatos','2004 · RED BULL BC ONE',[Y+'y01',S+'s2_03_recorte_bboy'],'Em 2004, a cidade suíça de Biel recebeu a primeira final do Red Bull BC One, com dezesseis b-boys em batalhas de um contra um. Em 2018, o campeonato ganhou uma categoria só para b-girls.'),
+ ('A estreia','2018 · BUENOS AIRES',[Y+'y03',S+'s2_02_recorte_bgirl'],'Em outubro de 2018, o breaking estreou nos Jogos Olímpicos da Juventude, em Buenos Aires, num parque montado em Puerto Madero. Crazy Legs estava entre os juízes.'),
+ (None,'2020 · O SIM DE PARIS',[S+'s2_01_cena_praca',S+'s2_04_recorte_medalha'],'O sucesso em Buenos Aires fez os organizadores de Paris propor o breaking nos Jogos de 2024. O Comitê Olímpico Internacional aprovou a inclusão em 2020.'),
+ ('Paris','9 DE AGOSTO DE 2024',[S+'s2_01_cena_praca',S+'s2_02_recorte_bgirl'],'As batalhas aconteceram na Place de la Concorde. Em 9 de agosto de 2024, a japonesa Ami venceu a lituana Nicka e virou a primeira campeã olímpica do breaking.'),
+ (None,'10 DE AGOSTO DE 2024',[S+'s2_03_recorte_bboy',S+'s2_04_recorte_medalha'],'No dia seguinte, o canadense Phil Wizard venceu o francês Dany Dann por três a zero, com a torcida da casa a favor do rival. O bronze ficou com o americano Victor Montalvo.'),
+ ('E agora?','FORA DE 2028',[Y+'y03',R+'c04'],'Só que o breaking não está no programa de Los Angeles 2028. Por enquanto, Ami e Phil Wizard seguem como os únicos campeões olímpicos da história da modalidade.'),
+ ('O círculo','DO PAPELÃO AO PÓDIO',[R+'c04',S+'s2_06_recorte_papelao'],'Das festas do Bronx à praça mais famosa de Paris, o breaking levou cinquenta anos para chegar ao pódio. E, na roda, ele continua o mesmo: um chão, uma batida e alguém disposto a entrar.'),
+ (None,'E PRA VOCÊ?',[R+'c02',S+'s2_02_recorte_bgirl'],'E pra você, o breaking deveria voltar às Olimpíadas? Conta aqui nos comentários.'),
+],None,'Breaking: do papelão no Bronx ao pódio olímpico em Paris',
+'Do papelão no Bronx ao pódio em Paris',
+['Origens e crews: Olympics.com; Team USA; Britannica; Smithsonian',
+ 'Cinema: Britannica; The Criterion Collection; AllMovie; Red Bull Brasil',
+ 'Red Bull BC One: Red Bull; Rock the Bells',
+ 'Buenos Aires 2018 e Paris 2024: Olympics.com; World DanceSport Federation; Comitê Olímpico do Canadá; NBC Olympics; CBC; The Japan Times'],
+extra={'mini':{'linhas':['DO PAPELÃO','NO BRONX AO','PÓDIO EM PARIS'],'img':'rv_sabia_002/s2_04_recorte_medalha'}})

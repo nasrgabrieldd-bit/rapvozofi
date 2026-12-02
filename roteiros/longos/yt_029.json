@@ -1,0 +1,342 @@
+{
+ "id": "yt_029",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "titulo_video": "Rapper's Delight e Sylvia Robinson: a história do primeiro hit do rap",
+ "gancho": "O primeiro hit do rap foi ideia de uma cantora",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "O primeiro grande sucesso do rap não foi ideia de um rapper.",
+    "Foi ideia de uma cantora que já tinha hits desde os anos 50 e que virou dona de gravadora."
+   ],
+   "tts": [
+    "O primeiro grande sucesso do rép não foi ideia de um répper.",
+    "Foi ideia de uma cantora que já tinha hits desde os anos 50 e que virou dona de gravadora."
+   ],
+   "titulo": "A MULHER POR TRÁS DO 1º HIT",
+   "imgs": [
+    "rv_bronx_011/c01_sylvia"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente conta a história de Sylvia Robinson e de Rapper's Delight, a faixa que levou o rap da festa de bairro para as paradas de sucesso.",
+    "E também as polêmicas que vieram junto."
+   ],
+   "tts": [
+    "Neste vídeo, a gente conta a história de Sílvia Róbinson e de Répers Dilait, a faixa que levou o rép da festa de bairro para as paradas de sucesso.",
+    "E também as polêmicas que vieram junto."
+   ],
+   "titulo": "SYLVIA · SUGARHILL GANG",
+   "imgs": [
+    "rv_bronx_011/c01_sylvia",
+    "rv_bronx_003/c04_trio"
+   ]
+  },
+  {
+   "capitulo": "Uma cantora dos anos 50",
+   "fala": [
+    "Antes do rap, Sylvia era cantora e guitarrista.",
+    "Nos anos 50, ela formou dupla com o guitarrista Mickey Baker.",
+    "Como Mickey e Sylvia, gravaram Love Is Strange, que chegou ao topo da parada de R&B."
+   ],
+   "tts": [
+    "Antes do rép, Sílvia era cantora e guitarrista.",
+    "Nos anos 50, ela formou dupla com o guitarrista Mickey Baker.",
+    "Como Míqui e Sílvia, gravaram Lâv Is Strêindj, que chegou ao topo da parada de ár en bí."
+   ],
+   "titulo": "MICKEY & SYLVIA",
+   "imgs": [
+    "rv_bronx_011/c03_vinil",
+    "KIT:do_bronx_pro_mundo/recorte_toca_discos_01"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Anos depois, ela voltou às paradas sozinha.",
+    "A música Pillow Talk tinha sido escrita para o cantor Al Green, que recusou.",
+    "Sylvia gravou ela mesma, e a faixa chegou ao terceiro lugar da principal parada americana em 1973."
+   ],
+   "tts": [
+    "Anos depois, ela voltou às paradas sozinha.",
+    "A música Pílou Tóc tinha sido escrita para o cantor Al Green, que recusou.",
+    "Sílvia gravou ela mesma, e a faixa chegou ao terceiro lugar da principal parada americana em 1973."
+   ],
+   "titulo": "PILLOW TALK · 1973",
+   "imgs": [
+    "rv_bronx_011/c03_vinil",
+    "rv_bronx_011/c06_tocadiscos"
+   ]
+  },
+  {
+   "capitulo": "A dona da gravadora",
+   "fala": [
+    "Com o marido, Joe Robinson, Sylvia abriu gravadoras em Englewood, Nova Jersey, a partir do fim dos anos 60.",
+    "Ela compunha, produzia e escolhia artistas, numa época em que quase não havia mulheres nesse papel."
+   ],
+   "tts": [
+    "Com o marido, Djôu Róbinson, Sílvia abriu gravadoras em Ínglüud, Nova Djérsei, a partir do fim dos anos 60.",
+    "Ela compunha, produzia e escolhia artistas, numa época em que quase não havia mulheres nesse papel."
+   ],
+   "titulo": "ALL PLATINUM RECORDS",
+   "imgs": [
+    "rv_bronx_011/c02_cena",
+    "rv_bronx_011/c05_contrato"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 1979, o casal criou a Sugar Hill Records.",
+    "Naquele ano, Sylvia ouviu rap numa festa e percebeu que aquilo podia virar disco.",
+    "Quase ninguém na indústria apostava nisso."
+   ],
+   "tts": [
+    "Em 1979, o casal criou a Chúgar Ríl Récords.",
+    "Naquele ano, Sílvia ouviu rép numa festa e percebeu que aquilo podia virar dísco.",
+    "Quase ninguém na indústria apostava nisso."
+   ],
+   "titulo": "1979 · SUGAR HILL RECORDS",
+   "imgs": [
+    "rv_bronx_011/c05_contrato",
+    "rv_bronx_011/c02_cena"
+   ]
+  },
+  {
+   "capitulo": "Uma pizzaria em Englewood",
+   "fala": [
+    "Faltava o grupo.",
+    "Segundo a enciclopédia Britannica e o site History, os testes aconteceram numa pizzaria de Englewood, onde trabalhava Henry Jackson, que viraria Big Bank Hank.",
+    "Wonder Mike e Master Gee completaram o trio."
+   ],
+   "tts": [
+    "Faltava o grupo.",
+    "Segundo a enciclopédia Britannica e o site History, os testes aconteceram numa pizzaria de Ínglüud, onde trabalhava Henry Jackson, que viraria Big Bénk Rénk.",
+    "Uânder Máik e Méster Dji completaram o trio."
+   ],
+   "titulo": "O TESTE NA PIZZARIA",
+   "imgs": [
+    "rv_bronx_003/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Sylvia escolheu os três e batizou o grupo de Sugarhill Gang.",
+    "Os três moravam em Nova Jersey, longe das festas do Bronx onde o rap tinha começado.",
+    "Era um grupo montado para gravar."
+   ],
+   "tts": [
+    "Sílvia escolheu os três e batizou o grupo de Chúgar Ril Guéng.",
+    "Os três moravam em Nova Djérsei, longe das festas do Bronx onde o rép tinha começado.",
+    "Era um grupo montado para gravar."
+   ],
+   "titulo": "SUGARHILL GANG",
+   "imgs": [
+    "rv_bronx_003/c04_trio"
+   ]
+  },
+  {
+   "capitulo": "Quinze minutos de rima",
+   "fala": [
+    "Rapper's Delight foi gravada no verão de 1979.",
+    "Os três rimaram por cima de uma base tocada por músicos de estúdio, e a versão longa passa de catorze minutos."
+   ],
+   "tts": [
+    "Répers Dilait foi gravada no verão de 1979.",
+    "Os três rimaram por cima de uma base tocada por músicos de estúdio, e a versão longa passa de catorze minutos."
+   ],
+   "titulo": "UMA GRAVAÇÃO SÓ",
+   "imgs": [
+    "rv_bronx_003/c03_cena",
+    "rv_bronx_003/c02_vinil12"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A linha de baixo vinha de Good Times, do grupo Chic, um dos sucessos da música disco naquele ano.",
+    "O disco saiu em setembro de 1979."
+   ],
+   "tts": [
+    "A linha de baixo vinha de Gúd Táims, do grupo Chíque, um dos sucessos da música dísco naquele ano.",
+    "O dísco saiu em setembro de 1979."
+   ],
+   "titulo": "GOOD TIMES · CHIC",
+   "imgs": [
+    "rv_bronx_003/c02_vinil12",
+    "rv_bronx_003/c06_cena"
+   ]
+  },
+  {
+   "capitulo": "Os créditos",
+   "fala": [
+    "O sucesso trouxe duas discussões sobre autoria.",
+    "A primeira foi com o Chic.",
+    "Depois de um acordo, Nile Rodgers e Bernard Edwards passaram a constar como compositores da faixa."
+   ],
+   "tts": [
+    "O sucesso trouxe duas discussões sobre autoria.",
+    "A primeira foi com o Chíque.",
+    "Depois de um acordo, Náil Rádjers e Bérnard Éduards passaram a constar como compositores da faixa."
+   ],
+   "titulo": "A QUESTÃO DOS AUTORES",
+   "imgs": [
+    "rv_bronx_003/c06_cena",
+    "rv_bronx_011/c05_contrato"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A segunda envolve Grandmaster Caz, um MC do Bronx.",
+    "Fontes como a Britannica registram que parte dos versos de Big Bank Hank veio das rimas de Caz, que não recebeu crédito na época.",
+    "Caz contou essa história em várias entrevistas ao longo dos anos."
+   ],
+   "tts": [
+    "A segunda envolve Grandmaster Caz, um emecê do Bronx.",
+    "Fontes como a Britannica registram que parte dos versos de Big Bénk Rénk veio das rimas de Caz, que não recebeu crédito na época.",
+    "Caz contou essa história em várias entrevistas ao longo dos anos."
+   ],
+   "titulo": "O CADERNO DO CAZ",
+   "imgs": [
+    "rv_bronx_003/c03_cena",
+    "rv_bronx_011/c04_cena"
+   ]
+  },
+  {
+   "capitulo": "As paradas",
+   "fala": [
+    "Nas paradas, a música foi subindo.",
+    "Chegou ao quarto lugar da parada de soul em dezembro de 1979.",
+    "E em 5 de janeiro de 1980 entrou no Top 40 da Billboard, a primeira vez que um rap chegava lá.",
+    "Uma semana depois, atingiu o trigésimo sexto lugar."
+   ],
+   "tts": [
+    "Nás paradas, a música foi subindo.",
+    "Chegou ao quarto lugar da parada de sôul em dezembro de 1979.",
+    "E em 5 de janeiro de 1980 entrou no Tóp quarenta da Bílbórd, a primeira vez que um rép chegava lá.",
+    "Uma semana depois, atingiu o trigésimo sexto lugar."
+   ],
+   "titulo": "TOP 40 · JANEIRO DE 1980",
+   "imgs": [
+    "rv_bronx_003/c05_radio"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Fora dos Estados Unidos, o sucesso foi ainda maior: primeiro lugar no Canadá e na Holanda, e terceiro no Reino Unido."
+   ],
+   "tts": [
+    "Fora dos Estados Unidos, o sucesso foi ainda maior: primeiro lugar no Canadá e na Holanda, e terceiro no Reino Unido."
+   ],
+   "titulo": "1º NO CANADÁ · 3º NO REINO UNIDO",
+   "imgs": [
+    "rv_bronx_003/c05_radio",
+    "KIT:do_bronx_pro_mundo/recorte_toca_discos_02"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Um detalhe importante:",
+    "Rapper's Delight não foi o primeiro rap gravado.",
+    "Meses antes, a Fatback Band tinha lançado King Tim III.",
+    "Mas foi a Sugar Hill que levou o rap para o grande público."
+   ],
+   "tts": [
+    "Um detalhe importante:",
+    "Répers Dilait não foi o primeiro rép gravado.",
+    "Meses antes, a Fétbéck Bénd tinha lançado King Tim Terceiro.",
+    "Mas foi a Chúgar Ril que levou o rép para o grande público."
+   ],
+   "titulo": "NÃO FOI O PRIMEIRO GRAVADO",
+   "imgs": [
+    "rv_bronx_003/c06_cena"
+   ]
+  },
+  {
+   "capitulo": "O legado de Sylvia",
+   "fala": [
+    "Depois, a gravadora lançou The Message, de Grandmaster Flash and the Furious Five, um dos raps mais importantes da história, que trocou a festa pela crônica da cidade."
+   ],
+   "tts": [
+    "Depois, a gravadora lançou Dê Méssedj, de Grândméster Flésh and the Fiúrios Fáiv, um dos raps mais importantes da história, que trocou a festa pela crônica da cidade."
+   ],
+   "titulo": "THE MESSAGE · 1982",
+   "imgs": [
+    "rv_bronx_011/c04_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2011, Rapper's Delight entrou no Registro Nacional de Gravações da Biblioteca do Congresso dos Estados Unidos.",
+    "No mesmo ano, em 29 de setembro, Sylvia Robinson morreu, em Nova Jersey."
+   ],
+   "tts": [
+    "Em 2011, Répers Dilait entrou no Registro Nacional de Gravações da Biblioteca do Congresso dos Estados Unidos.",
+    "No mesmo ano, em 29 de setembro, Sílvia Róbinson morreu, em Nova Djérsei."
+   ],
+   "titulo": "BIBLIOTECA DO CONGRESSO",
+   "imgs": [
+    "rv_bronx_003/c02_vinil12",
+    "rv_bronx_011/c06_tocadiscos"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Ela ficou conhecida como a mãe do hip-hop.",
+    "Não por rimar, mas por ter apostado num som que a indústria ainda tratava como moda passageira."
+   ],
+   "tts": [
+    "Ela ficou conhecida como a mãe do rip róp.",
+    "Não por rimar, mas por ter apostado num som que a indústria ainda tratava como moda passageira."
+   ],
+   "titulo": "A MÃE DO HIP-HOP",
+   "imgs": [
+    "rv_bronx_011/c01_sylvia",
+    "rv_bronx_011/c06_tocadiscos"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E você, acha que o rap teria chegado às rádios do mesmo jeito sem uma aposta como a de Sylvia?",
+    "Comenta aqui embaixo."
+   ],
+   "tts": [
+    "E você, acha que o rép teria chegado às rádios do mesmo jeito sem uma aposta como a de Sílvia?",
+    "Comenta aqui embaixo."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_bronx_003/c04_trio",
+    "rv_bronx_011/c01_sylvia"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Sylvia Robinson: NPR (29/09/2011); BlackPast; Rock & Roll Hall of Fame; Wikipedia",
+  "Rapper's Delight e o teste na pizzaria: Britannica (Sugarhill Gang); History.com; Billboard",
+  "Créditos (Chic e Grandmaster Caz): Britannica; Spokesman-Review/Washington Post; Songfacts; American Songwriter",
+  "Paradas: Billboard; Songfacts; Wikipedia (Rapper's Delight)",
+  "Registro Nacional de Gravações: Library of Congress (via XXL)"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "A CANTORA QUE",
+   "CRIOU O PRIMEIRO",
+   "HIT DO RAP"
+  ],
+  "img": "rv_bronx_011/c01_sylvia"
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "id": "rv_sabia_014",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "O 1º rapper no Hall da Fama dos Compositores",
+ "cenas": [
+  {
+   "fala": [
+    "Em 2017, um rapper entrou num Hall da Fama que até então nunca tinha aceitado rap."
+   ],
+   "tts": [
+    "Em 2017, um répper entrou num Ról da Fama que até então nunca tinha aceitado rép."
+   ],
+   "titulo": "O PRIMEIRO RAPPER",
+   "imgs": [
+    "rv_sabia_014/c05_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "É o Hall da Fama dos Compositores, nos Estados Unidos, que homenageia quem escreve as músicas."
+   ],
+   "tts": [
+    "É o Ról da Fama dos Compositores, nos Estados Unidos, que homenageia quem escreve as músicas."
+   ],
+   "titulo": "SONGWRITERS HALL OF FAME",
+   "imgs": [
+    "rv_sabia_014/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O escolhido foi Jay-Z, do Brooklyn, em Nova York.",
+    "Ele foi o primeiro rapper indicado e o primeiro a entrar."
+   ],
+   "tts": [
+    "O escolhido foi Djêi Zí, do Brúclin, em Nova York.",
+    "Ele foi o primeiro répper indicado e o primeiro a entrar."
+   ],
+   "titulo": "JAY-Z",
+   "imgs": [
+    "rv_sabia_014/c02_caneta"
+   ]
+  },
+  {
+   "fala": [
+    "Só pode entrar quem escreveu o primeiro sucesso pelo menos 20 anos antes.",
+    "O primeiro disco de Jay-Z, Reasonable Doubt, é de 1996."
+   ],
+   "tts": [
+    "Só pode entrar quem escreveu o primeiro sucesso pelo menos 20 anos antes.",
+    "O primeiro dísco de Djêi Zí, Rízonabou Dáut, é de 1996."
+   ],
+   "titulo": "A REGRA DOS 20 ANOS",
+   "imgs": [
+    "rv_sabia_014/c06_lampada"
+   ]
+  },
+  {
+   "fala": [
+    "Ele entrou na mesma turma de Berry Gordy, fundador da Motown, do produtor Max Martin e do compositor Babyface."
+   ],
+   "tts": [
+    "Ele entrou na mesma turma de Béri Górdi, fundador da Móutaun, do produtor Méx Mártin e do compositor Bêibifêis."
+   ],
+   "titulo": "AO LADO DE QUEM",
+   "imgs": [
+    "rv_sabia_014/c03_cena",
+    "rv_sabia_014/c05_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "A homenagem foi em 15 de junho de 2017, num jantar de gala em Nova York.",
+    "Quem subiu ao palco para receber no lugar dele foi Jon Platt, executivo de uma grande editora musical."
+   ],
+   "tts": [
+    "A homenagem foi em 15 de junho de 2017, num jantar de gala em Nova York.",
+    "Quem subiu ao palco para receber no lugar dele foi Djón Plét, executivo de uma grande editora musical."
+   ],
+   "titulo": "A CERIMÔNIA",
+   "imgs": [
+    "rv_sabia_014/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Jay-Z ficou famoso por dizer que costuma criar as letras de cabeça, sem escrever no papel."
+   ],
+   "tts": [
+    "Djêi Zí ficou famoso por dizer que costuma criar as letras de cabeça, sem escrever no papel."
+   ],
+   "titulo": "COMPOR DE CABEÇA",
+   "imgs": [
+    "rv_sabia_014/c04_cabeca"
+   ]
+  },
+  {
+   "fala": [
+    "A entrada dele no Hall da Fama marcou o reconhecimento do rap como escrita, ao lado das grandes canções da música americana."
+   ],
+   "tts": [
+    "A entrada dele no Ról da Fama marcou o reconhecimento do rép como escrita, ao lado das grandes canções da música americana."
+   ],
+   "titulo": "ESCRITA É ARTE",
+   "imgs": [
+    "rv_sabia_014/c02_caneta",
+    "rv_sabia_014/c06_lampada"
+   ]
+  },
+  {
+   "fala": [
+    "E tudo começou com uma pergunta:"
+   ],
+   "tts": [
+    "E tudo começou com uma pergunta:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_sabia_014/c05_trofeu"
+   ]
+  }
+ ],
+ "post": "Em 2017, Jay-Z foi o primeiro rapper indicado e o primeiro a entrar no Songwriters Hall of Fame (anúncio em fevereiro, cerimônia em 15/06/2017, Nova York), na turma de Berry Gordy, Max Martin, Babyface, Jimmy Jam & Terry Lewis e membros do Chicago.\nFontes: Songwriters Hall of Fame, CBS News, NPR, NME.\n#jayz #songwritershalloffame #compositores #hiphop #vocesabia #rapvoz"
+}

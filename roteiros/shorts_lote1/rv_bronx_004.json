@@ -1,0 +1,128 @@
+{
+ "id": "rv_bronx_004",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "cenas": [
+  {
+   "fala": [
+    "O rap que mudou o rumo do gênero foi uma música que o grupo não queria gravar."
+   ],
+   "tts": [
+    "O rép que mudou o rumo do gênero foi uma música que o grupo não queria gravar."
+   ],
+   "titulo": "O RAP QUE O GRUPO NÃO QUERIA GRAVAR",
+   "imgs": [
+    "rv_bronx_004/c03_grupo"
+   ]
+  },
+  {
+   "fala": [
+    "A música é The Message, lançada em julho de 1982 pela Sugar Hill Records, com o nome de Grandmaster Flash and the Furious Five."
+   ],
+   "tts": [
+    "A música é De Méssedj, lançada em julho de 1982 pela Chúgar Ril Records, com o nome de Grândméster Flésh end de Fiúrious Fáiv."
+   ],
+   "titulo": "THE MESSAGE · 1982",
+   "imgs": [
+    "rv_bronx_004/c04_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Até ali, o rap gravado era quase todo de festa: rimas para animar a pista.",
+    "Melle Mel contou que o grupo estava acostumado a isso e não queria fazer uma música tão pesada."
+   ],
+   "tts": [
+    "Até ali, o rép gravado era quase todo de festa: rimas para animar a pista.",
+    "Méli Mél contou que o grupo estava acostumado a isso e não queria fazer uma música tão pesada."
+   ],
+   "titulo": "ATÉ ALI, RAP DE FESTA",
+   "imgs": [
+    "rv_bronx_004/c03_grupo",
+    "rv_bronx_004/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A letra foi escrita por Duke Bootee e Melle Mel.",
+    "Ela descreve a pressão de viver na pobreza de uma grande cidade: barulho, dívidas, violência e falta de saída."
+   ],
+   "tts": [
+    "A letra foi escrita por Diúk Butí e Méli Mél.",
+    "Ela descreve a pressão de viver na pobreza de uma grande cidade: barulho, dívidas, violência e falta de saída."
+   ],
+   "titulo": "DUKE BOOTEE + MELLE MEL",
+   "imgs": [
+    "rv_bronx_004/c05_jornal"
+   ]
+  },
+  {
+   "fala": [
+    "Um detalhe curioso: apesar do nome na capa, Grandmaster Flash não participa da gravação.",
+    "As vozes são de Melle Mel e de Duke Bootee."
+   ],
+   "tts": [
+    "Um detalhe curioso: apesar do nome na capa, Grândméster Flésh não participa da gravação.",
+    "As vozes são de Méli Mél e de Diúk Butí."
+   ],
+   "titulo": "FLASH NEM ESTÁ NA FAIXA",
+   "imgs": [
+    "rv_bronx_004/c04_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "The Message mostrou que o rap podia ser uma crônica da realidade.",
+    "É apontada como uma das primeiras músicas de destaque do hip-hop com comentário social."
+   ],
+   "tts": [
+    "De Méssedj mostrou que o rép podia ser uma crônica da realidade.",
+    "É apontada como uma das primeiras músicas de destaque do rip róp com comentário social."
+   ],
+   "titulo": "RAP COMO CRÔNICA SOCIAL",
+   "imgs": [
+    "rv_bronx_004/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Esse caminho foi seguido depois por muita gente, de grupos americanos dos anos 80 ao rap consciente que se espalhou pelo mundo."
+   ],
+   "tts": [
+    "Esse caminho foi seguido depois por muita gente, de grupos americanos dos anos 80 ao rép consciente que se espalhou pelo mundo."
+   ],
+   "titulo": "ABRIU CAMINHO",
+   "imgs": [
+    "rv_bronx_004/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2002, The Message foi a primeira gravação de hip-hop incluída no Registro Nacional de Gravações da Biblioteca do Congresso dos Estados Unidos."
+   ],
+   "tts": [
+    "Em 2002, De Méssedj foi a primeira gravação de rip róp incluída no Registro Nacional de Gravações da Biblioteca do Congresso dos Estados Unidos."
+   ],
+   "titulo": "1º HIP-HOP NO REGISTRO NACIONAL",
+   "imgs": [
+    "rv_bronx_004/c04_vinil",
+    "rv_bronx_004/c05_jornal"
+   ]
+  },
+  {
+   "fala": [
+    "Você já tinha ouvido The Message?"
+   ],
+   "tts": [
+    "Você já tinha ouvido De Méssedj?"
+   ],
+   "titulo": "VOCÊ JÁ OUVIU?",
+   "imgs": [
+    "rv_bronx_004/c03_grupo"
+   ]
+  }
+ ],
+ "post": "The Message (1982), de Grandmaster Flash and the Furious Five, foi escrita por Duke Bootee e Melle Mel e é apontada como um dos primeiros raps de destaque com comentário social. Em 2002, foi a primeira gravação de hip-hop no Registro Nacional de Gravações dos EUA.\nFontes: NPR, USA Today, Rolling Stone, The Source, Georgia Tech (Hip Hop 2020).\n#themessage #grandmasterflash #mellemel #oldschool #historiadorap #rapvoz"
+}

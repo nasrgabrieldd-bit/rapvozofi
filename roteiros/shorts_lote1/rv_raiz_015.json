@@ -1,0 +1,124 @@
+{
+ "id": "rv_raiz_015",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O prédio do rock que tem um andar de hip-hop",
+ "cenas": [
+  {
+   "fala": [
+    "No centro de São Paulo, um prédio famoso pelo rock guarda um andar inteiro de hip-hop."
+   ],
+   "tts": [
+    "No centro de São Paulo, um prédio famoso pelo rock guarda um andar inteiro de rip róp."
+   ],
+   "titulo": "O SUBSOLO DO HIP-HOP",
+   "imgs": [
+    "rv_raiz_015/c06_escada"
+   ]
+  },
+  {
+   "fala": [
+    "É a Galeria do Rock, inaugurada em 1963 com o nome de Grandes Galerias, entre a avenida São João e a rua 24 de Maio."
+   ],
+   "tts": [
+    "É a Galeria do Rock, inaugurada em 1963 com o nome de Grandes Galerias, entre a avenida São João e a rua 24 de Maio."
+   ],
+   "titulo": "GALERIA DO ROCK",
+   "imgs": [
+    "rv_raiz_015/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No começo, o prédio reunia alfaiates, sapateiros e lojas tradicionais.",
+    "Com o tempo, as lojas de discos e as tribos urbanas tomaram conta."
+   ],
+   "tts": [
+    "No começo, o prédio reunia alfaiates, sapateiros e lojas tradicionais.",
+    "Com o tempo, as lojas de discos e as tribos urbanas tomaram conta."
+   ],
+   "titulo": "ALFAIATES E SAPATEIROS",
+   "imgs": [
+    "rv_raiz_015/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O subsolo virou o andar do hip-hop, com lojas de discos de rap, roupas de rua, bonés e tênis."
+   ],
+   "tts": [
+    "O subsolo virou o andar do rip róp, com lojas de discos de rép, roupas de rua, bonés e tênis."
+   ],
+   "titulo": "O ANDAR DO RAP",
+   "imgs": [
+    "rv_raiz_015/c06_escada",
+    "rv_raiz_015/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Também tem salões especializados em tranças e cortes, e lojas com tinta e spray para grafite."
+   ],
+   "tts": [
+    "Também tem salões especializados em tranças e cortes, e lojas com tinta e spray para grafite."
+   ],
+   "titulo": "TRANÇAS E GRAFITE",
+   "imgs": [
+    "rv_raiz_015/c03_bone"
+   ]
+  },
+  {
+   "fala": [
+    "Por décadas, foi ali que muita gente comprou o primeiro disco de rap nacional, a primeira camiseta de grupo e conheceu outros fãs."
+   ],
+   "tts": [
+    "Por décadas, foi ali que muita gente comprou o primeiro dísco de rép nacional, a primeira camiseta de grupo e conheceu outros fãs."
+   ],
+   "titulo": "PONTO DE ENCONTRO",
+   "imgs": [
+    "rv_raiz_015/c05_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Hoje, a galeria tem centenas de lojas, onde roqueiros, skatistas, tatuadores e fãs de hip-hop dividem os mesmos corredores."
+   ],
+   "tts": [
+    "Hoje, a galeria tem centenas de lojas, onde roqueiros, skatistas, tatuadores e fãs de rip róp dividem os mesmos corredores."
+   ],
+   "titulo": "TODAS AS TRIBOS",
+   "imgs": [
+    "rv_raiz_015/c04_tenis",
+    "rv_raiz_015/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "É só descer a escada para entender por que o lugar virou símbolo da mistura cultural do centro de São Paulo."
+   ],
+   "tts": [
+    "É só descer a escada para entender por que o lugar virou símbolo da mistura cultural do centro de São Paulo."
+   ],
+   "titulo": "A ESCADA",
+   "imgs": [
+    "rv_raiz_015/c06_escada",
+    "rv_raiz_015/c05_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Você já desceu no subsolo da Galeria do Rock?"
+   ],
+   "tts": [
+    "Você já desceu no subsolo da Galeria do Rock?"
+   ],
+   "titulo": "VOCÊ JÁ FOI?",
+   "imgs": [
+    "rv_raiz_015/c01_cena"
+   ]
+  }
+ ],
+ "post": "A Galeria do Rock (Centro Comercial Grandes Galerias) foi inaugurada em 1963 no centro de SP, entre a av. São João e a rua 24 de Maio. O subsolo concentra lojas de hip-hop: discos de rap, roupas de rua, bonés, tênis, tranças e artigos de grafite.\nFontes: Catraca Livre, Guia da Semana, Gazeta SP, Visite São Paulo (SPTuris).\n#galeriadorock #hiphop #saopaulo #rapnacional #raiz #rapvoz"
+}

@@ -1,0 +1,25 @@
+import sys; sys.path.insert(0,'/home/claude/rv/yt'); from mk_yt import VY
+R='rv_raiz_010/'; Y='yt_006/'
+VY('yt_006','raiz',[
+ (None,'UM RAPPER NO ROTEIRO',[Y+'y01',R+'c03'],'Um rapper da zona sul de São Paulo foi chamado para dar voz verdadeira a um personagem de cinema. O filme ganhou prêmio em Sundance, nos Estados Unidos. E o rapper virou ator.'),
+ (None,'SABOTAGE',[R+'c01',R+'c06'],'Neste vídeo, a gente conta a história de Sabotage, do disco Rap é Compromisso aos filmes O Invasor e Carandiru, e o que ficou depois dele.'),
+ ('O Canão','MAURO MATEUS DOS SANTOS',[Y+'y02',R+'c02'],'Sabotage era Mauro Mateus dos Santos, nascido em 3 de abril de 1973, em São Paulo. Caçula de três irmãos, foi criado pela mãe na Favela do Canão, no bairro do Brooklin, uma comunidade que nem existe mais.'),
+ (None,'DO LADO DOS BAIRROS RICOS',[R+'c02',R+'c05'],'O Canão ficava ao lado de bairros de classe alta da zona sul. Num depoimento, Sabotage lembrava de ver carros de luxo passando enquanto a favela passava necessidade. Esse contraste aparece em muitas letras dele.'),
+ ('O disco','RAP É COMPROMISSO',[R+'c06',R+'c01'],'O primeiro e único álbum que ele lançou em vida foi Rap é Compromisso, no fim de 2000, segundo a Câmara Municipal de São Paulo, pela gravadora Cosa Nostra, dos Racionais. O disco virou um dos mais influentes do rap nacional.'),
+ ('O cinema','O INVASOR',[Y+'y01',R+'c03'],'Logo depois veio o cinema. O diretor Beto Brant preparava O Invasor e precisava que o personagem Anísio, vivido por Paulo Miklos, dos Titãs, soasse verdadeiro.'),
+ (None,'REESCREVENDO AS FALAS',[R+'c03',R+'c04'],'Beto Brant apresentou os dois, e Sabotage ajudou a reescrever as falas do personagem. Ele também aparece no filme e assina a trilha sonora, ao lado de Paulo Miklos, Daniel Ganjaman, Rica Amabis e Tejo Damasceno.'),
+ (None,'DE BRASÍLIA A SUNDANCE',[R+'c04',Y+'y03'],'O Invasor estreou nos cinemas em abril de 2002. A trilha venceu como melhor trilha sonora no Festival de Brasília, e o filme foi premiado no Festival de Sundance como melhor filme latino-americano.'),
+ ('Carandiru','O FUINHA',[Y+'y03',R+'c05'],'Depois, Sabotage atuou em Carandiru, de Hector Babenco, no papel de Fuinha. O filme retratava a vida na antiga Casa de Detenção de São Paulo.'),
+ (None,'24 DE JANEIRO DE 2003',[R+'c01',R+'c02'],'Sabotage não viu a estreia. Foi assassinado em 24 de janeiro de 2003, em São Paulo, aos 29 anos, no momento em que o país começava a conhecer o trabalho dele.'),
+ ('O que ficou','2015 · O MAESTRO DO CANÃO',[Y+'y03',R+'c04'],'Em 2015, chegou aos cinemas o documentário Sabotage: O Maestro do Canão, dirigido por Ivan 13P, com depoimentos de parceiros como Paulo Miklos e Hector Babenco.'),
+ (None,'2016 · O DISCO PÓSTUMO',[R+'c06',R+'c05'],'Em 2016, saiu um álbum póstumo com onze músicas inéditas. As vozes tinham sido gravadas até a véspera da morte dele, e o disco foi finalizado por parceiros que trabalharam com ele em vida.'),
+ (None,'O MAESTRO',[R+'c05',Y+'y02'],'O apelido Maestro do Canão resume a ideia: um artista que saiu de uma favela que nem existe mais e deixou marca na música e no cinema brasileiro.'),
+ ('Compromisso','DO CANÃO À TELA',[R+'c01',R+'c03'],'Um disco, dois filmes e uma carreira interrompida: em pouco tempo, Sabotage mostrou que o rap podia entrar no cinema sem perder a voz da quebrada.'),
+ (None,'E PRA VOCÊ?',[R+'c06',R+'c04'],'E pra você, qual é a música do Sabotage que não pode faltar? Conta aqui nos comentários.'),
+],None,'Sabotage: o rapper do Canão que entrou no cinema com O Invasor e Carandiru',
+'O rapper que reescreveu as falas de um filme',
+['Biografia: Câmara Municipal de São Paulo (Apartes); Arpen-SP; Wikipedia',
+ 'Rap é Compromisso e disco póstumo: Rolling Stone Brasil; Outras Palavras; Brasil de Fato',
+ 'O Invasor e Carandiru: Rolling Stone Brasil; Omelete; IMDb (prêmios); Revista Contracampo (UFF)',
+ 'O Maestro do Canão: Rolling Stone Brasil; AdoroCinema; Guia da Semana'],
+extra={'mini':{'linhas':['O RAPPER QUE','REESCREVEU','UM FILME'],'img':'rv_raiz_010/c03_claquete'}})

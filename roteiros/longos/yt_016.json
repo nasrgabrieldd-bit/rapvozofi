@@ -1,0 +1,325 @@
+{
+ "id": "yt_016",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "titulo_video": "Rap, MC, hip-hop, DJ, grafite e scratch: de onde vêm as palavras do hip-hop",
+ "gancho": "Rap não quer dizer ritmo e poesia",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Rap não quer dizer ritmo e poesia.",
+    "MC não nasceu para quem canta.",
+    "E grafite e scratch, duas coisas tão diferentes, querem dizer quase a mesma coisa."
+   ],
+   "tts": [
+    "Rép não quer dizer ritmo e poesia.",
+    "emecê não nasceu para quem canta.",
+    "E grafite e scrétch, duas coisas tão diferentes, querem dizer quase a mesma coisa."
+   ],
+   "titulo": "RAP NÃO É SIGLA",
+   "imgs": [
+    "rv_sabia_001/c03_dicionario",
+    "KIT:voce_sabia/interrogacao"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente abre um dicionário do hip-hop e conta de onde vêm seis palavras que todo mundo usa: rap, MC, hip-hop, DJ, grafite e scratch."
+   ],
+   "tts": [
+    "Neste vídeo, a gente abre um dicionário do rip róp e conta de onde vêm seis palavras que todo mundo usa: rép, emecê, rip róp, di-djêi, grafite e scrétch."
+   ],
+   "titulo": "UM DICIONÁRIO DO HIP-HOP",
+   "imgs": [
+    "rv_sabia_001/c03_dicionario"
+   ]
+  },
+  {
+   "capitulo": "Rap",
+   "fala": [
+    "Começando pelo rap.",
+    "Muita gente aprendeu que é uma sigla, rhythm and poetry, ritmo e poesia.",
+    "Só que os dicionários de etimologia contam outra história.",
+    "Rap é uma palavra antiga do inglês.",
+    "Desde o século 14, quer dizer uma batida rápida, um toque seco, como bater na porta."
+   ],
+   "tts": [
+    "Começando pelo rép.",
+    "Muita gente aprendeu que é uma sigla, ríthim end pôuetri, ritmo e poesia.",
+    "Só que os dicionários de etimologia contam outra história.",
+    "Rép é uma palavra antiga do inglês.",
+    "Desde o século 14, quer dizer uma batida rápida, um toque seco, como bater na porta."
+   ],
+   "titulo": "UMA PALAVRA DO SÉCULO 14",
+   "imgs": [
+    "rv_sabia_001/c04_cena",
+    "rv_sabia_001/c02_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Com o tempo, ganhou outro sentido: conversar, falar solto.",
+    "Esse uso aparece em 1929 e se espalha nos anos 60, na fala afro-americana dos Estados Unidos.",
+    "No fim dos anos 70, em Nova York, virou o nome de um jeito de cantar falando em cima da batida."
+   ],
+   "tts": [
+    "Com o tempo, ganhou outro sentido: conversar, falar solto.",
+    "Esse uso aparece em 1929 e se espalha nos anos 60, na fala afro-americana dos Estados Unidos.",
+    "No fim dos anos 70, em Nova York, virou o nome de um jeito de cantar falando em cima da batida."
+   ],
+   "titulo": "DE BATER A CONVERSAR",
+   "imgs": [
+    "rv_sabia_001/c05_cena",
+    "rv_sabia_001/c06_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 1979, a palavra já estava no título de Rapper's Delight, do Sugarhill Gang.",
+    "E o ritmo e poesia?",
+    "É uma leitura que veio depois e pegou porque descreve bem o que o rap faz.",
+    "Mas não é a origem da palavra."
+   ],
+   "tts": [
+    "Em 1979, a palavra já estava no título de Répers Dilait, do Chúgar Ril Guéng.",
+    "E o ritmo e poesia?",
+    "É uma leitura que veio depois e pegou porque descreve bem o que o rép faz.",
+    "Mas não é a origem da palavra."
+   ],
+   "titulo": "RITMO E POESIA? DEPOIS",
+   "imgs": [
+    "rv_sabia_001/c07_compacto",
+    "KIT:voce_sabia/lampada"
+   ]
+  },
+  {
+   "capitulo": "MC",
+   "fala": [
+    "Agora, MC.",
+    "Vem do inglês master of ceremonies, mestre de cerimônias, quem conduz um evento e fala com o público, o mesmo de casamentos, formaturas e programas de auditório."
+   ],
+   "tts": [
+    "Agora, emecê.",
+    "Vem do inglês méster óv cérimonis, mestre de cerimônias, quem conduz um evento e fala com o público, o mesmo de casamentos, formaturas e programas de auditório."
+   ],
+   "titulo": "MESTRE DE CERIMÔNIAS",
+   "imgs": [
+    "rv_sabia_007/c03_cerimonia",
+    "rv_sabia_007/c02_microfone"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Nas festas do Bronx dos anos 70, o centro das atenções era o DJ.",
+    "O MC pegava o microfone para animar a pista e mandar recados.",
+    "Um dos primeiros foi Coke La Rock, nas festas do DJ Kool Herc.",
+    "Com o tempo, as frases ganharam rima, e o MC virou a estrela do show."
+   ],
+   "tts": [
+    "Nás festas do Bronx dos anos 70, o centro das atenções era o di-djêi.",
+    "O emecê pegava o microfone para animar a pista e mandar recados.",
+    "Um dos primeiros foi Côuk La Róck, nas festas do di-djêi Kúl Rérc.",
+    "Com o tempo, as frases ganharam rima, e o emecê virou a estrela do show."
+   ],
+   "titulo": "O COADJUVANTE QUE VIROU ESTRELA",
+   "imgs": [
+    "rv_sabia_007/c01_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Depois apareceram outras leituras para a sigla, como move the crowd, mexer com a multidão, que até virou nome de música de Eric B. e Rakim, em 1987.",
+    "No Brasil, o termo pegou no rap e também no funk."
+   ],
+   "tts": [
+    "Depois apareceram outras leituras para a sigla, como múv dê cráud, mexer com a multidão, que até virou nome de música de Érik Bí e Rakím, em 1987.",
+    "No Brasil, o termo pegou no rép e também no funk."
+   ],
+   "titulo": "MOVE THE CROWD · 1987",
+   "imgs": [
+    "rv_sabia_007/c06_caderno",
+    "rv_sabia_007/c05_letras"
+   ]
+  },
+  {
+   "capitulo": "Hip-hop",
+   "fala": [
+    "E a palavra hip-hop?",
+    "A versão mais conhecida envolve Keith Cowboy, MC do Grandmaster Flash and the Furious Five.",
+    "Numa festa, ele zoava um amigo que tinha se alistado no exército, imitando no microfone o ritmo de soldados marchando: hip, hop, hip, hop."
+   ],
+   "tts": [
+    "E a palavra rip róp?",
+    "A versão mais conhecida envolve Kíth Káu-bói, emecê do Grândméster Flésh end dê Fiúrios Fáiv.",
+    "Numa festa, ele zoava um amigo que tinha se alistado no exército, imitando no microfone o ritmo de soldados marchando: hip, hop, hip, hop."
+   ],
+   "titulo": "HIP · HOP · HIP · HOP",
+   "imgs": [
+    "rv_sabia_004/c04_botas",
+    "rv_sabia_004/c03_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O público curtiu, e a cadência virou um jeito de puxar a resposta da plateia.",
+    "No começo, parte do público da disco chamava aquela turma de hip hoppers quase como provocação.",
+    "Depois, a palavra passou a nomear a cultura inteira: o DJ, o MC, a dança e o grafite."
+   ],
+   "tts": [
+    "O público curtiu, e a cadência virou um jeito de puxar a resposta da plateia.",
+    "No começo, parte do público da dísco chamava aquela turma de rip róppers quase como provocação.",
+    "Depois, a palavra passou a nomear a cultura inteira: o di-djêi, o emecê, a dança e o grafite."
+   ],
+   "titulo": "DE PROVOCAÇÃO A NOME DE CULTURA",
+   "imgs": [
+    "rv_sabia_004/c06_ondas",
+    "rv_sabia_004/c05_dicionario"
+   ]
+  },
+  {
+   "capitulo": "DJ",
+   "fala": [
+    "DJ é mais antigo que o hip-hop.",
+    "Vem de disc jockey, algo como o jóquei dos discos.",
+    "O termo é atribuído ao comentarista de rádio americano Walter Winchell, que em 1935 usou a expressão para descrever o radialista Martin Block, que tocava discos no ar em Nova York."
+   ],
+   "tts": [
+    "di-djêi é mais antigo que o rip róp.",
+    "Vem de dísk djóquei, algo como o jóquei dos discos.",
+    "O termo é atribuído ao comentarista de rádio americano Uálter Uínchel, que em 1935 usou a expressão para descrever o radialista Mártin Blók, que tocava discos no ar em Nova York."
+   ],
+   "titulo": "1935 · DISC JOCKEY",
+   "imgs": [
+    "rv_sabia_001/c08_cena",
+    "rv_sabia_007/c02_microfone"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A primeira vez que a expressão apareceu impressa foi em 1941, na revista Variety.",
+    "Pouco mais de três décadas depois, nas festas do Bronx, o DJ deixou de só tocar discos e passou a transformá-los."
+   ],
+   "tts": [
+    "A primeira vez que a expressão apareceu impressa foi em 1941, na revista Varáieti.",
+    "Pouco mais de três décadas depois, nas festas do Bronx, o di-djêi deixou de só tocar discos e passou a transformá-los."
+   ],
+   "titulo": "VARIETY · 1941",
+   "imgs": [
+    "rv_sabia_001/c07_compacto"
+   ]
+  },
+  {
+   "capitulo": "Grafite",
+   "fala": [
+    "Grafite vem do italiano graffito, que quer dizer um rabisco ou um arranhão, do verbo graffiare, arranhar.",
+    "A palavra entrou no inglês em 1851 para falar das inscrições encontradas nas paredes das ruínas de Pompeia.",
+    "A raiz mais antiga é o grego graphein, escrever."
+   ],
+   "tts": [
+    "Grafite vem do italiano grafíto, que quer dizer um rabisco ou um arranhão, do verbo grafiáre, arranhar.",
+    "A palavra entrou no inglês em 1851 para falar das inscrições encontradas nas paredes das ruínas de Pompeia.",
+    "A raiz mais antiga é o grego grafêin, escrever."
+   ],
+   "titulo": "DO ITALIANO · ARRANHAR",
+   "imgs": [
+    "KIT:voce_sabia/olho"
+   ]
+  },
+  {
+   "capitulo": "Scratch",
+   "fala": [
+    "E o scratch, o arranhado do disco?",
+    "Em 1975, no Bronx, um garoto chamado Theodore Livingston ouvia discos no quarto com o volume no máximo.",
+    "A mãe entrou para mandar abaixar, e ele segurou o disco com a mão, mexendo para frente e para trás."
+   ],
+   "tts": [
+    "E o scrétch, o arranhado do dísco?",
+    "Em 1975, no Bronx, um garoto chamado Tíodor Líving-ston ouvia discos no quarto com o volume no máximo.",
+    "A mãe entrou para mandar abaixar, e ele segurou o dísco com a mão, mexendo para frente e para trás."
+   ],
+   "titulo": "O QUARTO DE THEODORE",
+   "imgs": [
+    "rv_sabia_007/c04_cena",
+    "KIT:voce_sabia/raio"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Ele gostou do som e transformou aquilo em técnica.",
+    "Em 1977, já como Grand Wizzard Theodore, começou a apresentar o scratch nas festas.",
+    "Scratch, em inglês, quer dizer arranhar."
+   ],
+   "tts": [
+    "Ele gostou do som e transformou aquilo em técnica.",
+    "Em 1977, já como Grând Uízard Tíodor, começou a apresentar o scrétch nas festas.",
+    "Scratch, em inglês, quer dizer arranhar."
+   ],
+   "titulo": "GRAND WIZZARD THEODORE",
+   "imgs": [
+    "rv_sabia_004/c01_cena",
+    "rv_sabia_007/c04_cena"
+   ]
+  },
+  {
+   "capitulo": "Duas palavras, um arranhão",
+   "fala": [
+    "Repara no detalhe: grafite vem do italiano para arranhar, e scratch é arranhar em inglês.",
+    "Dois elementos do hip-hop, um na parede e outro no disco, carregam no nome o mesmo gesto."
+   ],
+   "tts": [
+    "Repara no detalhe: grafite vem do italiano para arranhar, e scrétch é arranhar em inglês.",
+    "Dois elementos do rip róp, um na parede e outro no dísco, carregam no nome o mesmo gesto."
+   ],
+   "titulo": "GRAFITE = SCRATCH?",
+   "imgs": [
+    "KIT:voce_sabia/circulo",
+    "rv_sabia_001/c03_dicionario"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E você, qual dessas origens não conhecia?",
+    "Tem alguma outra palavra do hip-hop que você quer que a gente explique?",
+    "Escreve aqui nos comentários."
+   ],
+   "tts": [
+    "E você, qual dessas origens não conhecia?",
+    "Tem alguma outra palavra do rip róp que você quer que a gente explique?",
+    "Escreve aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_sabia_007/c02_microfone",
+    "KIT:voce_sabia/interrogacao"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Rap: Online Etymology Dictionary; Merriam-Webster; Billboard Brasil (2026); XXL",
+  "MC: Britannica; Merriam-Webster; NPR",
+  "Hip-hop: Britannica; Dictionary.com; The Concise Guide to Hip-Hop Music (Macmillan); AllHipHop",
+  "DJ: Wikipedia (Martin Block; History of radio disc jockeys); Wonderopolis; WDIY",
+  "Grafite: Online Etymology Dictionary; Britannica Kids; Encyclopedia.com",
+  "Scratch: KEXP (2023); NPR/WUSF (2023); Wikipedia (Grand Wizzard Theodore)"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "RAP NÃO QUER",
+   "DIZER RITMO",
+   "E POESIA"
+  ],
+  "img": "rv_sabia_001/c03_dicionario"
+ }
+}

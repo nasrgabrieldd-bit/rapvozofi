@@ -1,0 +1,138 @@
+{
+ "id": "rv_quebrada_012",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "Um rapper doou 1 milhão de dólares para escolas",
+ "cenas": [
+  {
+   "fala": [
+    "Um rapper independente doou um milhão de dólares para as escolas públicas da cidade onde cresceu."
+   ],
+   "tts": [
+    "Um répper independente doou um milhão de dólares para as escolas públicas da cidade onde cresceu."
+   ],
+   "titulo": "UM MILHÃO PARA AS ESCOLAS",
+   "imgs": [
+    "rv_quebrada_012/c03_cheque"
+   ]
+  },
+  {
+   "fala": [
+    "É Chance the Rapper, de Chicago, nos Estados Unidos."
+   ],
+   "tts": [
+    "É Chance de Répper, de Chicágo, nos Estados Unidos."
+   ],
+   "titulo": "CHANCE THE RAPPER",
+   "imgs": [
+    "rv_quebrada_012/c02_chance"
+   ]
+  },
+  {
+   "fala": [
+    "Chance ficou famoso sem assinar com grande gravadora, liberando as músicas de graça na internet."
+   ],
+   "tts": [
+    "Chance ficou famoso sem assinar com grande gravadora, liberando as músicas de graça na internet."
+   ],
+   "titulo": "SEM GRAVADORA",
+   "imgs": [
+    "rv_quebrada_012/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2017, o disco Coloring Book virou o primeiro álbum lançado só em streaming a ganhar um Grammy, o de Melhor Álbum de Rap."
+   ],
+   "tts": [
+    "Em 2017, o dísco Coloring Book virou o primeiro álbum lançado só em streaming a ganhar um Grémis, o de Melhor Álbum de Rép."
+   ],
+   "titulo": "GRAMMY COM STREAMING",
+   "imgs": [
+    "rv_quebrada_012/c02_chance",
+    "rv_quebrada_012/c06_mapa"
+   ]
+  },
+  {
+   "fala": [
+    "Naquele ano, as escolas públicas de Chicago enfrentavam falta de verba.",
+    "Chance se reuniu com o governo do estado para cobrar uma solução."
+   ],
+   "tts": [
+    "Naquele ano, as escolas públicas de Chicágo enfrentavam falta de verba.",
+    "Chance se reuniu com o governo do estado para cobrar uma solução."
+   ],
+   "titulo": "A CRISE DAS ESCOLAS",
+   "imgs": [
+    "rv_quebrada_012/c04_mochila"
+   ]
+  },
+  {
+   "fala": [
+    "Em março de 2017, ele anunciou a doação de um milhão de dólares para as escolas públicas de Chicago."
+   ],
+   "tts": [
+    "Em março de 2017, ele anunciou a doação de um milhão de dólares para as escolas públicas de Chicágo."
+   ],
+   "titulo": "O CHEQUE",
+   "imgs": [
+    "rv_quebrada_012/c03_cheque"
+   ]
+  },
+  {
+   "fala": [
+    "A doação foi feita pela SocialWorks, organização criada por ele para apoiar jovens da cidade com arte, educação e liderança.",
+    "O anúncio foi feito numa escola de Chicago."
+   ],
+   "tts": [
+    "A doação foi feita pela SocialWorks, organização criada por ele para apoiar jovens da cidade com arte, educação e liderança.",
+    "O anúncio foi feito numa escola de Chicágo."
+   ],
+   "titulo": "SOCIALWORKS",
+   "imgs": [
+    "rv_quebrada_012/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ele também pediu que empresas e outras pessoas doassem, e o valor arrecadado cresceu nos meses seguintes."
+   ],
+   "tts": [
+    "Ele também pediu que empresas e outras pessoas doassem, e o valor arrecadado cresceu nos meses seguintes."
+   ],
+   "titulo": "CHAMOU OUTROS",
+   "imgs": [
+    "rv_quebrada_012/c05_cena",
+    "rv_quebrada_012/c06_mapa"
+   ]
+  },
+  {
+   "fala": [
+    "Parte do dinheiro foi para programas de arte e música nas escolas, a área que costuma ser cortada primeiro."
+   ],
+   "tts": [
+    "Parte do dinheiro foi para programas de arte e música nas escolas, a área que costuma ser cortada primeiro."
+   ],
+   "titulo": "ARTE NA ESCOLA",
+   "imgs": [
+    "rv_quebrada_012/c04_mochila",
+    "rv_quebrada_012/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E essa história começa assim:"
+   ],
+   "tts": [
+    "E essa história começa assim:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_quebrada_012/c03_cheque"
+   ]
+  }
+ ],
+ "post": "Chance the Rapper, de Chicago, ganhou o Grammy de Melhor Álbum de Rap em 2017 com Coloring Book, o primeiro disco só de streaming a vencer. Em março de 2017, doou US$ 1 milhão às escolas públicas de Chicago pela SocialWorks e incentivou outras doações, com foco em arte nas escolas.\nFontes: Chicago Tribune, NPR, GRAMMY.com.\n#chancetherapper #chicago #educacao #quebrada #socialworks #rapvoz"
+}

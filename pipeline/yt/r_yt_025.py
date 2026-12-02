@@ -1,0 +1,28 @@
+import sys; sys.path.insert(0,'/home/claude/rv/yt'); from mk_yt import VY
+G='rv_raiz_011/'; B='rv_quebrada_011/'; S='rv_sabia_003/'; Y='yt_025/'
+VY('yt_025','quebrada_que_transforma',[
+ (None,'18 DE NOVEMBRO DE 2026',[G+'c02',G+'c06'],'Dezoito de novembro de 2026. A Câmara Legislativa do Distrito Federal entrega a um rapper o título de Cidadão Benemérito de Brasília. Longe dali, em Mato Grosso do Sul, outro grupo de rap já tinha um estúdio próprio dentro de uma reserva indígena.'),
+ (None,'ALÉM DO EIXO',[G+'c06',S+'s3_02_recorte_mapa'],'Neste vídeo, a gente sai do eixo Rio–São Paulo e conta duas histórias do rap brasileiro: a de GOG, em Brasília, e a do Brô MC\'s, em Dourados.'),
+ ('Brasília','CAPITAL DO ROCK?',[Y+'y01',G+'c01'],'Nos anos 80, Brasília ficou conhecida como a capital do rock. Em entrevista à Alma Preta, GOG disse que recusa esse rótulo: para ele, a cidade também é do rap, do samba e do funk.'),
+ (None,'GENIVAL OLIVEIRA GONÇALVES',[G+'c02',G+'c03'],'GOG é o nome artístico de Genival Oliveira Gonçalves, nascido em Sobradinho, em 1965, e criado no Guará, duas regiões administrativas do Distrito Federal.'),
+ (None,'OS MAGRELLOS',[G+'c03',G+'c05'],'O primeiro grupo dele, Os Magrellos, foi o primeiro de rap a gravar um disco em Brasília. Em 1992, GOG lançou o primeiro álbum solo, Peso Pesado.'),
+ (None,'1994 · BRASÍLIA PERIFERIA',[G+'c06',G+'c04'],'Em 1994, ele escreveu Brasília Periferia, com uma ideia que atravessou o país: a de que a periferia é a mesma em qualquer lugar. Segundo o próprio GOG, a frase abriu diálogo com quebradas de todo o Brasil.'),
+ (None,'BRASIL COM P',[G+'c05',G+'c04'],'Outra música, Brasil com P, virou objeto de estudo: já foi analisada em trabalhos de linguística da Universidade de Brasília e debatida em provas, segundo o Correio da Manhã.'),
+ (None,'CASA GOG',[Y+'y01',G+'c01'],'No começo de 2025, GOG abriu um centro cultural no Guará Dois, com atividades de educação, esporte, arte e jornalismo para jovens e adultos.'),
+ (None,'O TÍTULO',[G+'c02',G+'c06'],'E em novembro de 2026, veio o título de Cidadão Benemérito de Brasília. Na véspera, a mesma honra foi dada, em homenagem póstuma, a Duckjay, fundador da Tribo da Periferia.'),
+ ('Dourados','3 DE SETEMBRO DE 1917',[Y+'y02',S+'s3_01_cena_aldeia'],'Agora, Mato Grosso do Sul. Em 3 de setembro de 1917, um decreto criou a Reserva Indígena de Dourados, com cerca de 3.500 hectares. Hoje, ali vivem mais de 13 mil pessoas, nas aldeias Jaguapiru e Bororó.'),
+ (None,'BRÔ MC\'S',[S+'s3_03_recorte_grupo',B+'c05'],'Foi nessas aldeias que nasceu, em 2009, o Brô MC\'s, apontado como o primeiro grupo de rap indígena do Brasil. São duas duplas de irmãos do povo Guarani Kaiowá.'),
+ (None,'RAP EM GUARANI',[S+'s3_04_recorte_caderno',B+'c04'],'Eles rimam em português e em guarani, sobre território, resistência e o dia a dia das comunidades. Cantar na língua materna faz parte da mensagem.'),
+ ('O palco','3 DE SETEMBRO DE 2022',[S+'s3_05_cena_palco',B+'c02'],'Em 3 de setembro de 2022, o grupo subiu ao Palco Sunset do Rock in Rio, a convite do rapper Xamã. Por coincidência, era o dia do aniversário de 105 anos da reserva.'),
+ ('O estúdio','UM ESTÚDIO NA RESERVA',[Y+'y03',B+'c03'],'Com apoio do Instituto Alok, o grupo construiu o que, segundo os próprios integrantes, é o primeiro estúdio de música numa reserva indígena do país. A obra enfrentou chuva fora de época e falta de luz e de água.'),
+ (None,'15 ANOS DE GRUPO',[B+'c03',B+'c04'],'A pré-inauguração fez parte da comemoração dos 15 anos do Brô MC\'s. A ideia é abrir o estúdio para jovens da aldeia e também para os rezadores tradicionais gravarem seus cantos.'),
+ ('Retomada','AGOSTO DE 2025',[B+'c05',B+'c01'],'Em agosto de 2025, saiu o primeiro álbum de estúdio, Retomada, em parceria com Alok, com cerca de noventa por cento das faixas em guarani kaiowá. O nome lembra as retomadas, ocupações de terras que os indígenas consideram ancestrais.'),
+ (None,'THE TOWN E ANITTA',[S+'s3_06_recorte_microfone',B+'c02'],'Em setembro de 2025, o grupo tocou no festival The Town, em São Paulo. E em 2026, participou do álbum EQUILIBRIVM II, de Anitta.'),
+ ('Dois mapas','LONGE DO EIXO',[G+'c06',B+'c06'],'Do Guará à aldeia Jaguapiru, GOG e o Brô MC\'s mostram que o rap brasileiro nunca coube num só mapa. Cada lugar escreveu a própria história com a própria voz.'),
+ (None,'E PRA VOCÊ?',[S+'s3_02_recorte_mapa',G+'c02'],'E na sua cidade, quem faz rap longe do eixo? Conta aqui nos comentários.'),
+],None,'Rap além do eixo: GOG em Brasília e Brô MC\'s em Dourados',
+'O rap que nasceu longe do eixo Rio–São Paulo',
+['GOG: Correio Braziliense; Correio da Manhã (CLDF, nov. 2026); Brasil de Fato; Alma Preta; Outras Palavras; Universidade de Brasília (TCC de Linguística)',
+ 'Reserva de Dourados: Revista Fronteiras (UFGD); Campo Grande News; IHU Unisinos',
+ 'Brô MC\'s: National Geographic Brasil; Campo Grande News; Goethe-Institut; Correio Braziliense; Billboard Brasil; Midiamax; La Jornada'],
+extra={'mini':{'linhas':['O RAP QUE','NASCEU LONGE','DO EIXO'],'img':'rv_raiz_011/c06_mapa'}})

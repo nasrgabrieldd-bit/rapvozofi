@@ -1,0 +1,129 @@
+{
+ "id": "rv_sabia_002",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": true,
+ "titulo_video": "A dança do Bronx que ganhou ouro olímpico (LOOP)",
+ "cenas": [
+  {
+   "fala": [
+    "A dança que nasceu nas festas de rua do Bronx ganhou medalha de ouro olímpica."
+   ],
+   "tts": [
+    "A dança que nasceu nas festas de rua do Bronx ganhou medalha de ouro olímpica."
+   ],
+   "titulo": "A DANÇA DO BRONX GANHOU OURO OLÍMPICO",
+   "imgs": [
+    "rv_sabia_002/s2_01_cena_praca",
+    "rv_sabia_002/s2_04_recorte_medalha"
+   ]
+  },
+  {
+   "fala": [
+    "Foi em Paris, em 2024.",
+    "O breaking estreou nos Jogos, e as batalhas aconteceram na Place de la Concorde, uma das praças mais famosas da cidade."
+   ],
+   "tts": [
+    "Foi em Paris, em 2024.",
+    "O brêiquin estreou nos Jogos, e as batalhas aconteceram na Plás de la Concórd, uma das praças mais famosas da cidade."
+   ],
+   "titulo": "PARIS 2024 · PLACE DE LA CONCORDE",
+   "imgs": [
+    "rv_sabia_002/s2_01_cena_praca"
+   ]
+  },
+  {
+   "fala": [
+    "No dia 9 de agosto, a japonesa Ami Yuasa, a B-Girl Ami, venceu a lituana Nicka, de dezessete anos, na final feminina."
+   ],
+   "tts": [
+    "No dia 9 de agosto, a japonesa Ami Yuasa, a bi-gârl Ami, venceu a lituana Nicka, de dezessete anos, na final feminina."
+   ],
+   "titulo": "9 DE AGOSTO · B-GIRL AMI",
+   "imgs": [
+    "rv_sabia_002/s2_02_recorte_bgirl"
+   ]
+  },
+  {
+   "fala": [
+    "Com isso, Ami se tornou a primeira campeã olímpica da história do breaking."
+   ],
+   "tts": [
+    "Com isso, Ami se tornou a primeira campeã olímpica da história do brêiquin."
+   ],
+   "titulo": "1ª CAMPEÃ OLÍMPICA",
+   "imgs": [
+    "rv_sabia_002/s2_02_recorte_bgirl",
+    "rv_sabia_002/s2_04_recorte_medalha"
+   ]
+  },
+  {
+   "fala": [
+    "No dia seguinte foi a vez dos homens.",
+    "O canadense Philip Kim, o B-Boy Phil Wizard, venceu o francês Dany Dann por três a zero, com a torcida da casa apoiando o rival."
+   ],
+   "tts": [
+    "No dia seguinte foi a vez dos homens.",
+    "O canadense Fílip Kim, o bi-bói Fil Uízard, venceu o francês Dâni Dan por três a zero, com a torcida da casa apoiando o rival."
+   ],
+   "titulo": "10 DE AGOSTO · PHIL WIZARD 3 × 0",
+   "imgs": [
+    "rv_sabia_002/s2_03_recorte_bboy"
+   ]
+  },
+  {
+   "fala": [
+    "O bronze masculino ficou com o americano Victor Montalvo, o B-Boy Victor."
+   ],
+   "tts": [
+    "O bronze masculino ficou com o americano Víctor Montalvo, o bi-bói Victor."
+   ],
+   "titulo": "BRONZE: B-BOY VICTOR",
+   "imgs": [
+    "KIT:voce_sabia/estrela"
+   ]
+  },
+  {
+   "fala": [
+    "Só que o breaking não está no programa de Los Angeles 2028.",
+    "Então, por enquanto, Ami e Phil Wizard seguem como os únicos campeões olímpicos da modalidade."
+   ],
+   "tts": [
+    "Só que o brêiquin não está no programa de Los Ândjeles 2028.",
+    "Então, por enquanto, Ami e Fil Uízard seguem como os únicos campeões olímpicos da modalidade."
+   ],
+   "titulo": "FORA DE LOS ANGELES 2028",
+   "imgs": [
+    "rv_sabia_002/s2_02_recorte_bgirl",
+    "rv_sabia_002/s2_03_recorte_bboy"
+   ]
+  },
+  {
+   "fala": [
+    "Pensa no caminho: cinquenta anos antes, era só a garotada do bairro inventando passo novo no chão, em roda, ao som de toca-discos, nas festas de quarteirão."
+   ],
+   "tts": [
+    "Pensa no caminho: cinquenta anos antes, era só a garotada do bairro inventando passo novo no chão, em roda, ao som de toca-discos, nas festas de quarteirão."
+   ],
+   "titulo": "50 ANOS ANTES…",
+   "imgs": [
+    "rv_sabia_002/s2_05_cena_festa_bronx",
+    "rv_sabia_002/s2_06_recorte_papelao"
+   ]
+  },
+  {
+   "fala": [
+    "E é por isso que essa história sempre começa assim:"
+   ],
+   "tts": [
+    "E é por isso que essa história sempre começa assim:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_sabia_002/s2_01_cena_praca",
+    "rv_sabia_002/s2_04_recorte_medalha"
+   ]
+  }
+ ],
+ "post": "Paris 2024: o breaking, dança que nasceu no Bronx, estreou nos Jogos Olímpicos. B-Girl Ami (Japão) e B-Boy Phil Wizard (Canadá) foram os primeiros campeões.\nFontes: Olympics.com, NBC Olympics, World DanceSport, Comitê Olímpico do Canadá, theScore.\n#breaking #bboy #bgirl #hiphop #olimpiadas #rapvoz"
+}

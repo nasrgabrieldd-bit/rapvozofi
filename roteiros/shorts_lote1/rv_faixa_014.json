@@ -1,0 +1,134 @@
+{
+ "id": "rv_faixa_014",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um rap sobre sair do nada e chegar lá",
+ "cenas": [
+  {
+   "fala": [
+    "Um dos raps mais famosos da história conta a virada de um garoto do Brooklyn."
+   ],
+   "tts": [
+    "Um dos raps mais famosos da história conta a virada de um garoto do Brúclin."
+   ],
+   "titulo": "DO BROOKLYN AO TOPO",
+   "imgs": [
+    "rv_faixa_014/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "É Juicy, do Notorious B.I.G., primeiro single do disco Ready to Die, de 1994."
+   ],
+   "tts": [
+    "É Juicy, do Notorious B.I.G., primeiro single do dísco Ready to Die, de 1994."
+   ],
+   "titulo": "JUICY · 1994",
+   "imgs": [
+    "rv_faixa_014/c02_biggie"
+   ]
+  },
+  {
+   "fala": [
+    "Biggie, nascido Christopher Wallace, cresceu no bairro de Bedford-Stuyvesant, no Brooklyn, em Nova York, criado pela mãe."
+   ],
+   "tts": [
+    "Biggie, nascido Christopher Wallace, cresceu no bairro de Bedford-Stuyvesant, no Brúclin, em Nova York, criado pela mãe."
+   ],
+   "titulo": "BIGGIE",
+   "imgs": [
+    "rv_faixa_014/c02_biggie",
+    "rv_faixa_014/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Na letra, ele lembra quando era garoto e lia revistas de rap, sonhando em estar nelas um dia."
+   ],
+   "tts": [
+    "Na letra, ele lembra quando era garoto e lia revistas de rép, sonhando em estar nelas um dia."
+   ],
+   "titulo": "A REVISTA NA PAREDE",
+   "imgs": [
+    "rv_faixa_014/c03_revista"
+   ]
+  },
+  {
+   "fala": [
+    "A música passa pela infância difícil, pela falta de dinheiro e pela virada, quando o rap mudou a vida dele e da mãe."
+   ],
+   "tts": [
+    "A música passa pela infância difícil, pela falta de dinheiro e pela virada, quando o rép mudou a vida dele e da mãe."
+   ],
+   "titulo": "DA DIFICULDADE AO SUCESSO",
+   "imgs": [
+    "rv_faixa_014/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A base usa um sample de Juicy Fruit, sucesso do grupo Mtume, de 1983, o que deixa a faixa leve e dançante."
+   ],
+   "tts": [
+    "A base usa um sêmpou de Juicy Fruit, sucesso do grupo Mtume, de 1983, o que deixa a faixa leve e dançante."
+   ],
+   "titulo": "O SAMPLE",
+   "imgs": [
+    "rv_faixa_014/c05_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Logo no começo, Biggie dedica a música a quem duvidou dele, uma das aberturas mais lembradas do rap."
+   ],
+   "tts": [
+    "Logo no começo, Biggie dedica a música a quem duvidou dele, uma das aberturas mais lembradas do rép."
+   ],
+   "titulo": "UMA DEDICATÓRIA",
+   "imgs": [
+    "rv_faixa_014/c04_coroa"
+   ]
+  },
+  {
+   "fala": [
+    "Juicy entrou em várias listas de maiores músicas de rap de todos os tempos."
+   ],
+   "tts": [
+    "Juicy entrou em várias listas de maiores músicas de rép de todos os tempos."
+   ],
+   "titulo": "UM CLÁSSICO",
+   "imgs": [
+    "rv_faixa_014/c04_coroa",
+    "rv_faixa_014/c02_biggie"
+   ]
+  },
+  {
+   "fala": [
+    "Biggie morreu em 1997, com apenas 24 anos, mas a música segue tocando como trilha de quem está correndo atrás."
+   ],
+   "tts": [
+    "Biggie morreu em 1997, com apenas 24 anos, mas a música segue tocando como trilha de quem está correndo atrás."
+   ],
+   "titulo": "LEGADO",
+   "imgs": [
+    "rv_faixa_014/c01_cena",
+    "rv_faixa_014/c05_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Qual é a sua música preferida do Biggie?"
+   ],
+   "tts": [
+    "Qual é a sua música preferida do Biggie?"
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_faixa_014/c02_biggie"
+   ]
+  }
+ ],
+ "post": "Juicy (The Notorious B.I.G., 1994) é o primeiro single de Ready to Die. A letra narra a trajetória de Christopher Wallace, do Brooklyn, da infância difícil ao sucesso, e usa sample de Juicy Fruit (Mtume, 1983). Biggie morreu em 1997, aos 24 anos.\nFontes: Rolling Stone, Billboard, Britannica.\n#biggie #juicy #notoriousbig #readytodie #historiadorap #rapvoz"
+}

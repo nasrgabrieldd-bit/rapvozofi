@@ -1,0 +1,147 @@
+{
+ "id": "rv_faixa_013",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um rap virou grito de protesto nas ruas",
+ "cenas": [
+  {
+   "fala": [
+    "Uma música de rap virou grito de protesto nas ruas dos Estados Unidos."
+   ],
+   "tts": [
+    "Uma música de rép virou grito de protesto nas ruas dos Estados Unidos."
+   ],
+   "titulo": "UM RAP QUE VIROU GRITO",
+   "imgs": [
+    "rv_faixa_013/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "É Alright, de Kendrick Lamar, do disco To Pimp a Butterfly, lançado em março de 2015."
+   ],
+   "tts": [
+    "É Alright, de Kéndrick Lamár, do dísco To Pimp a Butterfly, lançado em março de 2015."
+   ],
+   "titulo": "ALRIGHT · 2015",
+   "imgs": [
+    "rv_faixa_013/c02_kendrick"
+   ]
+  },
+  {
+   "fala": [
+    "Kendrick é de Compton, na Califórnia, e já era um dos nomes mais respeitados do rap quando lançou esse disco."
+   ],
+   "tts": [
+    "Kendrick é de Cómpton, na Califórnia, e já era um dos nomes mais respeitados do rép quando lançou esse dísco."
+   ],
+   "titulo": "DE COMPTON",
+   "imgs": [
+    "rv_faixa_013/c02_kendrick",
+    "rv_faixa_013/c04_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "To Pimp a Butterfly misturou rap com jazz, funk e soul, e entrou em muitas listas de melhores álbuns da década."
+   ],
+   "tts": [
+    "To Pimp a Butterfly misturou rép com jazz, funk e sôul, e entrou em muitas listas de melhores álbuns da década."
+   ],
+   "titulo": "O DISCO",
+   "imgs": [
+    "rv_faixa_013/c04_vinil",
+    "rv_faixa_013/c06_sax"
+   ]
+  },
+  {
+   "fala": [
+    "A batida foi produzida por Pharrell Williams e Sounwave, com influência de jazz, sax e muitos instrumentos tocados ao vivo."
+   ],
+   "tts": [
+    "A batida foi produzida por Pharrell Williams e Sounwave, com influência de jazz, sax e muitos instrumentos tocados ao vivo."
+   ],
+   "titulo": "PRODUÇÃO",
+   "imgs": [
+    "rv_faixa_013/c06_sax"
+   ]
+  },
+  {
+   "fala": [
+    "A letra fala de violência, tentação e medo, mas o refrão repete uma promessa simples: a gente vai ficar bem."
+   ],
+   "tts": [
+    "A letra fala de violência, tentação e medo, mas o refrão repete uma promessa simples: a gente vai ficar bem."
+   ],
+   "titulo": "A MENSAGEM",
+   "imgs": [
+    "rv_faixa_013/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2015, manifestantes de movimentos contra o racismo e a violência policial começaram a cantar o refrão nas ruas."
+   ],
+   "tts": [
+    "Em 2015, manifestantes de movimentos contra o racismo e a violência policial começaram a cantar o refrão nas ruas."
+   ],
+   "titulo": "NAS PASSEATAS",
+   "imgs": [
+    "rv_faixa_013/c03_cena",
+    "rv_faixa_013/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No clipe, Kendrick aparece flutuando pelas ruas de Los Angeles e em cima de um poste, numa imagem que ficou famosa."
+   ],
+   "tts": [
+    "No clipe, Kendrick aparece flutuando pelas ruas de Los Ândjeles e em cima de um poste, numa imagem que ficou famosa."
+   ],
+   "titulo": "O CLIPE",
+   "imgs": [
+    "rv_faixa_013/c05_poste"
+   ]
+  },
+  {
+   "fala": [
+    "No Grammy de 2016, Alright venceu Melhor Performance de Rap e Melhor Canção de Rap."
+   ],
+   "tts": [
+    "No Grémis de 2016, Alright venceu Melhor Performance de Rép e Melhor Canção de Rép."
+   ],
+   "titulo": "GRAMMY · 2016",
+   "imgs": [
+    "rv_faixa_013/c04_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Até hoje, a música é lembrada como um dos hinos de protesto mais marcantes deste século."
+   ],
+   "tts": [
+    "Até hoje, a música é lembrada como um dos hinos de protesto mais marcantes deste século."
+   ],
+   "titulo": "UM HINO",
+   "imgs": [
+    "rv_faixa_013/c02_kendrick",
+    "rv_faixa_013/c06_sax"
+   ]
+  },
+  {
+   "fala": [
+    "Para você, qual música virou hino da sua geração?"
+   ],
+   "tts": [
+    "Para você, qual música virou hino da sua geração?"
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_faixa_013/c04_vinil"
+   ]
+  }
+ ],
+ "post": "Alright, de Kendrick Lamar (To Pimp a Butterfly, 2015), foi produzida por Pharrell Williams e Sounwave. O refrão passou a ser cantado em manifestações contra o racismo e a violência policial nos EUA. Venceu Melhor Performance de Rap e Melhor Canção de Rap no Grammy de 2016.\nFontes: GRAMMY.com, Rolling Stone, NPR, Billboard.\n#kendricklamar #alright #topimpabutterfly #hiphop #historiadorap #rapvoz"
+}

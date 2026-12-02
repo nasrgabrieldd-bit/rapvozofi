@@ -1,0 +1,125 @@
+{
+ "id": "rv_bronx_015",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O programa que levou o rap pra TV em 1988",
+ "cenas": [
+  {
+   "fala": [
+    "Em 1988, um programa levou o rap para as salas de casa nos Estados Unidos."
+   ],
+   "tts": [
+    "Em 1988, um programa levou o rép para as salas de casa nos Estados Unidos."
+   ],
+   "titulo": "O RAP CHEGOU NA TV",
+   "imgs": [
+    "rv_bronx_015/c01_tv"
+   ]
+  },
+  {
+   "fala": [
+    "É o Yo!",
+    "MTV Raps, que estreou na MTV americana em 6 de agosto de 1988."
+   ],
+   "tts": [
+    "É o Yo!",
+    "eme tê vê Raps, que estreou na eme tê vê americana em 6 de agosto de 1988."
+   ],
+   "titulo": "YO! MTV RAPS",
+   "imgs": [
+    "rv_bronx_015/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Até então, quase não havia espaço para videoclipes de rap na emissora."
+   ],
+   "tts": [
+    "Até então, quase não havia espaço para videoclipes de rép na emissora."
+   ],
+   "titulo": "ANTES DISSO",
+   "imgs": [
+    "rv_bronx_015/c03_controle"
+   ]
+  },
+  {
+   "fala": [
+    "O primeiro episódio teve o Run-DMC como apresentador e a participação de DJ Jazzy Jeff e The Fresh Prince."
+   ],
+   "tts": [
+    "O primeiro episódio teve o Rân di-em-cí como apresentador e a participação de di-djêi Djézi Djéf e De Fréch Prínss."
+   ],
+   "titulo": "O PILOTO",
+   "imgs": [
+    "rv_bronx_015/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O apresentador oficial foi Fab 5 Freddy, artista e cineasta que já tinha aparecido no filme Wild Style.",
+    "Ele levava as câmeras até os bairros dos rappers e entrevistou nomes como N.W.A e Tupac."
+   ],
+   "tts": [
+    "O apresentador oficial foi Féb Fáiv Frédi, artista e cineasta que já tinha aparecido no filme Uáild Stáil.",
+    "Ele levava as câmeras até os bairros dos répers e entrevistou nomes como éne dâbliu êi e Túpac."
+   ],
+   "titulo": "FAB 5 FREDDY",
+   "imgs": [
+    "rv_bronx_015/c04_cena",
+    "rv_bronx_015/c01_tv"
+   ]
+  },
+  {
+   "fala": [
+    "A audiência foi tão alta que, em 1989, a MTV criou uma versão diária, apresentada por Ed Lover e Doctor Dré."
+   ],
+   "tts": [
+    "A audiência foi tão alta que, em 1989, a eme tê vê criou uma versão diária, apresentada por Éd Lâver e Dóctor Drê."
+   ],
+   "titulo": "A AUDIÊNCIA",
+   "imgs": [
+    "rv_bronx_015/c06_antena"
+   ]
+  },
+  {
+   "fala": [
+    "Muita gente sem TV a cabo pedia para alguém gravar o programa em fita para assistir depois."
+   ],
+   "tts": [
+    "Muita gente sem TV a cabo pedia para alguém gravar o programa em fita para assistir depois."
+   ],
+   "titulo": "A FITA VHS",
+   "imgs": [
+    "rv_bronx_015/c05_vhs"
+   ]
+  },
+  {
+   "fala": [
+    "O programa ficou no ar até agosto de 1995 e ajudou a transformar o rap num dos gêneros mais ouvidos do mundo."
+   ],
+   "tts": [
+    "O programa ficou no ar até agosto de 1995 e ajudou a transformar o rép num dos gêneros mais ouvidos do mundo."
+   ],
+   "titulo": "ATÉ 1995",
+   "imgs": [
+    "rv_bronx_015/c02_cena",
+    "rv_bronx_015/c05_vhs"
+   ]
+  },
+  {
+   "fala": [
+    "Qual programa de rap você assistia na TV?"
+   ],
+   "tts": [
+    "Qual programa de rép você assistia na TV?"
+   ],
+   "titulo": "VOCÊ LEMBRA?",
+   "imgs": [
+    "rv_bronx_015/c01_tv"
+   ]
+  }
+ ],
+ "post": "Yo! MTV Raps estreou na MTV dos EUA em 6/08/1988 (piloto com Run-DMC, DJ Jazzy Jeff e The Fresh Prince), apresentado por Fab 5 Freddy. Em 1989 ganhou versão diária com Ed Lover e Doctor Dré, e ficou no ar até agosto de 1995. Antes, houve uma versão na MTV Europa, desde 1987.\nFontes: NPR (2023), TV Guide, XXL, The Boombox.\n#yomtvraps #mtv #fab5freddy #hiphop #bronx #rapvoz"
+}

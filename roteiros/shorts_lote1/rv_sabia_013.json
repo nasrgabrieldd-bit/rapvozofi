@@ -1,0 +1,138 @@
+{
+ "id": "rv_sabia_013",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "O 1º rapper a receber essa honra nos EUA",
+ "cenas": [
+  {
+   "fala": [
+    "Em 2017, um rapper recebeu uma das maiores honras culturais dos Estados Unidos pela primeira vez."
+   ],
+   "tts": [
+    "Em 2017, um répper recebeu uma das maiores honras culturais dos Estados Unidos pela primeira vez."
+   ],
+   "titulo": "UMA HONRA INÉDITA",
+   "imgs": [
+    "rv_sabia_013/c03_medalha"
+   ]
+  },
+  {
+   "fala": [
+    "É LL Cool J, do Queens, em Nova York.",
+    "O nome vem de Ladies Love Cool James."
+   ],
+   "tts": [
+    "É Éle Éle Kúl Djêi, do Cuíns, em Nova York.",
+    "O nome vem de Ladies Love Cool James."
+   ],
+   "titulo": "LL COOL J",
+   "imgs": [
+    "rv_sabia_013/c01_ll"
+   ]
+  },
+  {
+   "fala": [
+    "Ainda adolescente, ele lançou o primeiro disco, Radio, em 1985, pela Def Jam, a gravadora que estava nascendo."
+   ],
+   "tts": [
+    "Ainda adolescente, ele lançou o primeiro dísco, Radio, em 1985, pela Def Jam, a gravadora que estava nascendo."
+   ],
+   "titulo": "O RÁDIO DE 1985",
+   "imgs": [
+    "rv_sabia_013/c04_boombox"
+   ]
+  },
+  {
+   "fala": [
+    "Em dezembro de 2017, ele recebeu o Kennedy Center Honors, homenagem anual a artistas que marcaram a cultura americana.",
+    "A cerimônia acontece em Washington e é transmitida pela TV."
+   ],
+   "tts": [
+    "Em dezembro de 2017, ele recebeu o Kennedy Center Honors, homenagem anual a artistas que marcaram a cultura americana.",
+    "A cerimônia acontece em Washington e é transmitida pela TV."
+   ],
+   "titulo": "KENNEDY CENTER HONORS",
+   "imgs": [
+    "rv_sabia_013/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Foi a primeira vez que um rapper recebeu essa homenagem, ao lado de nomes como Lionel Richie e Gloria Estefan."
+   ],
+   "tts": [
+    "Foi a primeira vez que um répper recebeu essa homenagem, ao lado de nomes como Lionel Richie e Gloria Estefan."
+   ],
+   "titulo": "O PRIMEIRO RAPPER",
+   "imgs": [
+    "rv_sabia_013/c03_medalha",
+    "rv_sabia_013/c06_estrela"
+   ]
+  },
+  {
+   "fala": [
+    "A cerimônia é de gala, com plateia de terno e gravata, e celebra a carreira inteira do homenageado."
+   ],
+   "tts": [
+    "A cerimônia é de gala, com plateia de terno e gravata, e celebra a carreira inteira do homenageado."
+   ],
+   "titulo": "DE TERNO E GRAVATA",
+   "imgs": [
+    "rv_sabia_013/c05_gravata"
+   ]
+  },
+  {
+   "fala": [
+    "Além do rap, LL Cool J fez carreira como ator, em filmes e séries, e apresentou várias edições do Grammy."
+   ],
+   "tts": [
+    "Além do rép, Éle Éle Kúl Djêi fez carreira como ator, em filmes e séries, e apresentou várias edições do Grémis."
+   ],
+   "titulo": "ATOR E APRESENTADOR",
+   "imgs": [
+    "rv_sabia_013/c01_ll",
+    "rv_sabia_013/c05_gravata"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2021, ele também entrou para o Hall da Fama do Rock."
+   ],
+   "tts": [
+    "Em 2021, ele também entrou para o Ról da Fama do Róck."
+   ],
+   "titulo": "HALL DA FAMA",
+   "imgs": [
+    "rv_sabia_013/c06_estrela"
+   ]
+  },
+  {
+   "fala": [
+    "Sua trajetória mostra o rap saindo das festas de bairro para os palcos mais formais do país."
+   ],
+   "tts": [
+    "Sua trajetória mostra o rép saindo das festas de bairro para os palcos mais formais do país."
+   ],
+   "titulo": "PIONEIRO",
+   "imgs": [
+    "rv_sabia_013/c04_boombox",
+    "rv_sabia_013/c03_medalha"
+   ]
+  },
+  {
+   "fala": [
+    "E essa história começa com uma pergunta:"
+   ],
+   "tts": [
+    "E essa história começa com uma pergunta:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_sabia_013/c03_medalha"
+   ]
+  }
+ ],
+ "post": "LL Cool J (Ladies Love Cool James), do Queens, lançou Radio (1985) pela Def Jam. Em dezembro de 2017, foi o primeiro rapper a receber o Kennedy Center Honors, na mesma turma de Lionel Richie e Gloria Estefan. Entrou no Rock & Roll Hall of Fame em 2021.\nFontes: Kennedy Center, Rolling Stone, Rock & Roll Hall of Fame.\n#llcoolj #kennedycenter #hiphop #defjam #vocesabia #rapvoz"
+}

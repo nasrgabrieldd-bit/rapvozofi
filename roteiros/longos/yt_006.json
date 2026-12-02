@@ -1,0 +1,256 @@
+{
+ "id": "yt_006",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "titulo_video": "Sabotage: o rapper do Canão que entrou no cinema com O Invasor e Carandiru",
+ "gancho": "O rapper que reescreveu as falas de um filme",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Um rapper da zona sul de São Paulo foi chamado para dar voz verdadeira a um personagem de cinema.",
+    "O filme ganhou prêmio em Sundance, nos Estados Unidos.",
+    "E o rapper virou ator."
+   ],
+   "tts": [
+    "Um répper da zona sul de São Paulo foi chamado para dar voz verdadeira a um personagem de cinema.",
+    "O filme ganhou prêmio em Sândens, nos Estados Unidos.",
+    "E o répper virou ator."
+   ],
+   "titulo": "UM RAPPER NO ROTEIRO",
+   "imgs": [
+    "rv_raiz_010/c03_claquete"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Neste vídeo, a gente conta a história de Sabotage, do disco Rap é Compromisso aos filmes O Invasor e Carandiru, e o que ficou depois dele."
+   ],
+   "tts": [
+    "Neste vídeo, a gente conta a história de Sabotáge, do dísco Rép é Compromisso aos filmes O Invasor e Carandirú, e o que ficou depois dele."
+   ],
+   "titulo": "SABOTAGE",
+   "imgs": [
+    "rv_raiz_010/c01_sabotage",
+    "rv_raiz_010/c06_microfone"
+   ]
+  },
+  {
+   "capitulo": "O Canão",
+   "fala": [
+    "Sabotage era Mauro Mateus dos Santos, nascido em 3 de abril de 1973, em São Paulo.",
+    "Caçula de três irmãos, foi criado pela mãe na Favela do Canão, no bairro do Brooklin, uma comunidade que nem existe mais."
+   ],
+   "tts": [
+    "Sabotáge era Mauro Mateus dos Santos, nascido em 3 de abril de 1973, em São Paulo.",
+    "Caçula de três irmãos, foi criado pela mãe na Favela do Canão, no bairro do Brúclin, uma comunidade que nem existe mais."
+   ],
+   "titulo": "MAURO MATEUS DOS SANTOS",
+   "imgs": [
+    "rv_raiz_010/c02_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O Canão ficava ao lado de bairros de classe alta da zona sul.",
+    "Num depoimento, Sabotage lembrava de ver carros de luxo passando enquanto a favela passava necessidade.",
+    "Esse contraste aparece em muitas letras dele."
+   ],
+   "tts": [
+    "O Canão ficava ao lado de bairros de classe alta da zona sul.",
+    "Num depoimento, Sabotáge lembrava de ver carros de luxo passando enquanto a favela passava necessidade.",
+    "Esse contraste aparece em muitas letras dele."
+   ],
+   "titulo": "DO LADO DOS BAIRROS RICOS",
+   "imgs": [
+    "rv_raiz_010/c02_cena",
+    "rv_raiz_010/c05_cena"
+   ]
+  },
+  {
+   "capitulo": "O disco",
+   "fala": [
+    "O primeiro e único álbum que ele lançou em vida foi Rap é Compromisso, no fim de 2000, segundo a Câmara Municipal de São Paulo, pela gravadora Cosa Nostra, dos Racionais.",
+    "O disco virou um dos mais influentes do rap nacional."
+   ],
+   "tts": [
+    "O primeiro e único álbum que ele lançou em vida foi Rép é Compromisso, no fim de 2000, segundo a Câmara Municipal de São Paulo, pela gravadora Cósa Nóstra, dos Racionais.",
+    "O dísco virou um dos mais influentes do rép nacional."
+   ],
+   "titulo": "RAP É COMPROMISSO",
+   "imgs": [
+    "rv_raiz_010/c06_microfone",
+    "rv_raiz_010/c01_sabotage"
+   ]
+  },
+  {
+   "capitulo": "O cinema",
+   "fala": [
+    "Logo depois veio o cinema.",
+    "O diretor Beto Brant preparava O Invasor e precisava que o personagem Anísio, vivido por Paulo Miklos, dos Titãs, soasse verdadeiro."
+   ],
+   "tts": [
+    "Logo depois veio o cinema.",
+    "O diretor Béto Brânt preparava O Invasor e precisava que o personagem Anísio, vivido por Paulo Míklos, dos Titãs, soasse verdadeiro."
+   ],
+   "titulo": "O INVASOR",
+   "imgs": [
+    "rv_raiz_010/c03_claquete"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Beto Brant apresentou os dois, e Sabotage ajudou a reescrever as falas do personagem.",
+    "Ele também aparece no filme e assina a trilha sonora, ao lado de Paulo Miklos, Daniel Ganjaman, Rica Amabis e Tejo Damasceno."
+   ],
+   "tts": [
+    "Béto Brânt apresentou os dois, e Sabotáge ajudou a reescrever as falas do personagem.",
+    "Ele também aparece no filme e assina a trilha sonora, ao lado de Paulo Míklos, Daniel Gânjamã, Rica Amábis e Téjo Damasceno."
+   ],
+   "titulo": "REESCREVENDO AS FALAS",
+   "imgs": [
+    "rv_raiz_010/c03_claquete",
+    "rv_raiz_010/c04_rolo"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O Invasor estreou nos cinemas em abril de 2002.",
+    "A trilha venceu como melhor trilha sonora no Festival de Brasília, e o filme foi premiado no Festival de Sundance como melhor filme latino-americano."
+   ],
+   "tts": [
+    "O Invasor estreou nos cinemas em abril de 2002.",
+    "A trilha venceu como melhor trilha sonora no Festival de Brasília, e o filme foi premiado no Festival de Sândens como melhor filme latino-americano."
+   ],
+   "titulo": "DE BRASÍLIA A SUNDANCE",
+   "imgs": [
+    "rv_raiz_010/c04_rolo"
+   ]
+  },
+  {
+   "capitulo": "Carandiru",
+   "fala": [
+    "Depois, Sabotage atuou em Carandiru, de Hector Babenco, no papel de Fuinha.",
+    "O filme retratava a vida na antiga Casa de Detenção de São Paulo."
+   ],
+   "tts": [
+    "Depois, Sabotáge atuou em Carandirú, de Éctor Babenco, no papel de Fuinha.",
+    "O filme retratava a vida na antiga Casa de Detenção de São Paulo."
+   ],
+   "titulo": "O FUINHA",
+   "imgs": [
+    "rv_raiz_010/c05_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Sabotage não viu a estreia.",
+    "Foi assassinado em 24 de janeiro de 2003, em São Paulo, aos 29 anos, no momento em que o país começava a conhecer o trabalho dele."
+   ],
+   "tts": [
+    "Sabotáge não viu a estreia.",
+    "Foi assassinado em 24 de janeiro de 2003, em São Paulo, aos 29 anos, no momento em que o país começava a conhecer o trabalho dele."
+   ],
+   "titulo": "24 DE JANEIRO DE 2003",
+   "imgs": [
+    "rv_raiz_010/c01_sabotage",
+    "rv_raiz_010/c02_cena"
+   ]
+  },
+  {
+   "capitulo": "O que ficou",
+   "fala": [
+    "Em 2015, chegou aos cinemas o documentário Sabotage:",
+    "O Maestro do Canão, dirigido por Ivan 13P, com depoimentos de parceiros como Paulo Miklos e Hector Babenco."
+   ],
+   "tts": [
+    "Em 2015, chegou aos cinemas o documentário Sabotáge:",
+    "O Maestro do Canão, dirigido por Ivan Treze Pê, com depoimentos de parceiros como Paulo Míklos e Éctor Babenco."
+   ],
+   "titulo": "2015 · O MAESTRO DO CANÃO",
+   "imgs": [
+    "rv_raiz_010/c04_rolo"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em 2016, saiu um álbum póstumo com onze músicas inéditas.",
+    "As vozes tinham sido gravadas até a véspera da morte dele, e o disco foi finalizado por parceiros que trabalharam com ele em vida."
+   ],
+   "tts": [
+    "Em 2016, saiu um álbum póstumo com onze músicas inéditas.",
+    "As vozes tinham sido gravadas até a véspera da morte dele, e o dísco foi finalizado por parceiros que trabalharam com ele em vida."
+   ],
+   "titulo": "2016 · O DISCO PÓSTUMO",
+   "imgs": [
+    "rv_raiz_010/c06_microfone",
+    "rv_raiz_010/c05_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O apelido Maestro do Canão resume a ideia: um artista que saiu de uma favela que nem existe mais e deixou marca na música e no cinema brasileiro."
+   ],
+   "tts": [
+    "O apelido Maestro do Canão resume a ideia: um artista que saiu de uma favela que nem existe mais e deixou marca na música e no cinema brasileiro."
+   ],
+   "titulo": "O MAESTRO",
+   "imgs": [
+    "rv_raiz_010/c05_cena"
+   ]
+  },
+  {
+   "capitulo": "Compromisso",
+   "fala": [
+    "Um disco, dois filmes e uma carreira interrompida: em pouco tempo, Sabotage mostrou que o rap podia entrar no cinema sem perder a voz da quebrada."
+   ],
+   "tts": [
+    "Um dísco, dois filmes e uma carreira interrompida: em pouco tempo, Sabotáge mostrou que o rép podia entrar no cinema sem perder a voz da quebrada."
+   ],
+   "titulo": "DO CANÃO À TELA",
+   "imgs": [
+    "rv_raiz_010/c01_sabotage",
+    "rv_raiz_010/c03_claquete"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E pra você, qual é a música do Sabotage que não pode faltar?",
+    "Conta aqui nos comentários."
+   ],
+   "tts": [
+    "E pra você, qual é a música do Sabotáge que não pode faltar?",
+    "Conta aqui nos comentários."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_raiz_010/c06_microfone",
+    "rv_raiz_010/c04_rolo"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Biografia: Câmara Municipal de São Paulo (Apartes); Arpen-SP; Wikipedia",
+  "Rap é Compromisso e disco póstumo: Rolling Stone Brasil; Outras Palavras; Brasil de Fato",
+  "O Invasor e Carandiru: Rolling Stone Brasil; Omelete; IMDb (prêmios); Revista Contracampo (UFF)",
+  "O Maestro do Canão: Rolling Stone Brasil; AdoroCinema; Guia da Semana"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "O RAPPER QUE",
+   "REESCREVEU",
+   "UM FILME"
+  ],
+  "img": "rv_raiz_010/c03_claquete"
+ }
+}

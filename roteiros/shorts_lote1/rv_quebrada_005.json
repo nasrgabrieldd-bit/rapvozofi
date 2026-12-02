@@ -1,0 +1,146 @@
+{
+ "id": "rv_quebrada_005",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": true,
+ "titulo_video": "",
+ "gancho": "Uma pracinha de Barueri virou a maior batalha do Brasil",
+ "cenas": [
+  {
+   "fala": [
+    "Toda segunda-feira, uma pracinha de Barueri vira o palco de rima mais assistido do Brasil."
+   ],
+   "tts": [
+    "Toda segunda-feira, uma pracinha de Barueri vira o palco de rima mais assistido do Brasil."
+   ],
+   "titulo": "A MAIOR BATALHA DO BRASIL",
+   "imgs": [
+    "rv_quebrada_005/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "É a Batalha da Aldeia, criada em 2016 em Barueri, na Grande São Paulo.",
+    "Começou como tantas outras: uma roda de rima, gratuita, ao ar livre."
+   ],
+   "tts": [
+    "É a Batalha da Aldeia, criada em 2016 em Barueri, na Grande São Paulo.",
+    "Começou como tantas outras: uma roda de rima, gratuita, ao ar livre."
+   ],
+   "titulo": "BARUERI · DESDE 2016",
+   "imgs": [
+    "rv_quebrada_005/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A regra é a de sempre no freestyle.",
+    "Dois MCs, uma batida e poucos segundos para responder o adversário com rima de improviso."
+   ],
+   "tts": [
+    "A regra é a de sempre no frí stáil.",
+    "Dois emecês, uma batida e poucos segundos para responder o adversário com rima de improviso."
+   ],
+   "titulo": "SEM ENSAIO",
+   "imgs": [
+    "rv_quebrada_005/c03_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "No fim de cada rodada, quem escolhe o vencedor é a plateia, no grito.",
+    "Por isso, ninguém rima só para o adversário.",
+    "Rima para a praça inteira."
+   ],
+   "tts": [
+    "No fim de cada rodada, quem escolhe o vencedor é a plateia, no grito.",
+    "Por isso, ninguém rima só para o adversário.",
+    "Rima para a praça inteira."
+   ],
+   "titulo": "QUEM DECIDE É O PÚBLICO",
+   "imgs": [
+    "rv_quebrada_005/c01_cena",
+    "rv_quebrada_005/c03_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "O que mudou o jogo foi a internet.",
+    "As batalhas passaram a ser filmadas e transmitidas, e os vídeos ganharam milhões de visualizações."
+   ],
+   "tts": [
+    "O que mudou o jogo foi a internet.",
+    "As batalhas passaram a ser filmadas e transmitidas, e os vídeos ganharam milhões de visualizações."
+   ],
+   "titulo": "DA PRAÇA PARA O MUNDO",
+   "imgs": [
+    "rv_quebrada_005/c04_celular"
+   ]
+  },
+  {
+   "fala": [
+    "O canal da Batalha da Aldeia passou de 4 milhões de inscritos no YouTube, e hoje ela é apontada como a maior organização de batalhas da América Latina."
+   ],
+   "tts": [
+    "O canal da Batalha da Aldeia passou de 4 milhões de inscritos no Iutúbi, e hoje ela é apontada como a maior organização de batalhas da América Latina."
+   ],
+   "titulo": "MILHÕES DE INSCRITOS",
+   "imgs": [
+    "rv_quebrada_005/c04_celular",
+    "rv_quebrada_005/c06_caixa"
+   ]
+  },
+  {
+   "fala": [
+    "Mesmo assim, o coração continua sendo a praça.",
+    "Nas segundas mais cheias, a batalha reúne milhares de pessoas ao vivo."
+   ],
+   "tts": [
+    "Mesmo assim, o coração continua sendo a praça.",
+    "Nas segundas mais cheias, a batalha reúne milhares de pessoas ao vivo."
+   ],
+   "titulo": "MILHARES NA PRAÇA",
+   "imgs": [
+    "rv_quebrada_005/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Muitos MCs de improviso ficaram conhecidos ali e levaram a carreira para os palcos e para as plataformas de música."
+   ],
+   "tts": [
+    "Muitos emecês de improviso ficaram conhecidos ali e levaram a carreira para os palcos e para as plataformas de música."
+   ],
+   "titulo": "UMA VITRINE DE MCs",
+   "imgs": [
+    "rv_quebrada_005/c05_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2026, a batalha completou dez anos com uma edição especial no centro de São Paulo."
+   ],
+   "tts": [
+    "Em 2026, a batalha completou dez anos com uma edição especial no centro de São Paulo."
+   ],
+   "titulo": "10 ANOS EM 2026",
+   "imgs": [
+    "rv_quebrada_005/c06_caixa",
+    "rv_quebrada_005/c05_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "E toda semana a história recomeça assim:"
+   ],
+   "tts": [
+    "E toda semana a história recomeça assim:"
+   ],
+   "titulo": "",
+   "imgs": [
+    "rv_quebrada_005/c01_cena"
+   ]
+  }
+ ],
+ "post": "A Batalha da Aldeia nasceu em 2016 em Barueri (SP) e acontece toda segunda-feira, de graça, numa praça da cidade. Com transmissões pela internet, virou a maior organização de batalhas de rima da América Latina e passou de 4 milhões de inscritos no YouTube. Em 2026, comemorou 10 anos.\nFontes: Billboard Brasil, Nova Brasil FM, Metrópoles, Gazeta de S. Paulo.\n#batalhadaaldeia #freestyle #batalhaderima #quebrada #hiphopbrasil #rapvoz"
+}

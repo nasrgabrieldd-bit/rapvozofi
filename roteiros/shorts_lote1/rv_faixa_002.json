@@ -1,0 +1,131 @@
+{
+ "id": "rv_faixa_002",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "Ismália: o poema de mais de 100 anos que virou rap",
+ "cenas": [
+  {
+   "fala": [
+    "Um poema escrito há mais de cem anos virou uma das faixas mais marcantes do rap nacional recente."
+   ],
+   "tts": [
+    "Um poema escrito há mais de cem anos virou uma das faixas mais marcantes do rép nacional recente."
+   ],
+   "titulo": "UM POEMA DE +100 ANOS VIROU RAP",
+   "imgs": [
+    "rv_faixa_002/f2_01_cena_torre"
+   ]
+  },
+  {
+   "fala": [
+    "O poema se chama Ismália.",
+    "O autor é Alphonsus de Guimaraens, poeta mineiro do simbolismo, que viveu entre 1870 e 1921."
+   ],
+   "tts": [
+    "O poema se chama Ismália.",
+    "O autor é Alfônsus de Guimarães, poeta mineiro do simbolismo, que viveu entre 1870 e 1921."
+   ],
+   "titulo": "ALPHONSUS DE GUIMARAENS (1870–1921)",
+   "imgs": [
+    "rv_faixa_002/f2_02_recorte_livro_antigo"
+   ]
+  },
+  {
+   "fala": [
+    "Nos versos, uma moça sobe numa torre e vê duas luas: uma no céu e outra refletida no mar.",
+    "Ela tenta alcançar as duas."
+   ],
+   "tts": [
+    "Nos versos, uma moça sobe numa torre e vê duas luas: uma no céu e outra refletida no mar.",
+    "Ela tenta alcançar as duas."
+   ],
+   "titulo": "UMA LUA NO CÉU, OUTRA NO MAR",
+   "imgs": [
+    "rv_faixa_002/f2_03_recorte_luas",
+    "KIT:por_tras_da_faixa/seta_01"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2019, Emicida lançou o álbum AmarElo.",
+    "A oitava faixa tem o mesmo nome do poema:",
+    "Ismália."
+   ],
+   "tts": [
+    "Em 2019, Emicida lançou o álbum Amarelo.",
+    "A oitava faixa tem o mesmo nome do poema:",
+    "Ismália."
+   ],
+   "titulo": "AMARELO (2019) · FAIXA 8",
+   "imgs": [
+    "rv_faixa_002/f2_04_recorte_emicida"
+   ]
+  },
+  {
+   "fala": [
+    "A música tem participação da cantora baiana Larissa Luz e da atriz Fernanda Montenegro, que declama o poema original dentro da faixa."
+   ],
+   "tts": [
+    "A música tem participação da cantora baiana Larissa Luz e da atriz Fernanda Montenegro, que declama o poema original dentro da faixa."
+   ],
+   "titulo": "FERNANDA MONTENEGRO + LARISSA LUZ",
+   "imgs": [
+    "rv_faixa_002/f2_05_cena_estudio",
+    "rv_faixa_002/f2_06_recorte_fernanda"
+   ]
+  },
+  {
+   "fala": [
+    "Emicida pega a imagem da moça que quer tocar o céu e acaba no chão e transforma essa queda numa metáfora sobre racismo e desigualdade no Brasil."
+   ],
+   "tts": [
+    "Emicida pega a imagem da moça que quer tocar o céu e acaba no chão e transforma essa queda numa metáfora sobre racismo e desigualdade no Brasil."
+   ],
+   "titulo": "A QUEDA COMO METÁFORA",
+   "imgs": [
+    "rv_faixa_002/f2_07_recorte_asas"
+   ]
+  },
+  {
+   "fala": [
+    "É um diálogo entre dois tempos: a poesia simbolista do começo do século vinte e o rap do século vinte e um."
+   ],
+   "tts": [
+    "É um diálogo entre dois tempos: a poesia simbolista do começo do século vinte e o rép do século vinte e um."
+   ],
+   "titulo": "SÉCULO 20 × SÉCULO 21",
+   "imgs": [
+    "rv_faixa_002/f2_02_recorte_livro_antigo",
+    "KIT:por_tras_da_faixa/vinil_generico"
+   ]
+  },
+  {
+   "fala": [
+    "E a literatura aparece até no título do disco.",
+    "AmarElo conversa com um verso de Paulo Leminski que liga a palavra amar à palavra elo."
+   ],
+   "tts": [
+    "E a literatura aparece até no título do disco.",
+    "Amarelo conversa com um verso de Paulo Lemínski que liga a palavra amar à palavra elo."
+   ],
+   "titulo": "AMAR + ELO",
+   "imgs": [
+    "KIT:por_tras_da_faixa/caderno_pautado"
+   ]
+  },
+  {
+   "fala": [
+    "Qual outro poema clássico você queria ouvir numa batida de rap?"
+   ],
+   "tts": [
+    "Qual outro poema clássico você queria ouvir numa batida de rép?"
+   ],
+   "titulo": "QUAL POEMA VOCÊ QUER OUVIR?",
+   "imgs": [
+    "KIT:por_tras_da_faixa/caderno_pautado"
+   ]
+  }
+ ],
+ "post": "Ismália é um poema de Alphonsus de Guimaraens, poeta simbolista mineiro. Em 2019, virou faixa do álbum AmarElo, do Emicida, com Larissa Luz e Fernanda Montenegro.\nFontes: Estado de Minas (10/11/2019), Billboard Brasil, Outras Palavras, Revista Ecos (Unemat).\n#emicida #amarelo #rapnacional #literatura #poesia #rapvoz"
+}

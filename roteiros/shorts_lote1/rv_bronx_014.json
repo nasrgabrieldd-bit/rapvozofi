@@ -1,0 +1,136 @@
+{
+ "id": "rv_bronx_014",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O 1º show do Super Bowl a ganhar esse Emmy",
+ "cenas": [
+  {
+   "fala": [
+    "O primeiro show do intervalo do Super Bowl dedicado ao hip-hop ganhou um prêmio inédito."
+   ],
+   "tts": [
+    "O primeiro show do intervalo do Súper Bôul dedicado ao rip róp ganhou um prêmio inédito."
+   ],
+   "titulo": "UM SHOW DE RAP NO SUPER BOWL",
+   "imgs": [
+    "rv_bronx_014/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Foi em 13 de fevereiro de 2022, no estádio SoFi, em Inglewood, perto de Los Angeles."
+   ],
+   "tts": [
+    "Foi em 13 de fevereiro de 2022, no estádio Sôufai, em Ínguelud, perto de Los Ânjeles."
+   ],
+   "titulo": "13 DE FEVEREIRO DE 2022",
+   "imgs": [
+    "rv_bronx_014/c03_bola"
+   ]
+  },
+  {
+   "fala": [
+    "No palco, Dr.",
+    "Dre, Snoop Dogg, Eminem, Mary J.",
+    "Blige e Kendrick Lamar, com 50 Cent como convidado."
+   ],
+   "tts": [
+    "No palco, Dr.",
+    "Drê, Snúp Dóg, Éminem, Mary J.",
+    "Blige e Kéndric Lamár, com Fífti Cent como convidado."
+   ],
+   "titulo": "O TIME",
+   "imgs": [
+    "rv_bronx_014/c04_microfones"
+   ]
+  },
+  {
+   "fala": [
+    "O cenário foi montado como um quarteirão de casas brancas no meio do campo, lembrando as ruas da região de Los Angeles."
+   ],
+   "tts": [
+    "O cenário foi montado como um quarteirão de casas brancas no meio do campo, lembrando as ruas da região de Los Ânjeles."
+   ],
+   "titulo": "UM BAIRRO NO GRAMADO",
+   "imgs": [
+    "rv_bronx_014/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Dr.",
+    "Dre comandou a apresentação de uma mesa de som gigante, e cada artista cantou sucessos que marcaram os anos 90 e 2000."
+   ],
+   "tts": [
+    "Dr.",
+    "Drê comandou a apresentação de uma mesa de som gigante, e cada artista cantou sucessos que marcaram os anos 90 e 2000."
+   ],
+   "titulo": "DR. DRE NA MESA",
+   "imgs": [
+    "rv_bronx_014/c06_mesa"
+   ]
+  },
+  {
+   "fala": [
+    "Em setembro de 2022, o show ganhou o Emmy de Melhor Especial de Variedades ao Vivo.",
+    "Foi a primeira vez que um show do intervalo do Super Bowl venceu nessa categoria."
+   ],
+   "tts": [
+    "Em setembro de 2022, o show ganhou o Émi de Melhor Especial de Variedades ao Vivo.",
+    "Foi a primeira vez que um show do intervalo do Súper Bôul venceu nessa categoria."
+   ],
+   "titulo": "O EMMY",
+   "imgs": [
+    "rv_bronx_014/c05_fogos",
+    "rv_bronx_014/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O espetáculo também levou os prêmios de direção musical e de design de produção.",
+    "A produção teve a Roc Nation, empresa de Jay-Z, entre as responsáveis."
+   ],
+   "tts": [
+    "O espetáculo também levou os prêmios de direção musical e de design de produção.",
+    "A produção teve a Róc Nêichon, empresa de Djêi Zí, entre as responsáveis."
+   ],
+   "titulo": "MAIS DOIS",
+   "imgs": [
+    "rv_bronx_014/c04_microfones",
+    "rv_bronx_014/c05_fogos"
+   ]
+  },
+  {
+   "fala": [
+    "Para Dre, Snoop, Eminem, Mary J.",
+    "Blige e Kendrick, foi o primeiro Emmy da carreira."
+   ],
+   "tts": [
+    "Para Drê, Snúp, Éminem, Mary J.",
+    "Blige e Kéndric, foi o primeiro Émi da carreira."
+   ],
+   "titulo": "O PRIMEIRO DE CADA UM",
+   "imgs": [
+    "rv_bronx_014/c02_cena",
+    "rv_bronx_014/c06_mesa"
+   ]
+  },
+  {
+   "fala": [
+    "Você assistiu a esse show?",
+    "Qual foi a melhor parte?"
+   ],
+   "tts": [
+    "Você assistiu a esse show?",
+    "Qual foi a melhor parte?"
+   ],
+   "titulo": "VOCÊ VIU?",
+   "imgs": [
+    "rv_bronx_014/c01_cena"
+   ]
+  }
+ ],
+ "post": "O show do intervalo do Super Bowl LVI (13/02/2022, SoFi Stadium, Inglewood) teve Dr. Dre, Snoop Dogg, Eminem, Mary J. Blige, Kendrick Lamar e 50 Cent. Em setembro de 2022, foi o primeiro show do intervalo a vencer o Emmy de Especial de Variedades (ao vivo), além de direção musical e design de produção.\nFontes: Television Academy (Emmys.com), Billboard, Bleacher Report, Black Enterprise.\n#superbowl #drdre #snoopdogg #eminem #kendricklamar #rapvoz"
+}

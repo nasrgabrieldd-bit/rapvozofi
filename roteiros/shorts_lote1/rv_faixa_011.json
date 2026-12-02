@@ -1,0 +1,138 @@
+{
+ "id": "rv_faixa_011",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um clipe de rap sobre domésticas parou o Brasil",
+ "cenas": [
+  {
+   "fala": [
+    "Em 2015, um clipe de rap sobre empregadas domésticas fez o Brasil inteiro discutir racismo."
+   ],
+   "tts": [
+    "Em 2015, um clipe de rép sobre empregadas domésticas fez o Brasil inteiro discutir racismo."
+   ],
+   "titulo": "UM CLIPE QUE VIROU DEBATE",
+   "imgs": [
+    "rv_faixa_011/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A música é Boa Esperança, do Emicida, com participação de J.",
+    "Ghetto.",
+    "Foi o primeiro single do disco Sobre Crianças, Quadris, Pesadelos e Lições de Casa."
+   ],
+   "tts": [
+    "A música é Boa Esperança, do Emicida, com participação de J.",
+    "Ghetto.",
+    "Foi o primeiro single do dísco Sobre Crianças, Quadris, Pesadelos e Lições de Casa."
+   ],
+   "titulo": "BOA ESPERANÇA",
+   "imgs": [
+    "rv_faixa_011/c05_emicida"
+   ]
+  },
+  {
+   "fala": [
+    "No clipe, empregados de uma mansão, depois de sofrerem humilhações e abusos dos patrões, se rebelam."
+   ],
+   "tts": [
+    "No clipe, empregados de uma mansão, depois de sofrerem humilhações e abusos dos patrões, se rebelam."
+   ],
+   "titulo": "A HISTÓRIA DO CLIPE",
+   "imgs": [
+    "rv_faixa_011/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O roteiro nasceu de conversas entre Emicida, os diretores e empregadas domésticas que moravam na Ocupação Mauá, no centro de São Paulo."
+   ],
+   "tts": [
+    "O roteiro nasceu de conversas entre Emicida, os diretores e empregadas domésticas que moravam na Ocupação Mauá, no centro de São Paulo."
+   ],
+   "titulo": "ROTEIRO COLETIVO",
+   "imgs": [
+    "rv_faixa_011/c02_avental"
+   ]
+  },
+  {
+   "fala": [
+    "A direção foi de Kátia Lund, codiretora de Cidade de Deus, e de João Wainer, diretor do documentário Junho."
+   ],
+   "tts": [
+    "A direção foi de Kátia Lúnd, codiretora de Cidade de Deus, e de João Uáiner, diretor do documentário Junho."
+   ],
+   "titulo": "DIREÇÃO DE CINEMA",
+   "imgs": [
+    "rv_faixa_011/c04_vassoura"
+   ]
+  },
+  {
+   "fala": [
+    "A letra fala de racismo, de trabalho mal pago e de uma raiva acumulada há gerações, com um tom de alerta do começo ao fim."
+   ],
+   "tts": [
+    "A letra fala de racismo, de trabalho mal pago e de uma raiva acumulada há gerações, com um tom de alerta do começo ao fim."
+   ],
+   "titulo": "A LETRA",
+   "imgs": [
+    "rv_faixa_011/c01_cena",
+    "rv_faixa_011/c06_fogo"
+   ]
+  },
+  {
+   "fala": [
+    "Quem lidera o motim no vídeo é Dona Jacira, mãe do Emicida, que trabalhou como empregada doméstica."
+   ],
+   "tts": [
+    "Quem lidera o motim no vídeo é Dona Jacira, mãe do Emicida, que trabalhou como empregada doméstica."
+   ],
+   "titulo": "DONA JACIRA",
+   "imgs": [
+    "rv_faixa_011/c02_avental",
+    "rv_faixa_011/c04_vassoura"
+   ]
+  },
+  {
+   "fala": [
+    "As cenas de revolta, com a casa virada de cabeça para baixo, viraram imagem marcante daquele ano."
+   ],
+   "tts": [
+    "As cenas de revolta, com a casa virada de cabeça para baixo, viraram imagem marcante daquele ano."
+   ],
+   "titulo": "FOGO NO VARAL",
+   "imgs": [
+    "rv_faixa_011/c06_fogo"
+   ]
+  },
+  {
+   "fala": [
+    "Depois, saiu um minidocumentário com entrevistas de empregadas domésticas reais, contando as humilhações que inspiraram o clipe."
+   ],
+   "tts": [
+    "Depois, saiu um minidocumentário com entrevistas de empregadas domésticas reais, contando as humilhações que inspiraram o clipe."
+   ],
+   "titulo": "UM MINIDOCUMENTÁRIO",
+   "imgs": [
+    "rv_faixa_011/c03_cena",
+    "rv_faixa_011/c05_emicida"
+   ]
+  },
+  {
+   "fala": [
+    "Você já tinha assistido esse clipe?"
+   ],
+   "tts": [
+    "Você já tinha assistido esse clipe?"
+   ],
+   "titulo": "O QUE VOCÊ ACHA?",
+   "imgs": [
+    "rv_faixa_011/c05_emicida"
+   ]
+  }
+ ],
+ "post": "Boa Esperança (Emicida part. J. Ghetto, 2015) foi o 1º single de Sobre Crianças, Quadris, Pesadelos e Lições de Casa. O clipe, dirigido por Kátia Lund e João Wainer, mostra uma rebelião de empregados domésticos; o roteiro nasceu de conversas com domésticas da Ocupação Mauá, e Dona Jacira, mãe do rapper, lidera o motim.\nFontes: Rolling Stone Brasil, Vermelho, Brasil 247, O Imparcial, Outras Palavras.\n#emicida #boaesperanca #rapnacional #historiadorap #rapvoz"
+}

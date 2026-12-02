@@ -1,0 +1,139 @@
+{
+ "id": "rv_faixa_006",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "A música que virou frase de muro em SP",
+ "cenas": [
+  {
+   "fala": [
+    "Uma música sobre São Paulo virou frase de muro na própria cidade."
+   ],
+   "tts": [
+    "Uma música sobre São Paulo virou frase de muro na própria cidade."
+   ],
+   "titulo": "A CIDADE QUE NÃO TEM AMOR",
+   "imgs": [
+    "rv_faixa_006/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A música é Não Existe Amor em SP, do Criolo.",
+    "Ela está no disco Nó na Orelha, lançado em 2011 e liberado de graça na internet."
+   ],
+   "tts": [
+    "A música é Não Existe Amor em Ésse Pê, do Criolo.",
+    "Ela está no dísco Nó na Orelha, lançado em 2011 e liberado de graça na internet."
+   ],
+   "titulo": "CRIOLO · NÓ NA ORELHA · 2011",
+   "imgs": [
+    "rv_faixa_006/c03_criolo"
+   ]
+  },
+  {
+   "fala": [
+    "Criolo é do Grajaú, no extremo sul de São Paulo.",
+    "Ele contou que a ideia veio enquanto pensava na vida, entre o trem Grajaú-Osasco e uma caminhada pelo Largo da Batata."
+   ],
+   "tts": [
+    "Criolo é do Grajaú, no extremo sul de São Paulo.",
+    "Ele contou que a ideia veio enquanto pensava na vida, entre o trem Grajaú-Osásco e uma caminhada pelo Largo da Batata."
+   ],
+   "titulo": "DO GRAJAÚ PARA O CENTRO",
+   "imgs": [
+    "rv_faixa_006/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ao contrário do que muita gente esperava de um MC, a faixa é lenta e cantada, quase uma canção de MPB."
+   ],
+   "tts": [
+    "Ao contrário do que muita gente esperava de um emecê, a faixa é lenta e cantada, quase uma canção de MPB."
+   ],
+   "titulo": "UMA CANÇÃO, NÃO UM RAP",
+   "imgs": [
+    "rv_faixa_006/c05_guardachuva"
+   ]
+  },
+  {
+   "fala": [
+    "A letra descreve uma cidade gigante e solitária, cheia de gente, de grafite e de pressa, onde o afeto parece não ter espaço."
+   ],
+   "tts": [
+    "A letra descreve uma cidade gigante e solitária, cheia de gente, de grafite e de pressa, onde o afeto parece não ter espaço."
+   ],
+   "titulo": "UMA CIDADE SOLITÁRIA",
+   "imgs": [
+    "rv_faixa_006/c04_coracao"
+   ]
+  },
+  {
+   "fala": [
+    "O disco foi produzido por Daniel Ganjaman e Marcelo Cabral, que misturaram rap, samba, afrobeat e canção num mesmo trabalho."
+   ],
+   "tts": [
+    "O dísco foi produzido por Daniel Gandjamán e Marcelo Cabral, que misturaram rép, samba, afrobeat e canção num mesmo trabalho."
+   ],
+   "titulo": "PRODUÇÃO DE GANJAMAN E CABRAL",
+   "imgs": [
+    "rv_faixa_006/c06_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No VMB de 2011, Não Existe Amor em SP ganhou Música do Ano.",
+    "Criolo também levou Disco do Ano e Revelação."
+   ],
+   "tts": [
+    "No vê eme bê de 2011, Não Existe Amor em Ésse Pê ganhou Música do Ano.",
+    "Criolo também levou Disco do Ano e Revelação."
+   ],
+   "titulo": "MÚSICA DO ANO · VMB 2011",
+   "imgs": [
+    "rv_faixa_006/c03_criolo",
+    "rv_faixa_006/c04_coracao"
+   ]
+  },
+  {
+   "fala": [
+    "Na mesma noite, ele cantou a música ao vivo ao lado de Caetano Veloso."
+   ],
+   "tts": [
+    "Na mesma noite, ele cantou a música ao vivo ao lado de Caetano Velôso."
+   ],
+   "titulo": "COM CAETANO NO PALCO",
+   "imgs": [
+    "rv_faixa_006/c02_cena",
+    "rv_faixa_006/c05_guardachuva"
+   ]
+  },
+  {
+   "fala": [
+    "Depois disso, o título ganhou as ruas e apareceu escrito em muros de São Paulo, como se a cidade respondesse à própria música."
+   ],
+   "tts": [
+    "Depois disso, o título ganhou as ruas e apareceu escrito em muros de São Paulo, como se a cidade respondesse à própria música."
+   ],
+   "titulo": "DO DISCO PARA O MURO",
+   "imgs": [
+    "rv_faixa_006/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E pra você, ainda existe amor em SP?"
+   ],
+   "tts": [
+    "E pra você, ainda existe amor em Ésse Pê?"
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_faixa_006/c04_coracao"
+   ]
+  }
+ ],
+ "post": "Não Existe Amor em SP é do disco Nó na Orelha (Criolo, 2011), produzido por Daniel Ganjaman e Marcelo Cabral e liberado de graça na internet. Venceu Música do Ano no VMB 2011, quando Criolo também levou Disco do Ano e Revelação e cantou a faixa com Caetano Veloso.\nFontes: Rolling Stone Brasil, VICE, Wikipedia (VMB 2011), Folha Vitória.\n#criolo #naoexisteamoremsp #noorelha #rapnacional #historiadorap #rapvoz"
+}
