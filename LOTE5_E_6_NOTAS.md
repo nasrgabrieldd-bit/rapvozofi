@@ -19,5 +19,14 @@ Ordem combinada: terminar os renders atuais (31 longos, Shorts do lote 2, especi
 - Checagem tripla de cada afirmação; nenhuma interpretação apresentada como "a resposta certa" sem fonte.
 - Muito mais imagens que o normal: pedido do Codex próprio (lote 5), com fotos e elementos didáticos (linhas do tempo, mapas, objetos, cenas). Artistas reais só em desenho.
 
-## Lote 4 · pendência
-- Gabriel mandou ideias de novos quadros (incluindo um sobre moto) em 01 ou 02/12. Essa mensagem não ficou registrada aqui: pedir para ele mandar de novo e anotar neste arquivo.
+## Lote 4 · ideias novas do Gabriel (02/12/2026)
+Valem para Shorts e longos. Longos podem virar cortes curtos depois.
+
+1. **Série de 15 vídeos: rap no cinema e nas séries.** Ligar filmes e séries (antigos ou novos) ao rap nacional e internacional: trilhas, rappers no elenco, cenas e músicas que marcaram.
+2. **Rap e moda ao longo dos anos.** Como o rap moldou o estilo de cada época e esteve na moda. Publicar quando a moda estiver em evidência (semanas de moda, Met Gala, SPFW).
+3. **Quadro novo de referências e easter eggs nas letras** (nome provisório: "Desvendando a Visão Míope"). Mostrar as referências de uma música e o motivo delas. Exemplo: "Pseudosocial", do Froid, e as referências ao mito da caverna.
+   - Só com análise publicada em fonte confiável (revista, jornal, site especializado, entrevista do artista).
+   - Nunca cravar o que o artista quis dizer: usar "a gente acha que", "uma leitura possível é", salvo se o próprio artista explicou.
+4. **Regra geral:** fontes de jornais e revistas confiáveis; informação verificada; na dúvida, não falar.
+
+(A "ideia sobre moto" citada antes era esta, sobre moda.)
