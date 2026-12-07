@@ -82,13 +82,14 @@
   {
    "id": "esp_01",
    "post_id": 11919,
-   "sobe_privado": "2026-12-06 09:05",
-   "fica_publico": "2026-12-07 15:00",
+   "sobe_privado": "2026-12-09 00:10",
+   "fica_publico": "2026-12-09 15:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/esp_01_mini.jpg",
    "video_id": null,
    "miniatura": "pendente",
    "playlist": "PLbPqNaS3KoQA",
-   "playlist_status": "no agendamento"
+   "playlist_status": "no agendamento",
+   "obs": "Adiado: cota diária de uploads do S&C no YouTube atrasou a subida de 07/12; descrição sem Wikipedia."
   },
   {
    "id": "yt_029",
