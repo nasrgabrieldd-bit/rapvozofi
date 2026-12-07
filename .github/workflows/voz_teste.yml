@@ -1,0 +1,65 @@
+name: voz-teste
+on:
+  push:
+    branches: [voz-teste]
+    paths: ['voz/**', '.github/workflows/voz_teste.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  design:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          sudo apt-get install -y -qq sox libsox-dev
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile
+      - run: python voz/teste_vozes.py qwen_design
+      - uses: actions/upload-artifact@v4
+        with: {name: design, path: saida/}
+  clone:
+    needs: design
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        etapa: [qwen_clone, chatterbox]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - uses: actions/download-artifact@v4
+        with: {name: design, path: d}
+      - run: |
+          mkdir -p refs && cp d/ref_*.wav refs/
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          sudo apt-get install -y -qq sox libsox-dev
+          if [ "${{ matrix.etapa }}" = "chatterbox" ]; then
+            pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+            pip install -q "git+https://github.com/resemble-ai/chatterbox.git" soundfile
+          else
+            pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+            pip install -q qwen-tts soundfile
+          fi
+      - run: python voz/teste_vozes.py ${{ matrix.etapa }}
+      - uses: actions/upload-artifact@v4
+        with: {name: '${{ matrix.etapa }}', path: saida/}
+  junta:
+    needs: [design, clone]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: todos}
+      - run: |
+          mkdir out && find todos -type f -exec cp {} out/ \;
+          cd out && sudo apt-get install -y -qq ffmpeg && for f in *.wav; do ffmpeg -loglevel error -y -i "$f" -b:a 128k "${f%.wav}.mp3" && rm "$f"; done
+          git init -q && git checkout -q -b voz-teste-saida && git add -A
+          git -c user.name=rapvoz-bot -c user.email=bot@users.noreply.github.com commit -q -m "amostras de voz"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" voz-teste-saida
