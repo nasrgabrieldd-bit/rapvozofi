@@ -1,0 +1,239 @@
+{
+ "id": "esp_04",
+ "quadro": "caderno_do_rap",
+ "edicao": 1,
+ "gancho_tela": "Antes do manguebeat, Chico Science dançava break.",
+ "titulo_video": "O rap do Nordeste: do break em Olinda ao Grammy Latino",
+ "cenas": [
+  {
+   "id": "abre",
+   "tipo": "abre",
+   "num": null,
+   "titulo": "O RAP DO NORDESTE",
+   "lugar": null,
+   "icone": null,
+   "fala": [
+    "Antes de criar o manguebeat, Chico Science dançava break.",
+    "Hoje o caderno é sobre o rap do Nordeste: de Olinda a São Luís, de Fortaleza ao Grammy Latino."
+   ],
+   "tts": [
+    "Antes de criar o mangue bíti, Chico Sáiens dançava brêic.",
+    "Hoje o caderno é sobre o rép do Nordeste: de Olinda a São Luís, de Fortaleza ao Grémi Latino."
+   ],
+   "linhas": [],
+   "destaque": null
+  },
+  {
+   "id": "n1",
+   "tipo": "nota",
+   "num": 1,
+   "titulo": "Break em Olinda",
+   "lugar": "Olinda e Recife (PE)",
+   "icone": "tenis",
+   "fala": [
+    "Primeira anotação:",
+    "1984.",
+    "No bairro de Rio Doce, em Olinda, surge a turma de dança Legião Hip Hop.",
+    "Entre os dançarinos estavam Chico Science e Jorge du Peixe.",
+    "A turma se apresentava nas rodas do Parque 13 de Maio, no centro do Recife.",
+    "Anos depois, os dois formariam a Nação Zumbi."
+   ],
+   "tts": [
+    "Primeira anotação:",
+    "1984.",
+    "No bairro de Rio Doce, em Olinda, surge a turma de dança Legião rip róp.",
+    "Entre os dançarinos estavam Chico Sáiens e Jorge du Peixe.",
+    "A turma se apresentava nas rodas do Parque 13 de Maio, no centro do Recife.",
+    "Anos depois, os dois formariam a Nação Zumbi."
+   ],
+   "linhas": [
+    [
+     2,
+     "1984 · turma Legião Hip Hop"
+    ],
+    [
+     3,
+     "Chico Science e Jorge du Peixe"
+    ],
+    [
+     4,
+     "rodas no Parque 13 de Maio"
+    ]
+   ],
+   "destaque": [
+    5,
+    "depois: Nação Zumbi"
+   ]
+  },
+  {
+   "id": "n2",
+   "tipo": "nota",
+   "num": 2,
+   "titulo": "Rap com embolada",
+   "lugar": "Recife (PE)",
+   "icone": "pandeiro",
+   "fala": [
+    "Segunda anotação:",
+    "Faces do Subúrbio.",
+    "O grupo do Recife foi formado por ex-dançarinos de break e misturou o rap com a embolada e outros ritmos de Pernambuco.",
+    "O primeiro disco saiu em 1997, e o grupo virou um dos primeiros nomes do rap feito fora de São Paulo a ganhar o país."
+   ],
+   "tts": [
+    "Segunda anotação:",
+    "Fêices do Subúrbio.",
+    "O grupo do Recife foi formado por ex-dançarinos de brêic e misturou o rép com a embolada e outros ritmos de Pernambuco.",
+    "O primeiro dísco saiu em 1997, e o grupo virou um dos primeiros nomes do rép feito fora de São Paulo a ganhar o país."
+   ],
+   "linhas": [
+    [
+     2,
+     "ex-dançarinos de break"
+    ],
+    [
+     3,
+     "1º disco: 1997"
+    ]
+   ],
+   "destaque": [
+    2,
+    "rap + embolada"
+   ]
+  },
+  {
+   "id": "n3",
+   "tipo": "nota",
+   "num": 3,
+   "titulo": "A Peste Negra",
+   "lugar": "São Luís (MA)",
+   "icone": "tambor",
+   "fala": [
+    "Terceira anotação:",
+    "São Luís, no Maranhão.",
+    "Em 2004, o Clã Nordestino lançou A Peste Negra, um disco sobre história e negritude.",
+    "No meio do rap, tem toada de bumba meu boi e participação de Zeca Baleiro."
+   ],
+   "tts": [
+    "Terceira anotação:",
+    "São Luís, no Maranhão.",
+    "Em 2004, o Clã Nordestino lançou A Peste Negra, um dísco sobre história e negritude.",
+    "No meio do rép, tem toada de bumba meu boi e participação de Zéca Baleiro."
+   ],
+   "linhas": [
+    [
+     2,
+     "2004 · Clã Nordestino"
+    ],
+    [
+     3,
+     "toada de bumba meu boi"
+    ],
+    [
+     3,
+     "participação de Zeca Baleiro"
+    ]
+   ],
+   "destaque": [
+    2,
+    "história e negritude"
+   ]
+  },
+  {
+   "id": "n4",
+   "tipo": "nota",
+   "num": 4,
+   "titulo": "Rapadura",
+   "lugar": "Fortaleza (CE)",
+   "icone": "disco",
+   "fala": [
+    "Quarta anotação:",
+    "Fortaleza.",
+    "RAPadura Xique-Chico começou a compor aos 14 anos e, em 2010, lançou Fita Embolada do Engenho, juntando rap com repente, coco e baião.",
+    "Em 2020, o álbum Universo do Canto Falado foi indicado ao Grammy Latino."
+   ],
+   "tts": [
+    "Quarta anotação:",
+    "Fortaleza.",
+    "Rapadura Xique Chico começou a compor aos 14 anos e, em 2010, lançou Fita Embolada do Engenho, juntando rép com repente, coco e baião.",
+    "Em 2020, o álbum Universo do Canto Falado foi indicado ao Grémi Latino."
+   ],
+   "linhas": [
+    [
+     2,
+     "compõe desde os 14 anos"
+    ],
+    [
+     2,
+     "2010 · Fita Embolada do Engenho"
+    ],
+    [
+     2,
+     "rap + repente + coco + baião"
+    ]
+   ],
+   "destaque": [
+    3,
+    "2020 · indicado ao Grammy Latino"
+   ]
+  },
+  {
+   "id": "n5",
+   "tipo": "nota",
+   "num": 5,
+   "titulo": "Don L",
+   "lugar": "Fortaleza e São Paulo",
+   "icone": "microfone",
+   "fala": [
+    "Quinta anotação:",
+    "Don L, criado na periferia de Fortaleza.",
+    "Depois da mixtape do grupo Costa a Costa, em 2007, ele lançou em 2017 Roteiro pra Aïnouz, Volume 3, o primeiro álbum de uma trilogia contada de trás pra frente.",
+    "Com o Volume 2, foi eleito artista do ano pela APCA, em 2021.",
+    "E em 2026 concorreu ao Grammy Latino de melhor álbum de música urbana, com Caro Vapor 2."
+   ],
+   "tts": [
+    "Quinta anotação:",
+    "Dón Éle, criado na periferia de Fortaleza.",
+    "Depois da mikstêip do grupo Cósta a Cósta, em 2007, ele lançou em 2017 Roteiro pra Ainúz, Volume 3, o primeiro álbum de uma trilogia contada de trás pra frente.",
+    "Com o Volume 2, foi eleito artista do ano pela ápca, em 2021.",
+    "E em 2026 concorreu ao Grémi Latino de melhor álbum de música urbana, com Cáro Vapor 2."
+   ],
+   "linhas": [
+    [
+     2,
+     "2007 · Costa a Costa"
+    ],
+    [
+     2,
+     "2017 · Roteiro pra Aïnouz, Vol. 3"
+    ],
+    [
+     3,
+     "2021 · artista do ano (APCA)"
+    ]
+   ],
+   "destaque": [
+    4,
+    "2026 · Grammy Latino"
+   ]
+  },
+  {
+   "id": "fim",
+   "tipo": "fim",
+   "num": null,
+   "titulo": "DO BREAK AO GRAMMY",
+   "lugar": null,
+   "icone": null,
+   "fala": [
+    "Do break em Olinda à disputa no Grammy Latino, o rap do Nordeste escreveu um caderno inteiro.",
+    "Qual nome daqui não pode faltar na próxima página?",
+    "Conta nos comentários."
+   ],
+   "tts": [
+    "Do brêic em Olinda à disputa no Grémi Latino, o rép do Nordeste escreveu um caderno inteiro.",
+    "Qual nome daqui não pode faltar na próxima página?",
+    "Conta nos comentários."
+   ],
+   "linhas": [],
+   "destaque": null
+  }
+ ]
+}

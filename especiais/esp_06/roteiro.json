@@ -1,0 +1,187 @@
+{
+ "id": "esp_06",
+ "quadro": "linha_do_rap",
+ "titulo_video": "A linha do rap carioca: 10 estações de 1993 a 2026",
+ "cenas": [
+  {
+   "id": "abre",
+   "ano": null,
+   "nome": null,
+   "nota": null,
+   "fala": [
+    "Em 2026, um carioca virou o primeiro rapper brasileiro com show solo em estádio.",
+    "Embarca na linha do rap carioca, de 1993 até hoje."
+   ],
+   "tts": [
+    "Em 2026, um carioca virou o primeiro répper brasileiro com show solo em estádio.",
+    "Embarca na linha do rép carioca, de 1993 até hoje."
+   ]
+  },
+  {
+   "id": "s1993",
+   "ano": 1993,
+   "nome": "TÔ FELIZ",
+   "nota": "Gabriel o Pensador",
+   "fala": [
+    "Primeira estação:",
+    "1993.",
+    "Gabriel o Pensador estoura com uma sátira sobre o então presidente Collor, e o sucesso abre espaço para o rap nas rádios."
+   ],
+   "tts": [
+    "Primeira estação:",
+    "1993.",
+    "Gabriel o Pensador estoura com uma sátira sobre o então presidente Collor, e o sucesso abre espaço para o rép nas rádios."
+   ]
+  },
+  {
+   "id": "s1995",
+   "ano": 1995,
+   "nome": "USUÁRIO",
+   "nota": "Planet Hemp",
+   "fala": [
+    "1995.",
+    "O Planet Hemp, de Marcelo D2, lança o primeiro disco, Usuário, misturando rap e rock."
+   ],
+   "tts": [
+    "1995.",
+    "O Plánet Rêmp, de Marcelo dê dois, lança o primeiro dísco, Usuário, misturando rép e rock."
+   ]
+  },
+  {
+   "id": "s1998",
+   "ano": 1998,
+   "nome": "MANDANDO FECHADO",
+   "nota": "MV Bill · Cidade de Deus",
+   "fala": [
+    "1998.",
+    "MV Bill, da Cidade de Deus, lança o primeiro disco.",
+    "No ano seguinte, ele é relançado com o nome Traficando Informação."
+   ],
+   "tts": [
+    "1998.",
+    "eme vê Bil, da Cidade de Deus, lança o primeiro dísco.",
+    "No ano seguinte, ele é relançado com o nome Traficando Informação."
+   ]
+  },
+  {
+   "id": "s2003",
+   "ano": 2003,
+   "nome": "BATIDA PERFEITA",
+   "nota": "Marcelo D2",
+   "fala": [
+    "2003.",
+    "Marcelo D2 junta samba e hip-hop no disco À Procura da Batida Perfeita."
+   ],
+   "tts": [
+    "2003.",
+    "Marcelo dê dois junta samba e rip róp no dísco À Procura da Batida Perfeita."
+   ]
+  },
+  {
+   "id": "s2004",
+   "ano": 2004,
+   "nome": "BABYLON BY GUS",
+   "nota": "Black Alien · Niterói",
+   "fala": [
+    "2004.",
+    "De Niterói, Black Alien lança Babylon by Gus, o primeiro disco solo, com Mister Niterói.",
+    "Hoje ele aparece nas listas dos discos mais influentes do rap brasileiro."
+   ],
+   "tts": [
+    "2004.",
+    "De Niterói, Bléc Alien lança Bábilon bai Gâs, o primeiro dísco solo, com Míster Niterói.",
+    "Hoje ele aparece nas listas dos discos mais influentes do rép brasileiro."
+   ]
+  },
+  {
+   "id": "s2012",
+   "ano": 2012,
+   "nome": "VIVAZ",
+   "nota": "Filipe Ret · Catete",
+   "fala": [
+    "Dezembro de 2012.",
+    "Filipe Ret, que começou nas batalhas da Lapa, lança Vivaz.",
+    "Ele conta que vendia o disco nas praças e nas rodas de rima."
+   ],
+   "tts": [
+    "Dezembro de 2012.",
+    "Filipe Rét, que começou nas batalhas da Lapa, lança Vivaz.",
+    "Ele conta que vendia o dísco nas praças e nas rodas de rima."
+   ]
+  },
+  {
+   "id": "s2016",
+   "ano": 2016,
+   "nome": "CASTELOS & RUÍNAS",
+   "nota": "BK'",
+   "fala": [
+    "Março de 2016.",
+    "BK' lança o primeiro álbum solo, Castelos e Ruínas."
+   ],
+   "tts": [
+    "Março de 2016.",
+    "Bê Cá lança o primeiro álbum solo, Castelos e Ruínas."
+   ]
+  },
+  {
+   "id": "s2021",
+   "ano": 2021,
+   "nome": "MALVADÃO 3",
+   "nota": "Xamã · Sepetiba",
+   "fala": [
+    "Fim de 2021.",
+    "Xamã, de Sepetiba, lança Malvadão 3.",
+    "A música chega ao primeiro lugar do Spotify Brasil e passa mais de um mês no topo."
+   ],
+   "tts": [
+    "Fim de 2021.",
+    "Xamã, de Sepetiba, lança Malvadão 3.",
+    "A música chega ao primeiro lugar do Spótifai Brasil e passa mais de um mês no topo."
+   ]
+  },
+  {
+   "id": "s2026a",
+   "ano": 2026,
+   "nome": "ROCK IN RIO LISBOA",
+   "nota": "Filipe Ret",
+   "fala": [
+    "Junho de 2026.",
+    "Filipe Ret fecha o palco Music Valley do Rock in Rio Lisboa."
+   ],
+   "tts": [
+    "Junho de 2026.",
+    "Filipe Rét fecha o palco Míusic Véli do Róck in Rio Lisboa."
+   ]
+  },
+  {
+   "id": "s2026b",
+   "ano": 2026,
+   "nome": "SHOW NO ESTÁDIO",
+   "nota": "BK' · 10 anos",
+   "fala": [
+    "E setembro de 2026.",
+    "Para comemorar dez anos de Castelos e Ruínas, BK' faz em São Paulo o primeiro show solo de um rapper brasileiro num estádio."
+   ],
+   "tts": [
+    "E setembro de 2026.",
+    "Para comemorar dez anos de Castelos e Ruínas, Bê Cá faz em São Paulo o primeiro show solo de um répper brasileiro num estádio."
+   ]
+  },
+  {
+   "id": "fim",
+   "ano": null,
+   "nome": null,
+   "nota": null,
+   "fala": [
+    "Dez estações, de 1993 a 2026, e a linha continua.",
+    "Qual clássico carioca você colocaria nessa linha?",
+    "Conta nos comentários."
+   ],
+   "tts": [
+    "Dez estações, de 1993 a 2026, e a linha continua.",
+    "Qual clássico carioca você colocaria nessa linha?",
+    "Conta nos comentários."
+   ]
+  }
+ ]
+}

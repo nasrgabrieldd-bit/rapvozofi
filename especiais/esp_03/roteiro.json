@@ -1,0 +1,191 @@
+{
+ "id": "esp_03",
+ "quadro": "linha_do_rap",
+ "titulo_video": "A linha do trap brasileiro: 10 estações de Atlanta a Lisboa",
+ "cenas": [
+  {
+   "id": "abre",
+   "ano": null,
+   "nome": null,
+   "nota": null,
+   "fala": [
+    "Em 2015, uma faixa gravada em Guarulhos ajudou a abrir caminho pro trap brasileiro.",
+    "Embarca com a gente na linha do trap, de Atlanta até Lisboa."
+   ],
+   "tts": [
+    "Em 2015, uma faixa gravada em Guarulhos ajudou a abrir caminho pro trép brasileiro.",
+    "Embarca com a gente na linha do trép, de Atlânta até Lisboa."
+   ]
+  },
+  {
+   "id": "satl",
+   "ano": 2000,
+   "nome": "ATLANTA",
+   "nota": "EUA · anos 2000",
+   "fala": [
+    "Primeira estação:",
+    "Atlanta, nos Estados Unidos.",
+    "Nos anos 2000, o trap ganha força no sul do país, com grave pesado de bateria eletrônica e chimbal acelerado."
+   ],
+   "tts": [
+    "Primeira estação:",
+    "Atlânta, nos Estados Unidos.",
+    "Nos anos 2000, o trép ganha força no sul do país, com grave pesado de bateria eletrônica e chimbal acelerado."
+   ]
+  },
+  {
+   "id": "s2015",
+   "ano": 2015,
+   "nome": "FIAT 1995",
+   "nota": "Guarulhos (SP)",
+   "fala": [
+    "2015.",
+    "Em Guarulhos, na Grande São Paulo, Raffa Moreira e Klyn lançam Fiat 1995, apontada por pesquisadores como uma das primeiras faixas de trap do país."
+   ],
+   "tts": [
+    "2015.",
+    "Em Guarulhos, na Grande São Paulo, Ráfa Moreira e Clín lançam Fiát mil novecentos e noventa e cinco, apontada por pesquisadores como uma das primeiras faixas de trép do país."
+   ]
+  },
+  {
+   "id": "s2017",
+   "ano": 2017,
+   "nome": "CALZONE TAPES",
+   "nota": "Recayd Mob",
+   "fala": [
+    "2017.",
+    "O coletivo paulistano Recayd Mob estreia com a mixtape Calzone Tapes.",
+    "No mesmo ano, em Fortaleza, Matuê lança Anos Luz."
+   ],
+   "tts": [
+    "2017.",
+    "O coletivo paulistano Ricáide Mób estreia com a mikstêip Calzône Têips.",
+    "No mesmo ano, em Fortaleza, Matuê lança Anos Luz."
+   ]
+  },
+  {
+   "id": "s2018",
+   "ano": 2018,
+   "nome": "PLAQTUDUM",
+   "nota": "+100 milhões de views",
+   "fala": [
+    "2018.",
+    "A Recayd Mob lança Plaqtudum, que aproxima o trap do funk.",
+    "O clipe passa de cem milhões de visualizações."
+   ],
+   "tts": [
+    "2018.",
+    "A Ricáide Mób lança Pláquitudúm, que aproxima o trép do fânqui.",
+    "O clipe passa de cem milhões de visualizações."
+   ]
+  },
+  {
+   "id": "s2019",
+   "ano": 2019,
+   "nome": "KENNY G",
+   "nota": "Matuê",
+   "fala": [
+    "2019.",
+    "Matuê lança Kenny G, um dos maiores sucessos do começo da carreira."
+   ],
+   "tts": [
+    "2019.",
+    "Matuê lança Quêni Djí, um dos maiores sucessos do começo da carreira."
+   ]
+  },
+  {
+   "id": "s2020",
+   "ano": 2020,
+   "nome": "MÁQUINA DO TEMPO",
+   "nota": "Recorde de estreia",
+   "fala": [
+    "Setembro de 2020.",
+    "Matuê lança o primeiro álbum, Máquina do Tempo.",
+    "É a melhor estreia de um álbum no Spotify Brasil até então, com seis músicas no top 10."
+   ],
+   "tts": [
+    "Setembro de 2020.",
+    "Matuê lança o primeiro álbum, Máquina do Tempo.",
+    "É a melhor estreia de um álbum no Spótifai Brasil até então, com seis músicas no tópi déz."
+   ]
+  },
+  {
+   "id": "s2022",
+   "ano": 2022,
+   "nome": "DOS PRÉDIOS",
+   "nota": "Veigh",
+   "fala": [
+    "2022.",
+    "Veigh, que cresceu na zona oeste de São Paulo, lança o primeiro álbum, Dos Prédios, com os prédios da Cohab na capa."
+   ],
+   "tts": [
+    "2022.",
+    "Vêi, que cresceu na zona oeste de São Paulo, lança o primeiro álbum, Dos Prédios, com os prédios da Cohábe na capa."
+   ]
+  },
+  {
+   "id": "s2023",
+   "ano": 2023,
+   "nome": "DOS PRÉDIOS DELUXE",
+   "nota": "Maior estreia nacional",
+   "fala": [
+    "2023.",
+    "A versão deluxe vira a maior estreia de um álbum brasileiro no Spotify até então.",
+    "Na retrospectiva do ano, Veigh tem dois discos entre os cinco mais ouvidos do país."
+   ],
+   "tts": [
+    "2023.",
+    "A versão delúks vira a maior estreia de um álbum brasileiro no Spótifai até então.",
+    "Na retrospectiva do ano, Vêi tem dois discos entre os cinco mais ouvidos do país."
+   ]
+  },
+  {
+   "id": "s2024",
+   "ano": 2024,
+   "nome": "333",
+   "nota": "16 milhões em 24 h",
+   "fala": [
+    "Setembro de 2024.",
+    "Matuê lança 333 de forma independente, pelo selo 30PRAUM.",
+    "São mais de dezesseis milhões de reproduções no primeiro dia, a maior estreia do streaming no Brasil.",
+    "O show de lançamento é no Palco Mundo do Rock in Rio."
+   ],
+   "tts": [
+    "Setembro de 2024.",
+    "Matuê lança três três três de forma independente, pelo selo trinta pra um.",
+    "São mais de dezesseis milhões de reproduções no primeiro dia, a maior estreia do streaming no Brasil.",
+    "O show de lançamento é no Palco Mundo do Róck in Ríu."
+   ]
+  },
+  {
+   "id": "s2026",
+   "ano": 2026,
+   "nome": "ROCK IN RIO LISBOA",
+   "nota": "Palco Mundo",
+   "fala": [
+    "E junho de 2026.",
+    "Matuê se torna o primeiro rapper brasileiro a se apresentar no Palco Mundo do Rock in Rio Lisboa."
+   ],
+   "tts": [
+    "E junho de 2026.",
+    "Matuê se torna o primeiro répper brasileiro a se apresentar no Palco Mundo do Róck in Ríu Lisboa."
+   ]
+  },
+  {
+   "id": "fim",
+   "ano": null,
+   "nome": null,
+   "nota": null,
+   "fala": [
+    "Dez estações, de Atlanta a Lisboa, e a linha não para.",
+    "Quem você colocaria na próxima estação?",
+    "Conta nos comentários."
+   ],
+   "tts": [
+    "Dez estações, de Atlânta a Lisboa, e a linha não para.",
+    "Quem você colocaria na próxima estação?",
+    "Conta nos comentários."
+   ]
+  }
+ ]
+}

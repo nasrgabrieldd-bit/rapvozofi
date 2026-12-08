@@ -1,0 +1,222 @@
+{
+ "id": "esp_05",
+ "quadro": "mito_ou_fato",
+ "edicao": 2,
+ "subtitulo": "Nº 02 · O GRAFITE BRASILEIRO",
+ "titulo_video": "Mito ou Fato? 5 histórias do grafite brasileiro",
+ "cenas": [
+  {
+   "id": "abre",
+   "tipo": "abre",
+   "num": null,
+   "manchete": "MITO OU FATO?",
+   "img": "/home/claude/entrega_esp/codex/esp_07/imagens/e01_spray.png",
+   "veredito": null,
+   "fala": [
+    "Brasileiros grafitaram um castelo de oitocentos anos na Escócia, a convite do dono.",
+    "Hoje, no Mito ou Fato, são cinco afirmações sobre o grafite brasileiro.",
+    "Tenta acertar antes do carimbo."
+   ],
+   "tts": [
+    "Brasileiros grafitaram um castelo de oitocentos anos na Escócia, a convite do dono.",
+    "Hoje, no Mito ou Fato, são cinco afirmações sobre o grafite brasileiro.",
+    "Tenta acertar antes do carimbo."
+   ],
+   "notas": [],
+   "curto": ""
+  },
+  {
+   "id": "c1",
+   "tipo": "caso",
+   "num": 1,
+   "manchete": "O grafite chegou ao Brasil junto com o hip-hop",
+   "img": "/home/claude/entrega_esp/codex/esp_07/imagens/e01_spray.png",
+   "veredito": "MITO",
+   "fala": [
+    "Afirmação um: o grafite chegou ao Brasil junto com o hip-hop, nos anos 80.",
+    "No fim dos anos 70, o artista Alex Vallauri já espalhava pelas ruas de São Paulo uma bota preta pintada com estêncil.",
+    "Ele é considerado o pioneiro do grafite no país, e chegou a levar o grafite para a Bienal de São Paulo.",
+    "Veredito: mito."
+   ],
+   "tts": [
+    "Afirmação um: o grafite chegou ao Brasil junto com o rip róp, nos anos 80.",
+    "No fim dos anos 70, o artista Alex Valáuri já espalhava pelas ruas de São Paulo uma bota preta pintada com estêncil.",
+    "Ele é considerado o pioneiro do grafite no país, e chegou a levar o grafite para a Bienal de São Paulo.",
+    "Veredito: mito."
+   ],
+   "notas": [
+    [
+     1,
+     "fim dos anos 70 · bota em estêncil"
+    ],
+    [
+     2,
+     "Alex Vallauri, pioneiro"
+    ]
+   ],
+   "curto": "Grafite chegou com o hip-hop"
+  },
+  {
+   "id": "c2",
+   "tipo": "caso",
+   "num": 2,
+   "manchete": "Existe um Dia do Grafite em homenagem a ele",
+   "img": "/home/claude/entrega_esp/codex/esp_07/imagens/e06_documento.png",
+   "veredito": "FATO",
+   "fala": [
+    "Afirmação dois: existe um Dia do Grafite em homenagem a esse pioneiro.",
+    "Alex Vallauri morreu em 27 de março de 1987.",
+    "Um ano depois, artistas começaram a celebrar a data como o Dia do Grafite.",
+    "Em 2022, uma lei estadual oficializou o 27 de março como Dia do Grafite em São Paulo.",
+    "Veredito: fato."
+   ],
+   "tts": [
+    "Afirmação dois: existe um Dia do Grafite em homenagem a esse pioneiro.",
+    "Alex Valáuri morreu em 27 de março de 1987.",
+    "Um ano depois, artistas começaram a celebrar a data como o Dia do Grafite.",
+    "Em 2022, uma lei estadual oficializou o 27 de março como Dia do Grafite em São Paulo.",
+    "Veredito: fato."
+   ],
+   "notas": [
+    [
+     1,
+     "27/03/1987 · morte de Vallauri"
+    ],
+    [
+     2,
+     "1988 · artistas celebram a data"
+    ],
+    [
+     3,
+     "2022 · lei estadual em SP"
+    ]
+   ],
+   "curto": "Dia do Grafite"
+  },
+  {
+   "id": "c3",
+   "tipo": "caso",
+   "num": 3,
+   "manchete": "Brasileiros grafitaram a fachada de um museu em Londres",
+   "img": "/home/claude/entrega_esp/codex/esp_07/imagens/e03_muro.png",
+   "veredito": "FATO",
+   "fala": [
+    "Afirmação três: grafiteiros brasileiros pintaram a fachada de um dos museus mais famosos de Londres.",
+    "Em 2008, a Tate Modern usou pela primeira vez a fachada voltada para o rio para uma exposição de arte de rua.",
+    "Entre os seis convidados estavam os paulistanos Os Gêmeos e Nunca.",
+    "Veredito: fato."
+   ],
+   "tts": [
+    "Afirmação três: grafiteiros brasileiros pintaram a fachada de um dos museus mais famosos de Londres.",
+    "Em 2008, a Têit Módern usou pela primeira vez a fachada voltada para o rio para uma exposição de arte de rua.",
+    "Entre os seis convidados estavam os paulistanos Os Gêmeos e Nunca.",
+    "Veredito: fato."
+   ],
+   "notas": [
+    [
+     1,
+     "2008 · Tate Modern, Londres"
+    ],
+    [
+     2,
+     "Os Gêmeos e Nunca"
+    ]
+   ],
+   "curto": "Fachada da Tate Modern"
+  },
+  {
+   "id": "c4",
+   "tipo": "caso",
+   "num": 4,
+   "manchete": "Um castelo foi grafitado a convite do dono",
+   "img": "/home/claude/entrega_esp/codex/esp_07/imagens/e02_mao_spray.png",
+   "veredito": "FATO",
+   "fala": [
+    "Afirmação quatro: um castelo de oitocentos anos foi grafitado de propósito.",
+    "Em 2007, o Kelburn Castle, na Escócia, precisava trocar o revestimento de uma parte das paredes.",
+    "A convite da família dona do castelo, Os Gêmeos, Nina Pandolfo e Nunca pintaram a fachada e a torre, com cerca de mil e quinhentas latas de spray.",
+    "Veredito: fato."
+   ],
+   "tts": [
+    "Afirmação quatro: um castelo de oitocentos anos foi grafitado de propósito.",
+    "Em 2007, o Quélbârn Cásol, na Escócia, precisava trocar o revestimento de uma parte das paredes.",
+    "A convite da família dona do castelo, Os Gêmeos, Nina Pandolfo e Nunca pintaram a fachada e a torre, com cerca de mil e quinhentas latas de spray.",
+    "Veredito: fato."
+   ],
+   "notas": [
+    [
+     1,
+     "2007 · Kelburn Castle, Escócia"
+    ],
+    [
+     2,
+     "Os Gêmeos, Nina e Nunca"
+    ],
+    [
+     2,
+     "≈ 1.500 latas de spray"
+    ]
+   ],
+   "curto": "Castelo grafitado"
+  },
+  {
+   "id": "c5",
+   "tipo": "caso",
+   "num": 5,
+   "manchete": "O maior grafite do mundo fica em Nova York",
+   "img": "/home/claude/entrega_esp/codex/esp_07/imagens/e05_livro.png",
+   "veredito": "MITO",
+   "fala": [
+    "Afirmação cinco: o maior grafite do mundo fica em Nova York.",
+    "Segundo o Guinness, o maior mural de spray feito em equipe está em Itapevi, na Grande São Paulo.",
+    "Foi pintado por Eduardo Kobra e equipe na fábrica de uma marca de chocolates, com mais de cinco mil e setecentos metros quadrados.",
+    "E o recorde anterior também era dele: o mural Etnias, no Rio, de 2016.",
+    "Veredito: mito."
+   ],
+   "tts": [
+    "Afirmação cinco: o maior grafite do mundo fica em Nova York.",
+    "Segundo o Guínes, o maior mural de spray feito em equipe está em Itapeví, na Grande São Paulo.",
+    "Foi pintado por Eduardo Cobra e equipe na fábrica de uma marca de chocolates, com mais de cinco mil e setecentos metros quadrados.",
+    "E o recorde anterior também era dele: o mural Etnias, no Rio, de 2016.",
+    "Veredito: mito."
+   ],
+   "notas": [
+    [
+     1,
+     "Guinness · Itapevi (SP)"
+    ],
+    [
+     2,
+     "+5.700 m² · Kobra e equipe"
+    ],
+    [
+     3,
+     "antes: Etnias, Rio, 2016"
+    ]
+   ],
+   "curto": "Maior grafite em NY"
+  },
+  {
+   "id": "fim",
+   "tipo": "fim",
+   "num": null,
+   "manchete": "CASO ENCERRADO",
+   "img": "/home/claude/entrega_esp/codex/esp_07/imagens/e03_muro.png",
+   "veredito": null,
+   "fala": [
+    "Dois mitos e três fatos.",
+    "Do estêncil de Vallauri a um castelo na Escócia, o grafite brasileiro foi longe.",
+    "E você, acertou quantas?",
+    "Conta nos comentários."
+   ],
+   "tts": [
+    "Dois mitos e três fatos.",
+    "Do estêncil de Valáuri a um castelo na Escócia, o grafite brasileiro foi longe.",
+    "E você, acertou quantas?",
+    "Conta nos comentários."
+   ],
+   "notas": [],
+   "curto": ""
+  }
+ ]
+}
