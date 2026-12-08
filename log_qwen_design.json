@@ -1,26 +1,18 @@
 {
- "ref_narrador_doc": {
-  "seg_audio": 12.4,
-  "seg_gerar": 120.0
+ "ref_br_reels": {
+  "seg_audio": 8.8,
+  "seg_gerar": 79.7
  },
- "qwen_design_narrador_doc": {
-  "seg_audio": 30.3,
-  "seg_gerar": 295.7
+ "qwen_design_br_reels": {
+  "seg_audio": 26.3,
+  "seg_gerar": 240.9
  },
- "ref_jovem_rap": {
-  "seg_audio": 8.1,
-  "seg_gerar": 79.0
+ "ref_br_grave": {
+  "seg_audio": 12.0,
+  "seg_gerar": 109.0
  },
- "qwen_design_jovem_rap": {
-  "seg_audio": 33.7,
-  "seg_gerar": 328.4
- },
- "ref_narradora": {
-  "seg_audio": 11.9,
-  "seg_gerar": 116.1
- },
- "qwen_design_narradora": {
-  "seg_audio": 31.5,
-  "seg_gerar": 306.1
+ "qwen_design_br_grave": {
+  "seg_audio": 33.5,
+  "seg_gerar": 302.8
  }
 }

@@ -1,14 +1,10 @@
 {
- "qwen_clone_jovem_rap": {
-  "seg_audio": 26.6,
-  "seg_gerar": 333.6
+ "qwen_clone_br_grave": {
+  "seg_audio": 27.4,
+  "seg_gerar": 170.1
  },
- "qwen_clone_narrador_doc": {
-  "seg_audio": 26.9,
-  "seg_gerar": 329.7
- },
- "qwen_clone_narradora": {
-  "seg_audio": 30.6,
-  "seg_gerar": 371.2
+ "qwen_clone_br_reels": {
+  "seg_audio": 27.5,
+  "seg_gerar": 163.6
  }
 }
