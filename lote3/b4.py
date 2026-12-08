@@ -1,7 +1,7 @@
 import sys; sys.path.insert(0,'/home/claude/rv/lote2'); from base import rot
 # 16 · Não É Sério
-rot('rv_faixa_042','Ela escreveu a letra do maior hit de uma banda de rock',[
- ('POR TRÁS DA FAIXA','Uma rapper da Brasilândia escreveu a letra do maior sucesso de uma banda de rock.',['c03_skate']),
+rot('rv_faixa_042','Uma rapper assina um dos maiores sucessos de uma banda de rock',[
+ ('POR TRÁS DA FAIXA','Uma rapper da Brasilândia assina, junto com a banda, um dos maiores sucessos de um grupo de rock.',['c03_skate']),
  ('O CONVITE','Ela ainda era muito jovem quando o vocalista da banda a convidou para gravar.',['c02_cena']),
  ('A ESCOLA','Na época, ela ainda morava na Brasilândia, zona norte de São Paulo, e fazia parte da família RZO.',['c02_cena','c05_cd']),
  ('A BANDA','A banda tinha uma ligação forte com o rap e o skate, e o vocalista falava muito com a juventude.',['c03_skate','c04_cena']),
@@ -32,7 +32,7 @@ rot('rv_raiz_034','Em 1993, um disco de Ceilândia respondeu ao racismo pelo tí
  ['#cambionegro','#ceilandia','#rapdf','#raiz','#rapvoz'],
  extra={'Câmbio Negro':'Câmbio Negro','Ceilândia':'Ceilândia','DJ Jamaika':'di-djêi Djamáica','Sub-Raça':'Sub Raça','Diário de um Feto':'Diário de um Féto','Ninguém Toma':'Ninguém Toma','X':'Xis'},estrategia='E_no_meio_da_cena')
 # 18 · Boogie Naipe
-rot('rv_raiz_037','O rapper mais respeitado do Brasil gravou um disco de amor',[
+rot('rv_raiz_037','Um dos rappers mais respeitados do Brasil gravou um disco de amor',[
  ('RAIZ','Dezembro de 2016: um dos rappers mais respeitados do país lançou um disco de músicas de amor.',['c05_globo']),
  ('O SOM','Nada de batida seca. O disco era inspirado no funk, no soul, na disco music e no R&B do fim dos anos setenta.',['c03_vinil']),
  ('O TAMANHO','Eram 22 faixas, mais de uma hora de música, produzidas por ele mesmo em parceria com o cantor Lino Krizz.',['c04_cena']),

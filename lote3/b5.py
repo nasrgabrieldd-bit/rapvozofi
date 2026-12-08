@@ -27,12 +27,12 @@ rot('rv_bronx_035','Um MC trocou o grito pela calma e mudou o jeito de rimar',[
  ('O NOME','A dupla era Eric B. e Rakim. Eric B. nos toca-discos, Rakim no microfone.',['c01_dupla']),
  ('A INFLUÊNCIA','A faixa I Know You Got Soul fez o Public Enemy repensar o próprio som. E a capa, com jaquetas feitas pelo estilista Dapper Dan, do Harlem, virou ícone.',['c01_dupla','c04_toca']),
  ('E VOCÊ?','Qual rapper brasileiro você acha que mais usa rima interna? Comenta aqui.',['c03_corrente']),
-],'Paid in Full (julho de 1987), estreia de Eric B. & Rakim, levou ao rap a rima interna e um flow calmo e técnico, inspirado no jazz. A faixa I Know You Got Soul inspirou o Public Enemy, e a capa com jaquetas de Dapper Dan virou ícone.',
+],'Paid in Full (julho de 1987), estreia de Eric B. & Rakim, ajudou a popularizar a rima interna e um flow calmo e técnico, inspirado no jazz. A faixa I Know You Got Soul inspirou o Public Enemy, e a capa com jaquetas de Dapper Dan virou ícone.',
  ['NPR (2023)','Apple Music (biografia e álbum)','Billboard / registros do álbum'],
  ['#ericbandrakim','#paidinfull','#rakim','#dobronxpromundo','#rapvoz'],
  extra={'Eric B.':'Érik Bí','Rakim':'Rakím','Paid in Full':'Pêid in Fúl','John Coltrane':'Djón Coltrêin','I Know You Got Soul':'Ái Nôu Iú Gót Sôul','Long Island':'Lóng Áilend','Nova York':'Nova Iórque','Public Enemy':'Pâblic Énemi','Dapper Dan':'Déper Dén','Harlem':'Rárlem','MC':'emecê'},estrategia='E_no_meio_da_cena')
 # 22 · Public Enemy
-rot('rv_bronx_038','Um disco de rap usou mais de dez mil discos como matéria-prima',[
+rot('rv_bronx_038','Um disco de rap saiu de uma coleção de mais de dez mil discos',[
  ('DO BRONX PRO MUNDO','Um disco de rap foi montado a partir de uma coleção com mais de dez mil discos.',['c04_sirene']),
  ('O LABORATÓRIO','Os produtores vasculhavam a coleção atrás de qualquer som: bateria, discurso, ruído, microfonia.',['c03_relogio','c02_cena']),
  ('A DIFERENÇA','Em 1988, a maioria dos beats usava um ou dois samples. Eles empilhavam dezenas, em camadas.',['c05_cena']),
@@ -54,12 +54,12 @@ rot('rv_mulheres_044','Aos 21 anos, ela venceu David Bowie num prêmio important
  ('O ANO','Era setembro de 2002, e a disputa estava pesada. Entre os concorrentes estavam The Streets, The Coral e Bowie.',['c04_cena']),
  ('O COMEÇO','Ela começou como MC numa rádio pirata de Londres. Depois, rimou numa faixa de UK garage chamada Booo!, que entrou no top 20 britânico.',['c02_cena']),
  ('O DISCO','O disco vencedor era a estreia dela, A Little Deeper, com hits como It Takes More e Dy-Na-Mi-Tee.',['c05_faisca']),
- ('O PRIMEIRO','Com a vitória, ela se tornou a primeira mulher negra a ganhar o Mercury Prize.',['c03_trofeu']),
+ ('O PRIMEIRO','Com a vitória, ela se tornou a primeira mulher negra em carreira solo a ganhar o Mercury Prize.',['c03_trofeu']),
  ('O GESTO','O prêmio era de vinte mil libras. E ela anunciou que ia doar o dinheiro para a caridade.',['c04_cena','c05_faisca']),
  ('O NOME','O nome dela é Niomi McLean-Daley. No palco, Ms. Dynamite.',['c01_dynamite']),
  ('DEPOIS','No ano seguinte, ganhou dois Brit Awards, de melhor artista solo feminina britânica e de melhor artista urbano. Tudo isso com um único disco lançado.',['c01_dynamite','c03_trofeu']),
  ('E VOCÊ?','Você conhecia a Ms. Dynamite? Comenta aqui qual outra rapper britânica você ouve e recomenda.',['c05_faisca']),
-],'Ms. Dynamite (Niomi McLean-Daley) venceu o Mercury Prize de 2002, aos 21 anos, com A Little Deeper, sendo a primeira mulher negra a ganhar o prêmio. Doou as 20 mil libras para a caridade e, em 2003, ganhou dois Brit Awards.',
+],'Ms. Dynamite (Niomi McLean-Daley) venceu o Mercury Prize de 2002, aos 21 anos, com A Little Deeper, sendo a primeira mulher negra em carreira solo a ganhar o prêmio. Doou as 20 mil libras para a caridade e, em 2003, ganhou dois Brit Awards.',
  ['RTÉ (18/09/2002)','Hot Press (2002)','Qobuz (biografia)','uDiscover Music','Official Charts'],
  ['#msdynamite','#mercuryprize','#ukrap','#mulheresnomic','#rapvoz'],
  extra={'Ms. Dynamite':'Míz Dáinamait','Niomi McLean-Daley':'Naiômi Mecléin Dêili','David Bowie':'Dêivid Bôui','Bowie':'Bôui','The Streets':'Dâ Stríts','The Coral':'Dâ Córal','A Little Deeper':'Â Lítou Díper','It Takes More':'It Têiks Mór','Dy-Na-Mi-Tee':'Dái ná mái tí','Mercury':'Mérquiuri','Mercury Prize':'Mérquiuri Práiz','UK garage':'iú kei garáj','Booo!':'Búúú','Brit Awards':'Brít Auórds','MC':'emecê','DJ':'di-djêi'},estrategia='G_contraste')
