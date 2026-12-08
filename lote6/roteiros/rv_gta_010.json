@@ -1,0 +1,150 @@
+{
+ "id": "rv_gta_010",
+ "quadro": "rap_no_gta",
+ "cor": "#FF8C1A",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Os protagonistas de dois GTAs diferentes são primos na vida real",
+ "abertura": "rv_gta_010/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Os protagonistas de dois GTAs diferentes são primos na vida real."
+   ],
+   "tts": [
+    "Os protagonistas de dois GTAs diferentes são primos na vida real."
+   ],
+   "titulo": "RAP & GTA · EP. 10",
+   "imgs": [
+    "rv_gta_010/c03_fotos"
+   ]
+  },
+  {
+   "fala": [
+    "Um deles você já conhece do episódio um: Young Maylay, o rapper que fez a voz do CJ no San Andreas, em 2004."
+   ],
+   "tts": [
+    "Um deles você já conhece do episódio um: Iâng Mêilêi, o répper que fez a voz do ci djêi no San Andréas, em 2004."
+   ],
+   "titulo": "O PRIMEIRO",
+   "imgs": [
+    "rv_gta_010/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O outro protagonista apareceu nove anos depois, no GTA V, de 2013, um dos três personagens principais do jogo."
+   ],
+   "tts": [
+    "O outro protagonista apareceu nove anos depois, no gê tê á cinco, de 2013, um dos três personagens principais do jogo."
+   ],
+   "titulo": "O SEGUNDO",
+   "imgs": [
+    "rv_gta_010/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ele também é rapper, cresceu em Watts, em Los Angeles, e usa o nome artístico de Solo."
+   ],
+   "tts": [
+    "Ele também é répper, cresceu em Uóts, em Los Ânjeles, e usa o nome artístico de Sôulo."
+   ],
+   "titulo": "A PISTA",
+   "imgs": [
+    "rv_gta_010/c02_cena",
+    "rv_gta_010/c03_fotos"
+   ]
+  },
+  {
+   "fala": [
+    "E tem um detalhe: ele já estava no San Andreas, fazendo a voz de um personagem secundário, creditado como Solo."
+   ],
+   "tts": [
+    "E tem um detalhe: ele já estava no San Andréas, fazendo a voz de um personagem secundário, creditado como Sôulo."
+   ],
+   "titulo": "O DETALHE",
+   "imgs": [
+    "rv_gta_010/c04_cena",
+    "rv_gta_010/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "É o Shawn Fonteno, a voz do Franklin.",
+    "Ele é o primo mais velho do Young Maylay."
+   ],
+   "tts": [
+    "É o Xón Fontêno, a voz do Fránklin.",
+    "Ele é o primo mais velho do Iâng Mêilêi."
+   ],
+   "titulo": "A RESPOSTA",
+   "imgs": [
+    "rv_gta_010/c01_fonteno"
+   ]
+  },
+  {
+   "fala": [
+    "No GTA V, Fonteno fez a voz e também a captura de movimentos do Franklin."
+   ],
+   "tts": [
+    "No gê tê á cinco, Fontêno fez a voz e também a captura de movimentos do Fránklin."
+   ],
+   "titulo": "VOZ E CORPO",
+   "imgs": [
+    "rv_gta_010/c01_fonteno",
+    "rv_gta_010/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2021, o Franklin voltou na expansão The Contract, do GTA Online, de novo com a voz dele."
+   ],
+   "tts": [
+    "Em 2021, o Fránklin voltou na expansão Dâ Côntract, do gê tê á Ónlaine, de novo com a voz dele."
+   ],
+   "titulo": "A VOLTA",
+   "imgs": [
+    "rv_gta_010/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E numa live com o streamer Kai Cenat, o Fonteno ligou para o primo, que repetiu ao vivo falas famosas do CJ."
+   ],
+   "tts": [
+    "E numa live com o streamer Kái Cenát, o Fontêno ligou para o primo, que repetiu ao vivo falas famosas do ci djêi."
+   ],
+   "titulo": "AO VIVO",
+   "imgs": [
+    "rv_gta_010/c03_fotos",
+    "rv_gta_010/c01_fonteno"
+   ]
+  },
+  {
+   "fala": [
+    "Dois primos, dois protagonistas, nove anos de distância.",
+    "E você, fica com o CJ ou com o Franklin?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Dois primos, dois protagonistas, nove anos de distância.",
+    "E você, fica com o ci djêi ou com o Fránklin?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_gta_010/c03_fotos"
+   ]
+  }
+ ],
+ "post": "Shawn Fonteno, a voz e os movimentos do Franklin no GTA V (2013), é primo mais velho de Young Maylay, a voz do CJ no San Andreas (2004). Fonteno, que usa o nome Solo, já tinha feito a voz de um personagem secundário no San Andreas e voltou como Franklin em The Contract (2021).\n\nFontes: IMDb (biografia e créditos de Shawn Fonteno); Screen Rant (Franklin e CJ primos); Sportskeeda (dubladores do GTA V); Insider Gaming (live com Kai Cenat); Rolling Stone (20 anos de San Andreas)\n\n#gta #gtav #franklin #sanandreas #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "IMDb (biografia e créditos de Shawn Fonteno)",
+  "Screen Rant (Franklin e CJ primos)",
+  "Sportskeeda (dubladores do GTA V)",
+  "Insider Gaming (live com Kai Cenat)",
+  "Rolling Stone (20 anos de San Andreas)"
+ ],
+ "estrategia": "H_ponte_revelacao"
+}

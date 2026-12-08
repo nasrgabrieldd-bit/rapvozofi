@@ -1,0 +1,154 @@
+{
+ "id": "rv_gta_001",
+ "quadro": "rap_no_gta",
+ "cor": "#FF8C1A",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O CJ do San Andreas era rapper de verdade",
+ "abertura": "rv_gta_001/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "O CJ do San Andreas era rapper de verdade.",
+    "E ele ganhou o papel por causa de uma ligação."
+   ],
+   "tts": [
+    "O ci djêi do San Andréas era répper de verdade.",
+    "E ele ganhou o papel por causa de uma ligação."
+   ],
+   "titulo": "RAP & GTA · EP. 1",
+   "imgs": [
+    "rv_gta_001/c01_maylay"
+   ]
+  },
+  {
+   "fala": [
+    "O nome dele é Chris Bellard, o Young Maylay, um rapper de Los Angeles que estava começando a carreira."
+   ],
+   "tts": [
+    "O nome dele é Críss Belárd, o Iâng Mêilêi, um répper de Los Ânjeles que estava começando a carreira."
+   ],
+   "titulo": "QUEM É",
+   "imgs": [
+    "rv_gta_001/c01_maylay",
+    "rv_gta_001/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ele estava trabalhando em Nova York quando ligou para o produtor DJ Pooh, e os dois ficaram conversando sobre música."
+   ],
+   "tts": [
+    "Ele estava trabalhando em Nova York quando ligou para o produtor di-djêi Pú, e os dois ficaram conversando sobre música."
+   ],
+   "titulo": "A LIGAÇÃO",
+   "imgs": [
+    "rv_gta_001/c04_fita"
+   ]
+  },
+  {
+   "fala": [
+    "O que ele não sabia: a ligação estava no viva-voz, numa reunião com a equipe da Rockstar, a produtora do jogo."
+   ],
+   "tts": [
+    "O que ele não sabia: a ligação estava no viva-voz, numa reunião com a equipe da Róckstar, a produtora do jogo."
+   ],
+   "titulo": "NO VIVA-VOZ",
+   "imgs": [
+    "rv_gta_001/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Gostaram da voz.",
+    "Ele foi chamado para um teste e, algumas semanas depois, ganhou o papel principal."
+   ],
+   "tts": [
+    "Gostaram da voz.",
+    "Ele foi chamado para um teste e, algumas semanas depois, ganhou o papel principal."
+   ],
+   "titulo": "O TESTE",
+   "imgs": [
+    "rv_gta_001/c03_cena",
+    "rv_gta_001/c01_maylay"
+   ]
+  },
+  {
+   "fala": [
+    "No jogo de 2004, Maylay fez a voz e também a captura de movimentos do CJ, o Carl Johnson."
+   ],
+   "tts": [
+    "No jogo de 2004, Mêilêi fez a voz e também a captura de movimentos do ci djêi, o Cárl Djónson."
+   ],
+   "titulo": "VOZ E CORPO",
+   "imgs": [
+    "rv_gta_001/c05_bike"
+   ]
+  },
+  {
+   "fala": [
+    "O resto do elenco tinha nomes como Samuel L.",
+    "Jackson, Ice-T e Chuck D.",
+    "E o protagonista era um rapper quase desconhecido."
+   ],
+   "tts": [
+    "O resto do elenco tinha nomes como Samuel L.",
+    "Jackson, Áice Tí e Tchâk Dí.",
+    "E o protagonista era um répper quase desconhecido."
+   ],
+   "titulo": "ELENCO DE PESO",
+   "imgs": [
+    "rv_gta_001/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2005, ele lançou a San Andreas The Original Mixtape, aproveitando a fama do personagem."
+   ],
+   "tts": [
+    "Em 2005, ele lançou a San Andréas Dâ Oríginal Mikstêip, aproveitando a fama do personagem."
+   ],
+   "titulo": "A MIXTAPE",
+   "imgs": [
+    "rv_gta_001/c04_fita"
+   ]
+  },
+  {
+   "fala": [
+    "E essa não é a única ligação de família entre o rap e o GTA.",
+    "Essa história fica para outro episódio."
+   ],
+   "tts": [
+    "E essa não é a única ligação de família entre o rép e o gê tê á.",
+    "Essa história fica para outro episódio."
+   ],
+   "titulo": "E TEM MAIS",
+   "imgs": [
+    "rv_gta_001/c05_bike",
+    "rv_gta_001/c01_maylay"
+   ]
+  },
+  {
+   "fala": [
+    "Você sabia que o CJ era rapper?",
+    "Comenta aqui qual missão do San Andreas você nunca esqueceu."
+   ],
+   "tts": [
+    "Você sabia que o ci djêi era répper?",
+    "Comenta aqui qual missão do San Andréas você nunca esqueceu."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_gta_001/c02_cena"
+   ]
+  }
+ ],
+ "post": "Young Maylay (Chris Bellard), rapper de Los Angeles, foi escolhido para dar voz e movimentos ao CJ de GTA San Andreas (2004) depois de uma ligação com DJ Pooh que estava no viva-voz numa reunião da Rockstar.\n\nFontes: GameSpot (elenco de San Andreas, 2004); Gameranx (2025); Rolling Stone (20 anos de San Andreas); IMDb (créditos do jogo)\n\n#gta #sanandreas #cj #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "GameSpot (elenco de San Andreas, 2004)",
+  "Gameranx (2025)",
+  "Rolling Stone (20 anos de San Andreas)",
+  "IMDb (créditos do jogo)"
+ ],
+ "estrategia": "S_G_contraste"
+}

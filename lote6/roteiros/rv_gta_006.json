@@ -1,0 +1,160 @@
+{
+ "id": "rv_gta_006",
+ "quadro": "rap_no_gta",
+ "cor": "#FF8C1A",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Vice City, 1986: um DJ real de Nova York comandava a rádio de rap",
+ "abertura": "rv_gta_006/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Vice City, 1986.",
+    "Um DJ real de Nova York comandava a rádio de rap."
+   ],
+   "tts": [
+    "Váice Síti, 1986.",
+    "Um di-djêi real de Nova Iórque comandava a rádio de rép."
+   ],
+   "titulo": "RAP & GTA · EP. 6",
+   "imgs": [
+    "rv_gta_006/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "O jogo é o GTA Vice City, lançado em 2002, mas ambientado em 1986, numa cidade inspirada em Miami."
+   ],
+   "tts": [
+    "O jogo é o gê tê á Váice Síti, lançado em 2002, mas ambientado em 1986, numa cidade inspirada em Maiâmi."
+   ],
+   "titulo": "O JOGO",
+   "imgs": [
+    "rv_gta_006/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A estação de rap se chama Wildstyle e, dentro do jogo, é uma rádio pirata, transmitida fora das regras."
+   ],
+   "tts": [
+    "A estação de rép se chama Uáildstail e, dentro do jogo, é uma rádio pirata, transmitida fora das regras."
+   ],
+   "titulo": "A RÁDIO",
+   "imgs": [
+    "rv_gta_006/c04_cena",
+    "rv_gta_006/c03_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Toca o começo do rap e do electro, com The Message, do Grandmaster Flash, e The Breaks, do Kurtis Blow."
+   ],
+   "tts": [
+    "Toca o começo do rép e do electro, com Dâ Méssedj, do Grândmáster Flésh, e Dâ Brêiks, do Kârtis Blôu."
+   ],
+   "titulo": "A PLAYLIST",
+   "imgs": [
+    "rv_gta_006/c03_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "E tem uma música chamada Magic's Wand, do grupo Whodini.",
+    "Ela foi feita em homenagem a um programa de rádio real."
+   ],
+   "tts": [
+    "E tem uma música chamada Méjics Uánd, do grupo Rudíni.",
+    "Ela foi feita em homenagem a um programa de rádio real."
+   ],
+   "titulo": "A PISTA",
+   "imgs": [
+    "rv_gta_006/c03_vinil",
+    "rv_gta_006/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O programa era o Rap Attack, de Nova York.",
+    "E o apresentador dele é o mesmo que fala na Wildstyle: Mr.",
+    "Magic."
+   ],
+   "tts": [
+    "O programa era o Rép Aták, de Nova Iórque.",
+    "E o apresentador dele é o mesmo que fala na Uáildstail: Mr.",
+    "Méjic."
+   ],
+   "titulo": "O LOCUTOR",
+   "imgs": [
+    "rv_gta_006/c01_mrmagic"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1983, na WBLS, ele estreou o primeiro programa só de rap numa grande rádio comercial.",
+    "Quase vinte anos depois, virou voz de videogame."
+   ],
+   "tts": [
+    "Em 1983, na dáblio bí éle ésse, ele estreou o primeiro programa só de rép numa grande rádio comercial.",
+    "Quase vinte anos depois, virou voz de videogame."
+   ],
+   "titulo": "QUEM ERA",
+   "imgs": [
+    "rv_gta_006/c01_mrmagic",
+    "rv_gta_006/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Agora, em 2026, o GTA VI levou a série de volta a Vice City.",
+    "E a rádio de rap voltou junto."
+   ],
+   "tts": [
+    "Agora, em 2026, o gê tê á seis levou a série de volta a Váice Síti.",
+    "E a rádio de rép voltou junto."
+   ],
+   "titulo": "A VOLTA",
+   "imgs": [
+    "rv_gta_006/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Na Vice City Rap Radio, quem fala ao microfone é a JT, rapper de Miami.",
+    "Entre a Vice City de 1986 e a de hoje, são quarenta anos de rap no rádio."
+   ],
+   "tts": [
+    "Na Váice Síti Rép Rádio, quem fala ao microfone é a Djêi Tí, répper de Maiâmi.",
+    "Entre a Váice Síti de 1986 e a de hoje, são quarenta anos de rép no rádio."
+   ],
+   "titulo": "A PONTE",
+   "imgs": [
+    "rv_gta_006/c05_microfone",
+    "rv_gta_006/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Você ouvia a Wildstyle quando jogava o Vice City?",
+    "Comenta qual era a sua rádio."
+   ],
+   "tts": [
+    "Você ouvia a Uáildstail quando jogava o Váice Síti?",
+    "Comenta qual era a sua rádio."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_gta_006/c03_vinil"
+   ]
+  }
+ ],
+ "post": "No GTA Vice City (2002, ambientado em 1986), a rádio de rap Wildstyle era apresentada por Mr. Magic, DJ real de Nova York que em 1983 estreou na WBLS o primeiro programa só de rap numa grande rádio comercial. Em 2026, o GTA VI voltou a Vice City com a Vice City Rap Radio, apresentada pela JT.\n\nFontes: Game Informer (Mr. Magic e a Wildstyle, 2009); Shazam/Apple Music (biografia de Mr. Magic); GTABase (rádios de Vice City); Sportskeeda (lista da Wildstyle); Dexerto (Vice City Rap Radio)\n\n#gta #vicecity #gta6 #mrmagic #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Game Informer (Mr. Magic e a Wildstyle, 2009)",
+  "Shazam/Apple Music (biografia de Mr. Magic)",
+  "GTABase (rádios de Vice City)",
+  "Sportskeeda (lista da Wildstyle)",
+  "Dexerto (Vice City Rap Radio)"
+ ],
+ "estrategia": "H_ponte"
+}

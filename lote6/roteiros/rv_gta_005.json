@@ -1,0 +1,151 @@
+{
+ "id": "rv_gta_005",
+ "quadro": "rap_no_gta",
+ "cor": "#FF8C1A",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O GTA VI tem duas rádios de rap: uma de clássicos e uma de agora",
+ "abertura": "rv_gta_005/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "O GTA VI tem duas rádios de rap: uma de clássicos e uma de agora."
+   ],
+   "tts": [
+    "O gê tê á seis tem duas rádios de rép: uma de clássicos e uma de agora."
+   ],
+   "titulo": "RAP & GTA · EP. 5",
+   "imgs": [
+    "rv_gta_005/c03_fones"
+   ]
+  },
+  {
+   "fala": [
+    "A de clássicos é a Dirty South Classics, do episódio passado.",
+    "A de agora é a Vice City Rap Radio, a estação do rap e do trap atual."
+   ],
+   "tts": [
+    "A de clássicos é a Dârti Sáuth Clássics, do episódio passado.",
+    "A de agora é a Váice Síti Rép Rádio, a estação do rép e do trép atual."
+   ],
+   "titulo": "A DE AGORA",
+   "imgs": [
+    "rv_gta_005/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Nos créditos oficiais, são vinte e cinco músicas, com Travis Scott, Cardi B, Central Cee e Denzel Curry."
+   ],
+   "tts": [
+    "Nos créditos oficiais, são vinte e cinco músicas, com Trévis Scót, Cárdi Bí, Séntral Cí e Dênzel Câri."
+   ],
+   "titulo": "A PLAYLIST",
+   "imgs": [
+    "rv_gta_005/c03_fones",
+    "rv_gta_005/c05_celular"
+   ]
+  },
+  {
+   "fala": [
+    "E não é só hit conhecido: parte das faixas foi gravada especialmente para o jogo."
+   ],
+   "tts": [
+    "E não é só hit conhecido: parte das faixas foi gravada especialmente para o jogo."
+   ],
+   "titulo": "FEITO PRO JOGO",
+   "imgs": [
+    "rv_gta_005/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A rádio tem até programa matinal, o Early AF, com Charlamagne tha God e Ivy Rivera, como um programa de rádio de verdade."
+   ],
+   "tts": [
+    "A rádio tem até programa matinal, o Ârli Ei Éf, com Xárlamein dâ Gód e Áivi Rivéra, como um programa de rádio de verdade."
+   ],
+   "titulo": "DE MANHÃ",
+   "imgs": [
+    "rv_gta_005/c05_celular",
+    "rv_gta_005/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Na programação normal, são dois DJs.",
+    "Um deles é o DJ Stevie, voz do produtor DJ Stevie J."
+   ],
+   "tts": [
+    "Na programação normal, são dois di-djêis.",
+    "Um deles é o Di-djêi Stívi, voz do produtor Di-djêi Stívi Djêi."
+   ],
+   "titulo": "A DUPLA",
+   "imgs": [
+    "rv_gta_005/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A outra é uma rapper de Miami que também tem música própria na trilha do jogo, chamada GMA."
+   ],
+   "tts": [
+    "A outra é uma répper de Maiâmi que também tem música própria na trilha do jogo, chamada Djí Em Ei."
+   ],
+   "titulo": "A LOCUTORA",
+   "imgs": [
+    "rv_gta_005/c02_cena",
+    "rv_gta_005/c03_fones"
+   ]
+  },
+  {
+   "fala": [
+    "É a JT, metade da dupla City Girls, que no jogo aparece como DJ JT."
+   ],
+   "tts": [
+    "É a Djêi Tí, metade da dupla Síti Guêrls, que no jogo aparece como di-djêi Djêi Tí."
+   ],
+   "titulo": "A RESPOSTA",
+   "imgs": [
+    "rv_gta_005/c01_jt"
+   ]
+  },
+  {
+   "fala": [
+    "E na playlist tem BILLS PAID, do DJ Khaled com Latto e City Girls.",
+    "Ou seja, ela pode tocar a própria música."
+   ],
+   "tts": [
+    "E na playlist tem Bíls Pêid, do Di-djêi Kháled com Látô e Síti Guêrls.",
+    "Ou seja, ela pode tocar a própria música."
+   ],
+   "titulo": "A COINCIDÊNCIA",
+   "imgs": [
+    "rv_gta_005/c01_jt",
+    "rv_gta_005/c05_celular"
+   ]
+  },
+  {
+   "fala": [
+    "Se você fosse DJ dessa rádio por um dia, qual música tocava primeiro?",
+    "Deixa a sua nos comentários."
+   ],
+   "tts": [
+    "Se você fosse di-djêi dessa rádio por um dia, qual música tocava primeiro?",
+    "Deixa a sua nos comentários."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_gta_005/c02_cena"
+   ]
+  }
+ ],
+ "post": "No GTA VI, a Vice City Rap Radio toca rap e trap atual, com a JT (City Girls) como DJ JT e o produtor DJ Stevie J como DJ Stevie, além do programa matinal Early AF, com Charlamagne tha God e Ivy Rivera. São 25 faixas nos créditos, com Travis Scott, Cardi B, Central Cee e Denzel Curry.\n\nFontes: Rockstar Games (créditos de música do GTA VI); Dexerto (Vice City Rap Radio); RouteNote (lista da VCRR); Baller Alert (JT e a faixa GMA, 18/11/2026)\n\n#gta6 #gtavi #jt #citygirls #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Rockstar Games (créditos de música do GTA VI)",
+  "Dexerto (Vice City Rap Radio)",
+  "RouteNote (lista da VCRR)",
+  "Baller Alert (JT e a faixa GMA, 18/11/2026)"
+ ],
+ "estrategia": "G_contraste"
+}

@@ -1,0 +1,162 @@
+{
+ "id": "rv_gta_007",
+ "quadro": "rap_no_gta",
+ "cor": "#FF8C1A",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "San Andreas, 2004: o elenco escondia rappers de verdade. Vamos contar",
+ "abertura": "rv_gta_007/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "San Andreas, 2004.",
+    "O elenco escondia rappers de verdade.",
+    "Vamos contar."
+   ],
+   "tts": [
+    "San Andréas, 2004.",
+    "O elenco escondia réppers de verdade.",
+    "Vamos contar."
+   ],
+   "titulo": "RAP & GTA · EP. 7",
+   "imgs": [
+    "rv_gta_007/c05_roteiro"
+   ]
+  },
+  {
+   "fala": [
+    "O primeiro é o mais fácil.",
+    "O Madd Dogg, o astro do rap dentro do jogo, tem a voz do Ice-T."
+   ],
+   "tts": [
+    "O primeiro é o mais fácil.",
+    "O Méd Dóg, o astro do rép dentro do jogo, tem a voz do Áice Tí."
+   ],
+   "titulo": "UM",
+   "imgs": [
+    "rv_gta_007/c01_icet"
+   ]
+  },
+  {
+   "fala": [
+    "No enredo, o CJ vira empresário da carreira do Madd Dogg.",
+    "Ou seja, um rapper fazendo papel de rapper."
+   ],
+   "tts": [
+    "No enredo, o ci djêi vira empresário da carreira do Méd Dóg.",
+    "Ou seja, um répper fazendo papel de répper."
+   ],
+   "titulo": "O PAPEL",
+   "imgs": [
+    "rv_gta_007/c01_icet",
+    "rv_gta_007/c05_roteiro"
+   ]
+  },
+  {
+   "fala": [
+    "O segundo é o Ryder, amigo do CJ.",
+    "A voz é do MC Eiht, rapper de Compton que também atuou no filme Menace II Society."
+   ],
+   "tts": [
+    "O segundo é o Ráider, amigo do ci djêi.",
+    "A voz é do Emecê Êit, répper de Cômpton que também atuou no filme Ménaci Tchu Sossáiti."
+   ],
+   "titulo": "DOIS",
+   "imgs": [
+    "rv_gta_007/c02_mceiht"
+   ]
+  },
+  {
+   "fala": [
+    "E tem um detalhe: o grupo dele, Compton's Most Wanted, toca na Radio Los Santos, a rádio de rap do próprio jogo."
+   ],
+   "tts": [
+    "E tem um detalhe: o grupo dele, Cômptons Móst Uânted, toca na Rádio Los Sântos, a rádio de rép do próprio jogo."
+   ],
+   "titulo": "O DETALHE",
+   "imgs": [
+    "rv_gta_007/c02_mceiht",
+    "rv_gta_007/c05_roteiro"
+   ]
+  },
+  {
+   "fala": [
+    "A terceira é a Kendl, irmã do CJ.",
+    "Quem faz a voz é a rapper Yo-Yo, que começou a carreira ao lado do Ice Cube."
+   ],
+   "tts": [
+    "A terceira é a Kéndol, irmã do ci djêi.",
+    "Quem faz a voz é a répper Iôu Iôu, que começou a carreira ao lado do Áice Kiúb."
+   ],
+   "titulo": "TRÊS",
+   "imgs": [
+    "rv_gta_007/c03_yoyo"
+   ]
+  },
+  {
+   "fala": [
+    "O quarto é o mais escondido.",
+    "Ele não aparece nas missões, só no rádio: é o locutor da Playback FM, a rádio de rap clássico."
+   ],
+   "tts": [
+    "O quarto é o mais escondido.",
+    "Ele não aparece nas missões, só no rádio: é o locutor da Plêibék éfe ême, a rádio de rép clássico."
+   ],
+   "titulo": "QUATRO",
+   "imgs": [
+    "rv_gta_007/c05_roteiro",
+    "rv_gta_007/c04_chuckd"
+   ]
+  },
+  {
+   "fala": [
+    "O nome do locutor no jogo é Forth Right MC.",
+    "E a voz é do Chuck D, do grupo Public Enemy."
+   ],
+   "tts": [
+    "O nome do locutor no jogo é Fórth Ráit emecê.",
+    "E a voz é do Tchâk Dí, do grupo Pâblic Énemi."
+   ],
+   "titulo": "A RESPOSTA",
+   "imgs": [
+    "rv_gta_007/c04_chuckd"
+   ]
+  },
+  {
+   "fala": [
+    "E a lista nem acaba aí: o elenco ainda tem The Game, Kid Frost e o locutor Big Boy, do rádio de Los Angeles."
+   ],
+   "tts": [
+    "E a lista nem acaba aí: o elenco ainda tem Dâ Guêim, Kíd Fróst e o locutor Bíg Bói, do rádio de Los Ânjeles."
+   ],
+   "titulo": "TEM MAIS",
+   "imgs": [
+    "rv_gta_007/c01_icet",
+    "rv_gta_007/c03_yoyo"
+   ]
+  },
+  {
+   "fala": [
+    "Você já sabia de todos?",
+    "Comenta qual deles te surpreendeu mais."
+   ],
+   "tts": [
+    "Você já sabia de todos?",
+    "Comenta qual deles te surpreendeu mais."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_gta_007/c05_roteiro"
+   ]
+  }
+ ],
+ "post": "O elenco de GTA San Andreas (2004) tem rappers de verdade: Ice-T (Madd Dogg), MC Eiht (Ryder), Yo-Yo (Kendl) e Chuck D, do Public Enemy, como Forth Right MC, locutor da Playback FM. Também participam The Game, Kid Frost e o locutor Big Boy.\n\nFontes: GameSpot (elenco de San Andreas, 2004); IMDb (créditos do jogo); RouteNote (lista da Radio Los Santos); Metacritic (ficha técnica); ComicBook.com (dubladores famosos do GTA)\n\n#gta #sanandreas #icet #chuckd #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "GameSpot (elenco de San Andreas, 2004)",
+  "IMDb (créditos do jogo)",
+  "RouteNote (lista da Radio Los Santos)",
+  "Metacritic (ficha técnica)",
+  "ComicBook.com (dubladores famosos do GTA)"
+ ],
+ "estrategia": "D_contagem"
+}

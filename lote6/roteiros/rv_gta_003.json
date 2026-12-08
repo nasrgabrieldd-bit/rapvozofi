@@ -1,0 +1,162 @@
+{
+ "id": "rv_gta_003",
+ "quadro": "rap_no_gta",
+ "cor": "#FF8C1A",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Em 2021, músicas inéditas do Dr. Dre estrearam dentro de um videogame",
+ "abertura": "rv_gta_003/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Em 2021, músicas inéditas do Dr.",
+    "Dre estrearam dentro de um videogame."
+   ],
+   "tts": [
+    "Em 2021, músicas inéditas do Dr.",
+    "Drê estrearam dentro de um videogame."
+   ],
+   "titulo": "RAP & GTA · EP. 3",
+   "imgs": [
+    "rv_gta_003/c01_dre"
+   ]
+  },
+  {
+   "fala": [
+    "O último álbum dele era Compton, de 2015.",
+    "Seis anos sem faixa nova com o nome dele."
+   ],
+   "tts": [
+    "O último álbum dele era Cômpton, de 2015.",
+    "Seis anos sem faixa nova com o nome dele."
+   ],
+   "titulo": "SEIS ANOS",
+   "imgs": [
+    "rv_gta_003/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em outubro de 2021, o Snoop Dogg avisou numa entrevista que o Dre estava fazendo música para o GTA."
+   ],
+   "tts": [
+    "Em outubro de 2021, o Snúp Dóg avisou numa entrevista que o Drê estava fazendo música para o gê tê á."
+   ],
+   "titulo": "A PISTA",
+   "imgs": [
+    "rv_gta_003/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em dezembro veio The Contract, uma expansão grátis do GTA Online, com o próprio Dr.",
+    "Dre no elenco."
+   ],
+   "tts": [
+    "Em dezembro veio Dâ Côntract, uma expansão grátis do gê tê á Ónlaine, com o próprio Dr.",
+    "Drê no elenco."
+   ],
+   "titulo": "O ANÚNCIO",
+   "imgs": [
+    "rv_gta_003/c01_dre",
+    "rv_gta_003/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Na história, o celular do Dre some, cheio de músicas inéditas.",
+    "E quem vai atrás é o Franklin, do GTA V."
+   ],
+   "tts": [
+    "Na história, o celular do Drê some, cheio de músicas inéditas.",
+    "E quem vai atrás é o Fránklin, do gê tê á cinco."
+   ],
+   "titulo": "A MISSÃO",
+   "imgs": [
+    "rv_gta_003/c03_hd"
+   ]
+  },
+  {
+   "fala": [
+    "Anos depois do GTA V, o Franklin agora tem uma agência que resolve problemas de famosos em Los Santos."
+   ],
+   "tts": [
+    "Anos depois do gê tê á cinco, o Fránklin agora tem uma agência que resolve problemas de famosos em Los Sântos."
+   ],
+   "titulo": "O FRANKLIN",
+   "imgs": [
+    "rv_gta_003/c02_cena",
+    "rv_gta_003/c03_hd"
+   ]
+  },
+  {
+   "fala": [
+    "Mas tem um detalhe: no lançamento, as faixas não estavam nos aplicativos de música.",
+    "Só dava para ouvir jogando."
+   ],
+   "tts": [
+    "Mas tem um detalhe: no lançamento, as faixas não estavam nos aplicativos de música.",
+    "Só dava para ouvir jogando."
+   ],
+   "titulo": "O DETALHE",
+   "imgs": [
+    "rv_gta_003/c05_fone"
+   ]
+  },
+  {
+   "fala": [
+    "No dia 15 de dezembro de 2021, a expansão saiu com seis faixas novas do Dr.",
+    "Dre."
+   ],
+   "tts": [
+    "No dia 15 de dezembro de 2021, a expansão saiu com seis faixas novas do Dr.",
+    "Drê."
+   ],
+   "titulo": "A ESTREIA",
+   "imgs": [
+    "rv_gta_003/c05_fone",
+    "rv_gta_003/c01_dre"
+   ]
+  },
+  {
+   "fala": [
+    "Nelas aparecem Eminem, Snoop Dogg, Busta Rhymes, Anderson .Paak e Nipsey Hussle.",
+    "Só depois disso as músicas chegaram aos aplicativos de streaming."
+   ],
+   "tts": [
+    "Nelas aparecem Éminem, Snúp Dóg, Bâsta Ráimes, Ânderson Pák e Nípsi Râssel.",
+    "Só depois disso as músicas chegaram aos aplicativos de streaming."
+   ],
+   "titulo": "OS CONVIDADOS",
+   "imgs": [
+    "rv_gta_003/c03_hd",
+    "rv_gta_003/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E quem ajudou a levar o Dre para o GTA é assunto de outro episódio.",
+    "Você jogou essa missão?",
+    "Conta nos comentários."
+   ],
+   "tts": [
+    "E quem ajudou a levar o Drê para o gê tê á é assunto de outro episódio.",
+    "Você jogou essa missão?",
+    "Conta nos comentários."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_gta_003/c01_dre"
+   ]
+  }
+ ],
+ "post": "Em 15/12/2021, a expansão The Contract do GTA Online trouxe seis faixas inéditas do Dr. Dre, com Eminem, Snoop Dogg, Busta Rhymes, Anderson .Paak e Nipsey Hussle. Na história, Franklin, do GTA V, recupera o celular do Dre cheio de músicas inéditas. Só depois as faixas chegaram ao streaming.\n\nFontes: Pitchfork via uDiscover Music (seis faixas, 2021); PC Gamer (anúncio de The Contract, 2021); DJ Mag (lançamento, 15/12/2021); AllHipHop (faixas só no jogo, 2021); Screen Rant (faixas no streaming)\n\n#gta #gtaonline #drdre #franklin #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Pitchfork via uDiscover Music (seis faixas, 2021)",
+  "PC Gamer (anúncio de The Contract, 2021)",
+  "DJ Mag (lançamento, 15/12/2021)",
+  "AllHipHop (faixas só no jogo, 2021)",
+  "Screen Rant (faixas no streaming)"
+ ],
+ "estrategia": "F_consequencia"
+}

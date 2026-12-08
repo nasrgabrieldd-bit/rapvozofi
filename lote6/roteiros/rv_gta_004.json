@@ -1,0 +1,158 @@
+{
+ "id": "rv_gta_004",
+ "quadro": "rap_no_gta",
+ "cor": "#FF8C1A",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Los Santos, 1992: o locutor da rádio de rap existia de verdade",
+ "abertura": "rv_gta_004/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Los Santos, 1992.",
+    "O locutor da rádio de rap existia de verdade."
+   ],
+   "tts": [
+    "Los Sântos, 1992.",
+    "O locutor da rádio de rép existia de verdade."
+   ],
+   "titulo": "RAP & GTA · EP. 4",
+   "imgs": [
+    "rv_gta_004/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A estação é a Radio Los Santos, do GTA San Andreas, lançado em 2004 e ambientado em 1992."
+   ],
+   "tts": [
+    "A estação é a Rádio Los Sântos, do gê tê á San Andréas, lançado em 2004 e ambientado em 1992."
+   ],
+   "titulo": "A RÁDIO",
+   "imgs": [
+    "rv_gta_004/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "É o começo dos anos noventa, o auge do rap da costa oeste.",
+    "E a rádio tenta soar exatamente como aquela época."
+   ],
+   "tts": [
+    "É o começo dos anos noventa, o auge do rép da costa oeste.",
+    "E a rádio tenta soar exatamente como aquela época."
+   ],
+   "titulo": "A ÉPOCA",
+   "imgs": [
+    "rv_gta_004/c02_cena",
+    "rv_gta_004/c03_fita"
+   ]
+  },
+  {
+   "fala": [
+    "Foi o primeiro GTA em que todas as músicas das rádios eram de artistas reais, licenciadas."
+   ],
+   "tts": [
+    "Foi o primeiro gê tê á em que todas as músicas das rádios eram de artistas reais, licenciadas."
+   ],
+   "titulo": "PRIMEIRA VEZ",
+   "imgs": [
+    "rv_gta_004/c03_fita"
+   ]
+  },
+  {
+   "fala": [
+    "São dezesseis faixas.",
+    "Tem Nuthin but a G Thang e Deep Cover, do Dr.",
+    "Dre com Snoop Dogg, e The Ghetto, do Too Short."
+   ],
+   "tts": [
+    "São dezesseis faixas.",
+    "Tem Nâtin bât a Djí Thêng e Díp Câver, do Dr.",
+    "Dre com Snúp Dóg, e Dâ Guéto, do Tú Chórt."
+   ],
+   "titulo": "A PLAYLIST",
+   "imgs": [
+    "rv_gta_004/c05_bone",
+    "rv_gta_004/c03_fita"
+   ]
+  },
+  {
+   "fala": [
+    "Anos depois, nas versões de celular, dezessete músicas saíram do jogo, ao que tudo indica por licença vencida.",
+    "Uma delas era do 2Pac."
+   ],
+   "tts": [
+    "Anos depois, nas versões de celular, dezessete músicas saíram do jogo, ao que tudo indica por licença vencida.",
+    "Uma delas era do Túpac."
+   ],
+   "titulo": "O CORTE",
+   "imgs": [
+    "rv_gta_004/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Para muita gente, essa rádio foi o primeiro contato com o rap da costa oeste dos anos noventa."
+   ],
+   "tts": [
+    "Para muita gente, essa rádio foi o primeiro contato com o rép da costa oeste dos anos noventa."
+   ],
+   "titulo": "A PORTA",
+   "imgs": [
+    "rv_gta_004/c02_cena",
+    "rv_gta_004/c05_bone"
+   ]
+  },
+  {
+   "fala": [
+    "E a voz entre uma música e outra?",
+    "É o Julio G, que já era DJ conhecido no rádio de Los Angeles antes do jogo."
+   ],
+   "tts": [
+    "E a voz entre uma música e outra?",
+    "É o Rúlio Djí, que já era di-djêi conhecido no rádio de Los Ânjeles antes do jogo."
+   ],
+   "titulo": "O LOCUTOR",
+   "imgs": [
+    "rv_gta_004/c01_juliog"
+   ]
+  },
+  {
+   "fala": [
+    "Ele continua no microfone, com o podcast Westside Radio, entrevistando nomes do rap de Los Angeles."
+   ],
+   "tts": [
+    "Ele continua no microfone, com o podcast Uéstsaid Rádio, entrevistando nomes do rép de Los Ânjeles."
+   ],
+   "titulo": "HOJE",
+   "imgs": [
+    "rv_gta_004/c01_juliog",
+    "rv_gta_004/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Qual música da Radio Los Santos ficou na sua cabeça?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Qual música da Rádio Los Sântos ficou na sua cabeça?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_gta_004/c05_bone"
+   ]
+  }
+ ],
+ "post": "A Radio Los Santos, de GTA San Andreas (2004, ambientado em 1992), era apresentada por Julio G, DJ real do rádio de Los Angeles. Foi o primeiro GTA só com músicas licenciadas, e a rádio reunia 16 faixas do rap da costa oeste, como Dr. Dre, Snoop Dogg e Too Short.\n\nFontes: GameSpot (trilha completa de San Andreas, 2004); GTABase (rádios de San Andreas); RouteNote (lista da Radio Los Santos); PC Gamer (músicas retiradas, 2014); Apple Podcasts (Westside Radio com Julio G)\n\n#gta #sanandreas #radiolossantos #westcoast #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "GameSpot (trilha completa de San Andreas, 2004)",
+  "GTABase (rádios de San Andreas)",
+  "RouteNote (lista da Radio Los Santos)",
+  "PC Gamer (músicas retiradas, 2014)",
+  "Apple Podcasts (Westside Radio com Julio G)"
+ ],
+ "estrategia": "E_no_meio_da_cena"
+}
