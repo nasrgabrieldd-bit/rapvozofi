@@ -11,10 +11,10 @@ d='ptbr'; [os.makedirs(x,exist_ok=True) for x in (d,'saida','refs')]
 for f in ['t3_pt_br.safetensors','s3gen_v3.pt','grapheme_mtl_merged_expanded_v1.json']: hf_hub_download('ResembleAI/Chatterbox-Multilingual-pt-br',f,local_dir=d)
 hf_hub_download('ResembleAI/chatterbox','ve.pt',local_dir=d)
 refs=[]
-for v in ['m1','m2','m3','f1','f2']:
-    u=f'https://storage.googleapis.com/chatterbox-demo-samples/mtl-v3-single-language-prompts/pt-br/pt_br_{v}.wav'
-    try: urllib.request.urlretrieve(u,f'refs/pt_br_{v}.wav'); refs.append(f'refs/pt_br_{v}.wav'); print('ref ok',v,flush=True)
-    except Exception as e: print('sem ref',v,e,flush=True)
+for nome,u in [('masc_pt_m1','https://storage.googleapis.com/chatterbox-demo-samples/mtl_prompts/pt_m1.flac'),('masc_pt_prompts1','https://storage.googleapis.com/chatterbox-demo-samples/mtl_prompts/pt/pt_prompts1.flac')]:
+    try:
+        urllib.request.urlretrieve(u,f'refs/{nome}.flac'); y,sr=sf.read(f'refs/{nome}.flac'); sf.write(f'refs/{nome}.wav',y,sr); refs.append(f'refs/{nome}.wav'); print('ref ok',nome,len(y)/sr,flush=True)
+    except Exception as e: print('sem ref',nome,e,flush=True)
 m=ChatterboxTTS.from_local(d,'cpu')
 TXT=open('voz/texto_teste.txt',encoding='utf-8').read().strip()
 log={}
