@@ -270,6 +270,32 @@
    "playlist": "PLa3iAKvu1DVc",
    "playlist_status": "via S&C",
    "estrategia": "A_controle"
+  },
+  {
+   "id": "yt_037",
+   "post_id": 15751,
+   "media_id": 18140,
+   "sobe_privado": "2026-12-12 00:20",
+   "fica_publico": "2026-12-12 17:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_037_mini.jpg",
+   "video_id": null,
+   "miniatura": "pendente",
+   "playlist": "PLPN5BTWQvM1Q",
+   "playlist_status": "via S&C",
+   "estrategia": "B_pergunta_aberta"
+  },
+  {
+   "id": "yt_025",
+   "post_id": 15761,
+   "media_id": 18150,
+   "sobe_privado": "2026-12-13 00:20",
+   "fica_publico": "2026-12-13 17:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_025_mini.jpg",
+   "video_id": null,
+   "miniatura": "pendente",
+   "playlist": "PLJJh6Sh3cW2g",
+   "playlist_status": "via S&C",
+   "estrategia": "C_sem_introducao"
   }
  ],
  "regra_horarios": "Longos às 13h; especiais (seg, qua, sex e dom) às 15h.",
