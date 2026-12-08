@@ -37,7 +37,7 @@ jobs:
           mkdir -p refs && cp d/ref_*.wav refs/
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
           sudo apt-get install -y -qq sox libsox-dev
-          if [ "${{ matrix.etapa }}" = "chatterbox" ]; then
+          if [ "${{ matrix.etapa }}" != "qwen_clone" ]; then
             pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
             pip install -q "git+https://github.com/resemble-ai/chatterbox.git" soundfile
           else
@@ -47,8 +47,22 @@ jobs:
       - run: python voz/teste_vozes.py ${{ matrix.etapa }}
       - uses: actions/upload-artifact@v4
         with: {name: '${{ matrix.etapa }}', path: saida/}
+  cbpadrao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "git+https://github.com/resemble-ai/chatterbox.git" soundfile
+      - run: python voz/teste_vozes.py cb_padrao
+      - uses: actions/upload-artifact@v4
+        with: {name: cb_padrao, path: saida/}
   junta:
-    needs: [design, clone]
+    needs: [design, clone, cbpadrao]
     if: always()
     runs-on: ubuntu-latest
     steps:

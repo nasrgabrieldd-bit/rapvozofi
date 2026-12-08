@@ -47,4 +47,24 @@ elif etapa=='chatterbox':
         for ex,cfg in [(0.5,0.5),(0.7,0.35)]:
             t0=time.time(); w=m.generate(TXT,language_id='pt',audio_prompt_path=f'refs/{f}',exaggeration=ex,cfg_weight=cfg)
             salva(f'chatterbox_{nome}_ex{ex}',w.cpu().numpy(),m.sr,t0)
+elif etapa=='cb_padrao':
+    from huggingface_hub import snapshot_download
+    import shutil
+    from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+    loc='cb'
+    snapshot_download('ResembleAI/chatterbox',local_dir=loc,allow_patterns=['ve.pt','s3gen.pt','grapheme_mtl_merged_expanded_v1.json','conds.pt','Cangjie5_TC.json'])
+    p=snapshot_download('ResembleAI/Chatterbox-Multilingual-pt-br',local_dir='ptbr')
+    print(os.listdir(p),flush=True)
+    for f in os.listdir(p):
+        dst=None
+        if f.endswith('.safetensors') and f.startswith('t3'): dst=f'{loc}/{f}'
+        if f=='s3gen_v3.pt': dst=f'{loc}/s3gen.pt'
+        if f in ('grapheme_mtl_merged_expanded_v1.json','conds.pt'): dst=f'{loc}/{f}'
+        if dst:
+            if os.path.exists(dst): os.remove(dst)
+            shutil.copyfile(f'{p}/{f}',dst)
+    m=ChatterboxMultilingualTTS.from_local(loc,'cpu',t3_model='t3_pt_br.safetensors')
+    for ex,cfg in [(0.5,0.5),(0.8,0.3),(1.0,0.3)]:
+        t0=time.time(); w=m.generate(TXT,language_id='pt',exaggeration=ex,cfg_weight=cfg)
+        salva(f'cb_ptbr_padrao_ex{ex}',w.cpu().numpy(),m.sr,t0)
 json.dump(log,open(f'{OUT}/log_{etapa}.json','w'),indent=1)
