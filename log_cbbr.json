@@ -1,10 +1,18 @@
 {
- "pt_br_f2_natural": {
-  "seg_audio": 27.1,
-  "seg_gerar": 240.9
+ "masc_pt_m1_natural": {
+  "seg_audio": 28.2,
+  "seg_gerar": 253.4
  },
- "pt_br_f2_animado": {
-  "seg_audio": 27.3,
-  "seg_gerar": 234.3
+ "masc_pt_m1_animado": {
+  "seg_audio": 28.6,
+  "seg_gerar": 249.0
+ },
+ "masc_pt_prompts1_natural": {
+  "seg_audio": 28.5,
+  "seg_gerar": 249.6
+ },
+ "masc_pt_prompts1_animado": {
+  "seg_audio": 29.4,
+  "seg_gerar": 257.8
  }
 }
