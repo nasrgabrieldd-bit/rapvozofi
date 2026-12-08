@@ -30,3 +30,19 @@ Valem para Shorts e longos. Longos podem virar cortes curtos depois.
 4. **Regra geral:** fontes de jornais e revistas confiáveis; informação verificada; na dúvida, não falar.
 
 (A "ideia sobre moto" citada antes era esta, sobre moda.)
+
+## Lote 6 · agendado em 08/12 (16h, TikTok 477 + YouTube 478)
+| Ep | Data | Post S&C | Gancho (fórmula) |
+|---|---|---|---|
+| rv_gta_001 | 08/12 | 15883 | Contraste |
+| rv_gta_002 | 09/12 | 15885 | B pergunta + pistas (GTA VI) |
+| rv_gta_003 | 10/12 | 15886 | F consequência |
+| rv_gta_004 | 11/12 | 15887 | E no meio da cena |
+| rv_gta_005 | 12/12 | 15888 | G contraste (GTA VI) |
+| rv_gta_006 | 13/12 | 15894 | H ponte (Vice City 1986 → GTA VI) |
+| rv_gta_007 | 14/12 | 15895 | D contagem |
+| rv_gta_008 | 15/12 | 15896 | F consequência (GTA VI) |
+| rv_gta_009 | 16/12 | 15897 | G contraste + revelação |
+| rv_gta_010 | 17/12 | 15898 | H ponte + revelação |
+
+Revisão de 08/12: checagem tripla sem wiki; nada pejorativo; títulos de música com palavrão/termo ofensivo e menções a crime/gangue ficaram de fora. Ep. 6 mudou de foco (a rádio Wildstyle no Vice City e a volta de Vice City no GTA VI) para não repetir o esp_02.
