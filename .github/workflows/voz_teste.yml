@@ -1,8 +1,5 @@
 name: voz-teste
 on:
-  push:
-    branches: [voz-teste]
-    paths: ['voz/**', '.github/workflows/voz_teste.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -59,7 +56,7 @@ jobs:
         with: {path: todos}
       - run: |
           mkdir out && find todos -type f -exec cp {} out/ \;
-          cd out && sudo apt-get install -y -qq ffmpeg && for f in *.wav; do ffmpeg -loglevel error -y -i "$f" -b:a 128k "${f%.wav}.mp3" && rm "$f"; done
-          git init -q && git checkout -q -b voz-teste-saida && git add -A
-          git -c user.name=rapvoz-bot -c user.email=bot@users.noreply.github.com commit -q -m "amostras de voz"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" voz-teste-saida
+          sudo apt-get install -y -qq ffmpeg && cd out && for f in *.wav; do ffmpeg -loglevel error -y -i "$f" -b:a 128k "${f%.wav}.mp3" && rm "$f"; done; cd ..
+          git init -q r && cd r && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          (git fetch -q origin voz-teste-saida && git checkout -q -b voz-teste-saida origin/voz-teste-saida) || git checkout -q -b voz-teste-saida
+          cp ../out/* . && git add -A && git -c user.name=rapvoz-bot -c user.email=bot@users.noreply.github.com commit -q -m "amostras de voz" && git push -q origin voz-teste-saida

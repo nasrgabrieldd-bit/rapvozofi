@@ -1,0 +1,27 @@
+name: voz-chatterbox
+on:
+  push:
+    branches: [voz-teste]
+    paths: ['voz/cb_gatilho.txt']
+permissions:
+  contents: write
+jobs:
+  cb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          sudo apt-get install -y -qq ffmpeg
+          git fetch -q origin voz-teste-saida && mkdir -p refs && for f in $(git ls-tree --name-only origin/voz-teste-saida | grep '^ref_.*mp3$'); do git show origin/voz-teste-saida:$f > /tmp/$f; ffmpeg -loglevel error -y -i /tmp/$f -ar 24000 -ac 1 refs/${f%.mp3}.wav; done; ls refs
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "git+https://github.com/resemble-ai/chatterbox.git" soundfile
+      - run: python voz/teste_vozes.py chatterbox
+      - run: |
+          cd saida && for f in *.wav; do ffmpeg -loglevel error -y -i "$f" -b:a 128k "${f%.wav}.mp3" && rm "$f"; done; cd ..
+          git init -q /tmp/r && cd /tmp/r && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git fetch -q origin voz-teste-saida && git checkout -q -b voz-teste-saida origin/voz-teste-saida
+          cp $GITHUB_WORKSPACE/saida/* . && git add -A && git -c user.name=rapvoz-bot -c user.email=bot@users.noreply.github.com commit -q -m "amostras chatterbox" && git push -q origin voz-teste-saida

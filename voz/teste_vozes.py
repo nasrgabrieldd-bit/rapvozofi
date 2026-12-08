@@ -28,13 +28,17 @@ elif etapa=='chatterbox':
     from huggingface_hub import snapshot_download, hf_hub_download
     import shutil
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
-    d=snapshot_download('ResembleAI/chatterbox',allow_patterns=['ve.pt','s3gen.pt','grapheme_mtl_merged_expanded_v1.json','conds.pt','Cangjie5_TC.json','t3_mtl23ls_v3.safetensors'])
-    loc='cb'; shutil.copytree(d,loc,dirs_exist_ok=True)
-    p=snapshot_download('ResembleAI/Chatterbox-Multilingual-pt-br')
+    loc='cb'
+    snapshot_download('ResembleAI/chatterbox',local_dir=loc,allow_patterns=['ve.pt','s3gen.pt','grapheme_mtl_merged_expanded_v1.json','conds.pt','Cangjie5_TC.json','t3_mtl23ls_v3.safetensors'])
+    p=snapshot_download('ResembleAI/Chatterbox-Multilingual-pt-br',local_dir='ptbr')
     for f in os.listdir(p):
-        if f.endswith('.safetensors') and f.startswith('t3'): shutil.copy(f'{p}/{f}',f'{loc}/{f}')
-        if f=='s3gen_v3.pt': shutil.copy(f'{p}/{f}',f'{loc}/s3gen.pt')
-        if f=='grapheme_mtl_merged_expanded_v1.json': shutil.copy(f'{p}/{f}',f'{loc}/{f}')
+        dst=None
+        if f.endswith('.safetensors') and f.startswith('t3'): dst=f'{loc}/{f}'
+        if f=='s3gen_v3.pt': dst=f'{loc}/s3gen.pt'
+        if f=='grapheme_mtl_merged_expanded_v1.json': dst=f'{loc}/{f}'
+        if dst:
+            if os.path.exists(dst): os.remove(dst)
+            shutil.copyfile(f'{p}/{f}',dst)
     print(os.listdir(loc),flush=True)
     m=ChatterboxMultilingualTTS.from_local(loc,'cpu',t3_model='t3_pt_br.safetensors')
     for f in sorted(os.listdir('refs')):
