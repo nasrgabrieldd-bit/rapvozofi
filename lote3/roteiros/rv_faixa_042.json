@@ -1,0 +1,153 @@
+{
+ "id": "rv_faixa_042",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Ela escreveu a letra do maior hit de uma banda de rock",
+ "abertura": "rv_faixa_042/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Uma rapper da Brasilândia escreveu a letra do maior sucesso de uma banda de rock."
+   ],
+   "tts": [
+    "Uma répper da Brasilândia escreveu a letra do maior sucesso de uma banda de rock."
+   ],
+   "titulo": "POR TRÁS DA FAIXA",
+   "imgs": [
+    "rv_faixa_042/c03_skate"
+   ]
+  },
+  {
+   "fala": [
+    "Ela ainda era muito jovem quando o vocalista da banda a convidou para gravar."
+   ],
+   "tts": [
+    "Ela ainda era muito jovem quando o vocalista da banda a convidou para gravar."
+   ],
+   "titulo": "O CONVITE",
+   "imgs": [
+    "rv_faixa_042/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Na época, ela ainda morava na Brasilândia, zona norte de São Paulo, e fazia parte da família RZO."
+   ],
+   "tts": [
+    "Na época, ela ainda morava na Brasilândia, zona norte de São Paulo, e fazia parte da família érre zê ó."
+   ],
+   "titulo": "A ESCOLA",
+   "imgs": [
+    "rv_faixa_042/c02_cena",
+    "rv_faixa_042/c05_cd"
+   ]
+  },
+  {
+   "fala": [
+    "A banda tinha uma ligação forte com o rap e o skate, e o vocalista falava muito com a juventude."
+   ],
+   "tts": [
+    "A banda tinha uma ligação forte com o rép e o skate, e o vocalista falava muito com a juventude."
+   ],
+   "titulo": "A BANDA",
+   "imgs": [
+    "rv_faixa_042/c03_skate",
+    "rv_faixa_042/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A faixa saiu em novembro de 2000, no disco Nadando com os Tubarões."
+   ],
+   "tts": [
+    "A faixa saiu em novembro de 2000, no disco Nadando com os Tubarões."
+   ],
+   "titulo": "O DISCO",
+   "imgs": [
+    "rv_faixa_042/c05_cd"
+   ]
+  },
+  {
+   "fala": [
+    "A música fala de como a juventude brasileira é retratada na TV e quase nunca é levada a sério."
+   ],
+   "tts": [
+    "A música fala de como a juventude brasileira é retratada na TV e quase nunca é levada a sério."
+   ],
+   "titulo": "O TEMA",
+   "imgs": [
+    "rv_faixa_042/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Nos créditos, a composição é dividida entre ela e os integrantes Chorão, Champignon e Renato Pelado."
+   ],
+   "tts": [
+    "Nos créditos, a composição é dividida entre ela e os integrantes Chorão, Champinhón e Renato Pelado."
+   ],
+   "titulo": "A AUTORIA",
+   "imgs": [
+    "rv_faixa_042/c05_cd",
+    "rv_faixa_042/c03_skate"
+   ]
+  },
+  {
+   "fala": [
+    "A rapper é a Negra Li.",
+    "A banda, o Charlie Brown Jr.",
+    "E a música, Não É Sério."
+   ],
+   "tts": [
+    "A répper é a Negra Lí.",
+    "A banda, o Tchárli Bráun Djúnior",
+    "E a música, Não É Sério."
+   ],
+   "titulo": "A RESPOSTA",
+   "imgs": [
+    "rv_faixa_042/c01_negrali"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2003, os dois cantaram a faixa juntos de novo no Acústico MTV da banda.",
+    "Ela contou depois que o Chorão a apadrinhou e a levou para a mídia."
+   ],
+   "tts": [
+    "Em 2003, os dois cantaram a faixa juntos de novo no Acústico ême tê vê da banda.",
+    "Ela contou depois que o Chorão a apadrinhou e a levou para a mídia."
+   ],
+   "titulo": "DE NOVO",
+   "imgs": [
+    "rv_faixa_042/c04_cena",
+    "rv_faixa_042/c01_negrali"
+   ]
+  },
+  {
+   "fala": [
+    "Até hoje ela canta esse refrão nos shows.",
+    "Qual parceria entre rap e rock você mais gosta?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Até hoje ela canta esse refrão nos shows.",
+    "Qual parceria entre rép e rock você mais gosta?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_faixa_042/c01_negrali"
+   ]
+  }
+ ],
+ "post": "Não É Sério, do Charlie Brown Jr. com Negra Li, saiu em Nadando com os Tubarões (2000). A composição é dividida entre Chorão, Champignon, Renato Pelado e Negra Li, que voltou a cantar a faixa com a banda no Acústico MTV (2003).\n\nFontes: Rolling Stone Brasil (Negra Li sobre Chorão); Nova Brasil FM (2023); Deezer (créditos); Gazeta de S. Paulo (Acústico MTV)\n\n#naoeserio #charliebrownjr #negrali #portrasdafaixa #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Rolling Stone Brasil (Negra Li sobre Chorão)",
+  "Nova Brasil FM (2023)",
+  "Deezer (créditos)",
+  "Gazeta de S. Paulo (Acústico MTV)"
+ ],
+ "estrategia": "G_contraste"
+}

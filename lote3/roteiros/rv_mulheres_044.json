@@ -1,0 +1,159 @@
+{
+ "id": "rv_mulheres_044",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Aos 21 anos, ela venceu David Bowie num prêmio importante",
+ "abertura": "rv_mulheres_044/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Aos 21 anos, uma rapper de Londres desbancou até o David Bowie num dos maiores prêmios da música britânica."
+   ],
+   "tts": [
+    "Aos 21 anos, uma répper de Londres desbancou até o Dêivid Bôui num dos maiores prêmios da música britânica."
+   ],
+   "titulo": "MULHERES NO MIC",
+   "imgs": [
+    "rv_mulheres_044/c03_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "O prêmio é o Mercury, que escolhe o melhor álbum britânico ou irlandês do ano."
+   ],
+   "tts": [
+    "O prêmio é o Mérquiuri, que escolhe o melhor álbum britânico ou irlandês do ano."
+   ],
+   "titulo": "O PRÊMIO",
+   "imgs": [
+    "rv_mulheres_044/c03_trofeu",
+    "rv_mulheres_044/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Era setembro de 2002, e a disputa estava pesada.",
+    "Entre os concorrentes estavam The Streets, The Coral e Bowie."
+   ],
+   "tts": [
+    "Era setembro de 2002, e a disputa estava pesada.",
+    "Entre os concorrentes estavam Dâ Stríts, Dâ Córal e Bôui."
+   ],
+   "titulo": "O ANO",
+   "imgs": [
+    "rv_mulheres_044/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ela começou como MC numa rádio pirata de Londres.",
+    "Depois, rimou numa faixa de UK garage chamada Booo!, que entrou no top 20 britânico."
+   ],
+   "tts": [
+    "Ela começou como emecê numa rádio pirata de Londres.",
+    "Depois, rimou numa faixa de iú kei garáj chamada Búúú, que entrou no top 20 britânico."
+   ],
+   "titulo": "O COMEÇO",
+   "imgs": [
+    "rv_mulheres_044/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O disco vencedor era a estreia dela, A Little Deeper, com hits como It Takes More e Dy-Na-Mi-Tee."
+   ],
+   "tts": [
+    "O disco vencedor era a estreia dela, Â Lítou Díper, com hits como It Têiks Mór e Dái ná mái tí."
+   ],
+   "titulo": "O DISCO",
+   "imgs": [
+    "rv_mulheres_044/c05_faisca"
+   ]
+  },
+  {
+   "fala": [
+    "Com a vitória, ela se tornou a primeira mulher negra a ganhar o Mercury Prize."
+   ],
+   "tts": [
+    "Com a vitória, ela se tornou a primeira mulher negra a ganhar o Mérquiuri Práiz."
+   ],
+   "titulo": "O PRIMEIRO",
+   "imgs": [
+    "rv_mulheres_044/c03_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "O prêmio era de vinte mil libras.",
+    "E ela anunciou que ia doar o dinheiro para a caridade."
+   ],
+   "tts": [
+    "O prêmio era de vinte mil libras.",
+    "E ela anunciou que ia doar o dinheiro para a caridade."
+   ],
+   "titulo": "O GESTO",
+   "imgs": [
+    "rv_mulheres_044/c04_cena",
+    "rv_mulheres_044/c05_faisca"
+   ]
+  },
+  {
+   "fala": [
+    "O nome dela é Niomi McLean-Daley.",
+    "No palco, Ms.",
+    "Dynamite."
+   ],
+   "tts": [
+    "O nome dela é Naiômi Mecléin Dêili.",
+    "No palco, Ms.",
+    "Dynamite."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_mulheres_044/c01_dynamite"
+   ]
+  },
+  {
+   "fala": [
+    "No ano seguinte, ganhou dois Brit Awards, de melhor artista solo feminina britânica e de melhor artista urbano.",
+    "Tudo isso com um único disco lançado."
+   ],
+   "tts": [
+    "No ano seguinte, ganhou dois Brít Auórds, de melhor artista solo feminina britânica e de melhor artista urbano.",
+    "Tudo isso com um único disco lançado."
+   ],
+   "titulo": "DEPOIS",
+   "imgs": [
+    "rv_mulheres_044/c01_dynamite",
+    "rv_mulheres_044/c03_trofeu"
+   ]
+  },
+  {
+   "fala": [
+    "Você conhecia a Ms.",
+    "Dynamite?",
+    "Comenta aqui qual outra rapper britânica você ouve e recomenda."
+   ],
+   "tts": [
+    "Você conhecia a Ms.",
+    "Dynamite?",
+    "Comenta aqui qual outra répper britânica você ouve e recomenda."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_mulheres_044/c05_faisca"
+   ]
+  }
+ ],
+ "post": "Ms. Dynamite (Niomi McLean-Daley) venceu o Mercury Prize de 2002, aos 21 anos, com A Little Deeper, sendo a primeira mulher negra a ganhar o prêmio. Doou as 20 mil libras para a caridade e, em 2003, ganhou dois Brit Awards.\n\nFontes: RTÉ (18/09/2002); Hot Press (2002); Qobuz (biografia); uDiscover Music; Official Charts\n\n#msdynamite #mercuryprize #ukrap #mulheresnomic #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "RTÉ (18/09/2002)",
+  "Hot Press (2002)",
+  "Qobuz (biografia)",
+  "uDiscover Music",
+  "Official Charts"
+ ],
+ "estrategia": "G_contraste"
+}

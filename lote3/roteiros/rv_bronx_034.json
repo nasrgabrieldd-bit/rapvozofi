@@ -1,0 +1,160 @@
+{
+ "id": "rv_bronx_034",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um disco de rap virou platina sem tocar no rádio",
+ "abertura": "rv_bronx_034/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Um disco de rap lançado em 1988 virou platina quase sem tocar no rádio."
+   ],
+   "tts": [
+    "Um disco de rép lançado em 1988 virou platina quase sem tocar no rádio."
+   ],
+   "titulo": "DO BRONX PRO MUNDO",
+   "imgs": [
+    "rv_bronx_034/c05_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo era de Compton, uma cidade no sul de Los Angeles, até então pouco conhecida fora da Califórnia."
+   ],
+   "tts": [
+    "O grupo era de Cômpton, uma cidade no sul de Los Ânjeles, até então pouco conhecida fora da Califórnia."
+   ],
+   "titulo": "A CIDADE",
+   "imgs": [
+    "rv_bronx_034/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O disco saiu em agosto de 1988 pelo selo independente Ruthless Records, cofundado por um dos integrantes, o Eazy-E."
+   ],
+   "tts": [
+    "O disco saiu em agosto de 1988 pelo selo independente Rútless Récords, cofundado por um dos integrantes, o Ízi Í."
+   ],
+   "titulo": "O SELO",
+   "imgs": [
+    "rv_bronx_034/c03_carro"
+   ]
+  },
+  {
+   "fala": [
+    "Além dele, estavam Dr.",
+    "Dre, Ice Cube e MC Ren.",
+    "A produção era do Dr.",
+    "Dre e do DJ Yella."
+   ],
+   "tts": [
+    "Além dele, estavam Dr.",
+    "Dre, Áice Kiúb e emecê Rén.",
+    "A produção era do Dr.",
+    "Dre e do di-djêi Iéla."
+   ],
+   "titulo": "A FORMAÇÃO",
+   "imgs": [
+    "rv_bronx_034/c01_grupo"
+   ]
+  },
+  {
+   "fala": [
+    "As letras falavam da violência e da relação com a polícia.",
+    "Uma faixa crítica à polícia rendeu até uma carta de alerta do FBI à gravadora."
+   ],
+   "tts": [
+    "As letras falavam da violência e da relação com a polícia.",
+    "Uma faixa crítica à polícia rendeu até uma carta de alerta do éfe bí ái à gravadora."
+   ],
+   "titulo": "A POLÊMICA",
+   "imgs": [
+    "rv_bronx_034/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A polêmica acabou chamando ainda mais atenção.",
+    "Sem rádio e sem MTV, o disco chegou à platina."
+   ],
+   "tts": [
+    "A polêmica acabou chamando ainda mais atenção.",
+    "Sem rádio e sem ême tê vê, o disco chegou à platina."
+   ],
+   "titulo": "O EFEITO",
+   "imgs": [
+    "rv_bronx_034/c05_vinil",
+    "rv_bronx_034/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo é o N.W.A.",
+    "E o disco é Straight Outta Compton."
+   ],
+   "tts": [
+    "O grupo é o êne dáblio á.",
+    "E o disco é Strêit Áura Cômpton."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_bronx_034/c01_grupo"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2015, a história virou filme, com o Ice Cube interpretado pelo próprio filho."
+   ],
+   "tts": [
+    "Em 2015, a história virou filme, com o Áice Kiúb interpretado pelo próprio filho."
+   ],
+   "titulo": "NO CINEMA",
+   "imgs": [
+    "rv_bronx_034/c04_cena",
+    "rv_bronx_034/c03_carro"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2016, o grupo entrou no Hall da Fama do Rock.",
+    "No ano seguinte, o disco foi para o acervo da Biblioteca do Congresso americano."
+   ],
+   "tts": [
+    "Em 2016, o grupo entrou no Hall da Fama do Rock.",
+    "No ano seguinte, o disco foi para o acervo da Biblioteca do Congresso americano."
+   ],
+   "titulo": "NA HISTÓRIA",
+   "imgs": [
+    "rv_bronx_034/c05_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "De Compton para o acervo da biblioteca mais famosa dos Estados Unidos.",
+    "Qual disco de rap você guardaria numa biblioteca?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "De Cômpton para o acervo da biblioteca mais famosa dos Estados Unidos.",
+    "Qual disco de rép você guardaria numa biblioteca?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_bronx_034/c01_grupo"
+   ]
+  }
+ ],
+ "post": "Straight Outta Compton, do N.W.A (agosto de 1988, Ruthless Records), produzido por Dr. Dre e DJ Yella, virou platina sem tocar no rádio. O grupo entrou no Hall da Fama do Rock em 2016, e o disco, no Registro Nacional de Gravações da Biblioteca do Congresso em 2017.\n\nFontes: GRAMMY.com (For The Record); NBC Washington (Biblioteca do Congresso); Louder (35 anos); XXL; HISTORY.com\n\n#nwa #straightouttacompton #drdre #icecube #dobronxpromundo #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "GRAMMY.com (For The Record)",
+  "NBC Washington (Biblioteca do Congresso)",
+  "Louder (35 anos)",
+  "XXL",
+  "HISTORY.com"
+ ],
+ "estrategia": "E_no_meio_da_cena"
+}

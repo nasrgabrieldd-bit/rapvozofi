@@ -1,0 +1,157 @@
+{
+ "id": "rv_quebrada_042",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "As maiores favelas do Brasil copiaram uma ideia dos países mais ricos",
+ "abertura": "rv_quebrada_042/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "As maiores favelas do Brasil copiaram uma ideia dos países mais ricos do mundo."
+   ],
+   "tts": [
+    "As maiores favelas do Brasil copiaram uma ideia dos países mais ricos do mundo."
+   ],
+   "titulo": "QUEBRADA QUE TRANSFORMA",
+   "imgs": [
+    "rv_quebrada_042/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Os países mais ricos se reúnem num grupo chamado G7, para combinar estratégias e negócios.",
+    "Um líder comunitário de São Paulo pensou: e se as favelas fizessem o mesmo?"
+   ],
+   "tts": [
+    "Os países mais ricos se reúnem num grupo chamado gê sete, para combinar estratégias e negócios.",
+    "Um líder comunitário de São Paulo pensou: e se as favelas fizessem o mesmo?"
+   ],
+   "titulo": "O MODELO",
+   "imgs": [
+    "rv_quebrada_042/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ele cresceu em Paraisópolis, a segunda maior favela da cidade, com mais de cem mil moradores.",
+    "Perdeu a mãe aos nove anos e, adulto, virou presidente da associação de moradores."
+   ],
+   "tts": [
+    "Ele cresceu em Paraisópolis, a segunda maior favela da cidade, com mais de cem mil moradores.",
+    "Perdeu a mãe aos nove anos e, adulto, virou presidente da associação de moradores."
+   ],
+   "titulo": "DE ONDE ELE VEM",
+   "imgs": [
+    "rv_quebrada_042/c03_cena",
+    "rv_quebrada_042/c04_maos"
+   ]
+  },
+  {
+   "fala": [
+    "Ele juntou líderes e empreendedores de comunidades como Rocinha e Rio das Pedras, no Rio, e Heliópolis e Paraisópolis, em São Paulo."
+   ],
+   "tts": [
+    "Ele juntou líderes e empreendedores de comunidades como Rocinha e Rio das Pedras, no Rio, e Heliópolis e Paraisópolis, em São Paulo."
+   ],
+   "titulo": "O BLOCO",
+   "imgs": [
+    "rv_quebrada_042/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O primeiro encontro do grupo foi em novembro de 2019, em Paraisópolis, com uma vaquinha para apoiar negócios das comunidades."
+   ],
+   "tts": [
+    "O primeiro encontro do grupo foi em novembro de 2019, em Paraisópolis, com uma vaquinha para apoiar negócios das comunidades."
+   ],
+   "titulo": "O PRIMEIRO ENCONTRO",
+   "imgs": [
+    "rv_quebrada_042/c02_cena",
+    "rv_quebrada_042/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Meses depois veio a pandemia.",
+    "Em Paraisópolis, voluntários viraram presidentes de rua, cada um cuidando de cinquenta famílias.",
+    "E a cozinha comunitária chegou a entregar dez mil marmitas por dia."
+   ],
+   "tts": [
+    "Meses depois veio a pandemia.",
+    "Em Paraisópolis, voluntários viraram presidentes de rua, cada um cuidando de cinquenta famílias.",
+    "E a cozinha comunitária chegou a entregar dez mil marmitas por dia."
+   ],
+   "titulo": "A PANDEMIA",
+   "imgs": [
+    "rv_quebrada_042/c05_marmita",
+    "rv_quebrada_042/c04_maos"
+   ]
+  },
+  {
+   "fala": [
+    "Depois vieram um banco digital, para dar crédito a quem quer abrir ou crescer um negócio na favela, e até uma bolsa de valores das favelas."
+   ],
+   "tts": [
+    "Depois vieram um banco digital, para dar crédito a quem quer abrir ou crescer um negócio na favela, e até uma bolsa de valores das favelas."
+   ],
+   "titulo": "O DINHEIRO",
+   "imgs": [
+    "rv_quebrada_042/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo se chama G10 Favelas.",
+    "E o líder é o Gilson Rodrigues."
+   ],
+   "tts": [
+    "O grupo se chama gê dez Favelas.",
+    "E o líder é o Gílson Rodrigues."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_quebrada_042/c01_cena",
+    "rv_quebrada_042/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2026, o G10 Favelas já estava presente em dezesseis estados do Brasil."
+   ],
+   "tts": [
+    "Em 2026, o gê dez Favelas já estava presente em dezesseis estados do Brasil."
+   ],
+   "titulo": "HOJE",
+   "imgs": [
+    "rv_quebrada_042/c04_maos"
+   ]
+  },
+  {
+   "fala": [
+    "Que negócio da sua quebrada merecia um investimento?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Que negócio da sua quebrada merecia um investimento?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_quebrada_042/c05_marmita"
+   ]
+  }
+ ],
+ "post": "O G10 Favelas, bloco de líderes e empreendedores das maiores favelas do país criado por Gilson Rodrigues, de Paraisópolis, fez seu primeiro encontro em novembro de 2019. Na pandemia, Paraisópolis criou os presidentes de rua (50 famílias cada) e chegou a 10 mil marmitas por dia. Depois vieram o G10 Bank e a bolsa de valores das favelas.\n\nFontes: Forbes Brasil (2019 e 2022); Jornal do Brasil (Slum Summit, 2019); Tribuna de Jundiaí (entrevista com Gilson Rodrigues); BBC Brasil via Outras Palavras (marmitas, 2020); Carta Capital (presidentes de rua); Jornal do Comércio (16 estados, 2026)\n\n#g10favelas #paraisopolis #favela #quebradaquetransforma #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Forbes Brasil (2019 e 2022)",
+  "Jornal do Brasil (Slum Summit, 2019)",
+  "Tribuna de Jundiaí (entrevista com Gilson Rodrigues)",
+  "BBC Brasil via Outras Palavras (marmitas, 2020)",
+  "Carta Capital (presidentes de rua)",
+  "Jornal do Comércio (16 estados, 2026)"
+ ],
+ "estrategia": "G_contraste"
+}

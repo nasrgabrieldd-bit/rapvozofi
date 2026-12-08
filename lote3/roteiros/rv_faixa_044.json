@@ -1,0 +1,154 @@
+{
+ "id": "rv_faixa_044",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O hino mais famoso do funk carioca tem rap no nome",
+ "abertura": "rv_faixa_044/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "O hino mais famoso do funk carioca tem a palavra rap no nome.",
+    "Por quê?"
+   ],
+   "tts": [
+    "O hino mais famoso do funk carioca tem a palavra rép no nome.",
+    "Por quê?"
+   ],
+   "titulo": "POR TRÁS DA FAIXA",
+   "imgs": [
+    "rv_faixa_044/c04_caixa"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1994, o funk tomou conta do Rio.",
+    "Toda semana surgia um MC novo nos bailes."
+   ],
+   "tts": [
+    "Em 1994, o funk tomou conta do Rio.",
+    "Toda semana surgia um emecê novo nos bailes."
+   ],
+   "titulo": "O RIO DE 94",
+   "imgs": [
+    "rv_faixa_044/c02_cena",
+    "rv_faixa_044/c04_caixa"
+   ]
+  },
+  {
+   "fala": [
+    "E naquela época, as músicas dos MCs de funk eram chamadas de raps.",
+    "Tinha o Rap do Silva e muitos outros."
+   ],
+   "tts": [
+    "E naquela época, as músicas dos emecês de funk eram chamadas de raps.",
+    "Tinha o Rép do Silva e muitos outros."
+   ],
+   "titulo": "O NOME DAS MÚSICAS",
+   "imgs": [
+    "rv_faixa_044/c05_fita"
+   ]
+  },
+  {
+   "fala": [
+    "Uma dupla da Cidade de Deus, na zona oeste do Rio, gravou um desses raps e a música se espalhou pelo Brasil inteiro."
+   ],
+   "tts": [
+    "Uma dupla da Cidade de Deus, na zona oeste do Rio, gravou um desses raps e a música se espalhou pelo Brasil inteiro."
+   ],
+   "titulo": "A DUPLA",
+   "imgs": [
+    "rv_faixa_044/c01_dupla"
+   ]
+  },
+  {
+   "fala": [
+    "A música fala de um desejo simples: viver em paz e andar tranquilo na favela onde a pessoa nasceu, com orgulho do lugar."
+   ],
+   "tts": [
+    "A música fala de um desejo simples: viver em paz e andar tranquilo na favela onde a pessoa nasceu, com orgulho do lugar."
+   ],
+   "titulo": "A LETRA",
+   "imgs": [
+    "rv_faixa_044/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Tocou nas rádios e nos bailes, e um dos MCs contou depois que o sucesso trouxe casa e transporte para os dois."
+   ],
+   "tts": [
+    "Tocou nas rádios e nos bailes, e um dos emecês contou depois que o sucesso trouxe casa e transporte para os dois."
+   ],
+   "titulo": "O SUCESSO",
+   "imgs": [
+    "rv_faixa_044/c04_caixa",
+    "rv_faixa_044/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A dupla é Cidinho e Doca.",
+    "E a música é o Rap da Felicidade."
+   ],
+   "tts": [
+    "A dupla é Cidínho e Dóca.",
+    "E a música é o Rép da Felicidade."
+   ],
+   "titulo": "A RESPOSTA",
+   "imgs": [
+    "rv_faixa_044/c01_dupla"
+   ]
+  },
+  {
+   "fala": [
+    "Décadas depois, a faixa virou tema de artigos acadêmicos e de atividades em escolas, sobre direitos e cidadania."
+   ],
+   "tts": [
+    "Décadas depois, a faixa virou tema de artigos acadêmicos e de atividades em escolas, sobre direitos e cidadania."
+   ],
+   "titulo": "NA SALA DE AULA",
+   "imgs": [
+    "rv_faixa_044/c05_fita",
+    "rv_faixa_044/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ela aparece entre os grandes hits da história do funk em acervos como o do Google Arts & Culture."
+   ],
+   "tts": [
+    "Ela aparece entre os grandes hits da história do funk em acervos como o do Gúgol Árts ên Cáltchur."
+   ],
+   "titulo": "NA HISTÓRIA",
+   "imgs": [
+    "rv_faixa_044/c04_caixa"
+   ]
+  },
+  {
+   "fala": [
+    "Você sabia que os funks dos anos 90 eram chamados de raps?",
+    "Comenta aqui o seu favorito."
+   ],
+   "tts": [
+    "Você sabia que os funks dos anos 90 eram chamados de raps?",
+    "Comenta aqui o seu favorito."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_faixa_044/c01_dupla",
+    "rv_faixa_044/c02_cena"
+   ]
+  }
+ ],
+ "post": "Rap da Felicidade, de Cidinho e Doca, da Cidade de Deus, é um dos hinos do funk carioca dos anos 90, época em que as músicas dos MCs de funk eram chamadas de raps. Hoje é tema de artigos acadêmicos e atividades escolares.\n\nFontes: Jornal de Brasília (funk em 1994); Gazeta de S. Paulo; Revista Alere (Unemat); Google Arts & Culture (Folha de S.Paulo); eduCAPES\n\n#rapdafelicidade #cidinhoedoca #funkcarioca #portrasdafaixa #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Jornal de Brasília (funk em 1994)",
+  "Gazeta de S. Paulo",
+  "Revista Alere (Unemat)",
+  "Google Arts & Culture (Folha de S.Paulo)",
+  "eduCAPES"
+ ],
+ "estrategia": "B_pergunta"
+}

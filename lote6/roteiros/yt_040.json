@@ -1,0 +1,319 @@
+{
+ "id": "yt_040",
+ "quadro": "rap_no_gta",
+ "cor": "#FF8C1A",
+ "titulo_video": "O rap no GTA: de Vice City 1986 ao GTA VI",
+ "gancho": "Quarenta anos de rap dentro do GTA",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Quinze de dezembro de 2021.",
+    "Seis músicas inéditas do Dr. Dre estreiam num lugar onde ninguém procurava: dentro de um videogame.",
+    "Mas essa história começa bem antes, numa rádio pirata de uma cidade que não existe."
+   ],
+   "tts": [
+    "Quinze de dezembro de 2021.",
+    "Seis músicas inéditas do Dóctor Drê estreiam num lugar onde ninguém procurava: dentro de um videogame.",
+    "Mas essa história começa bem antes, numa rádio pirata de uma cidade que não existe."
+   ],
+   "titulo": "15 DE DEZEMBRO DE 2021",
+   "imgs": [
+    "rv_gta_003/c01_dre",
+    "rv_gta_003/c03_hd"
+   ]
+  },
+  {
+   "capitulo": "",
+   "fala": [
+    "Uma pergunta para acompanhar até o fim: quais dois protagonistas de GTA são primos na vida real?",
+    "A resposta vem perto do final."
+   ],
+   "tts": [
+    "Uma pergunta para acompanhar até o fim: quais dois protagonistas de gê tê á são primos na vida real?",
+    "A resposta vem perto do final."
+   ],
+   "titulo": "UMA PERGUNTA",
+   "imgs": [
+    "rv_gta_010/c03_fotos",
+    "rv_gta_001/c04_fita"
+   ]
+  },
+  {
+   "capitulo": "Vice City, 1986",
+   "fala": [
+    "O GTA Vice City saiu em 2002, mas se passa em 1986, numa cidade inspirada em Miami.",
+    "A estação de rap se chama Wildstyle e, dentro do jogo, é uma rádio pirata.",
+    "Toca o começo do rap e do electro, com The Message, do Grandmaster Flash, e The Breaks, do Kurtis Blow."
+   ],
+   "tts": [
+    "O gê tê á Váice Síti saiu em 2002, mas se passa em 1986, numa cidade inspirada em Maiâmi.",
+    "A estação de rép se chama Uáild Stáil e, dentro do jogo, é uma rádio pirata.",
+    "Toca o começo do rép e do eléctro, com Dâ Méssedj, do Grêndmáster Flésh, e Dâ Brêiks, do Kârtis Blôu."
+   ],
+   "titulo": "A RÁDIO PIRATA",
+   "imgs": [
+    "rv_gta_006/c03_vinil",
+    "rv_gta_006/c04_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Na playlist tem Magic's Wand, do grupo Whodini, feita em homenagem a um programa de rádio real de Nova York, o Rap Attack.",
+    "E a voz da Wildstyle é do próprio apresentador desse programa: Mr. Magic, que comandou o primeiro programa só de rap numa grande rádio comercial.",
+    "Quase vinte anos depois, virou voz de videogame."
+   ],
+   "tts": [
+    "Na plêilist tem Médjiks Uând, do grupo Rudíni, feita em homenagem a um programa de rádio real de Nova Iórque, o Rép Atéc.",
+    "E a voz da Uáild Stáil é do próprio apresentador desse programa: Míster Médjic, que comandou o primeiro programa só de rép numa grande rádio comercial.",
+    "Quase vinte anos depois, virou voz de videogame."
+   ],
+   "titulo": "MR. MAGIC",
+   "imgs": [
+    "rv_gta_006/c01_mrmagic",
+    "rv_gta_006/c05_microfone"
+   ]
+  },
+  {
+   "capitulo": "Los Santos, 1992",
+   "fala": [
+    "Dois anos depois veio o San Andreas, de 2004, ambientado em 1992, no auge do rap da costa oeste.",
+    "Foi o primeiro GTA em que todas as músicas das rádios eram de artistas reais, licenciadas.",
+    "A Radio Los Santos tem dezesseis faixas, como Nuthin but a G Thang e Deep Cover, do Dr. Dre com Snoop Dogg, e The Ghetto, do Too Short.",
+    "Entre uma música e outra, fala o Julio G, DJ conhecido do rádio de Los Angeles."
+   ],
+   "tts": [
+    "Dois anos depois veio o San Andréas, de 2004, ambientado em 1992, no auge do rép da costa oeste.",
+    "Foi o primeiro gê tê á em que todas as músicas das rádios eram de artistas reais, licenciadas.",
+    "A Rádio Los Sântos tem dezesseis faixas, como Nâthin bât a Djí Thêng e Díp Cáver, do Dóctor Drê com Snúp Dóg, e Dâ Guétou, do Tchú Xórt.",
+    "Entre uma música e outra, fala o Rúlio Djí, di-djêi conhecido do rádio de Los Ânjeles."
+   ],
+   "titulo": "RADIO LOS SANTOS",
+   "imgs": [
+    "rv_gta_004/c01_juliog",
+    "rv_gta_004/c03_fita"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O elenco escondia rappers de verdade.",
+    "O Madd Dogg, astro do rap dentro do jogo, tem a voz do Ice-T.",
+    "O Ryder é o MC Eiht, de Compton.",
+    "A Kendl, irmã do protagonista, é a rapper Yo-Yo.",
+    "E o locutor da Playback FM, a rádio de rap clássico, é o Chuck D, do Public Enemy."
+   ],
+   "tts": [
+    "O elenco escondia réppers de verdade.",
+    "O Méd Dóg, astro do rép dentro do jogo, tem a voz do Áice Tí.",
+    "O Ráider é o emecê Êit, de Cômpton.",
+    "A Kêndel, irmã do protagonista, é a répper Iô Iô.",
+    "E o locutor da Plêibék éfe ême, a rádio de rép clássico, é o Tchâk Dí, do Pâblic Énemi."
+   ],
+   "titulo": "O ELENCO",
+   "imgs": [
+    "rv_gta_007/c01_icet",
+    "rv_gta_007/c02_mceiht",
+    "rv_gta_007/c03_yoyo"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E o protagonista?",
+    "O CJ tem a voz de Young Maylay, um rapper de Los Angeles em começo de carreira.",
+    "Ele ligou para o produtor DJ Pooh para conversar sobre música, sem saber que estava no viva-voz, numa reunião com a equipe da Rockstar.",
+    "Gostaram da voz.",
+    "Ele fez o teste, ganhou o papel e ainda fez a captura de movimentos do CJ."
+   ],
+   "tts": [
+    "E o protagonista?",
+    "O ci djêi tem a voz de Iâng Mêilêi, um répper de Los Ânjeles em começo de carreira.",
+    "Ele ligou para o produtor di-djêi Pú para conversar sobre música, sem saber que estava no viva-voz, numa reunião com a equipe da Róckstar.",
+    "Gostaram da voz.",
+    "Ele fez o teste, ganhou o papel e ainda fez a captura de movimentos do ci djêi."
+   ],
+   "titulo": "A LIGAÇÃO NO VIVA-VOZ",
+   "imgs": [
+    "rv_gta_001/c01_maylay",
+    "rv_gta_001/c05_bike"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "O DJ Pooh do outro lado da linha não era um produtor qualquer.",
+    "Nos anos oitenta, produziu o segundo disco do LL Cool J.",
+    "Depois trabalhou com 2Pac e escreveu, junto com o Ice Cube, o filme Friday.",
+    "Ele chegou à Rockstar ligando para um número que achou atrás da caixa de um GTA, e acabou escrevendo o San Andreas junto com Dan Houser."
+   ],
+   "tts": [
+    "O di-djêi Pú do outro lado da linha não era um produtor qualquer.",
+    "Nos anos oitenta, produziu o segundo disco do Él Él Cúl Djêi.",
+    "Depois trabalhou com Tchú Pác e escreveu, junto com o Áice Kiúb, o filme Fráidei.",
+    "Ele chegou à Róckstar ligando para um número que achou atrás da caixa de um gê tê á, e acabou escrevendo o San Andréas junto com Dén Ráuser."
+   ],
+   "titulo": "DJ POOH",
+   "imgs": [
+    "rv_gta_009/c01_pooh",
+    "rv_gta_009/c03_roteiro"
+   ]
+  },
+  {
+   "capitulo": "Los Santos, 2013",
+   "fala": [
+    "Nove anos depois, no GTA V, um dos três protagonistas é o Franklin.",
+    "A voz e a captura de movimentos são de Shawn Fonteno, rapper criado em Watts, em Los Angeles, que usa o nome artístico de Solo.",
+    "E o DJ Pooh seguiu por perto: foi consultor criativo, ajudou a escrever o GTA Online e apresenta a rádio West Coast Classics."
+   ],
+   "tts": [
+    "Nove anos depois, no gê tê á cinco, um dos três protagonistas é o Fránklin.",
+    "A voz e a captura de movimentos são de Xón Fontêno, répper criado em Uóts, em Los Ânjeles, que usa o nome artístico de Sôlo.",
+    "E o di-djêi Pú seguiu por perto: foi consultor criativo, ajudou a escrever o gê tê á Ónlaine e apresenta a rádio Uést Côust Clássics."
+   ],
+   "titulo": "FRANKLIN",
+   "imgs": [
+    "rv_gta_010/c01_fonteno",
+    "rv_gta_009/c05_toca_discos"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Foi o DJ Pooh quem ajudou a levar o Dr. Dre para The Contract, a expansão grátis do GTA Online lançada em dezembro de 2021.",
+    "Na história, o celular do Dre some, cheio de músicas inéditas, e quem vai atrás é o Franklin.",
+    "As seis faixas novas têm Eminem, Snoop Dogg, Busta Rhymes, Anderson .Paak e Nipsey Hussle.",
+    "No lançamento, só dava para ouvir jogando."
+   ],
+   "tts": [
+    "Foi o di-djêi Pú quem ajudou a levar o Dóctor Drê para Dâ Côntract, a expansão grátis do gê tê á Ónlaine lançada em dezembro de 2021.",
+    "Na história, o celular do Drê some, cheio de músicas inéditas, e quem vai atrás é o Fránklin.",
+    "As seis faixas novas têm Éminem, Snúp Dóg, Bâsta Ráimes, Ânderson Pák e Nípsi Râssel.",
+    "No lançamento, só dava para ouvir jogando."
+   ],
+   "titulo": "O CONTRATO",
+   "imgs": [
+    "rv_gta_003/c05_fone",
+    "rv_gta_003/c04_cena"
+   ]
+  },
+  {
+   "capitulo": "Vice City, 2026",
+   "fala": [
+    "Em 2026, o GTA VI levou a série de volta a Vice City, agora no estado de Leonida, a versão da Rockstar para a Flórida.",
+    "E são duas rádios de rap.",
+    "A Dirty South Classics toca trinta e nove clássicos do rap do sul, com locução de Trick Daddy e Trina, dois nomes da história de Miami.",
+    "A Vice City Rap Radio toca o rap e o trap de agora, com a rapper JT, da dupla City Girls, e o produtor DJ Stevie J."
+   ],
+   "tts": [
+    "Em 2026, o gê tê á seis levou a série de volta a Váice Síti, agora no estado de Leoníida, a versão da Róckstar para a Flórida.",
+    "E são duas rádios de rép.",
+    "A Dârti Sáuth Clássics toca trinta e nove clássicos do rép do sul, com locução de Trík Dédi e Trína, dois nomes da história de Maiâmi.",
+    "A Váice Síti Rép Rêidio toca o rép e o trép de agora, com a répper Djêi Tí, da dupla Síti Gârls, e o produtor di-djêi Stívi Djêi."
+   ],
+   "titulo": "DUAS RÁDIOS DE RAP",
+   "imgs": [
+    "rv_gta_002/c01_trick_trina",
+    "rv_gta_005/c01_jt"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E a música saiu do jogo.",
+    "Em setembro, a Rockstar anunciou Grand Theft Auto VI The Album, feito com a Atlantic Records: trinta e quatro faixas novas e exclusivas, em streaming, vinil e CD, com nomes como Travis Scott.",
+    "Segundo a Take-Two, o jogo vendeu 3,79 bilhões de dólares só no primeiro dia."
+   ],
+   "tts": [
+    "E a música saiu do jogo.",
+    "Em setembro, a Róckstar anunciou Grând Théft Óto seis, Dâ Álbum, feito com a Atlântic Récords: trinta e quatro faixas novas e exclusivas, em strímin, vinil e cedê, com nomes como Trévis Scót.",
+    "Segundo a Têik Tchú, o jogo vendeu três vírgula setenta e nove bilhões de dólares só no primeiro dia."
+   ],
+   "titulo": "O DISCO",
+   "imgs": [
+    "rv_gta_008/c03_cd",
+    "rv_gta_008/c05_vinil"
+   ]
+  },
+  {
+   "capitulo": "A resposta",
+   "fala": [
+    "Agora, a resposta.",
+    "Lembra do Young Maylay, a voz do CJ, e do Shawn Fonteno, a voz do Franklin?",
+    "Os dois são primos na vida real.",
+    "O Fonteno é o primo mais velho, e já estava no San Andreas fazendo a voz de um personagem secundário.",
+    "Numa live com o streamer Kai Cenat, ele ligou para o primo, que repetiu ao vivo falas famosas do CJ."
+   ],
+   "tts": [
+    "Agora, a resposta.",
+    "Lembra do Iâng Mêilêi, a voz do ci djêi, e do Xón Fontêno, a voz do Fránklin?",
+    "Os dois são primos na vida real.",
+    "O Fontêno é o primo mais velho, e já estava no San Andréas fazendo a voz de um personagem secundário.",
+    "Numa láive com o strímer Kái Senát, ele ligou para o primo, que repetiu ao vivo falas famosas do ci djêi."
+   ],
+   "titulo": "OS PRIMOS",
+   "imgs": [
+    "rv_gta_010/c03_fotos",
+    "rv_gta_010/c05_microfone"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Da rádio pirata de Vice City em 1986 até um disco de verdade lançado junto com o jogo, são quarenta anos de rap dentro do GTA.",
+    "Antes, o jogo tocava músicas que já existiam.",
+    "Agora, artistas grandes lançam música nova por ele."
+   ],
+   "tts": [
+    "Da rádio pirata de Váice Síti em 1986 até um disco de verdade lançado junto com o jogo, são quarenta anos de rép dentro do gê tê á.",
+    "Antes, o jogo tocava músicas que já existiam.",
+    "Agora, artistas grandes lançam música nova por ele."
+   ],
+   "titulo": "DE 1986 A 2026",
+   "imgs": [
+    "rv_gta_006/c04_cena",
+    "rv_gta_008/c04_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E você, qual é a sua rádio de rap favorita do GTA: Wildstyle, Radio Los Santos, West Coast Classics ou as novas do GTA VI?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "E você, qual é a sua rádio de rép favorita do gê tê á: Uáild Stáil, Rádio Los Sântos, Uést Côust Clássics ou as novas do gê tê á seis?",
+    "Comenta aqui."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_gta_004/c05_bone",
+    "rv_gta_005/c03_fones"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Rockstar Games (site oficial e créditos do GTA VI, 2026)",
+  "GameSpot (elenco e trilha de San Andreas, 2004)",
+  "Game Informer (Mr. Magic e a Wildstyle, 2009)",
+  "BET (história oral de The Contract)",
+  "Pitchfork/uDiscover Music e DJ Mag (faixas do Dr. Dre, 2021)",
+  "Rolling Stone (20 anos de San Andreas)",
+  "Screen Rant (Franklin e CJ primos)",
+  "Video Games Chronicle e Revolt (locutores do GTA VI)",
+  "Red Bull e DJ Mag (GTA VI The Album)",
+  "Anadolu Agency (vendas do primeiro dia, 23/11/2026)"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "40 ANOS",
+   "DE RAP",
+   "NO GTA"
+  ],
+  "img": "rv_gta_004/c01_juliog"
+ },
+ "estrategia": "H_ponte + B_pergunta_aberta"
+}

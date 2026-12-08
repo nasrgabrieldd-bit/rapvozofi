@@ -1,0 +1,149 @@
+{
+ "id": "rv_sabia_035",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um estilo de rap nasceu num bairro de Chicago e virou mundial",
+ "abertura": "rv_sabia_035/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Um estilo de rap nasceu num bairro de Chicago e hoje toca no mundo inteiro."
+   ],
+   "tts": [
+    "Um estilo de rép nasceu num bairro de Xicágo e hoje toca no mundo inteiro."
+   ],
+   "titulo": "VOCÊ SABIA?",
+   "imgs": [
+    "rv_sabia_035/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Foi no começo dos anos 2010, no South Side, a zona sul de Chicago, onde jovens gravavam e soltavam os próprios clipes na internet."
+   ],
+   "tts": [
+    "Foi no começo dos anos 2010, no Sáuth Sáid, a zona sul de Xicágo, onde jovens gravavam e soltavam os próprios clipes na internet."
+   ],
+   "titulo": "O LUGAR",
+   "imgs": [
+    "rv_sabia_035/c01_cena",
+    "rv_sabia_035/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A batida é seca e escura, com o grave da 808 bem marcado e o chimbal acelerado, parente direto do trap."
+   ],
+   "tts": [
+    "A batida é seca e escura, com o grave da oito zero oito bem marcado e o chimbal acelerado, parente direto do trép."
+   ],
+   "titulo": "O SOM",
+   "imgs": [
+    "rv_sabia_035/c03_808"
+   ]
+  },
+  {
+   "fala": [
+    "O jeito de rimar é direto, quase sem metáfora, com versos curtos e muita atitude."
+   ],
+   "tts": [
+    "O jeito de rimar é direto, quase sem metáfora, com versos curtos e muita atitude."
+   ],
+   "titulo": "A VOZ",
+   "imgs": [
+    "rv_sabia_035/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2012, um garoto de dezesseis anos lançou uma faixa gravada na casa da avó.",
+    "Ela viralizou e ganhou até remix com Kanye West."
+   ],
+   "tts": [
+    "Em 2012, um garoto de dezesseis anos lançou uma faixa gravada na casa da avó.",
+    "Ela viralizou e ganhou até remix com Kânie Uést."
+   ],
+   "titulo": "O ESTOURO",
+   "imgs": [
+    "rv_sabia_035/c03_808",
+    "rv_sabia_035/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ele se chama Chief Keef, e o estilo ficou conhecido como drill."
+   ],
+   "tts": [
+    "Ele se chama Tchíf Kíf, e o estilo ficou conhecido como dríl."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_sabia_035/c05_balaclava"
+   ]
+  },
+  {
+   "fala": [
+    "Do outro lado do oceano, rappers de Londres ouviram e criaram a sua versão, misturando com o grime."
+   ],
+   "tts": [
+    "Do outro lado do oceano, réppers de Londres ouviram e criaram a sua versão, misturando com o gráim."
+   ],
+   "titulo": "A TRAVESSIA",
+   "imgs": [
+    "rv_sabia_035/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O UK drill trouxe um grave que desliza e um ritmo mais quebrado, que depois voltou para os Estados Unidos."
+   ],
+   "tts": [
+    "O iú kei dríl trouxe um grave que desliza e um ritmo mais quebrado, que depois voltou para os Estados Unidos."
+   ],
+   "titulo": "O UK DRILL",
+   "imgs": [
+    "rv_sabia_035/c03_808",
+    "rv_sabia_035/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Hoje tem drill em Nova York, Paris e no Brasil, cada lugar com o seu sotaque."
+   ],
+   "tts": [
+    "Hoje tem dríl em Nova York, Paris e no Brasil, cada lugar com o seu sotaque."
+   ],
+   "titulo": "NO MUNDO",
+   "imgs": [
+    "rv_sabia_035/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "De um quarto em Chicago para o mundo em pouco mais de dez anos.",
+    "Você curte drill ou prefere o trap?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "De um quarto em Xicágo para o mundo em pouco mais de dez anos.",
+    "Você curte dríl ou prefere o trép?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_sabia_035/c05_balaclava"
+   ]
+  }
+ ],
+ "post": "O drill nasceu em Chicago no começo dos anos 2010 e ganhou o mundo com I Don't Like (2012), de Chief Keef. Em Londres, virou UK drill, misturado ao grime, e voltou aos EUA com sotaque próprio.\n\nFontes: NME (história do drill); MusicRadar (guia do drill); MasterClass (guia do drill); PBS (drill no mundo); Red Bull (UK drill)\n\n#drill #ukdrill #chicago #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "NME (história do drill)",
+  "MusicRadar (guia do drill)",
+  "MasterClass (guia do drill)",
+  "PBS (drill no mundo)",
+  "Red Bull (UK drill)"
+ ],
+ "estrategia": "D_revelacao_tardia"
+}

@@ -1,0 +1,152 @@
+{
+ "id": "rv_quebrada_034",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "No Rio, existe um museu sem paredes, onde o acervo são as casas",
+ "abertura": "rv_quebrada_034/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "No Rio, existe um museu sem paredes, onde o acervo são as próprias casas."
+   ],
+   "tts": [
+    "No Rio, existe um museu sem paredes, onde o acervo são as próprias casas."
+   ],
+   "titulo": "QUEBRADA QUE TRANSFORMA",
+   "imgs": [
+    "rv_quebrada_034/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ele fica no alto do morro, entre Copacabana e Ipanema, nas comunidades do Pavão, do Pavãozinho e do Cantagalo."
+   ],
+   "tts": [
+    "Ele fica no alto do morro, entre Copacabana e Ipanema, nas comunidades do Pavão, do Pavãozinho e do Cantagalo."
+   ],
+   "titulo": "ONDE FICA",
+   "imgs": [
+    "rv_quebrada_034/c05_mapa",
+    "rv_quebrada_034/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Foi fundado em 2008 por lideranças culturais que moram ali, durante as obras do PAC na região."
+   ],
+   "tts": [
+    "Foi fundado em 2008 por lideranças culturais que moram ali, durante as obras do Pác na região."
+   ],
+   "titulo": "QUEM FEZ",
+   "imgs": [
+    "rv_quebrada_034/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A ideia é contar a história da favela a partir de quem vive nela.",
+    "O território inteiro, com cerca de vinte mil moradores, é tratado como um acervo vivo."
+   ],
+   "tts": [
+    "A ideia é contar a história da favela a partir de quem vive nela.",
+    "O território inteiro, com cerca de vinte mil moradores, é tratado como um acervo vivo."
+   ],
+   "titulo": "A IDEIA",
+   "imgs": [
+    "rv_quebrada_034/c01_cena",
+    "rv_quebrada_034/c05_mapa"
+   ]
+  },
+  {
+   "fala": [
+    "O destaque é um circuito de grafites pintados nas fachadas das casas dos próprios moradores."
+   ],
+   "tts": [
+    "O destaque é um circuito de grafites pintados nas fachadas das casas dos próprios moradores."
+   ],
+   "titulo": "O CIRCUITO",
+   "imgs": [
+    "rv_quebrada_034/c03_pincel"
+   ]
+  },
+  {
+   "fala": [
+    "Cada painel conta um pedaço da memória das comunidades: como o morro foi ocupado, a música, as tradições religiosas, os desafios do dia a dia."
+   ],
+   "tts": [
+    "Cada painel conta um pedaço da memória das comunidades: como o morro foi ocupado, a música, as tradições religiosas, os desafios do dia a dia."
+   ],
+   "titulo": "AS HISTÓRIAS",
+   "imgs": [
+    "rv_quebrada_034/c02_cena",
+    "rv_quebrada_034/c03_pincel"
+   ]
+  },
+  {
+   "fala": [
+    "O circuito foi idealizado pelo grafiteiro ACME.",
+    "Em 2015, passava por vinte e sete fachadas pintadas, num passeio de cerca de três horas pelos becos e vielas."
+   ],
+   "tts": [
+    "O circuito foi idealizado pelo grafiteiro Ácme.",
+    "Em 2015, passava por vinte e sete fachadas pintadas, num passeio de cerca de três horas pelos becos e vielas."
+   ],
+   "titulo": "O PASSEIO",
+   "imgs": [
+    "rv_quebrada_034/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O circuito se chama Casas-Tela.",
+    "E o museu é o MUF, o Museu de Favela."
+   ],
+   "tts": [
+    "O circuito se chama Casas Tela.",
+    "E o museu é o Múf, o Museu de Favela."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_quebrada_034/c05_mapa",
+    "rv_quebrada_034/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Pesquisadores o descrevem como o primeiro museu territorial integral do Brasil."
+   ],
+   "tts": [
+    "Pesquisadores o descrevem como o primeiro museu territorial integral do Brasil."
+   ],
+   "titulo": "O TÍTULO",
+   "imgs": [
+    "rv_quebrada_034/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Se a sua quebrada virasse museu, qual história não podia faltar?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Se a sua quebrada virasse museu, qual história não podia faltar?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_quebrada_034/c03_pincel"
+   ]
+  }
+ ],
+ "post": "O Museu de Favela (MUF), fundado em 2008 por moradores do Pavão, Pavãozinho e Cantagalo, na zona sul do Rio, trata o território como acervo vivo. O Circuito Casas-Tela, idealizado pelo grafiteiro ACME, conta a história das comunidades em grafites nas fachadas das casas.\n\nFontes: RioOnWatch (perfil do MUF); Revista UERJ Intratextos; Revista Unochapecó (Becos e vielas do Museu de Favela); Le Petit Journal Rio (2015); Christian Science Monitor (2024)\n\n#museudefavela #cantagalo #pavaopavaozinho #quebradaquetransforma #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "RioOnWatch (perfil do MUF)",
+  "Revista UERJ Intratextos",
+  "Revista Unochapecó (Becos e vielas do Museu de Favela)",
+  "Le Petit Journal Rio (2015)",
+  "Christian Science Monitor (2024)"
+ ],
+ "estrategia": "G_contraste"
+}

@@ -1,0 +1,149 @@
+{
+ "id": "rv_mulheres_036",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Aos 16 anos, ela fez história debaixo de um viaduto em BH",
+ "abertura": "rv_mulheres_036/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Aos dezesseis anos, ela fez história debaixo de um viaduto em Belo Horizonte."
+   ],
+   "tts": [
+    "Aos dezesseis anos, ela fez história debaixo de um viaduto em Belo Horizonte."
+   ],
+   "titulo": "MULHERES NO MIC",
+   "imgs": [
+    "rv_mulheres_036/c05_caderno"
+   ]
+  },
+  {
+   "fala": [
+    "O viaduto é o Santa Tereza, palco do Duelo de MCs, batalha de rima que começou em 2007 e virou uma das mais importantes do país."
+   ],
+   "tts": [
+    "O viaduto é o Santa Tereza, palco do Duelo de emecês, batalha de rima que começou em 2007 e virou uma das mais importantes do país."
+   ],
+   "titulo": "O VIADUTO",
+   "imgs": [
+    "rv_mulheres_036/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ela começou no freestyle em abril de 2014, numa liga feminina de MCs da cidade.",
+    "Ainda era adolescente."
+   ],
+   "tts": [
+    "Ela começou no frístáil em abril de 2014, numa liga feminina de emecês da cidade.",
+    "Ainda era adolescente."
+   ],
+   "titulo": "O COMEÇO",
+   "imgs": [
+    "rv_mulheres_036/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No ano seguinte, com só dezesseis anos e um ano de rima, foi a primeira mineira a chegar à final do Duelo de MCs Nacional."
+   ],
+   "tts": [
+    "No ano seguinte, com só dezesseis anos e um ano de rima, foi a primeira mineira a chegar à final do Duelo de emecês Nacional."
+   ],
+   "titulo": "A FINAL",
+   "imgs": [
+    "rv_mulheres_036/c02_cena",
+    "rv_mulheres_036/c04_bone"
+   ]
+  },
+  {
+   "fala": [
+    "Depois entrou num coletivo que marcou o rap mineiro, ao lado de Djonga, FBC, Hot, Oreia e do produtor Coyote.",
+    "Era a única mulher do grupo."
+   ],
+   "tts": [
+    "Depois entrou num coletivo que marcou o rép mineiro, ao lado de Djônga, éfe bê cê, Rót, Oréia e do produtor Coiôte.",
+    "Era a única mulher do grupo."
+   ],
+   "titulo": "O COLETIVO",
+   "imgs": [
+    "rv_mulheres_036/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O coletivo era a DV Tribo, um dos nomes mais lembrados quando se fala do rap mineiro da última década."
+   ],
+   "tts": [
+    "O coletivo era a dê vê Tríbo, um dos nomes mais lembrados quando se fala do rép mineiro da última década."
+   ],
+   "titulo": "O NOME DO GRUPO",
+   "imgs": [
+    "rv_mulheres_036/c04_bone"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2017, ela lançou o primeiro EP solo, chamado Transgressão."
+   ],
+   "tts": [
+    "Em 2017, ela lançou o primeiro i pí solo, chamado Transgressão."
+   ],
+   "titulo": "O PRIMEIRO EP",
+   "imgs": [
+    "rv_mulheres_036/c05_caderno"
+   ]
+  },
+  {
+   "fala": [
+    "Ela é a Clara Lima."
+   ],
+   "tts": [
+    "Ela é a Clára Líma."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_mulheres_036/c01_clara"
+   ]
+  },
+  {
+   "fala": [
+    "Hoje, são mais de dez anos de rap, com discos, participações e shows pelo Brasil.",
+    "Tudo começou numa batalha debaixo do viaduto."
+   ],
+   "tts": [
+    "Hoje, são mais de dez anos de rép, com discos, participações e shows pelo Brasil.",
+    "Tudo começou numa batalha debaixo do viaduto."
+   ],
+   "titulo": "HOJE",
+   "imgs": [
+    "rv_mulheres_036/c01_clara",
+    "rv_mulheres_036/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Você conhece o rap de Minas Gerais?",
+    "Comenta aqui quem você mais ouve de lá."
+   ],
+   "tts": [
+    "Você conhece o rép de Minas Gerais?",
+    "Comenta aqui quem você mais ouve de lá."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_mulheres_036/c05_caderno"
+   ]
+  }
+ ],
+ "post": "Clara Lima, de Belo Horizonte, começou no freestyle em 2014, foi a primeira mineira na final do Duelo de MCs Nacional (2015), integrou a DV Tribo com Djonga, FBC, Hot, Oreia e Coyote e lançou o EP Transgressão (2017).\n\nFontes: Uai (22/11/2015); Uai (2020); Billboard Brasil (As Ruas Sabem); Estado de Minas (2025)\n\n#claralima #dvtribo #rapmineiro #mulheresnomic #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Uai (22/11/2015)",
+  "Uai (2020)",
+  "Billboard Brasil (As Ruas Sabem)",
+  "Estado de Minas (2025)"
+ ],
+ "estrategia": "F_consequencia"
+}

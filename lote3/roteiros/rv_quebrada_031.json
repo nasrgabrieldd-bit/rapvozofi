@@ -1,0 +1,153 @@
+{
+ "id": "rv_quebrada_031",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Quarenta alunos de percussão e um tambor só. Começou assim",
+ "abertura": "rv_quebrada_031/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Quarenta alunos de percussão e um tambor só.",
+    "Foi assim que tudo começou."
+   ],
+   "tts": [
+    "Quarenta alunos de percussão e um tambor só.",
+    "Foi assim que tudo começou."
+   ],
+   "titulo": "QUEBRADA QUE TRANSFORMA",
+   "imgs": [
+    "rv_quebrada_031/c04_tambor"
+   ]
+  },
+  {
+   "fala": [
+    "Jardim Ângela, zona sul de São Paulo.",
+    "Sem dinheiro para instrumento, a turma tocava em latas."
+   ],
+   "tts": [
+    "Jardim Ângela, zona sul de São Paulo.",
+    "Sem dinheiro para instrumento, a turma tocava em latas."
+   ],
+   "titulo": "O LUGAR",
+   "imgs": [
+    "rv_quebrada_031/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1989, Claudio Miranda fundou com amigos uma banda de samba e soul, a Poesia Samba Soul.",
+    "O irmão dele, Fábio, entrou junto na história."
+   ],
+   "tts": [
+    "Em 1989, Cláudio Miranda fundou com amigos uma banda de samba e sôul, a Poesia Samba Sôul.",
+    "O irmão dele, Fábio, entrou junto na história."
+   ],
+   "titulo": "A BANDA",
+   "imgs": [
+    "rv_quebrada_031/c04_tambor",
+    "rv_quebrada_031/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Depois veio um pequeno estúdio, para gravar as bandas do próprio bairro."
+   ],
+   "tts": [
+    "Depois veio um pequeno estúdio, para gravar as bandas do próprio bairro."
+   ],
+   "titulo": "O ESTÚDIO",
+   "imgs": [
+    "rv_quebrada_031/c03_painel"
+   ]
+  },
+  {
+   "fala": [
+    "Logo, começaram aulas de música, produção de vídeo, design e grafite para a juventude da região, como alternativa para quem queria se expressar."
+   ],
+   "tts": [
+    "Logo, começaram aulas de música, produção de vídeo, design e grafite para a juventude da região, como alternativa para quem queria se expressar."
+   ],
+   "titulo": "AS AULAS",
+   "imgs": [
+    "rv_quebrada_031/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2009, Claudio passou meses numa ecovila em Portugal e voltou com uma ideia: transformar o bairro num exemplo de paz e sustentabilidade."
+   ],
+   "tts": [
+    "Em 2009, Cláudio passou meses numa ecovila em Portugal e voltou com uma ideia: transformar o bairro num exemplo de paz e sustentabilidade."
+   ],
+   "titulo": "A VIAGEM",
+   "imgs": [
+    "rv_quebrada_031/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2010, o projeto ganhou nome oficial: Instituto Favela da Paz."
+   ],
+   "tts": [
+    "Em 2010, o projeto ganhou nome oficial: Instituto Favela da Paz."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_quebrada_031/c03_painel",
+    "rv_quebrada_031/c04_tambor"
+   ]
+  },
+  {
+   "fala": [
+    "Hoje tem horta sem terra, gás feito de restos de comida para cozinhar e um projeto de alimentação saudável, o Vegearte."
+   ],
+   "tts": [
+    "Hoje tem horta sem terra, gás feito de restos de comida para cozinhar e um projeto de alimentação saudável, o Vejiárte."
+   ],
+   "titulo": "NA PRÁTICA",
+   "imgs": [
+    "rv_quebrada_031/c05_cena",
+    "rv_quebrada_031/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A proposta é ser um modelo que outras quebradas possam copiar, com música como ferramenta principal."
+   ],
+   "tts": [
+    "A proposta é ser um modelo que outras quebradas possam copiar, com música como ferramenta principal."
+   ],
+   "titulo": "A IDEIA",
+   "imgs": [
+    "rv_quebrada_031/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Começou com latas e um tambor e virou estúdio, escola e horta.",
+    "Que projeto da sua quebrada merecia um vídeo aqui?",
+    "Comenta."
+   ],
+   "tts": [
+    "Começou com latas e um tambor e virou estúdio, escola e horta.",
+    "Que projeto da sua quebrada merecia um vídeo aqui?",
+    "Comenta."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_quebrada_031/c04_tambor"
+   ]
+  }
+ ],
+ "post": "O Instituto Favela da Paz, no Jardim Ângela (SP), nasceu da banda Poesia Samba Soul (1989), dos irmãos Claudio e Fábio Miranda. Oficializado em 2010, une estúdio, aulas de música, vídeo e grafite e ações de sustentabilidade.\n\nFontes: The Christian Science Monitor (2013); RioOnWatch; Tamera (Portugal); Repositório UNIP (pesquisa); Rolling Stone Brasil\n\n#faveladapaz #jardimangela #quebradaquetransforma #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "The Christian Science Monitor (2013)",
+  "RioOnWatch",
+  "Tamera (Portugal)",
+  "Repositório UNIP (pesquisa)",
+  "Rolling Stone Brasil"
+ ],
+ "estrategia": "G_contraste"
+}

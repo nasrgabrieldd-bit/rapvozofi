@@ -1,0 +1,147 @@
+{
+ "id": "rv_raiz_037",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O rapper mais respeitado do Brasil gravou um disco de amor",
+ "abertura": "rv_raiz_037/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Dezembro de 2016: um dos rappers mais respeitados do país lançou um disco de músicas de amor."
+   ],
+   "tts": [
+    "Dezembro de 2016: um dos réppers mais respeitados do país lançou um disco de músicas de amor."
+   ],
+   "titulo": "RAIZ",
+   "imgs": [
+    "rv_raiz_037/c05_globo"
+   ]
+  },
+  {
+   "fala": [
+    "Nada de batida seca.",
+    "O disco era inspirado no funk, no soul, na disco music e no R&B do fim dos anos setenta."
+   ],
+   "tts": [
+    "Nada de batida seca.",
+    "O disco era inspirado no funk, no soul, na dísco miúzic e no ár ên bí do fim dos anos setenta."
+   ],
+   "titulo": "O SOM",
+   "imgs": [
+    "rv_raiz_037/c03_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Eram 22 faixas, mais de uma hora de música, produzidas por ele mesmo em parceria com o cantor Lino Krizz."
+   ],
+   "tts": [
+    "Eram 22 faixas, mais de uma hora de música, produzidas por ele mesmo em parceria com o cantor Lino Kríz."
+   ],
+   "titulo": "O TAMANHO",
+   "imgs": [
+    "rv_raiz_037/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O disco foi preparado durante anos, e o trabalho foi finalizado no estúdio Quad, em Nova York."
+   ],
+   "tts": [
+    "O disco foi preparado durante anos, e o trabalho foi finalizado no estúdio Cuád, em Nova York."
+   ],
+   "titulo": "NOVA YORK",
+   "imgs": [
+    "rv_raiz_037/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Num dos singles, a romântica Felizes, ele chamou o americano Leon Ware, compositor que tinha sido parceiro de Marvin Gaye."
+   ],
+   "tts": [
+    "Num dos síngous, a romântica Felizes, ele chamou o americano Líon Uér, compositor que tinha sido parceiro de Márvin Guêi."
+   ],
+   "titulo": "O CONVIDADO",
+   "imgs": [
+    "rv_raiz_037/c03_vinil",
+    "rv_raiz_037/c05_globo"
+   ]
+  },
+  {
+   "fala": [
+    "No disco ainda aparecem Ellen Oléria, Carlos Dafé e Seu Jorge."
+   ],
+   "tts": [
+    "No disco ainda aparecem Élen Olérya, Carlos Dafé e Seu Jorge."
+   ],
+   "titulo": "MAIS GENTE",
+   "imgs": [
+    "rv_raiz_037/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O disco é Boogie Naipe, o primeiro solo do Mano Brown, voz dos Racionais."
+   ],
+   "tts": [
+    "O disco é Búgui Náipe, o primeiro solo do Mano Bráun, voz dos Racionais."
+   ],
+   "titulo": "A RESPOSTA",
+   "imgs": [
+    "rv_raiz_037/c01_brown"
+   ]
+  },
+  {
+   "fala": [
+    "O show rodou o país e passou até pelo palco do Lollapalooza Brasil."
+   ],
+   "tts": [
+    "O show rodou o país e passou até pelo palco do Lolapalúza Brasil."
+   ],
+   "titulo": "NA ESTRADA",
+   "imgs": [
+    "rv_raiz_037/c05_globo",
+    "rv_raiz_037/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Com humor, o próprio Brown disse depois que era um disco bom, mas que poderia ser bem melhor."
+   ],
+   "tts": [
+    "Com humor, o próprio Bráun disse depois que era um disco bom, mas que poderia ser bem melhor."
+   ],
+   "titulo": "A AUTOCRÍTICA",
+   "imgs": [
+    "rv_raiz_037/c01_brown"
+   ]
+  },
+  {
+   "fala": [
+    "Música romântica, mas com o espírito da rua, como ele mesmo definiu.",
+    "Você prefere o Brown do rap ou o Brown do soul?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Música romântica, mas com o espírito da rua, como ele mesmo definiu.",
+    "Você prefere o Bráun do rép ou o Bráun do soul?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_raiz_037/c03_vinil"
+   ]
+  }
+ ],
+ "post": "Boogie Naipe (dezembro de 2016), primeiro disco solo de Mano Brown, tem 22 faixas inspiradas no funk, soul, disco e R&B dos anos 70 e 80, produção dele com Lino Krizz e participações de Leon Ware, Ellen Oléria, Carlos Dafé e Seu Jorge.\n\nFontes: Rolling Stone Brasil; Uai (11/11/2016); Jornal da Paraíba (09/12/2016); Mais Goiás (Estadão)\n\n#manobrown #boogienaipe #soul #raiz #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Rolling Stone Brasil",
+  "Uai (11/11/2016)",
+  "Jornal da Paraíba (09/12/2016)",
+  "Mais Goiás (Estadão)"
+ ],
+ "estrategia": "G_contraste"
+}

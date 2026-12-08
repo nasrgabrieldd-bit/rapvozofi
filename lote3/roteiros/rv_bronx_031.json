@@ -1,0 +1,151 @@
+{
+ "id": "rv_bronx_031",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um clássico brasileiro dos anos 60 voltou às pistas com hip-hop",
+ "abertura": "rv_bronx_031/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Uma música brasileira de 1963 voltou às pistas do mundo em 2006, com rap no meio."
+   ],
+   "tts": [
+    "Uma música brasileira de 1963 voltou às pistas do mundo em 2006, com rép no meio."
+   ],
+   "titulo": "DO BRONX PRO MUNDO",
+   "imgs": [
+    "rv_bronx_031/c05_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Ela foi composta pelo Jorge Ben, no começo da carreira dele, e mistura samba com um balanço que depois ia influenciar muita gente."
+   ],
+   "tts": [
+    "Ela foi composta pelo Jorge Bén, no começo da carreira dele, e mistura samba com um balanço que depois ia influenciar muita gente."
+   ],
+   "titulo": "O AUTOR",
+   "imgs": [
+    "rv_bronx_031/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1966, um pianista brasileiro gravou a música com o grupo dele nos Estados Unidos, e ela virou um sucesso enorme por lá."
+   ],
+   "tts": [
+    "Em 1966, um pianista brasileiro gravou a música com o grupo dele nos Estados Unidos, e ela virou um sucesso enorme por lá."
+   ],
+   "titulo": "O PRIMEIRO SUCESSO",
+   "imgs": [
+    "rv_bronx_031/c04_piano"
+   ]
+  },
+  {
+   "fala": [
+    "Esse pianista é apontado como o artista brasileiro que mais vendeu discos na história."
+   ],
+   "tts": [
+    "Esse pianista é apontado como o artista brasileiro que mais vendeu discos na história."
+   ],
+   "titulo": "QUEM ERA",
+   "imgs": [
+    "rv_bronx_031/c01_sergio"
+   ]
+  },
+  {
+   "fala": [
+    "No começo dos anos 2000, o nome dele andava meio esquecido.",
+    "Até que um fã foi visitá-lo: o will.i.am, do Black Eyed Peas."
+   ],
+   "tts": [
+    "No começo dos anos 2000, o nome dele andava meio esquecido.",
+    "Até que um fã foi visitá-lo: o uíl ái ém, do Blék Áid Píss."
+   ],
+   "titulo": "O FÃ",
+   "imgs": [
+    "rv_bronx_031/c02_grupo"
+   ]
+  },
+  {
+   "fala": [
+    "O brasileiro já tinha tocado piano numa faixa do grupo.",
+    "Dessa vez, o will.i.am produziu o disco novo dele, Timeless."
+   ],
+   "tts": [
+    "O brasileiro já tinha tocado piano numa faixa do grupo.",
+    "Dessa vez, o uíl ái ém produziu o disco novo dele, Táimless."
+   ],
+   "titulo": "A TROCA",
+   "imgs": [
+    "rv_bronx_031/c04_piano",
+    "rv_bronx_031/c02_grupo"
+   ]
+  },
+  {
+   "fala": [
+    "O álbum reuniu Stevie Wonder, Erykah Badu, Justin Timberlake e John Legend, entre outros, numa ponte entre a bossa e o hip-hop."
+   ],
+   "tts": [
+    "O álbum reuniu Stívi Uânder, Érica Badú, Djâstin Tímberleik e Djón Lédjend, entre outros, numa ponte entre a bossa e o rip róp."
+   ],
+   "titulo": "OS CONVIDADOS",
+   "imgs": [
+    "rv_bronx_031/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O pianista é o Sérgio Mendes.",
+    "E a música é Mas Que Nada, regravada com o Black Eyed Peas."
+   ],
+   "tts": [
+    "O pianista é o Sérgio Mendes.",
+    "E a música é Mas Que Nada, regravada com o Blék Áid Píss."
+   ],
+   "titulo": "A RESPOSTA",
+   "imgs": [
+    "rv_bronx_031/c01_sergio",
+    "rv_bronx_031/c02_grupo"
+   ]
+  },
+  {
+   "fala": [
+    "A nova versão saiu como single em 2006 e levou o Sérgio Mendes de volta às rádios e às pistas."
+   ],
+   "tts": [
+    "A nova versão saiu como síngou em 2006 e levou o Sérgio Mendes de volta às rádios e às pistas."
+   ],
+   "titulo": "DE NOVO",
+   "imgs": [
+    "rv_bronx_031/c05_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "De Jorge Ben ao Black Eyed Peas em quarenta anos.",
+    "Qual clássico brasileiro você queria ouvir com rap?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "De Jorge Bén ao Blék Áid Píss em quarenta anos.",
+    "Qual clássico brasileiro você queria ouvir com rép?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_bronx_031/c04_piano"
+   ]
+  }
+ ],
+ "post": "Mas Que Nada, de Jorge Ben (1963), virou sucesso com Sérgio Mendes em 1966 e voltou em 2006, regravada com o Black Eyed Peas no álbum Timeless, produzido por will.i.am.\n\nFontes: Rolling Stone Brasil (guia de CD); NPR (2006); Qobuz (Timeless); Miami New Times\n\n#masquenada #sergiomendes #blackeyedpeas #jorgeben #dobronxpromundo #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Rolling Stone Brasil (guia de CD)",
+  "NPR (2006)",
+  "Qobuz (Timeless)",
+  "Miami New Times"
+ ],
+ "estrategia": "H_ponte"
+}

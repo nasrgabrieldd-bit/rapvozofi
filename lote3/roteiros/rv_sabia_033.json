@@ -1,0 +1,151 @@
+{
+ "id": "rv_sabia_033",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Aquele feat no nome da música ganhou até prêmio próprio no Grammy",
+ "abertura": "rv_sabia_033/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Aquele feat no nome da música ganhou até um prêmio próprio no Grammy."
+   ],
+   "tts": [
+    "Aquele fít no nome da música ganhou até um prêmio próprio no Grémi."
+   ],
+   "titulo": "VOCÊ SABIA?",
+   "imgs": [
+    "rv_sabia_033/c01_maos"
+   ]
+  },
+  {
+   "fala": [
+    "Feat é abreviação de featuring, que em inglês quer dizer com a participação de."
+   ],
+   "tts": [
+    "Feat é abreviação de fítchurin, que em inglês quer dizer com a participação de."
+   ],
+   "titulo": "O SIGNIFICADO",
+   "imgs": [
+    "rv_sabia_033/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No título, o dono da música vem primeiro.",
+    "Depois do feat, vem o artista convidado."
+   ],
+   "tts": [
+    "No título, o dono da música vem primeiro.",
+    "Depois do fít, vem o artista convidado."
+   ],
+   "titulo": "A REGRA",
+   "imgs": [
+    "rv_sabia_033/c04_microfones"
+   ]
+  },
+  {
+   "fala": [
+    "No rap, isso virou costume: o rapper faz os versos e chama uma cantora ou um cantor para o refrão.",
+    "Ou um parceiro para dividir as rimas."
+   ],
+   "tts": [
+    "No rép, isso virou costume: o répper faz os versos e chama uma cantora ou um cantor para o refrão.",
+    "Ou um parceiro para dividir as rimas."
+   ],
+   "titulo": "NO RAP",
+   "imgs": [
+    "rv_sabia_033/c03_cena",
+    "rv_sabia_033/c04_microfones"
+   ]
+  },
+  {
+   "fala": [
+    "Uma das vantagens é juntar os fãs dos dois artistas numa música só."
+   ],
+   "tts": [
+    "Uma das vantagens é juntar os fãs dos dois artistas numa música só."
+   ],
+   "titulo": "A VANTAGEM",
+   "imgs": [
+    "rv_sabia_033/c01_maos"
+   ]
+  },
+  {
+   "fala": [
+    "A mistura de rap com canto ficou tão comum que, em 2002, o Grammy criou uma categoria só para ela: melhor colaboração de rap com canto."
+   ],
+   "tts": [
+    "A mistura de rép com canto ficou tão comum que, em 2002, o Grémi criou uma categoria só para ela: melhor colaboração de rép com canto."
+   ],
+   "titulo": "O PRÊMIO",
+   "imgs": [
+    "rv_sabia_033/c05_cabos"
+   ]
+  },
+  {
+   "fala": [
+    "A primeira vencedora foi uma rapper ao lado de uma cantora de rock: Eve com Gwen Stefani, do No Doubt, em Let Me Blow Ya Mind."
+   ],
+   "tts": [
+    "A primeira vencedora foi uma répper ao lado de uma cantora de rock: Ív com Guén Stefâni, do Nôu Dáut, em Lét Mí Blôu Iá Máind."
+   ],
+   "titulo": "A PRIMEIRA",
+   "imgs": [
+    "rv_sabia_033/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2021, a categoria mudou de nome e virou melhor performance de rap melódico."
+   ],
+   "tts": [
+    "Em 2021, a categoria mudou de nome e virou melhor performance de rép melódico."
+   ],
+   "titulo": "O NOVO NOME",
+   "imgs": [
+    "rv_sabia_033/c05_cabos",
+    "rv_sabia_033/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2026, quem levou foi o Kendrick Lamar com a SZA, por luther.",
+    "Mais de vinte anos depois, o feat continua forte."
+   ],
+   "tts": [
+    "Em 2026, quem levou foi o Kéndrik Lamár com a Ssíza, por Lúther.",
+    "Mais de vinte anos depois, o fít continua forte."
+   ],
+   "titulo": "HOJE",
+   "imgs": [
+    "rv_sabia_033/c04_microfones"
+   ]
+  },
+  {
+   "fala": [
+    "No rap nacional, não faltam sucessos com feat no título.",
+    "Qual é o melhor feat do rap brasileiro para você?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "No rép nacional, não faltam sucessos com fít no título.",
+    "Qual é o melhor fít do rép brasileiro para você?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_sabia_033/c01_maos"
+   ]
+  }
+ ],
+ "post": "Feat. é abreviação de featuring (com a participação de). Em 2002, o Grammy criou a categoria de melhor colaboração de rap com canto; a primeira vencedora foi Let Me Blow Ya Mind, de Eve com Gwen Stefani. Desde 2021 ela se chama Best Melodic Rap Performance; em 2026, venceu luther, de Kendrick Lamar com SZA.\n\nFontes: Grammy.com (categoria e vencedores); Rolling Stone (vencedores de 2002); Apple Music (Best Rap/Sung Collaboration); American Songwriter\n\n#feat #grammy #parceria #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Grammy.com (categoria e vencedores)",
+  "Rolling Stone (vencedores de 2002)",
+  "Apple Music (Best Rap/Sung Collaboration)",
+  "American Songwriter"
+ ],
+ "estrategia": "E_no_meio_da_cena"
+}

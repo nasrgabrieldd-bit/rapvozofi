@@ -535,6 +535,32 @@
    "post_id": 15882,
    "sobe_privado": "2026-12-17 05:08",
    "fica_publico": "2026-12-18 15:00"
+  },
+  {
+   "id": "yt_040",
+   "post_id": 15944,
+   "media_id": 18359,
+   "sobe_privado": "2026-12-23 05:10",
+   "fica_publico": "2026-12-24 17:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_040_mini.jpg",
+   "video_id": null,
+   "miniatura": "pendente",
+   "playlist": null,
+   "playlist_status": "sem playlist (categoria 20, como os Shorts de GTA)",
+   "estrategia": "H_ponte + B_pergunta_aberta",
+   "nota": "Longo de GTA (lote 6), 4:51, só com fatos já checados nos 10 Shorts de GTA."
+  },
+  {
+   "id": "esp_07",
+   "post_id": 15899,
+   "media_id": 18321,
+   "sobe_privado": "2026-12-19 05:10",
+   "fica_publico": "2026-12-20 15:00",
+   "video_id": null,
+   "miniatura": "pendente (mini_esp_08 do Codex)",
+   "playlist": "PLJQ2J5gLYXSc",
+   "playlist_status": "via S&C",
+   "estrategia": "Caderno do Rap #2: o rap em 2026"
   }
  ],
  "regra_horarios": "Longos às 13h; especiais (seg, qua, sex e dom) às 15h. | Desde 08/12: longos sobem às 05:06–05:14 do dia anterior (logo após a cota diária do YouTube no S&C renovar, ~05:05) e no máximo 10 posts/dia no canal.",

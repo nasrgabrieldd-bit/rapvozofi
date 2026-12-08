@@ -1,0 +1,155 @@
+{
+ "id": "rv_raiz_035",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O hip-hop ganhou um programa só seu na TV aberta",
+ "abertura": "rv_raiz_035/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Rap, grafite e break com programa só seu na TV aberta.",
+    "Por mais de dez anos."
+   ],
+   "tts": [
+    "Rép, grafite e break com programa só seu na TV aberta.",
+    "Por mais de dez anos."
+   ],
+   "titulo": "RAIZ",
+   "imgs": [
+    "rv_raiz_035/c04_camera"
+   ]
+  },
+  {
+   "fala": [
+    "Tudo começou em 1993, como um quadro dentro do Metrópolis, na TV Cultura."
+   ],
+   "tts": [
+    "Tudo começou em 1993, como um quadro dentro do Metrópolis, na TV Cultura."
+   ],
+   "titulo": "O COMEÇO",
+   "imgs": [
+    "rv_raiz_035/c02_tv"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2008, virou programa próprio, com palco, plateia, entrevistas e reportagens sobre a juventude da periferia."
+   ],
+   "tts": [
+    "Em 2008, virou programa próprio, com palco, plateia, entrevistas e reportagens sobre a juventude da periferia."
+   ],
+   "titulo": "PROGRAMA PRÓPRIO",
+   "imgs": [
+    "rv_raiz_035/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A proposta era mostrar a cultura da periferia pelo olhar dos próprios artistas, sem tratar como espetáculo."
+   ],
+   "tts": [
+    "A proposta era mostrar a cultura da periferia pelo olhar dos próprios artistas, sem tratar como espetáculo."
+   ],
+   "titulo": "O OLHAR",
+   "imgs": [
+    "rv_raiz_035/c03_cena",
+    "rv_raiz_035/c04_camera"
+   ]
+  },
+  {
+   "fala": [
+    "Poucos anos depois, a emissora anunciou que ia tirar o programa do ar.",
+    "Rappers, b-boys, grafiteiros e organizações sociais se mobilizaram e marcaram uma audiência pública com shows."
+   ],
+   "tts": [
+    "Poucos anos depois, a emissora anunciou que ia tirar o programa do ar.",
+    "Rappers, bí bóis, grafiteiros e organizações sociais se mobilizaram e marcaram uma audiência pública com shows."
+   ],
+   "titulo": "A AMEAÇA",
+   "imgs": [
+    "rv_raiz_035/c05_controle"
+   ]
+  },
+  {
+   "fala": [
+    "Antes dela, passaram pelo comando Max B.O.",
+    "e Anelis Assumpção.",
+    "Depois, quem apresentava era a slammer e atriz Roberta Estrela D'Alva."
+   ],
+   "tts": [
+    "Antes dela, passaram pelo comando Max Bê Ó",
+    "e Anélis Assumpção.",
+    "Depois, quem apresentava era a slémer e atriz Roberta Estrela Dálva."
+   ],
+   "titulo": "NO COMANDO",
+   "imgs": [
+    "rv_raiz_035/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2018, a edição de dez anos reuniu Elza Soares, Negra Li, Karol Conka, GOG, Dexter e Black Alien."
+   ],
+   "tts": [
+    "Em 2018, a edição de dez anos reuniu Élza Soares, Negra Lí, Károl Cônka, Góg, Déxter e Blék Êilien."
+   ],
+   "titulo": "A FESTA",
+   "imgs": [
+    "rv_raiz_035/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O programa se chamava Manos e Minas."
+   ],
+   "tts": [
+    "O programa se chamava Manos e Minas."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_raiz_035/c02_tv",
+    "rv_raiz_035/c04_camera"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2019, uma nova direção encerrou a produção, e a emissora passou a exibir só reprises.",
+    "Muitos artistas lamentaram em público."
+   ],
+   "tts": [
+    "Em 2019, uma nova direção encerrou a produção, e a emissora passou a exibir só reprises.",
+    "Muitos artistas lamentaram em público."
+   ],
+   "titulo": "O FIM",
+   "imgs": [
+    "rv_raiz_035/c05_controle"
+   ]
+  },
+  {
+   "fala": [
+    "Foram anos de rap na TV aberta, de graça, para o país inteiro.",
+    "Você assistia ao Manos e Minas?",
+    "Comenta qual apresentação você lembra."
+   ],
+   "tts": [
+    "Foram anos de rép na TV aberta, de graça, para o país inteiro.",
+    "Você assistia ao Manos e Minas?",
+    "Comenta qual apresentação você lembra."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_raiz_035/c02_tv"
+   ]
+  }
+ ],
+ "post": "Manos e Minas começou em 1993 como quadro do Metrópolis, na TV Cultura, virou programa próprio em 2008 e teve a produção encerrada em 2019. A edição de dez anos (2018) reuniu Elza Soares, Negra Li, GOG, Dexter e Black Alien.\n\nFontes: Alma Preta (08/07/2019); Le Monde Diplomatique Brasil (estreia); Vermelho (mobilização); TheTVDB (episódios)\n\n#manoseminas #tvcultura #hiphop #raiz #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Alma Preta (08/07/2019)",
+  "Le Monde Diplomatique Brasil (estreia)",
+  "Vermelho (mobilização)",
+  "TheTVDB (episódios)"
+ ],
+ "estrategia": "F_consequencia"
+}

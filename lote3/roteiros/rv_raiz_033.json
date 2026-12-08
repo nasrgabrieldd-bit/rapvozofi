@@ -1,0 +1,153 @@
+{
+ "id": "rv_raiz_033",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um grupo de rap ganhou o nome do número de uma cela",
+ "abertura": "rv_raiz_033/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Um dos grupos mais lembrados do rap paulista ganhou o nome de uma cela."
+   ],
+   "tts": [
+    "Um dos grupos mais lembrados do rép paulista ganhou o nome de uma cela."
+   ],
+   "titulo": "RAIZ",
+   "imgs": [
+    "rv_raiz_033/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "A cela ficava no pavilhão sete da Casa de Detenção de São Paulo, o Carandiru."
+   ],
+   "tts": [
+    "A cela ficava no pavilhão sete da Casa de Detenção de São Paulo, o Carandirú."
+   ],
+   "titulo": "ONDE",
+   "imgs": [
+    "rv_raiz_033/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ali, dois rappers que já se conheciam desde os anos oitenta se reencontraram e passaram a dividir a mesma cela e a escrever rap juntos."
+   ],
+   "tts": [
+    "Ali, dois réppers que já se conheciam desde os anos oitenta se reencontraram e passaram a dividir a mesma cela e a escrever rép juntos."
+   ],
+   "titulo": "OS DOIS",
+   "imgs": [
+    "rv_raiz_033/c03_caderno"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1999, decidiram montar um grupo de rap.",
+    "O nome era o número da cela: 509-E."
+   ],
+   "tts": [
+    "Em 1999, decidiram montar um grupo de rép.",
+    "O nome era o número da cela: cinco zero nove é."
+   ],
+   "titulo": "O GRUPO",
+   "imgs": [
+    "rv_raiz_033/c03_caderno",
+    "rv_raiz_033/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2000 saiu Provérbios 13, com letras sobre a vida atrás das grades e o desejo de recomeçar."
+   ],
+   "tts": [
+    "Em 2000 saiu Provérbios Treze, com letras sobre a vida atrás das grades e o desejo de recomeçar."
+   ],
+   "titulo": "O PRIMEIRO DISCO",
+   "imgs": [
+    "rv_raiz_033/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2002 veio MMII DC.",
+    "Naquele mesmo ano, o complexo do Carandiru foi desativado."
+   ],
+   "tts": [
+    "Em 2002 veio ême ême i i dê cê.",
+    "Naquele mesmo ano, o complexo do Carandirú foi desativado."
+   ],
+   "titulo": "O SEGUNDO",
+   "imgs": [
+    "rv_raiz_033/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Os dois rappers eram Dexter e Afro-X."
+   ],
+   "tts": [
+    "Os dois réppers eram Déxter e Áfro Écs."
+   ],
+   "titulo": "OS NOMES",
+   "imgs": [
+    "rv_raiz_033/c01_dexter"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo terminou em 2003, e cada um seguiu carreira solo.",
+    "Dexter cumpriu treze anos de pena e continuou fazendo rap."
+   ],
+   "tts": [
+    "O grupo terminou em 2003, e cada um seguiu carreira solo.",
+    "Déxter cumpriu treze anos de pena e continuou fazendo rép."
+   ],
+   "titulo": "CAMINHOS",
+   "imgs": [
+    "rv_raiz_033/c01_dexter",
+    "rv_raiz_033/c03_caderno"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2019, os dois voltaram aos palcos para celebrar os vinte anos da dupla, com uma turnê chamada Vivos."
+   ],
+   "tts": [
+    "Em 2019, os dois voltaram aos palcos para celebrar os vinte anos da dupla, com uma turnê chamada Vivos."
+   ],
+   "titulo": "O REENCONTRO",
+   "imgs": [
+    "rv_raiz_033/c05_microfone",
+    "rv_raiz_033/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Vinte anos depois de surgir numa cela, o grupo voltou ao palco para falar de recomeço.",
+    "Você conhece o som do 509-E?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Vinte anos depois de surgir numa cela, o grupo voltou ao palco para falar de recomeço.",
+    "Você conhece o som do cinco zero nove é?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_raiz_033/c03_caderno"
+   ]
+  }
+ ],
+ "post": "O 509-E foi criado em 1999 por Dexter e Afro-X, que dividiam a cela 509-E do pavilhão 7 do Carandiru. Lançou Provérbios 13 (2000) e MMII DC (2002), terminou em 2003 e voltou aos palcos em 2019 com a turnê Vivos.\n\nFontes: Brasil de Fato (24/06/2019); CartaCapital; Alma Preta; Unicamp (PRP, 2024); UnB (TCC, 2016)\n\n#509e #dexter #afrox #carandiru #raiz #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Brasil de Fato (24/06/2019)",
+  "CartaCapital",
+  "Alma Preta",
+  "Unicamp (PRP, 2024)",
+  "UnB (TCC, 2016)"
+ ],
+ "estrategia": "G_contraste"
+}

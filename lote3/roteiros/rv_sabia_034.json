@@ -1,0 +1,159 @@
+{
+ "id": "rv_sabia_034",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um rapper soltou o próprio disco só com a voz, e nasceu um clássico",
+ "abertura": "rv_sabia_034/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Um rapper soltou o próprio disco só com a voz, sem batida nenhuma.",
+    "E daí nasceu um clássico."
+   ],
+   "tts": [
+    "Um répper soltou o próprio disco só com a voz, sem batida nenhuma.",
+    "E daí nasceu um clássico."
+   ],
+   "titulo": "VOCÊ SABIA?",
+   "imgs": [
+    "rv_sabia_034/c01_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Esse tipo de gravação tem nome italiano: a cappella.",
+    "Quer dizer à moda da capela, do jeito que se cantava nas igrejas, só com vozes."
+   ],
+   "tts": [
+    "Esse tipo de gravação tem nome italiano: á capéla.",
+    "Quer dizer à moda da capela, do jeito que se cantava nas igrejas, só com vozes."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_sabia_034/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No rap, o a cappella é o verso puro, sem beat.",
+    "Serve para mostrar a letra e, principalmente, para fazer remix."
+   ],
+   "tts": [
+    "No rép, o á capéla é o verso puro, sem bít.",
+    "Serve para mostrar a letra e, principalmente, para fazer rimíks."
+   ],
+   "titulo": "NO RAP",
+   "imgs": [
+    "rv_sabia_034/c04_ondas"
+   ]
+  },
+  {
+   "fala": [
+    "Com a voz separada, qualquer produtor pode criar uma batida nova por baixo."
+   ],
+   "tts": [
+    "Com a voz separada, qualquer produtor pode criar uma batida nova por baixo."
+   ],
+   "titulo": "POR QUÊ",
+   "imgs": [
+    "rv_sabia_034/c05_fone",
+    "rv_sabia_034/c04_ondas"
+   ]
+  },
+  {
+   "fala": [
+    "O disco era The Black Album, do Jay-Z, lançado em novembro de 2003.",
+    "Na época, ele dizia que seria o último da carreira."
+   ],
+   "tts": [
+    "O disco era Dâ Blék Álbum, do Djêi Zí, lançado em novembro de 2003.",
+    "Na época, ele dizia que seria o último da carreira."
+   ],
+   "titulo": "O DISCO",
+   "imgs": [
+    "rv_sabia_034/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Logo depois saiu também a versão só de voz.",
+    "Um convite aberto para DJs e produtores remixarem tudo."
+   ],
+   "tts": [
+    "Logo depois saiu também a versão só de voz.",
+    "Um convite aberto para di-djêis e produtores rimiksárem tudo."
+   ],
+   "titulo": "O CONVITE",
+   "imgs": [
+    "rv_sabia_034/c01_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Um produtor americano levou o convite longe.",
+    "Pegou a voz do Jay-Z e montou batidas novas usando só trechos de um disco dos Beatles, o Álbum Branco."
+   ],
+   "tts": [
+    "Um produtor americano levou o convite longe.",
+    "Pegou a voz do Djêi Zí e montou batidas novas usando só trechos de um disco dos Bítous, o Álbum Branco."
+   ],
+   "titulo": "A IDEIA LOUCA",
+   "imgs": [
+    "rv_sabia_034/c05_fone"
+   ]
+  },
+  {
+   "fala": [
+    "O trabalho saiu em fevereiro de 2004, com o nome de The Grey Album, o álbum cinza.",
+    "O produtor era o Danger Mouse."
+   ],
+   "tts": [
+    "O trabalho saiu em fevereiro de 2004, com o nome de Dâ Grêi Álbum, o álbum cinza.",
+    "O produtor era o Dêinjer Máuss."
+   ],
+   "titulo": "O RESULTADO",
+   "imgs": [
+    "rv_sabia_034/c02_cena",
+    "rv_sabia_034/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A gravadora dos Beatles mandou parar a distribuição.",
+    "Mas o disco já tinha se espalhado pela internet e transformou o Danger Mouse num nome conhecido."
+   ],
+   "tts": [
+    "A gravadora dos Bítous mandou parar a distribuição.",
+    "Mas o disco já tinha se espalhado pela internet e transformou o Dêinjer Máuss num nome conhecido."
+   ],
+   "titulo": "A POLÊMICA",
+   "imgs": [
+    "rv_sabia_034/c04_ondas"
+   ]
+  },
+  {
+   "fala": [
+    "Se você pudesse remixar o a cappella de um rap nacional, qual seria?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Se você pudesse rimiksár o á capéla de um rép nacional, qual seria?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_sabia_034/c01_microfone"
+   ]
+  }
+ ],
+ "post": "A cappella é a gravação só de voz. A versão a cappella de The Black Album (Jay-Z, novembro de 2003) foi lançada para incentivar remixes; com ela, Danger Mouse fez The Grey Album (fevereiro de 2004), misturando a voz do Jay-Z com samples do Álbum Branco dos Beatles. A EMI tentou barrar a distribuição.\n\nFontes: Rolling Stone (2004 e 2020); NPR (28/02/2004); American Songwriter; Grammy.com (The Black Album)\n\n#acappella #jayz #greyalbum #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Rolling Stone (2004 e 2020)",
+  "NPR (28/02/2004)",
+  "American Songwriter",
+  "Grammy.com (The Black Album)"
+ ],
+ "estrategia": "D_revelacao_tardia"
+}

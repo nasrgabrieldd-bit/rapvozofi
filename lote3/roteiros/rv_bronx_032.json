@@ -1,0 +1,150 @@
+{
+ "id": "rv_bronx_032",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um clipe gravado no Rio virou hit mundial do Snoop Dogg",
+ "abertura": "rv_bronx_032/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Janeiro de 2003: um rapper da Califórnia desembarcou no Rio para gravar um clipe."
+   ],
+   "tts": [
+    "Janeiro de 2003: um répper da Califórnia desembarcou no Rio para gravar um clipe."
+   ],
+   "titulo": "DO BRONX PRO MUNDO",
+   "imgs": [
+    "rv_bronx_032/c05_oculos"
+   ]
+  },
+  {
+   "fala": [
+    "Ele chegou ao Brasil numa terça-feira, dia 14, e as filmagens começaram no mesmo dia."
+   ],
+   "tts": [
+    "Ele chegou ao Brasil numa terça-feira, dia 14, e as filmagens começaram no mesmo dia."
+   ],
+   "titulo": "A CHEGADA",
+   "imgs": [
+    "rv_bronx_032/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Durante a semana, a equipe passou pelo Parque Lage, pela praia do Leme e por uma favela da cidade, sempre com fãs em volta."
+   ],
+   "tts": [
+    "Durante a semana, a equipe passou pelo Parque Láge, pela praia do Lême e por uma favela da cidade, sempre com fãs em volta."
+   ],
+   "titulo": "OS LUGARES",
+   "imgs": [
+    "rv_bronx_032/c04_cena",
+    "rv_bronx_032/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Uma das cenas mais lembradas foi gravada na Escadaria Selarón, os degraus coloridos que ligam a Lapa a Santa Teresa."
+   ],
+   "tts": [
+    "Uma das cenas mais lembradas foi gravada na Escadaria Selarón, os degraus coloridos que ligam a Lapa a Santa Teresa."
+   ],
+   "titulo": "A ESCADARIA",
+   "imgs": [
+    "rv_bronx_032/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A faixa era o segundo single de um disco novo, lançado nos Estados Unidos no fim de janeiro de 2003."
+   ],
+   "tts": [
+    "A faixa era o segundo síngou de um disco novo, lançado nos Estados Unidos no fim de janeiro de 2003."
+   ],
+   "titulo": "A MÚSICA",
+   "imgs": [
+    "rv_bronx_032/c05_oculos",
+    "rv_bronx_032/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No refrão, duas vozes: o cantor Charlie Wilson e um produtor que também cantava."
+   ],
+   "tts": [
+    "No refrão, duas vozes: o cantor Tchárli Uílson e um produtor que também cantava."
+   ],
+   "titulo": "NO REFRÃO",
+   "imgs": [
+    "rv_bronx_032/c02_pharrell"
+   ]
+  },
+  {
+   "fala": [
+    "Esse produtor era o Pharrell Williams.",
+    "Com o Chad Hugo, ele formava a dupla The Neptunes, que produziu a faixa."
+   ],
+   "tts": [
+    "Esse produtor era o Fárrel Uíliams.",
+    "Com o Tchéd Rúgo, ele formava a dupla Dâ Néptiuns, que produziu a faixa."
+   ],
+   "titulo": "A PRODUÇÃO",
+   "imgs": [
+    "rv_bronx_032/c02_pharrell"
+   ]
+  },
+  {
+   "fala": [
+    "A música é Beautiful.",
+    "E o rapper que trocou Los Angeles pelo Rio era o Snoop Dogg."
+   ],
+   "tts": [
+    "A música é Biútiful.",
+    "E o répper que trocou Los Ânjeles pelo Rio era o Snúp Dóg."
+   ],
+   "titulo": "A RESPOSTA",
+   "imgs": [
+    "rv_bronx_032/c01_snoop"
+   ]
+  },
+  {
+   "fala": [
+    "A faixa está em Paid tha Cost to Be da Boss, o sexto álbum de estúdio do Snoop.",
+    "E o clipe ajudou a espalhar a imagem do Rio para o mundo inteiro."
+   ],
+   "tts": [
+    "A faixa está em Paid tha Cost to Be da Boss, o sexto álbum de estúdio do Snoop.",
+    "E o clipe ajudou a espalhar a imagem do Rio para o mundo inteiro."
+   ],
+   "titulo": "PELO MUNDO",
+   "imgs": [
+    "rv_bronx_032/c01_snoop",
+    "rv_bronx_032/c02_pharrell"
+   ]
+  },
+  {
+   "fala": [
+    "Você lembrava que esse clipe foi gravado no Rio?",
+    "Comenta aqui em qual lugar da cidade você gravaria o seu."
+   ],
+   "tts": [
+    "Você lembrava que esse clipe foi gravado no Rio?",
+    "Comenta aqui em qual lugar da cidade você gravaria o seu."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_bronx_032/c04_cena"
+   ]
+  }
+ ],
+ "post": "Beautiful (Snoop Dogg com Pharrell e Charlie Wilson), produzida pelos Neptunes, teve o clipe gravado no Rio de Janeiro em janeiro de 2003, com cenas no Parque Lage, no Leme e na Escadaria Selarón.\n\nFontes: Omelete (17/01/2003); Last.fm (ficha da música); Chuck's Connection (clipe); IMDb (clipe de 2003)\n\n#snoopdogg #pharrell #beautiful #rio #dobronxpromundo #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Omelete (17/01/2003)",
+  "Last.fm (ficha da música)",
+  "Chuck's Connection (clipe)",
+  "IMDb (clipe de 2003)"
+ ],
+ "estrategia": "E_no_meio_da_cena"
+}

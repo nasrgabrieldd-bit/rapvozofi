@@ -1,0 +1,154 @@
+{
+ "id": "rv_raiz_034",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Em 1993, um disco de Ceilândia respondeu ao racismo pelo título",
+ "abertura": "rv_raiz_034/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Em 1993, um disco de rap da Ceilândia respondeu ao racismo já no título."
+   ],
+   "tts": [
+    "Em 1993, um disco de rép da Ceilândia respondeu ao racismo já no título."
+   ],
+   "titulo": "RAIZ",
+   "imgs": [
+    "rv_raiz_034/c04_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "A cidade é a Ceilândia, no Distrito Federal, a poucos quilômetros do centro de Brasília."
+   ],
+   "tts": [
+    "A cidade é a Ceilândia, no Distrito Federal, a poucos quilômetros do centro de Brasília."
+   ],
+   "titulo": "A CIDADE",
+   "imgs": [
+    "rv_raiz_034/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O líder do grupo nasceu em 1968.",
+    "Aos treze anos, já frequentava os bailes de black music da cidade."
+   ],
+   "tts": [
+    "O líder do grupo nasceu em 1968.",
+    "Aos treze anos, já frequentava os bailes de black music da cidade."
+   ],
+   "titulo": "O FUNDADOR",
+   "imgs": [
+    "rv_raiz_034/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1990, ele fundou o grupo na Ceilândia, ao lado do DJ Jamaika."
+   ],
+   "tts": [
+    "Em 1990, ele fundou o grupo na Ceilândia, ao lado do di-djêi Djamáica."
+   ],
+   "titulo": "O GRUPO",
+   "imgs": [
+    "rv_raiz_034/c01_grupo"
+   ]
+  },
+  {
+   "fala": [
+    "Três anos depois saiu Sub-Raça, o primeiro disco.",
+    "A faixa-título rebatia o racismo que se disfarça de educado."
+   ],
+   "tts": [
+    "Três anos depois saiu Sub Raça, o primeiro disco.",
+    "A faixa-título rebatia o racismo que se disfarça de educado."
+   ],
+   "titulo": "O DISCO",
+   "imgs": [
+    "rv_raiz_034/c04_vinil",
+    "rv_raiz_034/c05_fita"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1994, o grupo virou banda, com guitarra, baixo e bateria, misturando soul, funk e rock com o rap."
+   ],
+   "tts": [
+    "Em 1994, o grupo virou banda, com guitarra, baixo e bateria, misturando soul, funk e rock com o rép."
+   ],
+   "titulo": "A BANDA",
+   "imgs": [
+    "rv_raiz_034/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Depois vieram Diário de um Feto, em 1995, e um disco com o nome do grupo, em 1998."
+   ],
+   "tts": [
+    "Depois vieram Diário de um Féto, em 1995, e um disco com o nome do grupo, em 1998."
+   ],
+   "titulo": "A DISCOGRAFIA",
+   "imgs": [
+    "rv_raiz_034/c05_fita"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo é o Câmbio Negro.",
+    "E o fundador é o rapper X, que mora na Ceilândia desde o começo da cidade."
+   ],
+   "tts": [
+    "O grupo é o Câmbio Negro.",
+    "E o fundador é o répper Xis, que mora na Ceilândia desde o começo da cidade."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_raiz_034/c01_grupo"
+   ]
+  },
+  {
+   "fala": [
+    "Depois de dezesseis anos longe dos lançamentos, X voltou em 2017 com o clipe de Ninguém Toma.",
+    "Em 2025, o grupo comemorou 35 anos com um festival gratuito na Esplanada."
+   ],
+   "tts": [
+    "Depois de dezesseis anos longe dos lançamentos, Xis voltou em 2017 com o clipe de Ninguém Toma.",
+    "Em 2025, o grupo comemorou 35 anos com um festival gratuito na Esplanada."
+   ],
+   "titulo": "A VOLTA",
+   "imgs": [
+    "rv_raiz_034/c02_cena",
+    "rv_raiz_034/c04_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "A Ceilândia segue no mapa do rap.",
+    "Você conhece o Câmbio Negro?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "A Ceilândia segue no mapa do rép.",
+    "Você conhece o Câmbio Negro?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_raiz_034/c01_grupo"
+   ]
+  }
+ ],
+ "post": "O Câmbio Negro foi fundado em 1990 na Ceilândia (DF) pelo rapper X. Lançou Sub-Raça (1993), Diário de um Feto (1995) e Câmbio Negro (1998), virou banda em 1994 e comemorou 35 anos em 2025 com festival na Esplanada dos Ministérios.\n\nFontes: Correio Braziliense; Jornal de Brasília (35 anos); Uai (2018); Metrópoles (2017); Brasil de Fato\n\n#cambionegro #ceilandia #rapdf #raiz #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Correio Braziliense",
+  "Jornal de Brasília (35 anos)",
+  "Uai (2018)",
+  "Metrópoles (2017)",
+  "Brasil de Fato"
+ ],
+ "estrategia": "E_no_meio_da_cena"
+}

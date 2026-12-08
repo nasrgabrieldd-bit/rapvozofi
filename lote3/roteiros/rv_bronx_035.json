@@ -1,0 +1,159 @@
+{
+ "id": "rv_bronx_035",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um MC trocou o grito pela calma e mudou o jeito de rimar",
+ "abertura": "rv_bronx_035/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Em 1987, um MC trocou o grito pela calma e mudou o jeito de rimar para sempre."
+   ],
+   "tts": [
+    "Em 1987, um emecê trocou o grito pela calma e mudou o jeito de rimar para sempre."
+   ],
+   "titulo": "DO BRONX PRO MUNDO",
+   "imgs": [
+    "rv_bronx_035/c03_corrente"
+   ]
+  },
+  {
+   "fala": [
+    "Na época, o estilo que dominava o rap era de voz alta, quase gritada, com versos curtos e rima só no fim da frase."
+   ],
+   "tts": [
+    "Na época, o estilo que dominava o rép era de voz alta, quase gritada, com versos curtos e rima só no fim da frase."
+   ],
+   "titulo": "O CONTEXTO",
+   "imgs": [
+    "rv_bronx_035/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Ele rimava baixo, sem pressa, quase frio, como se estivesse conversando.",
+    "E cabia muito mais palavra em cada verso."
+   ],
+   "tts": [
+    "Ele rimava baixo, sem pressa, quase frio, como se estivesse conversando.",
+    "E cabia muito mais palavra em cada verso."
+   ],
+   "titulo": "A DIFERENÇA",
+   "imgs": [
+    "rv_bronx_035/c04_toca"
+   ]
+  },
+  {
+   "fala": [
+    "Ele espalhava rimas no meio dos versos, não só no final.",
+    "É a chamada rima interna, que hoje está em todo canto do rap."
+   ],
+   "tts": [
+    "Ele espalhava rimas no meio dos versos, não só no final.",
+    "É a chamada rima interna, que hoje está em todo canto do rép."
+   ],
+   "titulo": "A TÉCNICA",
+   "imgs": [
+    "rv_bronx_035/c03_corrente",
+    "rv_bronx_035/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Antes do rap, ele tocava saxofone.",
+    "E o ritmo das rimas dele lembrava os solos de jazz do John Coltrane."
+   ],
+   "tts": [
+    "Antes do rép, ele tocava saxofone.",
+    "E o ritmo das rimas dele lembrava os solos de jazz do Djón Coltrêin."
+   ],
+   "titulo": "O JAZZ",
+   "imgs": [
+    "rv_bronx_035/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Quando o disco saiu, ele tinha só dezenove anos.",
+    "Vinha de Long Island, perto de Nova York."
+   ],
+   "tts": [
+    "Quando o disco saiu, ele tinha só dezenove anos.",
+    "Vinha de Lóng Áilend, perto de Nova Iórque."
+   ],
+   "titulo": "A IDADE",
+   "imgs": [
+    "rv_bronx_035/c04_toca"
+   ]
+  },
+  {
+   "fala": [
+    "O disco saiu em julho de 1987 e se chama Paid in Full."
+   ],
+   "tts": [
+    "O disco saiu em julho de 1987 e se chama Pêid in Fúl."
+   ],
+   "titulo": "O DISCO",
+   "imgs": [
+    "rv_bronx_035/c02_cena",
+    "rv_bronx_035/c03_corrente"
+   ]
+  },
+  {
+   "fala": [
+    "A dupla era Eric B.",
+    "e Rakim.",
+    "Eric B.",
+    "nos toca-discos, Rakim no microfone."
+   ],
+   "tts": [
+    "A dupla era Érik Bí",
+    "e Rakím.",
+    "Érik Bí",
+    "nos toca-discos, Rakím no microfone."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_bronx_035/c01_dupla"
+   ]
+  },
+  {
+   "fala": [
+    "A faixa I Know You Got Soul fez o Public Enemy repensar o próprio som.",
+    "E a capa, com jaquetas feitas pelo estilista Dapper Dan, do Harlem, virou ícone."
+   ],
+   "tts": [
+    "A faixa Ái Nôu Iú Gót Sôul fez o Pâblic Énemi repensar o próprio som.",
+    "E a capa, com jaquetas feitas pelo estilista Déper Dén, do Rárlem, virou ícone."
+   ],
+   "titulo": "A INFLUÊNCIA",
+   "imgs": [
+    "rv_bronx_035/c01_dupla",
+    "rv_bronx_035/c04_toca"
+   ]
+  },
+  {
+   "fala": [
+    "Qual rapper brasileiro você acha que mais usa rima interna?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Qual répper brasileiro você acha que mais usa rima interna?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_bronx_035/c03_corrente"
+   ]
+  }
+ ],
+ "post": "Paid in Full (julho de 1987), estreia de Eric B. & Rakim, levou ao rap a rima interna e um flow calmo e técnico, inspirado no jazz. A faixa I Know You Got Soul inspirou o Public Enemy, e a capa com jaquetas de Dapper Dan virou ícone.\n\nFontes: NPR (2023); Apple Music (biografia e álbum); Billboard / registros do álbum\n\n#ericbandrakim #paidinfull #rakim #dobronxpromundo #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "NPR (2023)",
+  "Apple Music (biografia e álbum)",
+  "Billboard / registros do álbum"
+ ],
+ "estrategia": "E_no_meio_da_cena"
+}

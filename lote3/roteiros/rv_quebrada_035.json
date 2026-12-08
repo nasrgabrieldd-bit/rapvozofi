@@ -1,0 +1,150 @@
+{
+ "id": "rv_quebrada_035",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O maior campeonato de futebol entre favelas do mundo é brasileiro",
+ "abertura": "rv_quebrada_035/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "O maior campeonato de futebol entre favelas do mundo nasceu no Rio, em 2012."
+   ],
+   "tts": [
+    "O maior campeonato de futebol entre favelas do mundo nasceu no Rio, em 2012."
+   ],
+   "titulo": "QUEBRADA QUE TRANSFORMA",
+   "imgs": [
+    "rv_quebrada_035/c05_bola"
+   ]
+  },
+  {
+   "fala": [
+    "A primeira edição reuniu oitenta seleções formadas por moradores de favelas cariocas, num campo no bairro de Padre Miguel."
+   ],
+   "tts": [
+    "A primeira edição reuniu oitenta seleções formadas por moradores de favelas cariocas, num campo no bairro de Padre Miguel."
+   ],
+   "titulo": "O COMEÇO",
+   "imgs": [
+    "rv_quebrada_035/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Por trás está a CUFA, a Central Única das Favelas, que tem entre os fundadores nomes do hip-hop, como a rapper Nega Gizza."
+   ],
+   "tts": [
+    "Por trás está a Cúfa, a Central Única das Favelas, que tem entre os fundadores nomes do rip róp, como a répper Nega Guíza."
+   ],
+   "titulo": "QUEM ORGANIZA",
+   "imgs": [
+    "rv_quebrada_035/c02_cena",
+    "rv_quebrada_035/c03_taca"
+   ]
+  },
+  {
+   "fala": [
+    "Cada favela monta sua seleção com peneiras abertas para jovens, meninos e meninas."
+   ],
+   "tts": [
+    "Cada favela monta sua seleção com peneiras abertas para jovens, meninos e meninas."
+   ],
+   "titulo": "A PENEIRA",
+   "imgs": [
+    "rv_quebrada_035/c04_chuteira"
+   ]
+  },
+  {
+   "fala": [
+    "Com o tempo, o torneio se espalhou: Minas Gerais, Paraná, São Paulo, Ceará, Santa Catarina e vários outros estados, cada um com a sua edição."
+   ],
+   "tts": [
+    "Com o tempo, o torneio se espalhou: Minas Gerais, Paraná, São Paulo, Ceará, Santa Catarina e vários outros estados, cada um com a sua edição."
+   ],
+   "titulo": "O CRESCIMENTO",
+   "imgs": [
+    "rv_quebrada_035/c01_cena",
+    "rv_quebrada_035/c05_bola"
+   ]
+  },
+  {
+   "fala": [
+    "Em São Paulo, a primeira final foi no Pacaembu, com o estádio cheio e o Cafu como embaixador."
+   ],
+   "tts": [
+    "Em São Paulo, a primeira final foi no Pacaembu, com o estádio cheio e o Cafú como embaixador."
+   ],
+   "titulo": "NO PACAEMBU",
+   "imgs": [
+    "rv_quebrada_035/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Nas edições estaduais, as meninas têm campeonato próprio.",
+    "Em São Paulo, a final feminina abriu a decisão no estádio."
+   ],
+   "tts": [
+    "Nas edições estaduais, as meninas têm campeonato próprio.",
+    "Em São Paulo, a final feminina abriu a decisão no estádio."
+   ],
+   "titulo": "AS MENINAS",
+   "imgs": [
+    "rv_quebrada_035/c04_chuteira",
+    "rv_quebrada_035/c03_taca"
+   ]
+  },
+  {
+   "fala": [
+    "Segundo a CUFA, cerca de quinhentos jovens chegaram ao futebol profissional depois de passar pela competição, mudando a vida de muitas famílias."
+   ],
+   "tts": [
+    "Segundo a Cúfa, cerca de quinhentos jovens chegaram ao futebol profissional depois de passar pela competição, mudando a vida de muitas famílias."
+   ],
+   "titulo": "O RESULTADO",
+   "imgs": [
+    "rv_quebrada_035/c03_taca"
+   ]
+  },
+  {
+   "fala": [
+    "O nome do campeonato você já deve ter ouvido: é a Taça das Favelas."
+   ],
+   "tts": [
+    "O nome do campeonato você já deve ter ouvido: é a Taça das Favelas."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_quebrada_035/c03_taca",
+    "rv_quebrada_035/c05_bola"
+   ]
+  },
+  {
+   "fala": [
+    "Bola, peneira e sonho na mesma quebrada.",
+    "A sua comunidade já teve time na Taça das Favelas?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Bola, peneira e sonho na mesma quebrada.",
+    "A sua comunidade já teve time na Taça das Favelas?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_quebrada_035/c05_bola"
+   ]
+  }
+ ],
+ "post": "A Taça das Favelas, organizada pela CUFA desde 2012, é considerada o maior torneio de futebol entre favelas do mundo. Começou no Rio, se espalhou pelo país e, segundo a CUFA, cerca de 500 jovens já chegaram ao futebol profissional por ela.\n\nFontes: Meio & Mensagem (13/01/2012); Lance! (Taça das Favelas Nacional); Brasil de Fato (2024); Gazeta Esportiva; Prefeitura de Jundiaí\n\n#tacadasfavelas #cufa #futebol #quebradaquetransforma #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Meio & Mensagem (13/01/2012)",
+  "Lance! (Taça das Favelas Nacional)",
+  "Brasil de Fato (2024)",
+  "Gazeta Esportiva",
+  "Prefeitura de Jundiaí"
+ ],
+ "estrategia": "F_consequencia"
+}

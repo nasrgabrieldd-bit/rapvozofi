@@ -1,0 +1,153 @@
+{
+ "id": "rv_raiz_031",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um trem lotado virou o primeiro hit de um grupo de Pirituba",
+ "abertura": "rv_raiz_031/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Um trem lotado de São Paulo virou o primeiro hit de um grupo de rap."
+   ],
+   "tts": [
+    "Um trem lotado de São Paulo virou o primeiro hit de um grupo de rép."
+   ],
+   "titulo": "RAIZ",
+   "imgs": [
+    "rv_raiz_031/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A música falava do trem que leva a periferia da zona oeste até o centro, e do sufoco de quem depende dele todo dia."
+   ],
+   "tts": [
+    "A música falava do trem que leva a periferia da zona oeste até o centro, e do sufoco de quem depende dele todo dia."
+   ],
+   "titulo": "A LINHA",
+   "imgs": [
+    "rv_raiz_031/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo era de Pirituba e nasceu nos anos oitenta, num puxadinho de um sobrado do bairro."
+   ],
+   "tts": [
+    "O grupo era de Pirituba e nasceu nos anos oitenta, num puxadinho de um sobrado do bairro."
+   ],
+   "titulo": "O BAIRRO",
+   "imgs": [
+    "rv_raiz_031/c02_cena",
+    "rv_raiz_031/c05_bone"
+   ]
+  },
+  {
+   "fala": [
+    "O nome era uma sigla: Rapaziada da Zona Oeste.",
+    "Ou, como ficou conhecido, RZO."
+   ],
+   "tts": [
+    "O nome era uma sigla: Rapaziada da Zona Oeste.",
+    "Ou, como ficou conhecido, érre zê ó."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_raiz_031/c01_rzo"
+   ]
+  },
+  {
+   "fala": [
+    "O núcleo era formado por Helião e Sandrão nas rimas e DJ Cia nos toca-discos."
+   ],
+   "tts": [
+    "O núcleo era formado por Elião e Sandrão nas rimas e di-djêi Cía nos toca-discos."
+   ],
+   "titulo": "O TRIO",
+   "imgs": [
+    "rv_raiz_031/c01_rzo",
+    "rv_raiz_031/c04_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "O primeiro disco, de 1996, trazia O Rap do Trem.",
+    "Depois veio Todos São Manos, de 1999."
+   ],
+   "tts": [
+    "O primeiro disco, de 1996, trazia O Rép do Trem.",
+    "Depois veio Todos São Manos, de 1999."
+   ],
+   "titulo": "O PRIMEIRO DISCO",
+   "imgs": [
+    "rv_raiz_031/c04_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "A laje do Helião virou ponto de encontro do rap paulistano.",
+    "De moleque começando a nomes como Mano Brown, todo mundo passava por lá."
+   ],
+   "tts": [
+    "A laje do Elião virou ponto de encontro do rép paulistano.",
+    "De moleque começando a nomes como Mano Bráun, todo mundo passava por lá."
+   ],
+   "titulo": "A LAJE",
+   "imgs": [
+    "rv_raiz_031/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo virou uma escola: Negra Li e Calado passaram a integrar a formação."
+   ],
+   "tts": [
+    "O grupo virou uma escola: Negra Lí e Calado passaram a integrar a formação."
+   ],
+   "titulo": "A FAMÍLIA",
+   "imgs": [
+    "rv_raiz_031/c01_rzo",
+    "rv_raiz_031/c05_bone"
+   ]
+  },
+  {
+   "fala": [
+    "Depois de dez anos parados, eles voltaram aos palcos em 2014 e lançaram música nova até com o grupo americano Bone Thugs-N-Harmony."
+   ],
+   "tts": [
+    "Depois de dez anos parados, eles voltaram aos palcos em 2014 e lançaram música nova até com o grupo americano Bôun Tâgs ên Rármoni."
+   ],
+   "titulo": "A VOLTA",
+   "imgs": [
+    "rv_raiz_031/c04_vinil",
+    "rv_raiz_031/c01_rzo"
+   ]
+  },
+  {
+   "fala": [
+    "Do trem lotado à laje cheia, o RZO contou a zona oeste.",
+    "Qual som deles marcou a sua quebrada?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Do trem lotado à laje cheia, o érre zê ó contou a zona oeste.",
+    "Qual som deles marcou a sua quebrada?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_raiz_031/c03_cena"
+   ]
+  }
+ ],
+ "post": "O RZO (Rapaziada da Zona Oeste), de Pirituba, nasceu nos anos 80 com Helião, Sandrão e DJ Cia. O primeiro disco (1996) trouxe O Rap do Trem; depois veio Todos São Manos (1999). Voltou aos palcos em 2014.\n\nFontes: Diário do Grande ABC; Rolling Stone Brasil; VICE Brasil (fotos de Alexandre De Maio); Last.fm (biografia)\n\n#rzo #pirituba #rapnacional #raiz #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Diário do Grande ABC",
+  "Rolling Stone Brasil",
+  "VICE Brasil (fotos de Alexandre De Maio)",
+  "Last.fm (biografia)"
+ ],
+ "estrategia": "F_consequencia"
+}

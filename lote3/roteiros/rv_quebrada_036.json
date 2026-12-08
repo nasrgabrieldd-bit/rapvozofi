@@ -1,0 +1,150 @@
+{
+ "id": "rv_quebrada_036",
+ "quadro": "quebrada_que_transforma",
+ "cor": "#0057FF",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Na periferia de SP, existem fábricas que não produzem objetos",
+ "abertura": "rv_quebrada_036/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Na periferia de São Paulo existem fábricas que não produzem nenhum objeto.",
+    "E mesmo assim já receberam milhões de pessoas."
+   ],
+   "tts": [
+    "Na periferia de São Paulo existem fábricas que não produzem nenhum objeto.",
+    "E mesmo assim já receberam milhões de pessoas."
+   ],
+   "titulo": "QUEBRADA QUE TRANSFORMA",
+   "imgs": [
+    "rv_quebrada_036/c04_engrenagem"
+   ]
+  },
+  {
+   "fala": [
+    "O programa foi pensado em 2001 pelo governo do estado, para levar estrutura de arte e cultura a regiões com pouco acesso a esses espaços.",
+    "As unidades começaram a funcionar em 2011."
+   ],
+   "tts": [
+    "O programa foi pensado em 2001 pelo governo do estado, para levar estrutura de arte e cultura a regiões com pouco acesso a esses espaços.",
+    "As unidades começaram a funcionar em 2011."
+   ],
+   "titulo": "A IDEIA",
+   "imgs": [
+    "rv_quebrada_036/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Na capital, elas ficam em bairros como Brasilândia, Jaçanã e Vila Nova Cachoeirinha, na zona norte, Capão Redondo e Jardim São Luís, na zona sul, e Sapopemba e Vila Curuçá, na zona leste."
+   ],
+   "tts": [
+    "Na capital, elas ficam em bairros como Brasilândia, Jaçanã e Vila Nova Cachoeirinha, na zona norte, Capão Redondo e Jardim São Luís, na zona sul, e Sapopemba e Vila Curuçá, na zona leste."
+   ],
+   "titulo": "ONDE",
+   "imgs": [
+    "rv_quebrada_036/c02_cena",
+    "rv_quebrada_036/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Lá dentro tem ateliês de música, dança, teatro, circo e artes visuais, além de biblioteca.",
+    "Os cursos são gratuitos, para gente de seis a mais de sessenta anos."
+   ],
+   "tts": [
+    "Lá dentro tem ateliês de música, dança, teatro, circo e artes visuais, além de biblioteca.",
+    "Os cursos são gratuitos, para gente de seis a mais de sessenta anos."
+   ],
+   "titulo": "O QUE TEM",
+   "imgs": [
+    "rv_quebrada_036/c05_spray"
+   ]
+  },
+  {
+   "fala": [
+    "As unidades das zonas norte e sul têm estúdios de gravação, que atenderam cerca de vinte mil pessoas em cinco anos."
+   ],
+   "tts": [
+    "As unidades das zonas norte e sul têm estúdios de gravação, que atenderam cerca de vinte mil pessoas em cinco anos."
+   ],
+   "titulo": "OS ESTÚDIOS",
+   "imgs": [
+    "rv_quebrada_036/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em onze anos, as doze unidades receberam doze milhões e meio de pessoas e formaram mais de trezentos e cinquenta mil aprendizes."
+   ],
+   "tts": [
+    "Em onze anos, as doze unidades receberam doze milhões e meio de pessoas e formaram mais de trezentos e cinquenta mil aprendizes."
+   ],
+   "titulo": "OS NÚMEROS",
+   "imgs": [
+    "rv_quebrada_036/c02_cena",
+    "rv_quebrada_036/c04_engrenagem"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2022, veio a maior expansão do programa: unidades novas, chamadas 4.0, com cursos de games, robótica, drones e programação."
+   ],
+   "tts": [
+    "Em 2022, veio a maior expansão do programa: unidades novas, chamadas quatro ponto zero, com cursos de games, robótica, drones e programação."
+   ],
+   "titulo": "A EXPANSÃO",
+   "imgs": [
+    "rv_quebrada_036/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O nome do programa é Fábricas de Cultura."
+   ],
+   "tts": [
+    "O nome do programa é Fábricas de Cultura."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_quebrada_036/c04_engrenagem",
+    "rv_quebrada_036/c05_spray"
+   ]
+  },
+  {
+   "fala": [
+    "Para muita gente da quebrada, foi ali o primeiro microfone, o primeiro palco ou a primeira gravação."
+   ],
+   "tts": [
+    "Para muita gente da quebrada, foi ali o primeiro microfone, o primeiro palco ou a primeira gravação."
+   ],
+   "titulo": "O RESULTADO",
+   "imgs": [
+    "rv_quebrada_036/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Você já fez algum curso numa Fábrica de Cultura?",
+    "Comenta aqui qual foi."
+   ],
+   "tts": [
+    "Você já fez algum curso numa Fábrica de Cultura?",
+    "Comenta aqui qual foi."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_quebrada_036/c02_cena"
+   ]
+  }
+ ],
+ "post": "As Fábricas de Cultura, programa do Governo do Estado de São Paulo, oferecem cursos gratuitos de arte e tecnologia em periferias da capital e de outras cidades. Em 11 anos, as 12 unidades receberam 12,5 milhões de pessoas; em 2022, o programa teve sua maior expansão, com as unidades 4.0.\n\nFontes: ABC do ABC (2022); São Paulo para Crianças (2022); Gazeta de S. Paulo (cursos, 2022); Unicamp (PRP, histórico do programa)\n\n#fabricasdecultura #periferia #quebradaquetransforma #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "ABC do ABC (2022)",
+  "São Paulo para Crianças (2022)",
+  "Gazeta de S. Paulo (cursos, 2022)",
+  "Unicamp (PRP, histórico do programa)"
+ ],
+ "estrategia": "G_contraste"
+}

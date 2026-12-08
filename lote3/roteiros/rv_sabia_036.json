@@ -1,0 +1,152 @@
+{
+ "id": "rv_sabia_036",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um garoto de 16 anos fez um hit no computador da escola",
+ "abertura": "rv_sabia_036/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Um garoto de dezesseis anos fez um hit no computador da escola."
+   ],
+   "tts": [
+    "Um garoto de dezesseis anos fez um hit no computador da escola."
+   ],
+   "titulo": "VOCÊ SABIA?",
+   "imgs": [
+    "rv_sabia_036/c05_teclado"
+   ]
+  },
+  {
+   "fala": [
+    "Foi em Poplar, no leste de Londres, no começo dos anos 2000.",
+    "A música se chamava I Luv U, e foi feita com o que tinha à mão."
+   ],
+   "tts": [
+    "Foi em Póplar, no leste de Londres, no começo dos anos 2000.",
+    "A música se chamava Ái Lâv Iú, e foi feita com o que tinha à mão."
+   ],
+   "titulo": "ONDE",
+   "imgs": [
+    "rv_sabia_036/c01_cena",
+    "rv_sabia_036/c04_onibus"
+   ]
+  },
+  {
+   "fala": [
+    "A batida era rápida, perto de 140 batidas por minuto, bem mais acelerada que o rap americano da época."
+   ],
+   "tts": [
+    "A batida era rápida, perto de 140 batidas por minuto, bem mais acelerada que o rép americano da época."
+   ],
+   "titulo": "O SOM",
+   "imgs": [
+    "rv_sabia_036/c05_teclado",
+    "rv_sabia_036/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O estilo juntava UK garage, jungle e dancehall, a herança jamaicana que estava nos bairros de Londres."
+   ],
+   "tts": [
+    "O estilo juntava iú kei garáj, djângou e déns rról, a herança jamaicana que estava nos bairros de Londres."
+   ],
+   "titulo": "A MISTURA",
+   "imgs": [
+    "rv_sabia_036/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Quem espalhava eram as rádios piratas, como a Rinse FM, onde os MCs rimavam ao vivo."
+   ],
+   "tts": [
+    "Quem espalhava eram as rádios piratas, como a Rínsse éfe ême, onde os emecês rimavam ao vivo."
+   ],
+   "titulo": "O RÁDIO",
+   "imgs": [
+    "rv_sabia_036/c02_radio"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2003, o disco de estreia daquele garoto, Boy in da Corner, ganhou o Mercury Prize, um dos prêmios mais importantes da música britânica."
+   ],
+   "tts": [
+    "Em 2003, o disco de estreia daquele garoto, Bói in dâ Córner, ganhou o Mérquiuri Práiz, um dos prêmios mais importantes da música britânica."
+   ],
+   "titulo": "O PRÊMIO",
+   "imgs": [
+    "rv_sabia_036/c04_onibus",
+    "rv_sabia_036/c02_radio"
+   ]
+  },
+  {
+   "fala": [
+    "O garoto era o Dizzee Rascal.",
+    "E o estilo ganhou nome: grime."
+   ],
+   "tts": [
+    "O garoto era o Dízzi Résscal.",
+    "E o estilo ganhou nome: gráim."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_sabia_036/c01_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Anos depois, o Skepta trouxe o grime de volta ao topo, e em 2016 ganhou o mesmo Mercury Prize com o disco Konnichiwa."
+   ],
+   "tts": [
+    "Anos depois, o Squépta trouxe o gráim de volta ao topo, e em 2016 ganhou o mesmo Mérquiuri Práiz com o disco Konitchiuá."
+   ],
+   "titulo": "A VOLTA",
+   "imgs": [
+    "rv_sabia_036/c03_cena",
+    "rv_sabia_036/c05_teclado"
+   ]
+  },
+  {
+   "fala": [
+    "E o Dizzee Rascal ainda se apresentou na cerimônia de abertura das Olimpíadas de Londres, em 2012."
+   ],
+   "tts": [
+    "E o Dízzi Résscal ainda se apresentou na cerimônia de abertura das Olimpíadas de Londres, em 2012."
+   ],
+   "titulo": "NA ABERTURA",
+   "imgs": [
+    "rv_sabia_036/c04_onibus"
+   ]
+  },
+  {
+   "fala": [
+    "Do computador da escola ao palco olímpico.",
+    "Você já tinha ouvido grime?",
+    "Comenta aqui se quer um episódio sobre o grime no Brasil."
+   ],
+   "tts": [
+    "Do computador da escola ao palco olímpico.",
+    "Você já tinha ouvido gráim?",
+    "Comenta aqui se quer um episódio sobre o gráim no Brasil."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_sabia_036/c02_radio"
+   ]
+  }
+ ],
+ "post": "Grime é o rap acelerado de Londres, perto de 140 BPM, que surgiu no começo dos anos 2000 nas rádios piratas. Dizzee Rascal venceu o Mercury Prize de 2003 com Boy in da Corner; Skepta venceu em 2016 com Konnichiwa.\n\nFontes: London Museum (estrelas do grime); Time Out (história do grime); Red Bull Music Academy; MasterClass (guia do grime); New Statesman (2019)\n\n#grime #londres #dizzeerascal #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "London Museum (estrelas do grime)",
+  "Time Out (história do grime)",
+  "Red Bull Music Academy",
+  "MasterClass (guia do grime)",
+  "New Statesman (2019)"
+ ],
+ "estrategia": "D_revelacao_tardia"
+}

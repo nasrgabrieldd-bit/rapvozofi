@@ -1,0 +1,154 @@
+{
+ "id": "rv_mulheres_033",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Ela gravava raps no celular e virou uma das vozes do rap carioca",
+ "abertura": "rv_mulheres_033/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Ela gravava raps no celular e postava na internet.",
+    "Cinco anos depois, um disco dela passou de 10 milhões de plays em um mês."
+   ],
+   "tts": [
+    "Ela gravava raps no celular e postava na internet.",
+    "Cinco anos depois, um disco dela passou de 10 milhões de plêis em um mês."
+   ],
+   "titulo": "MULHERES NO MIC",
+   "imgs": [
+    "rv_mulheres_033/c05_fone"
+   ]
+  },
+  {
+   "fala": [
+    "Ela nasceu em abril de 2000 em Queimados, na Baixada Fluminense, e desde criança gostava de música, moda e entretenimento."
+   ],
+   "tts": [
+    "Ela nasceu em abril de 2000 em Queimados, na Baixada Fluminense, e desde criança gostava de música, moda e entretenimento."
+   ],
+   "titulo": "A CIDADE",
+   "imgs": [
+    "rv_mulheres_033/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Antes do rap, trabalhava como trancista, indo e voltando de Madureira várias vezes por semana."
+   ],
+   "tts": [
+    "Antes do rép, trabalhava como trancista, indo e voltando de Madureira várias vezes por semana."
+   ],
+   "titulo": "O CORRE",
+   "imgs": [
+    "rv_mulheres_033/c04_tesoura",
+    "rv_mulheres_033/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No fim de 2018, começou a gravar no celular e a soltar as faixas no SoundCloud."
+   ],
+   "tts": [
+    "No fim de 2018, começou a gravar no celular e a soltar as faixas no Sáund Cláud."
+   ],
+   "titulo": "O COMEÇO",
+   "imgs": [
+    "rv_mulheres_033/c05_fone"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2019, foi eleita Revelação do Rap no prêmio Genius Brasil."
+   ],
+   "tts": [
+    "Em 2019, foi eleita Revelação do Rép no prêmio Djínius Brasil."
+   ],
+   "titulo": "O PRÊMIO",
+   "imgs": [
+    "rv_mulheres_033/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em outubro de 2023 veio o disco Terapia, com mistura de rap, funk e disco music.",
+    "Pensamentos Intrusivos chegou ao topo do Viral Brasil do Spotify."
+   ],
+   "tts": [
+    "Em outubro de 2023 veio o disco Terapia, com mistura de rép, funk e dísco miúzic.",
+    "Pensamentos Intrusivos chegou ao topo do Viral Brasil do Spótifai."
+   ],
+   "titulo": "TERAPIA",
+   "imgs": [
+    "rv_mulheres_033/c04_tesoura",
+    "rv_mulheres_033/c05_fone"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2025, lançou KM2, um disco mais pessoal, sobre a adolescência dela.",
+    "O nome vem do apelido que ela e os amigos davam para Queimados: K-M-Dois."
+   ],
+   "tts": [
+    "Em 2025, lançou cá ême dois, um disco mais pessoal, sobre a adolescência dela.",
+    "O nome vem do apelido que ela e os amigos davam para Queimados: cá ême dois."
+   ],
+   "titulo": "KM2",
+   "imgs": [
+    "rv_mulheres_033/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "KM2 foi eleito pela Rolling Stone Brasil um dos melhores discos nacionais de 2025."
+   ],
+   "tts": [
+    "cá ême dois foi eleito pela Rolling Stone Brasil um dos melhores discos nacionais de 2025."
+   ],
+   "titulo": "O RECONHECIMENTO",
+   "imgs": [
+    "rv_mulheres_033/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O nome de registro é Milena Pinto de Oliveira.",
+    "No palco, Ebony."
+   ],
+   "tts": [
+    "O nome de registro é Milena Pinto de Oliveira.",
+    "No palco, Ébony."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_mulheres_033/c01_ebony"
+   ]
+  },
+  {
+   "fala": [
+    "Do celular em Queimados às listas de melhores do ano.",
+    "Terapia ou KM2: qual disco da Ebony você prefere?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Do celular em Queimados às listas de melhores do ano.",
+    "Terapia ou cá ême dois: qual disco da Ébony você prefere?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_mulheres_033/c01_ebony",
+    "rv_mulheres_033/c02_cena"
+   ]
+  }
+ ],
+ "post": "Ebony (Milena Pinto de Oliveira), de Queimados (RJ), começou em 2018 postando faixas gravadas no celular, foi Revelação do Rap no Genius Brasil 2019 e lançou Terapia (2023) e KM2 (2025).\n\nFontes: Rolling Stone Brasil; Billboard Brasil; Qobuz (biografia); O Povo (2024)\n\n#ebony #km2 #terapia #mulheresnomic #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Rolling Stone Brasil",
+  "Billboard Brasil",
+  "Qobuz (biografia)",
+  "O Povo (2024)"
+ ],
+ "estrategia": "F_consequencia"
+}

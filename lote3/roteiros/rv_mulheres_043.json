@@ -1,0 +1,147 @@
+{
+ "id": "rv_mulheres_043",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Fazia onze anos que nenhum disco de rapper mulher chegava ao topo",
+ "abertura": "rv_mulheres_043/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Em 2010, um disco de estreia quebrou um jejum de mais de dez anos no rap feito por mulheres."
+   ],
+   "tts": [
+    "Em 2010, um disco de estreia quebrou um jejum de mais de dez anos no rép feito por mulheres."
+   ],
+   "titulo": "MULHERES NO MIC",
+   "imgs": [
+    "rv_mulheres_043/c03_peruca"
+   ]
+  },
+  {
+   "fala": [
+    "Ele saiu em 22 de novembro de 2010 e já começou em segundo lugar na parada americana, com 375 mil cópias na primeira semana."
+   ],
+   "tts": [
+    "Ele saiu em 22 de novembro de 2010 e já começou em segundo lugar na parada americana, com 375 mil cópias na primeira semana."
+   ],
+   "titulo": "A ESTREIA",
+   "imgs": [
+    "rv_mulheres_043/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Semanas depois, chegou ao primeiro lugar."
+   ],
+   "tts": [
+    "Semanas depois, chegou ao primeiro lugar."
+   ],
+   "titulo": "O TOPO",
+   "imgs": [
+    "rv_mulheres_043/c03_peruca",
+    "rv_mulheres_043/c05_batom"
+   ]
+  },
+  {
+   "fala": [
+    "Foi o primeiro disco de uma rapper mulher a liderar a parada americana desde 1999.",
+    "A última tinha sido a rapper Eve, onze anos antes."
+   ],
+   "tts": [
+    "Foi o primeiro disco de uma répper mulher a liderar a parada americana desde 1999.",
+    "A última tinha sido a répper Ív, onze anos antes."
+   ],
+   "titulo": "O RECORDE",
+   "imgs": [
+    "rv_mulheres_043/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Antes disso, ela já tinha mixtapes e participações elogiadas, como o verso em Monster, do Kanye West."
+   ],
+   "tts": [
+    "Antes disso, ela já tinha mikstêips e participações elogiadas, como o verso em Mónster, do Kânie Uést."
+   ],
+   "titulo": "A CARREIRA",
+   "imgs": [
+    "rv_mulheres_043/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O disco teve Eminem, Rihanna, Drake, will.i.am e Kanye West."
+   ],
+   "tts": [
+    "O disco teve Éminem, Riâna, Drêik, uíl ái ém e Kânie Uést."
+   ],
+   "titulo": "OS CONVIDADOS",
+   "imgs": [
+    "rv_mulheres_043/c05_batom"
+   ]
+  },
+  {
+   "fala": [
+    "Mas a música que explodiu de vez veio na versão de luxo: Super Bass, que chegou ao terceiro lugar nos Estados Unidos."
+   ],
+   "tts": [
+    "Mas a música que explodiu de vez veio na versão de luxo: Súper Bêis, que chegou ao terceiro lugar nos Estados Unidos."
+   ],
+   "titulo": "O HIT",
+   "imgs": [
+    "rv_mulheres_043/c03_peruca"
+   ]
+  },
+  {
+   "fala": [
+    "O disco é Pink Friday.",
+    "E a rapper é a Nicki Minaj, nascida em Trinidad e criada em Nova York."
+   ],
+   "tts": [
+    "O disco é Pínk Fráidei.",
+    "E a répper é a Níki Minádj, nascida em Trinidad e criada em Nova York."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_mulheres_043/c01_nicki"
+   ]
+  },
+  {
+   "fala": [
+    "Depois desse disco, ela virou uma das rappers mais bem-sucedidas da história, e abriu caminho para uma nova geração de mulheres no rap."
+   ],
+   "tts": [
+    "Depois desse disco, ela virou uma das réppers mais bem-sucedidas da história, e abriu caminho para uma nova geração de mulheres no rép."
+   ],
+   "titulo": "O LEGADO",
+   "imgs": [
+    "rv_mulheres_043/c01_nicki",
+    "rv_mulheres_043/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Qual música da Nicki Minaj você mais gosta?",
+    "Comenta aqui e diz qual disco dela é o seu favorito."
+   ],
+   "tts": [
+    "Qual música da Níki Minádj você mais gosta?",
+    "Comenta aqui e diz qual disco dela é o seu favorito."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_mulheres_043/c05_batom"
+   ]
+  }
+ ],
+ "post": "Pink Friday (22/11/2010), estreia de Nicki Minaj, começou em 2º lugar na Billboard 200 com 375 mil cópias e depois chegou ao 1º, o primeiro disco de rapper mulher no topo desde 1999. Super Bass chegou ao 3º lugar da Hot 100.\n\nFontes: Complex (10 anos de Pink Friday); The Hollywood Reporter; BET (marcos da carreira); uDiscover Music\n\n#nickiminaj #pinkfriday #superbass #mulheresnomic #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Complex (10 anos de Pink Friday)",
+  "The Hollywood Reporter",
+  "BET (marcos da carreira)",
+  "uDiscover Music"
+ ],
+ "estrategia": "D_revelacao_tardia"
+}

@@ -1,0 +1,153 @@
+{
+ "id": "rv_faixa_035",
+ "quadro": "por_tras_da_faixa",
+ "cor": "#E93335",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um rapper chamou uma estrela do rock pro refrão",
+ "abertura": "rv_faixa_035/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Um rapper chamou uma estrela do rock para cantar o refrão.",
+    "E nunca tinham gravado juntos."
+   ],
+   "tts": [
+    "Um répper chamou uma estrela do rock para cantar o refrão.",
+    "E nunca tinham gravado juntos."
+   ],
+   "titulo": "RAP + ROCK",
+   "imgs": [
+    "rv_faixa_035/c04_guitarra"
+   ]
+  },
+  {
+   "fala": [
+    "O rapper é Emicida.",
+    "A cantora é Pitty.",
+    "A música é Hoje Cedo, de 2013."
+   ],
+   "tts": [
+    "O répper é Emicída.",
+    "A cantora é Píti.",
+    "A música é Hoje Cedo, de 2013."
+   ],
+   "titulo": "HOJE CEDO",
+   "imgs": [
+    "rv_faixa_035/c01_emicida",
+    "rv_faixa_035/c02_pitty"
+   ]
+  },
+  {
+   "fala": [
+    "A faixa está em O Glorioso Retorno de Quem Nunca Esteve Aqui, o primeiro álbum de estúdio de Emicida, lançado pelo selo dele, o Laboratório Fantasma."
+   ],
+   "tts": [
+    "A faixa está em O Glorioso Retorno de Quem Nunca Esteve Aqui, o primeiro álbum de estúdio de Emicída, lançado pelo selo dele, o Laboratório Fantasma."
+   ],
+   "titulo": "O PRIMEIRO DISCO",
+   "imgs": [
+    "rv_faixa_035/c01_emicida"
+   ]
+  },
+  {
+   "fala": [
+    "Antes disso, ele já tinha duas mixtapes e dois EPs.",
+    "O álbum foi a estreia num disco cheio."
+   ],
+   "tts": [
+    "Antes disso, ele já tinha duas mixtapes e dois i pís.",
+    "O álbum foi a estreia num disco cheio."
+   ],
+   "titulo": "DEPOIS DAS MIXTAPES",
+   "imgs": [
+    "rv_faixa_035/c05_xicara"
+   ]
+  },
+  {
+   "fala": [
+    "O disco também reuniu Rael, Tulipa Ruiz, Wilson das Neves, Juçara Marçal e MC Guimê."
+   ],
+   "tts": [
+    "O disco também reuniu Raél, Tulipa Ruíz, Uílson das Neves, Juçara Marçal e Emecê Guimê."
+   ],
+   "titulo": "UM TIME DE CONVIDADOS",
+   "imgs": [
+    "rv_faixa_035/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Num papo com o blog do YouTube Brasil, em 2013, Emicida contou que nunca tinha gravado com Pitty, Juçara ou Guimê, e que o rap conversa com todos os gêneros."
+   ],
+   "tts": [
+    "Num papo com o blog do Iú Tiúb Brasil, em 2013, Emicída contou que nunca tinha gravado com Píti, Juçara ou Guimê, e que o rép conversa com todos os gêneros."
+   ],
+   "titulo": "PRIMEIRA VEZ",
+   "imgs": [
+    "rv_faixa_035/c02_pitty"
+   ]
+  },
+  {
+   "fala": [
+    "A letra mistura o refrão melódico de Pitty com versos de Emicida sobre fama, pressão e vazio, e chega a citar Amy Winehouse."
+   ],
+   "tts": [
+    "A letra mistura o refrão melódico de Píti com versos de Emicída sobre fama, pressão e vazio, e chega a citar Êimi Uáinrrauss."
+   ],
+   "titulo": "NA LETRA",
+   "imgs": [
+    "rv_faixa_035/c03_cena",
+    "rv_faixa_035/c05_xicara"
+   ]
+  },
+  {
+   "fala": [
+    "Outra faixa do mesmo disco, Zóião, virou trilha da novela Sangue Bom, da Globo."
+   ],
+   "tts": [
+    "Outra faixa do mesmo disco, Zoião, virou trilha da novela Sangue Bom, da Globo."
+   ],
+   "titulo": "NA TV TAMBÉM",
+   "imgs": [
+    "rv_faixa_035/c04_guitarra"
+   ]
+  },
+  {
+   "fala": [
+    "Anos depois, os dois voltaram a se encontrar no single Teto de Vidro, que entrou no Top 100 do streaming no Brasil."
+   ],
+   "tts": [
+    "Anos depois, os dois voltaram a se encontrar no síngou Teto de Vidro, que entrou no Tóp cem do strímin no Brasil."
+   ],
+   "titulo": "DE NOVO JUNTOS",
+   "imgs": [
+    "rv_faixa_035/c01_emicida",
+    "rv_faixa_035/c02_pitty"
+   ]
+  },
+  {
+   "fala": [
+    "Que outro encontro de rap com rock você queria ouvir?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Que outro encontro de rép com rock você queria ouvir?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_faixa_035/c04_guitarra"
+   ]
+  }
+ ],
+ "post": "Hoje Cedo junta Emicida e Pitty no primeiro álbum de estúdio do rapper, O Glorioso Retorno de Quem Nunca Esteve Aqui (2013), lançado pelo Laboratório Fantasma.\n\nFontes: YouTube Brasil (blog oficial, 26/09/2013); Catraca Livre; Guia da Semana; Qobuz; Vagalume (letra)\n\n#emicida #pitty #hojecedo #rapnacional #portrasdafaixa #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "YouTube Brasil (blog oficial, 26/09/2013)",
+  "Catraca Livre",
+  "Guia da Semana",
+  "Qobuz",
+  "Vagalume (letra)"
+ ],
+ "estrategia": "S_G_contraste"
+}

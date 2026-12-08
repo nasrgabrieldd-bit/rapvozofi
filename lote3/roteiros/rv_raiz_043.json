@@ -1,0 +1,152 @@
+{
+ "id": "rv_raiz_043",
+ "quadro": "raiz",
+ "cor": "#FFD500",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "O nome do disco dele está no brasão de São Paulo",
+ "abertura": "rv_raiz_043/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "O nome do primeiro disco solo dele está escrito no brasão da cidade de São Paulo."
+   ],
+   "tts": [
+    "O nome do primeiro disco solo dele está escrito no brasão da cidade de São Paulo."
+   ],
+   "titulo": "RAIZ",
+   "imgs": [
+    "rv_raiz_043/c03_caneta"
+   ]
+  },
+  {
+   "fala": [
+    "Ele é da zona norte de São Paulo, do Tucuruvi, e antes do rap já andava de skate."
+   ],
+   "tts": [
+    "Ele é da zona norte de São Paulo, do Tucuruví, e antes do rép já andava de skate."
+   ],
+   "titulo": "QUEM É",
+   "imgs": [
+    "rv_raiz_043/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Começou a rimar em 1997, num grupo chamado Consequência, e chegou a apresentar programas do Yo!",
+    "na TV com o grupo."
+   ],
+   "tts": [
+    "Começou a rimar em 1997, num grupo chamado Consequência, e chegou a apresentar programas do Iô",
+    "na TV com o grupo."
+   ],
+   "titulo": "O COMEÇO",
+   "imgs": [
+    "rv_raiz_043/c04_cena",
+    "rv_raiz_043/c05_fone"
+   ]
+  },
+  {
+   "fala": [
+    "Segundo ele, foi o KL Jay, dos Racionais, quem perguntou um dia: por que você não rima?"
+   ],
+   "tts": [
+    "Segundo ele, foi o Kei Él Djêi, dos Racionais, quem perguntou um dia: por que você não rima?"
+   ],
+   "titulo": "A PERGUNTA",
+   "imgs": [
+    "rv_raiz_043/c03_caneta"
+   ]
+  },
+  {
+   "fala": [
+    "Depois de anos em grupos, em 2008 ele decidiu gravar o primeiro disco solo, por conta própria, sem gravadora grande por trás."
+   ],
+   "tts": [
+    "Depois de anos em grupos, em 2008 ele decidiu gravar o primeiro disco solo, por conta própria, sem gravadora grande por trás."
+   ],
+   "titulo": "SOZINHO",
+   "imgs": [
+    "rv_raiz_043/c05_fone"
+   ]
+  },
+  {
+   "fala": [
+    "O disco se chama Non Ducor Duco, frase em latim do brasão paulistano."
+   ],
+   "tts": [
+    "O disco se chama Non Dúcor Dúco, frase em latim do brasão paulistano."
+   ],
+   "titulo": "O TÍTULO",
+   "imgs": [
+    "rv_raiz_043/c03_caneta",
+    "rv_raiz_043/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Quer dizer: não sou conduzido, conduzo.",
+    "Era exatamente o que ele sentia ao fazer tudo por conta própria."
+   ],
+   "tts": [
+    "Quer dizer: não sou conduzido, conduzo.",
+    "Era exatamente o que ele sentia ao fazer tudo por conta própria."
+   ],
+   "titulo": "O SIGNIFICADO",
+   "imgs": [
+    "rv_raiz_043/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O rapper é o Kamau.",
+    "E, segundo ele mesmo, sempre foi independente, desde o começo."
+   ],
+   "tts": [
+    "O répper é o Kamáu.",
+    "E, segundo ele mesmo, sempre foi independente, desde o começo."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_raiz_043/c01_kamau"
+   ]
+  },
+  {
+   "fala": [
+    "Vieram Licença Poética, em 2015, e Documentário, em 2024, sempre de forma independente."
+   ],
+   "tts": [
+    "Vieram Licença Poética, em 2015, e Documentário, em 2024, sempre de forma independente."
+   ],
+   "titulo": "DEPOIS",
+   "imgs": [
+    "rv_raiz_043/c05_fone",
+    "rv_raiz_043/c01_kamau"
+   ]
+  },
+  {
+   "fala": [
+    "Do skate no Tucuruvi ao brasão da cidade no nome de um disco.",
+    "Você conduz ou é conduzido?",
+    "Comenta aqui uma música do Kamau que você indica."
+   ],
+   "tts": [
+    "Do skate no Tucuruví ao brasão da cidade no nome de um disco.",
+    "Você conduz ou é conduzido?",
+    "Comenta aqui uma música do Kamáu que você indica."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_raiz_043/c01_kamau"
+   ]
+  }
+ ],
+ "post": "Kamau (Marcus Vinicius Andrade e Silva), do Tucuruvi (SP), começou em 1997 no grupo Consequência e estreou solo em 2008 com Non Ducor Duco, frase do brasão de São Paulo que quer dizer \"não sou conduzido, conduzo\". Depois lançou Licença Poética (2015) e Documentário (2024).\n\nFontes: Folha Vitória (10 anos de Non Ducor Duco); VICE Brasil (entrevista); Gazeta de S. Paulo; CartaCapital\n\n#kamau #nonducorduco #rapnacional #raiz #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Folha Vitória (10 anos de Non Ducor Duco)",
+  "VICE Brasil (entrevista)",
+  "Gazeta de S. Paulo",
+  "CartaCapital"
+ ],
+ "estrategia": "F_consequencia"
+}

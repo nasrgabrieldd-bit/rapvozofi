@@ -1,0 +1,159 @@
+{
+ "id": "rv_sabia_043",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Em 1984, um DJ subiu ao palco do Grammy e o toca-discos virou instrumento",
+ "abertura": "rv_sabia_043/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Em 1984, um DJ subiu ao palco do Grammy, e o toca-discos virou instrumento musical."
+   ],
+   "tts": [
+    "Em 1984, um di-djêi subiu ao palco do Grémi, e o toca-discos virou instrumento musical."
+   ],
+   "titulo": "VOCÊ SABIA?",
+   "imgs": [
+    "rv_sabia_043/c01_toca"
+   ]
+  },
+  {
+   "fala": [
+    "Até ali, para muita gente, o toca-discos era só um aparelho para tocar música dos outros."
+   ],
+   "tts": [
+    "Até ali, para muita gente, o toca-discos era só um aparelho para tocar música dos outros."
+   ],
+   "titulo": "ANTES",
+   "imgs": [
+    "rv_sabia_043/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Nos anos setenta, os DJs do Bronx já arranhavam o vinil e repetiam trechos dos discos.",
+    "Mas fora das festas, pouca gente levava aquilo a sério como música."
+   ],
+   "tts": [
+    "Nos anos setenta, os di-djêis do Bróncs já arranhavam o vinil e repetiam trechos dos discos.",
+    "Mas fora das festas, pouca gente levava aquilo a sério como música."
+   ],
+   "titulo": "NO BRONX",
+   "imgs": [
+    "rv_sabia_043/c05_agulha",
+    "rv_sabia_043/c01_toca"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1983, o pianista de jazz Herbie Hancock lançou uma faixa chamada Rockit.",
+    "O som que mais chamava atenção não era de piano.",
+    "Era de scratch."
+   ],
+   "tts": [
+    "Em 1983, o pianista de jazz Rârbi Rêncok lançou uma faixa chamada Rókit.",
+    "O som que mais chamava atenção não era de piano.",
+    "Era de scrétch."
+   ],
+   "titulo": "O SOLO",
+   "imgs": [
+    "rv_sabia_043/c03_mixer"
+   ]
+  },
+  {
+   "fala": [
+    "Quem fazia aquele som era um DJ do Bronx, o Grandmixer D.ST, hoje conhecido como DXT."
+   ],
+   "tts": [
+    "Quem fazia aquele som era um di-djêi do Bróncs, o Grêndmikser Dí Ésse Tí, hoje conhecido como dí éks tí."
+   ],
+   "titulo": "O DJ",
+   "imgs": [
+    "rv_sabia_043/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Rockit ganhou o Grammy de melhor performance instrumental de R&B.",
+    "E na cerimônia de 1984, ele fez o scratch ao vivo, na televisão."
+   ],
+   "tts": [
+    "Rókit ganhou o Grémi de melhor performance instrumental de ár en bí.",
+    "E na cerimônia de 1984, ele fez o scrétch ao vivo, na televisão."
+   ],
+   "titulo": "O PRÊMIO",
+   "imgs": [
+    "rv_sabia_043/c01_toca",
+    "rv_sabia_043/c03_mixer"
+   ]
+  },
+  {
+   "fala": [
+    "Muitos DJs contam que começaram por causa daquela apresentação, como Mix Master Mike e Qbert."
+   ],
+   "tts": [
+    "Muitos di-djêis contam que começaram por causa daquela apresentação, como Míks Máster Máik e Kiúbert."
+   ],
+   "titulo": "O EFEITO",
+   "imgs": [
+    "rv_sabia_043/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Nos anos noventa, essa arte ganhou um nome.",
+    "Em 1995, o DJ Babu, de Los Angeles, popularizou a palavra que separava quem só toca disco de quem toca o toca-discos como instrumento."
+   ],
+   "tts": [
+    "Nos anos noventa, essa arte ganhou um nome.",
+    "Em 1995, o di-djêi Babú, de Los Ânjeles, popularizou a palavra que separava quem só toca disco de quem toca o toca-discos como instrumento."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_sabia_043/c05_agulha"
+   ]
+  },
+  {
+   "fala": [
+    "A palavra é turntablism.",
+    "Quem toca piano é pianista.",
+    "Quem toca o toca-discos é turntablista."
+   ],
+   "tts": [
+    "A palavra é târnteiblizm.",
+    "Quem toca piano é pianista.",
+    "Quem toca o toca-discos é târnteiblista."
+   ],
+   "titulo": "A PALAVRA",
+   "imgs": [
+    "rv_sabia_043/c01_toca",
+    "rv_sabia_043/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Você já tentou fazer scratch?",
+    "Comenta aqui qual DJ você mais admira."
+   ],
+   "tts": [
+    "Você já tentou fazer scrétch?",
+    "Comenta aqui qual di-djêi você mais admira."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_sabia_043/c03_mixer"
+   ]
+  }
+ ],
+ "post": "Turntablism é a arte de usar o toca-discos como instrumento. Rockit (1983), de Herbie Hancock, trouxe o scratch de Grandmixer D.ST (DXT) e ganhou o Grammy; a apresentação na cerimônia de 1984 inspirou DJs como Mix Master Mike e Qbert. O termo foi popularizado em 1995 por DJ Babu.\n\nFontes: Oxford University Press (momentos do DJ no hip-hop, 2012); TIDAL Magazine (40 anos de Future Shock); PBS History Detectives (turntablism); MusicRadar (linha do tempo do turntablism); KQED (2023)\n\n#turntablism #scratch #dj #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Oxford University Press (momentos do DJ no hip-hop, 2012)",
+  "TIDAL Magazine (40 anos de Future Shock)",
+  "PBS History Detectives (turntablism)",
+  "MusicRadar (linha do tempo do turntablism)",
+  "KQED (2023)"
+ ],
+ "estrategia": "E_no_meio_da_cena"
+}

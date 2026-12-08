@@ -1,0 +1,157 @@
+{
+ "id": "rv_sabia_041",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um disco lançado em 1948 ajudou a definir o que é um álbum",
+ "abertura": "rv_sabia_041/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Um disco lançado em 1948 ajudou a definir o que a gente chama de álbum até hoje."
+   ],
+   "tts": [
+    "Um disco lançado em 1948 ajudou a definir o que a gente chama de álbum até hoje."
+   ],
+   "titulo": "VOCÊ SABIA?",
+   "imgs": [
+    "rv_sabia_041/c01_vinis"
+   ]
+  },
+  {
+   "fala": [
+    "Antes dele, os discos giravam a setenta e oito rotações por minuto, e cabiam só de três a cinco minutos de música de cada lado."
+   ],
+   "tts": [
+    "Antes dele, os discos giravam a setenta e oito rotações por minuto, e cabiam só de três a cinco minutos de música de cada lado."
+   ],
+   "titulo": "O PROBLEMA",
+   "imgs": [
+    "rv_sabia_041/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Por isso, uma obra longa precisava de vários discos, vendidos juntos numa pasta.",
+    "Esse conjunto de discos já era chamado de álbum."
+   ],
+   "tts": [
+    "Por isso, uma obra longa precisava de vários discos, vendidos juntos numa pasta.",
+    "Esse conjunto de discos já era chamado de álbum."
+   ],
+   "titulo": "O ÁLBUM DE VERDADE",
+   "imgs": [
+    "rv_sabia_041/c05_fita",
+    "rv_sabia_041/c01_vinis"
+   ]
+  },
+  {
+   "fala": [
+    "Em junho de 1948, uma gravadora americana lançou um disco de vinil de doze polegadas, girando bem mais devagar: trinta e três rotações e um terço."
+   ],
+   "tts": [
+    "Em junho de 1948, uma gravadora americana lançou um disco de vinil de doze polegadas, girando bem mais devagar: trinta e três rotações e um terço."
+   ],
+   "titulo": "A VIRADA",
+   "imgs": [
+    "rv_sabia_041/c01_vinis"
+   ]
+  },
+  {
+   "fala": [
+    "Cabiam mais de vinte minutos de cada lado.",
+    "Um álbum inteiro num disco só."
+   ],
+   "tts": [
+    "Cabiam mais de vinte minutos de cada lado.",
+    "Um álbum inteiro num disco só."
+   ],
+   "titulo": "O RESULTADO",
+   "imgs": [
+    "rv_sabia_041/c02_cena",
+    "rv_sabia_041/c05_fita"
+   ]
+  },
+  {
+   "fala": [
+    "No ano seguinte, a rival RCA Victor lançou um disco menor, de sete polegadas, a quarenta e cinco rotações, com uma música de cada lado.",
+    "Esse formato virou o famoso single."
+   ],
+   "tts": [
+    "No ano seguinte, a rival Érre Cê Á Víctor lançou um disco menor, de sete polegadas, a quarenta e cinco rotações, com uma música de cada lado.",
+    "Esse formato virou o famoso síngou."
+   ],
+   "titulo": "A RESPOSTA",
+   "imgs": [
+    "rv_sabia_041/c03_cd"
+   ]
+  },
+  {
+   "fala": [
+    "E no meio do caminho ficou o EP, de extended play: mais músicas que um single e menos que um disco cheio."
+   ],
+   "tts": [
+    "E no meio do caminho ficou o ipí, de ekstêndid plêi: mais músicas que um síngou e menos que um disco cheio."
+   ],
+   "titulo": "NO MEIO",
+   "imgs": [
+    "rv_sabia_041/c05_fita"
+   ]
+  },
+  {
+   "fala": [
+    "A gravadora de 1948 era a Columbia.",
+    "E o disco ganhou o nome de long play, tocada longa.",
+    "O LP.",
+    "Por isso até hoje muita gente chama álbum de LP."
+   ],
+   "tts": [
+    "A gravadora de 1948 era a Colúmbia.",
+    "E o disco ganhou o nome de lóng plêi, tocada longa.",
+    "O élepê.",
+    "Por isso até hoje muita gente chama álbum de élepê."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_sabia_041/c01_vinis",
+    "rv_sabia_041/c03_cd"
+   ]
+  },
+  {
+   "fala": [
+    "No streaming, a regra virou contagem: em geral, single tem até três faixas; EP, de quatro a seis, com menos de trinta minutos; e álbum tem sete ou mais faixas, ou passa de trinta minutos."
+   ],
+   "tts": [
+    "No strímin, a regra virou contagem: em geral, síngou tem até três faixas; ipí, de quatro a seis, com menos de trinta minutos; e álbum tem sete ou mais faixas, ou passa de trinta minutos."
+   ],
+   "titulo": "NO STREAMING",
+   "imgs": [
+    "rv_sabia_041/c04_celular"
+   ]
+  },
+  {
+   "fala": [
+    "Você prefere ouvir o álbum inteiro, na ordem, ou só os singles?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Você prefere ouvir o álbum inteiro, na ordem, ou só os síngous?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_sabia_041/c04_celular",
+    "rv_sabia_041/c02_cena"
+   ]
+  }
+ ],
+ "post": "O LP (long play) foi lançado pela Columbia em junho de 1948: vinil de 12 polegadas a 33⅓ rpm, com mais de 20 minutos por lado. Em 1949, a RCA Victor respondeu com o disco de 7 polegadas a 45 rpm, o formato do single. Antes, obras longas vinham em vários discos de 78 rpm vendidos juntos, os \"álbuns\". No streaming, em geral: single até 3 faixas; EP de 4 a 6 e menos de 30 min; álbum com 7+ faixas ou mais de 30 min.\n\nFontes: Library of Congress (primeiro LP, 1948); EBSCO Research Starters (LP e o 45); CBS News (o disco de 45 rpm, 1949); CD Baby (categorias no Spotify)\n\n#vinil #lp #single #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Library of Congress (primeiro LP, 1948)",
+  "EBSCO Research Starters (LP e o 45)",
+  "CBS News (o disco de 45 rpm, 1949)",
+  "CD Baby (categorias no Spotify)"
+ ],
+ "estrategia": "D_revelacao_tardia"
+}

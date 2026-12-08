@@ -1,0 +1,151 @@
+{
+ "id": "rv_sabia_037",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Uma menina estudando no desenho virou trilha de milhões de pessoas",
+ "abertura": "rv_sabia_037/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Uma menina desenhada, estudando sem parar, virou companhia de milhões de estudantes."
+   ],
+   "tts": [
+    "Uma menina desenhada, estudando sem parar, virou companhia de milhões de estudantes."
+   ],
+   "titulo": "VOCÊ SABIA?",
+   "imgs": [
+    "rv_sabia_037/c05_xicara"
+   ]
+  },
+  {
+   "fala": [
+    "É uma transmissão ao vivo no YouTube que toca música vinte e quatro horas por dia, enquanto a personagem estuda na escrivaninha, com um gato na janela."
+   ],
+   "tts": [
+    "É uma transmissão ao vivo no Iú Tiúb que toca música vinte e quatro horas por dia, enquanto a personagem estuda na escrivaninha, com um gato na janela."
+   ],
+   "titulo": "A LIVE",
+   "imgs": [
+    "rv_sabia_037/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O canal foi criado por um produtor francês conhecido só como Dimitri, e no chat da live tem gente do mundo todo conversando enquanto estuda."
+   ],
+   "tts": [
+    "O canal foi criado por um produtor francês conhecido só como Dimitri, e no chat da live tem gente do mundo todo conversando enquanto estuda."
+   ],
+   "titulo": "QUEM CRIOU",
+   "imgs": [
+    "rv_sabia_037/c02_cena",
+    "rv_sabia_037/c05_xicara"
+   ]
+  },
+  {
+   "fala": [
+    "Entre agosto de 2018 e agosto de 2019, a live principal teve mais de 126 milhões de visualizações."
+   ],
+   "tts": [
+    "Entre agosto de 2018 e agosto de 2019, a live principal teve mais de 126 milhões de visualizações."
+   ],
+   "titulo": "OS NÚMEROS",
+   "imgs": [
+    "rv_sabia_037/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2020, o YouTube derrubou o canal por engano, encerrando 548 dias seguidos de transmissão.",
+    "Horas depois, voltou ao ar."
+   ],
+   "tts": [
+    "Em 2020, o Iú Tiúb derrubou o canal por engano, encerrando 548 dias seguidos de transmissão.",
+    "Horas depois, voltou ao ar."
+   ],
+   "titulo": "O SUSTO",
+   "imgs": [
+    "rv_sabia_037/c04_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "A música é rap instrumental lento, com chiado de vinil, ruído de fita e batidas propositalmente imperfeitas."
+   ],
+   "tts": [
+    "A música é rép instrumental lento, com chiado de vinil, ruído de fita e batidas propositalmente imperfeitas."
+   ],
+   "titulo": "O SOM",
+   "imgs": [
+    "rv_sabia_037/c01_fita",
+    "rv_sabia_037/c04_vinil"
+   ]
+  },
+  {
+   "fala": [
+    "Os pais do estilo são dois produtores: o americano J Dilla, com batidas soltas e fora do tempo exato, e o japonês Nujabes, que fez a trilha do anime Samurai Champloo, em 2004."
+   ],
+   "tts": [
+    "Os pais do estilo são dois produtores: o americano Djêi Dílla, com batidas soltas e fora do tempo exato, e o japonês Nudjábes, que fez a trilha do anime Samurái Champlú, em 2004."
+   ],
+   "titulo": "A ORIGEM",
+   "imgs": [
+    "rv_sabia_037/c01_fita"
+   ]
+  },
+  {
+   "fala": [
+    "Esse estilo se chama lo-fi hip-hop.",
+    "Lo-fi quer dizer baixa fidelidade."
+   ],
+   "tts": [
+    "Esse estilo se chama lôu fái rip róp.",
+    "Lôu fái quer dizer baixa fidelidade."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_sabia_037/c05_xicara",
+    "rv_sabia_037/c03_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E o canal ficou conhecido pelo nome da personagem: Lofi Girl."
+   ],
+   "tts": [
+    "E o canal ficou conhecido pelo nome da personagem: Lôu fái Guérl."
+   ],
+   "titulo": "E O CANAL",
+   "imgs": [
+    "rv_sabia_037/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Um estilo de rap que virou trilha de estudo no mundo inteiro.",
+    "Você estuda ou trabalha ouvindo lo-fi?",
+    "Comenta aqui a sua playlist."
+   ],
+   "tts": [
+    "Um estilo de rép que virou trilha de estudo no mundo inteiro.",
+    "Você estuda ou trabalha ouvindo lôu fái?",
+    "Comenta aqui a sua playlist."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_sabia_037/c01_fita"
+   ]
+  }
+ ],
+ "post": "O lo-fi hip-hop (baixa fidelidade) é um rap instrumental lento, com chiado de vinil e fita, que tem J Dilla e Nujabes como pioneiros. O canal Lofi Girl, do produtor francês Dimitri, transmite o estilo 24 horas por dia no YouTube.\n\nFontes: WBUR (2023); IASPM Journal (2019); Daily Dot; MasterClass (guia do lo-fi); e-Compós (artigo acadêmico)\n\n#lofi #lofihiphop #lofigirl #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "WBUR (2023)",
+  "IASPM Journal (2019)",
+  "Daily Dot",
+  "MasterClass (guia do lo-fi)",
+  "e-Compós (artigo acadêmico)"
+ ],
+ "estrategia": "D_revelacao_tardia"
+}

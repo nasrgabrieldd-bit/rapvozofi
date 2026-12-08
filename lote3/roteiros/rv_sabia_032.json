@@ -1,0 +1,156 @@
+{
+ "id": "rv_sabia_032",
+ "quadro": "voce_sabia",
+ "cor": "#32E65A",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Tem um motivo científico para um refrão não sair da sua cabeça",
+ "abertura": "rv_sabia_032/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Tem um motivo científico para um refrão não sair da sua cabeça."
+   ],
+   "tts": [
+    "Tem um motivo científico para um refrão não sair da sua cabeça."
+   ],
+   "titulo": "VOCÊ SABIA?",
+   "imgs": [
+    "rv_sabia_032/c01_anzol"
+   ]
+  },
+  {
+   "fala": [
+    "No rap, o refrão tem outro nome em inglês: hook.",
+    "Que quer dizer anzol."
+   ],
+   "tts": [
+    "No rép, o refrão tem outro nome em inglês: húk.",
+    "Que quer dizer anzol."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_sabia_032/c01_anzol",
+    "rv_sabia_032/c05_disco"
+   ]
+  },
+  {
+   "fala": [
+    "A ideia é exatamente essa: fisgar quem está ouvindo e não soltar mais."
+   ],
+   "tts": [
+    "A ideia é exatamente essa: fisgar quem está ouvindo e não soltar mais."
+   ],
+   "titulo": "A IDEIA",
+   "imgs": [
+    "rv_sabia_032/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "E a ciência foi atrás disso.",
+    "Pesquisadores perguntaram a três mil pessoas qual música mais grudava na cabeça delas."
+   ],
+   "tts": [
+    "E a ciência foi atrás disso.",
+    "Pesquisadores perguntaram a três mil pessoas qual música mais grudava na cabeça delas."
+   ],
+   "titulo": "A PESQUISA",
+   "imgs": [
+    "rv_sabia_032/c03_cerebro"
+   ]
+  },
+  {
+   "fala": [
+    "Depois compararam essas músicas com outras que fizeram o mesmo sucesso nas paradas, mas não grudavam."
+   ],
+   "tts": [
+    "Depois compararam essas músicas com outras que fizeram o mesmo sucesso nas paradas, mas não grudavam."
+   ],
+   "titulo": "A COMPARAÇÃO",
+   "imgs": [
+    "rv_sabia_032/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Primeira diferença: as músicas que grudam costumam ser mais rápidas, com um ritmo que dá vontade de mexer o corpo."
+   ],
+   "tts": [
+    "Primeira diferença: as músicas que grudam costumam ser mais rápidas, com um ritmo que dá vontade de mexer o corpo."
+   ],
+   "titulo": "PRIMEIRA PISTA",
+   "imgs": [
+    "rv_sabia_032/c02_cena",
+    "rv_sabia_032/c05_disco"
+   ]
+  },
+  {
+   "fala": [
+    "Segunda: a melodia tem um formato simples e comum, que sobe e depois desce.",
+    "Mas tem algum salto ou repetição diferente, que chama a atenção."
+   ],
+   "tts": [
+    "Segunda: a melodia tem um formato simples e comum, que sobe e depois desce.",
+    "Mas tem algum salto ou repetição diferente, que chama a atenção."
+   ],
+   "titulo": "SEGUNDA PISTA",
+   "imgs": [
+    "rv_sabia_032/c03_cerebro"
+   ]
+  },
+  {
+   "fala": [
+    "Terceira: ouvir muito, e ouvir há pouco tempo, aumenta a chance de a música grudar."
+   ],
+   "tts": [
+    "Terceira: ouvir muito, e ouvir há pouco tempo, aumenta a chance de a música grudar."
+   ],
+   "titulo": "TERCEIRA PISTA",
+   "imgs": [
+    "rv_sabia_032/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Esse fenômeno tem nome: earworm, ou verme de ouvido.",
+    "A pesquisa saiu em 2016, liderada pela psicóloga da música Kelly Jakubowski, hoje na Universidade de Durham, na Inglaterra.",
+    "E estima-se que nove em cada dez pessoas têm pelo menos um por semana."
+   ],
+   "tts": [
+    "Esse fenômeno tem nome: írwôrm, ou verme de ouvido.",
+    "A pesquisa saiu em 2016, liderada pela psicóloga da música Kéli Iakubóvski, hoje na Universidade de Dârram, na Inglaterra.",
+    "E estima-se que nove em cada dez pessoas têm pelo menos um por semana."
+   ],
+   "titulo": "O NOME DISSO",
+   "imgs": [
+    "rv_sabia_032/c03_cerebro",
+    "rv_sabia_032/c01_anzol"
+   ]
+  },
+  {
+   "fala": [
+    "A dica dos pesquisadores para se livrar dele é ouvir outra música, ou ouvir aquela até o fim.",
+    "Qual refrão de rap não sai da sua cabeça?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "A dica dos pesquisadores para se livrar dele é ouvir outra música, ou ouvir aquela até o fim.",
+    "Qual refrão de rép não sai da sua cabeça?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_sabia_032/c05_disco"
+   ]
+  }
+ ],
+ "post": "Hook (anzol, em inglês) é o nome do refrão no rap. Um estudo de 2016 com 3 mil pessoas, liderado por Kelly Jakubowski (Goldsmiths/Durham), mostrou que as músicas que grudam na cabeça (earworms) costumam ser mais rápidas, com melodia de formato comum e algum salto ou repetição diferente.\n\nFontes: APA (comunicado do estudo, 03/11/2016); Goldsmiths, University of London; Durham University (Durham Research Online); CBS News (2016)\n\n#hook #refrao #earworm #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "APA (comunicado do estudo, 03/11/2016)",
+  "Goldsmiths, University of London",
+  "Durham University (Durham Research Online)",
+  "CBS News (2016)"
+ ],
+ "estrategia": "B_pergunta_pistas"
+}

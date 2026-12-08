@@ -1,0 +1,152 @@
+{
+ "id": "rv_bronx_038",
+ "quadro": "do_bronx_pro_mundo",
+ "cor": "#E53935",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Um disco de rap usou mais de dez mil discos como matéria-prima",
+ "abertura": "rv_bronx_038/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Um disco de rap foi montado a partir de uma coleção com mais de dez mil discos."
+   ],
+   "tts": [
+    "Um disco de rép foi montado a partir de uma coleção com mais de dez mil discos."
+   ],
+   "titulo": "DO BRONX PRO MUNDO",
+   "imgs": [
+    "rv_bronx_038/c04_sirene"
+   ]
+  },
+  {
+   "fala": [
+    "Os produtores vasculhavam a coleção atrás de qualquer som: bateria, discurso, ruído, microfonia."
+   ],
+   "tts": [
+    "Os produtores vasculhavam a coleção atrás de qualquer som: bateria, discurso, ruído, microfonia."
+   ],
+   "titulo": "O LABORATÓRIO",
+   "imgs": [
+    "rv_bronx_038/c03_relogio",
+    "rv_bronx_038/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Em 1988, a maioria dos beats usava um ou dois samples.",
+    "Eles empilhavam dezenas, em camadas."
+   ],
+   "tts": [
+    "Em 1988, a maioria dos bíts usava um ou dois sémpous.",
+    "Eles empilhavam dezenas, em camadas."
+   ],
+   "titulo": "A DIFERENÇA",
+   "imgs": [
+    "rv_bronx_038/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "A equipe de produção, liderada por Hank Shocklee, se chamava Bomb Squad."
+   ],
+   "tts": [
+    "A equipe de produção, liderada por Rênk Xóclí, se chamava Bóm Squéd."
+   ],
+   "titulo": "A EQUIPE",
+   "imgs": [
+    "rv_bronx_038/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "No microfone, uma voz grave e letras políticas, sobre a realidade da comunidade negra nos Estados Unidos.",
+    "Ao lado, um parceiro que fazia o contraponto com humor e um relógio pendurado no pescoço."
+   ],
+   "tts": [
+    "No microfone, uma voz grave e letras políticas, sobre a realidade da comunidade negra nos Estados Unidos.",
+    "Ao lado, um parceiro que fazia o contraponto com humor e um relógio pendurado no pescoço."
+   ],
+   "titulo": "A VOZ",
+   "imgs": [
+    "rv_bronx_038/c01_grupo"
+   ]
+  },
+  {
+   "fala": [
+    "O disco abre com sirene e com o barulho de um show ao vivo do grupo, como se o ouvinte já estivesse na plateia."
+   ],
+   "tts": [
+    "O disco abre com sirene e com o barulho de um show ao vivo do grupo, como se o ouvinte já estivesse na plateia."
+   ],
+   "titulo": "A SIRENE",
+   "imgs": [
+    "rv_bronx_038/c04_sirene",
+    "rv_bronx_038/c03_relogio"
+   ]
+  },
+  {
+   "fala": [
+    "O grupo é o Public Enemy, de Chuck D e Flavor Flav.",
+    "O disco, It Takes a Nation of Millions to Hold Us Back."
+   ],
+   "tts": [
+    "O grupo é o Pâblic Énemi, de Tchâk Dí e Flêivor Flév.",
+    "O disco, It Têiks a Nêixon of Mílions tchu Rôld Âs Bék."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_bronx_038/c01_grupo"
+   ]
+  },
+  {
+   "fala": [
+    "Saiu em 28 de junho de 1988, pela Def Jam.",
+    "Menos de dois meses depois, chegaria Straight Outta Compton, do N.W.A."
+   ],
+   "tts": [
+    "Saiu em 28 de junho de 1988, pela Déf Djém.",
+    "Menos de dois meses depois, chegaria Strêit Áura Cômpton, do êne dáblio á."
+   ],
+   "titulo": "O LANÇAMENTO",
+   "imgs": [
+    "rv_bronx_038/c05_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O disco virou platina em 1999 e aparece até hoje entre os mais importantes da história da música."
+   ],
+   "tts": [
+    "O disco virou platina em 1999 e aparece até hoje entre os mais importantes da história da música."
+   ],
+   "titulo": "O LEGADO",
+   "imgs": [
+    "rv_bronx_038/c01_grupo",
+    "rv_bronx_038/c04_sirene"
+   ]
+  },
+  {
+   "fala": [
+    "Você prefere beat com um sample só ou com várias camadas?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Você prefere beat com um sample só ou com várias camadas?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_bronx_038/c02_cena"
+   ]
+  }
+ ],
+ "post": "It Takes a Nation of Millions to Hold Us Back (28/06/1988, Def Jam), do Public Enemy, foi produzido pelo Bomb Squad, de Hank Shocklee, com camadas de samples tiradas de uma coleção de mais de 10 mil discos. Virou platina em 1999.\n\nFontes: The World (PRI, 2018 e 2020); The Source; Dallas Morning News (2018); New York Post (2018)\n\n#publicenemy #chuckd #bombsquad #dobronxpromundo #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "The World (PRI, 2018 e 2020)",
+  "The Source",
+  "Dallas Morning News (2018)",
+  "New York Post (2018)"
+ ],
+ "estrategia": "F_consequencia"
+}

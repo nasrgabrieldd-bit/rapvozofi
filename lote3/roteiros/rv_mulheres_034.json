@@ -1,0 +1,154 @@
+{
+ "id": "rv_mulheres_034",
+ "quadro": "mulheres_no_mic",
+ "cor": "#7C3AED",
+ "loop": false,
+ "titulo_video": "",
+ "gancho": "Ela vendeu feijoada antes de virar uma das maiores vozes do rap",
+ "abertura": "rv_mulheres_034/g00_abertura",
+ "cenas": [
+  {
+   "fala": [
+    "Ela já vendeu feijoada e trabalhou em telemarketing.",
+    "Hoje lota shows pelo Brasil."
+   ],
+   "tts": [
+    "Ela já vendeu feijoada e trabalhou em telemárketing.",
+    "Hoje lota shows pelo Brasil."
+   ],
+   "titulo": "MULHERES NO MIC",
+   "imgs": [
+    "rv_mulheres_034/c03_coroa"
+   ]
+  },
+  {
+   "fala": [
+    "Ela nasceu em Feira de Santana, no interior da Bahia, em primeiro de maio de 2000."
+   ],
+   "tts": [
+    "Ela nasceu em Feira de Santana, no interior da Bahia, em primeiro de maio de 2000."
+   ],
+   "titulo": "A CIDADE",
+   "imgs": [
+    "rv_mulheres_034/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Aos quinze anos, em 2015, fez a primeira participação numa música, com um grupo da cidade."
+   ],
+   "tts": [
+    "Aos quinze anos, em 2015, fez a primeira participação numa música, com um grupo da cidade."
+   ],
+   "titulo": "O COMEÇO",
+   "imgs": [
+    "rv_mulheres_034/c04_cena",
+    "rv_mulheres_034/c05_microfone"
+   ]
+  },
+  {
+   "fala": [
+    "Antes da música dar certo, cursou publicidade e trabalhou em loja de departamento.",
+    "Ela mesma contou que enfrentou muito preconceito e deboche no caminho."
+   ],
+   "tts": [
+    "Antes da música dar certo, cursou publicidade e trabalhou em loja de departamento.",
+    "Ela mesma contou que enfrentou muito preconceito e deboche no caminho."
+   ],
+   "titulo": "O CORRE",
+   "imgs": [
+    "rv_mulheres_034/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Por ter nascido em maio, é de Touro, como a mãe.",
+    "E transformou o signo num universo inteiro, com nome de disco, turnê e tudo."
+   ],
+   "tts": [
+    "Por ter nascido em maio, é de Touro, como a mãe.",
+    "E transformou o signo num universo inteiro, com nome de disco, turnê e tudo."
+   ],
+   "titulo": "O SIGNO",
+   "imgs": [
+    "rv_mulheres_034/c03_coroa"
+   ]
+  },
+  {
+   "fala": [
+    "Em junho de 2023, lançou Taurus, com oito faixas, como 99 Problemas e Única."
+   ],
+   "tts": [
+    "Em junho de 2023, lançou Táurus, com oito faixas, como noventa e nove Problemas e Única."
+   ],
+   "titulo": "O PRIMEIRO DISCO",
+   "imgs": [
+    "rv_mulheres_034/c05_microfone",
+    "rv_mulheres_034/c03_coroa"
+   ]
+  },
+  {
+   "fala": [
+    "Em 2024 veio Taurus, Volume 2, pelo selo Boogie Naipe.",
+    "Até o fim daquele ano, o disco já passava de 176 milhões de streams."
+   ],
+   "tts": [
+    "Em 2024 veio Táurus, Volume 2, pelo selo Búgui Náipe.",
+    "Até o fim daquele ano, o disco já passava de 176 milhões de strím."
+   ],
+   "titulo": "O SEGUNDO",
+   "imgs": [
+    "rv_mulheres_034/c04_cena"
+   ]
+  },
+  {
+   "fala": [
+    "O nome de registro é Jeysa Ribeiro.",
+    "Mas o Brasil conhece como Duquesa."
+   ],
+   "tts": [
+    "O nome de registro é Djêisa Ribeiro.",
+    "Mas o Brasil conhece como Duquêsa."
+   ],
+   "titulo": "O NOME",
+   "imgs": [
+    "rv_mulheres_034/c01_duquesa"
+   ]
+  },
+  {
+   "fala": [
+    "E ela fez questão de mostrar que dá para crescer fora do eixo Rio–São Paulo, falando de autoestima e de identidade da mulher negra."
+   ],
+   "tts": [
+    "E ela fez questão de mostrar que dá para crescer fora do eixo Rio–São Paulo, falando de autoestima e de identidade da mulher negra."
+   ],
+   "titulo": "SEM SAIR DA BAHIA",
+   "imgs": [
+    "rv_mulheres_034/c01_duquesa",
+    "rv_mulheres_034/c02_cena"
+   ]
+  },
+  {
+   "fala": [
+    "Da feijoada ao palco: qual música da Duquesa você mais ouve?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "Da feijoada ao palco: qual música da Duquêsa você mais ouve?",
+    "Comenta aqui."
+   ],
+   "titulo": "E VOCÊ?",
+   "imgs": [
+    "rv_mulheres_034/c03_coroa"
+   ]
+  }
+ ],
+ "post": "Duquesa (Jeysa Ribeiro) nasceu em Feira de Santana (BA) em 1º/05/2000, começou em 2015 e lançou Taurus (2023) e Taurus, Vol. 2 (2024), pelo selo Boogie Naipe, que passou de 176 milhões de streams.\n\nFontes: Rolling Stone Brasil; Billboard Brasil; Alma Preta (15/12/2024); O Povo\n\n#duquesa #taurus #rapbaiano #mulheresnomic #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+ "fontes": [
+  "Rolling Stone Brasil",
+  "Billboard Brasil",
+  "Alma Preta (15/12/2024)",
+  "O Povo"
+ ],
+ "estrategia": "G_contraste"
+}
