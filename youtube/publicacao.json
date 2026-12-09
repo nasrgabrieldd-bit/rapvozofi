@@ -613,7 +613,23 @@
   "linha_do_rap": "PLbPqNaS3KoQA",
   "destino_rap": "PLBDalyHxj94I",
   "mito_ou_fato": "PLCRnuUlNrb9c",
-  "caderno_do_rap": "PLJQ2J5gLYXSc"
+  "caderno_do_rap": "PLJQ2J5gLYXSc",
+  "rap_gta": {
+   "id": "PLb1bsoASn9ZA",
+   "titulo": "Rap & GTA | O rap dentro do Grand Theft Auto"
+  },
+  "especiais": {
+   "id": "PLWmXC1uBzzZU",
+   "titulo": "Especiais RapVoz | Linha do Rap, Mito ou Fato e Caderno do Rap"
+  },
+  "aula_do_rap": {
+   "id": "PLbMYGvp2wWHE",
+   "titulo": "Aula do Rap | Racionais MC's: Sobrevivendo no Inferno"
+  },
+  "rap_na_tela": {
+   "id": "PLaU-t1-6i-K4",
+   "titulo": "Rap na Tela | O hip-hop no cinema e nas séries"
+  }
  },
  "regra_playlists": "Todo longo/especial agendado leva platform_options.playlist_id da playlist do seu quadro. Shorts ficam fora."
 }
