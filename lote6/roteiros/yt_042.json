@@ -1,0 +1,284 @@
+{
+ "id": "yt_042",
+ "quadro": "rap_no_gta",
+ "cor": "#FF8C1A",
+ "titulo_video": "Los Santos depois de 2013: as rádios de rap do GTA V e do GTA Online",
+ "gancho": "As rádios de rap de Los Santos",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Um jogo lançado em 2013 continuou ganhando rádios de rap novas por anos depois do lançamento.",
+    "E cada uma trouxe um artista de verdade para dentro de Los Santos."
+   ],
+   "tts": [
+    "Um jogo lançado em 2013 continuou ganhando rádios de rép novas por anos depois do lançamento.",
+    "E cada uma trouxe um artista de verdade para dentro de Los Sântos."
+   ],
+   "titulo": "UM JOGO QUE NÃO PAROU",
+   "imgs": [
+    "rv_gta_042/c01_cena",
+    "rv_gta_042/c12_cena"
+   ]
+  },
+  {
+   "capitulo": "",
+   "fala": [
+    "Uma pergunta para acompanhar: qual rapper de Detroit ganhou uma rádio no jogo seis anos depois do lançamento?",
+    "A resposta vem perto do final."
+   ],
+   "tts": [
+    "Uma pergunta para acompanhar: qual répper de Ditróit ganhou uma rádio no jogo seis anos depois do lançamento?",
+    "A resposta vem perto do final."
+   ],
+   "titulo": "UMA PERGUNTA",
+   "imgs": [
+    "rv_gta_042/c00_apresentadores_estudio",
+    "rv_gta_042/c11_celular"
+   ]
+  },
+  {
+   "capitulo": "Los Santos, 2013",
+   "fala": [
+    "Setembro de 2013: sai o GTA V.",
+    "Segundo a revista XXL, o jogo vendeu oitocentos milhões de dólares em um só dia.",
+    "Eram quinze rádios e duzentas e quarenta músicas licenciadas.",
+    "E, pela primeira vez, a série ganhou uma trilha original, que reage ao que o jogador faz, nas missões e no mundo aberto."
+   ],
+   "tts": [
+    "Setembro de 2013: sai o gê tê á cinco.",
+    "Segundo a revista xis xis éle, o jogo vendeu oitocentos milhões de dólares em um só dia.",
+    "Eram quinze rádios e duzentas e quarenta músicas licenciadas.",
+    "E, pela primeira vez, a série ganhou uma trilha original, que reage ao que o jogador faz, nas missões e no mundo aberto."
+   ],
+   "titulo": "A TRILHA ORIGINAL",
+   "imgs": [
+    "rv_gta_042/c01_cena",
+    "rv_gta_042/c02_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Essa trilha foi feita pela banda alemã Tangerine Dream, pelo compositor Woody Jackson e por uma dupla de produtores de rap: The Alchemist e Oh No, que juntos formam o Gangrene.",
+    "A mixagem final ficou com o DJ Shadow.",
+    "Na Rolling Stone, o supervisor musical Ivan Pavlovich chamou a dupla de terceiro lado do triângulo da trilha."
+   ],
+   "tts": [
+    "Essa trilha foi feita pela banda alemã Tânjerin Drím, pelo compositor Údi Djékson e por uma dupla de produtores de rép: Dâ Álquemist e Ôu Nôu, que juntos formam o Guéngrin.",
+    "A mixagem final ficou com o di-djêi Xédou.",
+    "Na Rôling Stôun, o supervisor musical Ívan Pávlovitch chamou a dupla de terceiro lado do triângulo da trilha."
+   ],
+   "titulo": "OS PRODUTORES",
+   "imgs": [
+    "rv_gta_042/c03_alchemist_ohno",
+    "rv_gta_042/c02_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Duas semanas depois, em primeiro de outubro de 2013, estreou o GTA Online, o modo multiplayer, de graça para quem tinha o jogo.",
+    "E é por causa dele que as rádios continuaram mudando por tantos anos."
+   ],
+   "tts": [
+    "Duas semanas depois, em primeiro de outubro de 2013, estreou o gê tê á Ónlaine, o modo multiplayer, de graça para quem tinha o jogo.",
+    "E é por causa dele que as rádios continuaram mudando por tantos anos."
+   ],
+   "titulo": "O MODO ONLINE",
+   "imgs": [
+    "rv_gta_042/c12_cena",
+    "rv_gta_042/c04_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "No rádio do carro, a estação de rap da vez era a Radio Los Santos, a mesma rádio do San Andreas, agora com outro apresentador: Big Boy, um dos locutores mais conhecidos de Los Angeles.",
+    "A rádio fica no 106.1 FM e, no próprio jogo, se apresenta como o hip-hop que toca em San Andreas há vinte e cinco anos."
+   ],
+   "tts": [
+    "No rádio do carro, a estação de rép da vez era a Rádio Los Sântos, a mesma rádio do San Andréas, agora com outro apresentador: Bíg Bói, um dos locutores mais conhecidos de Los Ânjeles.",
+    "A rádio fica no cento e seis ponto um éfe ême e, no próprio jogo, se apresenta como o rip róp que toca em San Andréas há vinte e cinco anos."
+   ],
+   "titulo": "RADIO LOS SANTOS",
+   "imgs": [
+    "rv_gta_042/c04_cena",
+    "rv_gta_042/mini"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Antes do rádio, Big Boy trabalhou como segurança do grupo The Pharcyde.",
+    "Depois apresentou o programa da manhã da Power 106, a partir de 1997.",
+    "Em 2015, levou o Big Boy's Neighborhood para a Real 92.3 e entrou para o Hall da Fama do Rádio.",
+    "Anos depois, ganhou até uma estrela na Calçada da Fama de Hollywood."
+   ],
+   "tts": [
+    "Antes do rádio, Bíg Bói trabalhou como segurança do grupo Dâ Fársaid.",
+    "Depois apresentou o programa da manhã da Páuer cento e seis, a partir de 1997.",
+    "Em 2015, levou o Bíg Bóis Nêiborrud para a Ríal noventa e dois ponto três e entrou para o Hall da Fama do Rádio.",
+    "Anos depois, ganhou até uma estrela na Calçada da Fama de Rólivud."
+   ],
+   "titulo": "BIG BOY",
+   "imgs": [
+    "rv_gta_042/c05_big_boy",
+    "rv_gta_042/c04_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Na programação, Kendrick Lamar com A.D.H.D e Swimming Pools, além de YG, A$AP Rocky e Marion Band$ com Nipsey Hussle."
+   ],
+   "tts": [
+    "Na programação, Kéndrik Lamár com ei di éitch di e Suímin Púls, além de uái djí, Êisap Róki e Mérion Bénds com Nípsi Râssel."
+   ],
+   "titulo": "A PLAYLIST",
+   "imgs": [
+    "rv_gta_042/mini",
+    "rv_gta_008/c05_vinil"
+   ]
+  },
+  {
+   "capitulo": "Los Santos, 2015",
+   "fala": [
+    "Em abril de 2015, a versão para PC trouxe uma rádio nova, a The Lab, apresentada pelo próprio The Alchemist e pelo Oh No.",
+    "As faixas viraram o disco Welcome to Los Santos, com Earl Sweatshirt, Freddie Gibbs, Killer Mike e MC Eiht.",
+    "O álbum saiu uma semana depois pela Mass Appeal, e a rádio chegou aos consoles em julho."
+   ],
+   "tts": [
+    "Em abril de 2015, a versão para pecê trouxe uma rádio nova, a Dâ Lééb, apresentada pelo próprio Dâ Álquemist e pelo Ôu Nôu.",
+    "As faixas viraram o disco Uélcam tchu Los Sântos, com Ârl Suét-xârt, Fréddi Gíbs, Kíler Máik e emecê Êit.",
+    "O álbum saiu uma semana depois pela Més Apíl, e a rádio chegou aos consoles em julho."
+   ],
+   "titulo": "THE LAB",
+   "imgs": [
+    "rv_gta_042/c07_cena",
+    "rv_gta_042/c03_alchemist_ohno"
+   ]
+  },
+  {
+   "capitulo": "Los Santos, 2017",
+   "fala": [
+    "Em dezembro de 2017 foi a vez do Frank Ocean: a blonded Los Santos 97.8, uma versão do programa que ele fazia na Beats 1.",
+    "Os locutores são os mesmos do programa real, Vegyn e Roof Access, e o próprio Frank aparece conversando com eles e escolhendo músicas.",
+    "Na playlist, Jay-Z, Migos, Future e Schoolboy Q.",
+    "Antes dele, o Flying Lotus já tinha a sua, a FlyLo FM, com uma faixa inédita do Tyler, the Creator."
+   ],
+   "tts": [
+    "Em dezembro de 2017 foi a vez do Frénk Ôuxan: a blândid Los Sântos 97.8, uma versão do programa que ele fazia na Bíts Uân.",
+    "Os locutores são os mesmos do programa real, Védjin e Rúf Ékses, e o próprio Frank aparece conversando com eles e escolhendo músicas.",
+    "Na plêilist, Djêi Zí, Mígous, Fiútcher e Skúlbói Kiú.",
+    "Antes dele, o Fláin Lôutus já tinha a sua, a Fláilou éfe ême, com uma faixa inédita do Táiler, dâ Criêitor."
+   ],
+   "titulo": "BLONDED",
+   "imgs": [
+    "rv_gta_042/c09_frank_ocean",
+    "rv_gta_042/c01_cena"
+   ]
+  },
+  {
+   "capitulo": "A resposta",
+   "fala": [
+    "E a resposta: em 12 de dezembro de 2019, seis anos depois do lançamento, chegou a iFruit Radio, a vigésima primeira rádio do jogo e a primeira nova desde a Los Santos Underground Radio, de 2018.",
+    "O apresentador é o rapper Danny Brown, de Detroit, com o britânico Skepta como convidado.",
+    "As músicas foram escolhidas pelo próprio Danny Brown."
+   ],
+   "tts": [
+    "E a resposta: em 12 de dezembro de 2019, seis anos depois do lançamento, chegou a ái Frút Rêidio, a vigésima primeira rádio do jogo e a primeira nova desde a Los Sântos Ândergráund Rêidio, de 2018.",
+    "O apresentador é o répper Déni Bráun, de Ditróit, com o britânico Sképta como convidado.",
+    "As músicas foram escolhidas pelo próprio Déni Bráun."
+   ],
+   "titulo": "iFRUIT RADIO",
+   "imgs": [
+    "rv_gta_042/c10_danny_brown",
+    "rv_gta_042/c11_celular"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "A playlist tem 27 faixas, com Megan Thee Stallion, Denzel Curry, Pop Smoke, Freddie Gibbs e Madlib, e bastante rap britânico.",
+    "Algumas eram inéditas, como as de Denzel Curry, Pop Smoke e slowthai."
+   ],
+   "tts": [
+    "A plêilist tem 27 faixas, com Mégan Dí Stálion, Dénzel Kâri, Póp Smôuk, Fréddi Gíbs e Médlib, e bastante rép britânico.",
+    "Algumas eram inéditas, como as de Dénzel Kâri, Póp Smôuk e slôutai."
+   ],
+   "titulo": "27 FAIXAS",
+   "imgs": [
+    "rv_gta_042/c11_celular",
+    "rv_gta_008/c05_vinil"
+   ]
+  },
+  {
+   "capitulo": "Los Santos, 2021",
+   "fala": [
+    "Em dezembro de 2021, as rádios do Big Boy e do DJ Pooh ganharam músicas novas, e chegou a Motomami Los Santos, da Rosalía com a Arca."
+   ],
+   "tts": [
+    "Em dezembro de 2021, as rádios do Bíg Bói e do di-djêi Pú ganharam músicas novas, e chegou a Motomâmi Los Sântos, da Rosalía com a Árca."
+   ],
+   "titulo": "MAIS ATUALIZAÇÕES",
+   "imgs": [
+    "rv_gta_042/c07_cena",
+    "rv_gta_042/c12_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "De uma trilha feita por produtores de rap a rádios apresentadas por rappers, Los Santos virou uma vitrine de música que continuou sendo atualizada ano após ano.",
+    "Mais de uma década depois, o jogo ainda recebia música nova, enquanto o GTA VI já preparava a volta da série a Vice City."
+   ],
+   "tts": [
+    "De uma trilha feita por produtores de rép a rádios apresentadas por réppers, Los Sântos virou uma vitrine de música que continuou sendo atualizada ano após ano.",
+    "Mais de uma década depois, o jogo ainda recebia música nova, enquanto o gê tê á seis já preparava a volta da série a Váice Síti."
+   ],
+   "titulo": "UMA VITRINE",
+   "imgs": [
+    "rv_gta_042/c01_cena",
+    "rv_gta_042/c12_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E você, qual dessas rádios mais tocava no seu carro em Los Santos: Radio Los Santos, The Lab, blonded ou iFruit?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "E você, qual dessas rádios mais tocava no seu carro em Los Sântos: Rádio Los Sântos, Dâ Lééb, blonded ou ái Frút?",
+    "Comenta aqui."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_gta_042/c00_apresentadores_recorte",
+    "rv_gta_042/mini"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "GTABase (trilha original e rádios do GTA V)",
+  "XXL (The Alchemist e Oh No na trilha do GTA V)",
+  "Game Informer (trilha, 2013; The Lab, 2015)",
+  "Rolling Stone (por dentro da trilha do GTA V, 2013)",
+  "The FADER, Engadget e PC Gamer (blonded Los Santos, 2017)",
+  "Mixmag, Kotaku e DJ Mag (iFruit Radio, 2019)",
+  "GamesRadar (atualização de dezembro de 2021)",
+  "Real 92.3 / Fox LA (Big Boy)"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "AS RÁDIOS",
+   "DE RAP DO",
+   "GTA V"
+  ],
+  "img": "rv_gta_042/c05_big_boy"
+ },
+ "estrategia": "H_ponte + B_pergunta_aberta"
+}

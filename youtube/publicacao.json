@@ -540,15 +540,15 @@
    "id": "yt_040",
    "post_id": 15944,
    "media_id": 18359,
-   "sobe_privado": "2026-12-23 05:10",
-   "fica_publico": "2026-12-24 17:00",
+   "sobe_privado": "2026-12-13 05:12",
+   "fica_publico": "2026-12-14 19:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_040_mini.jpg",
    "video_id": null,
    "miniatura": "pendente",
    "playlist": null,
    "playlist_status": "sem playlist (categoria 20, como os Shorts de GTA)",
    "estrategia": "H_ponte + B_pergunta_aberta",
-   "nota": "Longo de GTA (lote 6), 4:51, só com fatos já checados nos 10 Shorts de GTA."
+   "nota": "Longo de GTA (lote 6), 4:51, só com fatos já checados nos 10 Shorts de GTA. Remarcado a pedido: seg 14/12 19h."
   },
   {
    "id": "esp_07",
@@ -561,6 +561,34 @@
    "playlist": "PLJQ2J5gLYXSc",
    "playlist_status": "via S&C",
    "estrategia": "Caderno do Rap #2: o rap em 2026"
+  },
+  {
+   "id": "yt_041",
+   "post_id": 16034,
+   "media_id": 18453,
+   "sobe_privado": "2026-12-15 05:12",
+   "fica_publico": "2026-12-16 19:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_041_mini.jpg",
+   "nota": "Longo GTA 2: Liberty City. Imagens novas do Codex (estilo lote 6).",
+   "video_id": null,
+   "miniatura": "pendente",
+   "playlist": null,
+   "playlist_status": "aguardando criar a playlist Rap & GTA (cota da API esgotada em 08/12)",
+   "estrategia": "H_ponte + B_pergunta_aberta"
+  },
+  {
+   "id": "yt_042",
+   "post_id": 16035,
+   "media_id": 18454,
+   "sobe_privado": "2026-12-17 05:12",
+   "fica_publico": "2026-12-18 19:00",
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_042_mini.jpg",
+   "nota": "Longo GTA 3: Los Santos 2013-2021. Imagens novas do Codex (estilo lote 6).",
+   "video_id": null,
+   "miniatura": "pendente",
+   "playlist": null,
+   "playlist_status": "aguardando criar a playlist Rap & GTA (cota da API esgotada em 08/12)",
+   "estrategia": "H_ponte + B_pergunta_aberta"
   }
  ],
  "regra_horarios": "Longos às 13h; especiais (seg, qua, sex e dom) às 15h. | Desde 08/12: longos sobem às 05:06–05:14 do dia anterior (logo após a cota diária do YouTube no S&C renovar, ~05:05) e no máximo 10 posts/dia no canal.",

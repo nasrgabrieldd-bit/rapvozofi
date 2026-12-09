@@ -1,0 +1,293 @@
+{
+ "id": "yt_041",
+ "quadro": "rap_no_gta",
+ "cor": "#FF8C1A",
+ "titulo_video": "Liberty City: o rap de Nova York dentro do GTA",
+ "gancho": "Liberty City e os DJs de Nova York",
+ "cenas": [
+  {
+   "capitulo": null,
+   "fala": [
+    "Nova York tem uma cidade gêmea que não existe.",
+    "Ela se chama Liberty City.",
+    "E, dentro dela, as rádios de rap foram entregues a DJs de verdade da cidade onde o hip-hop nasceu."
+   ],
+   "tts": [
+    "Nova Iórque tem uma cidade gêmea que não existe.",
+    "Ela se chama Líberti Síti.",
+    "E, dentro dela, as rádios de rép foram entregues a di-djêis de verdade da cidade onde o rip róp nasceu."
+   ],
+   "titulo": "A CIDADE GÊMEA",
+   "imgs": [
+    "rv_gta_041/c01_cena",
+    "rv_gta_041/c07_cena"
+   ]
+  },
+  {
+   "capitulo": "",
+   "fala": [
+    "Uma pergunta para acompanhar até o fim: qual lenda da produção de Nova York ganhou uma rádio só de clássicos dentro do GTA?",
+    "A resposta vem perto do final."
+   ],
+   "tts": [
+    "Uma pergunta para acompanhar até o fim: qual lenda da produção de Nova Iórque ganhou uma rádio só de clássicos dentro do gê tê á?",
+    "A resposta vem perto do final."
+   ],
+   "titulo": "UMA PERGUNTA",
+   "imgs": [
+    "rv_gta_041/c00_apresentadores_estudio",
+    "rv_gta_041/mini"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Faz todo sentido.",
+    "Foi no Bronx, em Nova York, que o hip-hop nasceu nos anos setenta.",
+    "E as rádios da cidade sempre fizeram parte dessa história, com programas que revelavam artistas e viravam ponto de encontro de quem fazia rap."
+   ],
+   "tts": [
+    "Faz todo sentido.",
+    "Foi no Bróncs, em Nova Iórque, que o rip róp nasceu nos anos setenta.",
+    "E as rádios da cidade sempre fizeram parte dessa história, com programas que revelavam artistas e viravam ponto de encontro de quem fazia rép."
+   ],
+   "titulo": "POR QUE NOVA YORK",
+   "imgs": [
+    "rv_gta_041/c02_cena",
+    "rv_gta_041/c05_cena"
+   ]
+  },
+  {
+   "capitulo": "Liberty City, 2001",
+   "fala": [
+    "No fim de 2001, o GTA III levou a série para uma cidade inspirada em Nova York.",
+    "O jogo tinha nove rádios e cinquenta e seis músicas.",
+    "Entre elas, uma era dedicada ao rap underground da costa leste: a Game Radio."
+   ],
+   "tts": [
+    "No fim de 2001, o gê tê á três levou a série para uma cidade inspirada em Nova Iórque.",
+    "O jogo tinha nove rádios e cinquenta e seis músicas.",
+    "Entre elas, uma era dedicada ao rép ândergráund da costa leste: a Guêim Rêidio."
+   ],
+   "titulo": "GTA III",
+   "imgs": [
+    "rv_gta_041/c03_cena",
+    "rv_gta_002/c03_radio"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Quem apresentava eram dois nomes conhecidos do rádio de rap de Nova York, fazendo eles mesmos: Stretch Armstrong e Lord Sear.",
+    "Stretch tinha ficado famoso com o programa que dividia com Bobbito Garcia, e Lord Sear era uma presença constante nele.",
+    "Os dois davam à estação o clima de um programa de rádio de verdade.",
+    "Para milhões de jogadores, a voz do Lord Sear virou o som de dirigir por Liberty City."
+   ],
+   "tts": [
+    "Quem apresentava eram dois nomes conhecidos do rádio de rép de Nova Iórque, fazendo eles mesmos: Strétch Ármstrong e Lórd Síir.",
+    "Stretch tinha ficado famoso com o programa que dividia com Bobíto Garcia, e Lórd Síir era uma presença constante nele.",
+    "Os dois davam à estação o clima de um programa de rádio de verdade.",
+    "Para milhões de jogadores, a voz do Lórd Síir virou o som de dirigir por Líberti Síti."
+   ],
+   "titulo": "OS LOCUTORES",
+   "imgs": [
+    "rv_gta_041/c04_stretch_sear",
+    "rv_gta_041/c03_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "As músicas vinham quase todas do selo Game Recordings e eram mixadas pelo próprio Stretch Armstrong.",
+    "Muita gente ali ainda era pouco conhecida do grande público, como um jovem Royce da 5'9\", com a faixa We're Live."
+   ],
+   "tts": [
+    "As músicas vinham quase todas do selo Guêim Ricórdings e eram mixadas pelo próprio Strétch Ármstrong.",
+    "Muita gente ali ainda era pouco conhecida do grande público, como um jovem Róis da Fáiv Náin, com a faixa Uír Láiv."
+   ],
+   "titulo": "A PLAYLIST",
+   "imgs": [
+    "rv_gta_004/c03_fita",
+    "rv_gta_009/c05_toca_discos"
+   ]
+  },
+  {
+   "capitulo": "Liberty City, 1998",
+   "fala": [
+    "Em 2005, o jogo Liberty City Stories voltou no tempo, para a Liberty City de 1998.",
+    "A rádio de rap agora era a Liberty Jam, comandada pelo DJ Clue, fazendo ele mesmo.",
+    "Na playlist, clássicos de Nova York como All I Need, do Method Man, e Shook Ones Part II, do Mobb Deep."
+   ],
+   "tts": [
+    "Em 2005, o jogo Líberti Síti Stóris voltou no tempo, para a Líberti Síti de 1998.",
+    "A rádio de rép agora era a Líberti Djém, comandada pelo di-djêi Clú, fazendo ele mesmo.",
+    "Na plêilist, clássicos de Nova Iórque como Ól Ái Níd, do Méthod Mén, e Xúk Uâns Párt Tchú, do Mób Díp."
+   ],
+   "titulo": "LIBERTY JAM",
+   "imgs": [
+    "rv_gta_041/c06_dj_clue",
+    "rv_gta_041/c05_cena"
+   ]
+  },
+  {
+   "capitulo": "Liberty City, 2008",
+   "fala": [
+    "Em 2008 veio o GTA IV, de novo em Liberty City, agora muito mais parecida com a Nova York de verdade.",
+    "O jogo tinha dezenove rádios.",
+    "E elas ficaram mais vivas: os locutores comentavam o clima e a hora do dia dentro do jogo."
+   ],
+   "tts": [
+    "Em 2008 veio o gê tê á quatro, de novo em Líberti Síti, agora muito mais parecida com a Nova Iórque de verdade.",
+    "O jogo tinha dezenove rádios.",
+    "E elas ficaram mais vivas: os locutores comentavam o clima e a hora do dia dentro do jogo."
+   ],
+   "titulo": "GTA IV",
+   "imgs": [
+    "rv_gta_041/c01_cena",
+    "rv_gta_041/c07_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Segundo o jornal Irish Times, a música do jogo custou cerca de dois milhões de dólares, por volta de duzentas faixas.",
+    "E o supervisor musical da Rockstar, Ivan Pavlovich, contou à Billboard que a equipe levou mais de dezoito meses para liberar os direitos."
+   ],
+   "tts": [
+    "Segundo o jornal Áirish Táims, a música do jogo custou cerca de dois milhões de dólares, por volta de duzentas faixas.",
+    "E o supervisor musical da Róckstar, Ívan Pávlovitch, contou à Bílbórd que a equipe levou mais de dezoito meses para liberar os direitos."
+   ],
+   "titulo": "O PREÇO DA TRILHA",
+   "imgs": [
+    "rv_gta_041/c08_pilha_cds",
+    "rv_gta_008/c03_cd"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Duas dessas rádios eram de rap.",
+    "A The Beat 102.7 tocava o rap daquele momento, com Swizz Beatz, Nas e Kanye West, com Flashing Lights.",
+    "No comando, dois DJs de Nova York: Mister Cee e DJ Green Lantern.",
+    "A Hot 97 é uma das rádios de hip-hop mais conhecidas da cidade, e o Mister Cee era um dos DJs da casa."
+   ],
+   "tts": [
+    "Duas dessas rádios eram de rép.",
+    "A Dâ Bít 102.7 tocava o rép daquele momento, com Suíz Bíts, Nás e Kânie Uést, com Fléxin Láits.",
+    "No comando, dois di-djêis de Nova Iórque: Míster Sí e di-djêi Grín Lântern.",
+    "A Rót noventa e sete é uma das rádios de rip róp mais conhecidas da cidade, e o Míster Sí era um dos di-djêis da casa."
+   ],
+   "titulo": "THE BEAT 102.7",
+   "imgs": [
+    "rv_gta_041/c09_mister_cee",
+    "rv_gta_041/c10_green_lantern"
+   ]
+  },
+  {
+   "capitulo": "A resposta",
+   "fala": [
+    "A outra rádio era só de clássicos do rap dos anos oitenta e noventa: a The Classics 104.1.",
+    "E quem comandava era a resposta da nossa pergunta: o DJ Premier, produtor do Gang Starr.",
+    "A rádio era puro boom bap de Nova York, com rap do fim dos anos oitenta até a metade dos noventa."
+   ],
+   "tts": [
+    "A outra rádio era só de clássicos do rép dos anos oitenta e noventa: a Dâ Clássics 104.1.",
+    "E quem comandava era a resposta da nossa pergunta: o di-djêi Prêmier, produtor do Guéng Stár.",
+    "A rádio era puro boom bap de Nova Iórque, com rép do fim dos anos oitenta até a metade dos noventa."
+   ],
+   "titulo": "THE CLASSICS 104.1",
+   "imgs": [
+    "rv_gta_041/c11_premier",
+    "rv_gta_006/c03_vinil"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Segundo o site AllHipHop, a equipe da Rockstar votou por unanimidade para ter o Premier no jogo.",
+    "Na época, ele também tinha um programa na rádio por satélite Sirius.",
+    "Em entrevista ao site, ele relembrou as músicas que entraram na rádio, como Supa Star, do Group Home.",
+    "Anos depois, o site SVG colocou a The Classics entre as melhores rádios de toda a série."
+   ],
+   "tts": [
+    "Segundo o site Ól Rip Róp, a equipe da Róckstar votou por unanimidade para ter o Prêmier no jogo.",
+    "Na época, ele também tinha um programa na rádio por satélite Síriuss.",
+    "Em entrevista ao site, ele relembrou as músicas que entraram na rádio, como Súpa Stár, do Grúp Rôum.",
+    "Anos depois, o site ésse vê gê colocou a Dâ Clássics entre as melhores rádios de toda a série."
+   ],
+   "titulo": "A ESCOLHA",
+   "imgs": [
+    "rv_gta_041/c12_cena",
+    "rv_gta_041/c11_premier"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Repara na diferença.",
+    "No GTA III, a rádio de rap tocava quase só artistas de um selo independente.",
+    "No GTA IV, a playlist já tinha nomes como Nas e Kanye West, a trilha custava milhões, e os DJs eram figuras conhecidas das rádios de Nova York."
+   ],
+   "tts": [
+    "Repara na diferença.",
+    "No gê tê á três, a rádio de rép tocava quase só artistas de um selo independente.",
+    "No gê tê á quatro, a plêilist já tinha nomes como Nás e Kânie Uést, a trilha custava milhões, e os di-djêis eram figuras conhecidas das rádios de Nova Iórque."
+   ],
+   "titulo": "O QUE MUDOU",
+   "imgs": [
+    "rv_gta_041/c08_pilha_cds",
+    "rv_gta_041/c03_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "Em sete anos, a Liberty City do GTA passou de uma rádio de rap underground para duas rádios comandadas por alguns dos DJs mais respeitados de Nova York."
+   ],
+   "tts": [
+    "Em sete anos, a Líberti Síti do gê tê á passou de uma rádio de rép ândergráund para duas rádios comandadas por alguns dos di-djêis mais respeitados de Nova Iórque."
+   ],
+   "titulo": "DE 2001 A 2008",
+   "imgs": [
+    "rv_gta_041/c07_cena",
+    "rv_gta_041/c02_cena"
+   ]
+  },
+  {
+   "capitulo": null,
+   "fala": [
+    "E você, qual rádio de rap deixava ligada em Liberty City: Game Radio, Liberty Jam, The Beat ou The Classics?",
+    "Comenta aqui."
+   ],
+   "tts": [
+    "E você, qual rádio de rép deixava ligada em Líberti Síti: Guêim Rêidio, Líberti Djém, Dâ Bít ou Dâ Clássics?",
+    "Comenta aqui."
+   ],
+   "titulo": "E PRA VOCÊ?",
+   "imgs": [
+    "rv_gta_041/c00_apresentadores_recorte",
+    "rv_gta_041/mini"
+   ]
+  }
+ ],
+ "post": null,
+ "fontes": [
+  "Nofi Media (GTA III e o rap underground de Nova York, 2026)",
+  "GTABoom (Game FM e Lord Sear, 2026)",
+  "GTABase (rádios de GTA III, Liberty City Stories e GTA IV)",
+  "Vandal (trilha de Liberty City Stories)",
+  "Thomann Blog (orçamento e direitos da trilha do GTA IV, citando Irish Times e Billboard)",
+  "AllHipHop (DJ Premier e a The Classics)",
+  "SVG (melhores rádios do GTA)"
+ ],
+ "outro": 10,
+ "mini": {
+  "linhas": [
+   "O RAP DE",
+   "NOVA YORK",
+   "NO GTA"
+  ],
+  "img": "rv_gta_041/c11_premier"
+ },
+ "estrategia": "H_ponte + B_pergunta_aberta"
+}
