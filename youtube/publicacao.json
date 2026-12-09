@@ -109,12 +109,13 @@
    "sobe_privado": "2026-12-09 05:05",
    "fica_publico": "2026-12-09 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_022_mini.jpg",
-   "video_id": null,
+   "video_id": "UOdlzGJpfvA",
    "miniatura": "pendente",
    "playlist": "PLJJh6Sh3cW2g",
    "playlist_status": "via S&C",
    "estrategia": "A_controle",
-   "obs": "Cota diária do YouTube no S&C esgotada em 08/12; sobe 09/12 05:05."
+   "obs": "Cota diária do YouTube no S&C esgotada em 08/12; sobe 09/12 05:05.",
+   "envio_confirmado": "2026-12-09 05:05 (S&C, privado até fica_publico)"
   },
   {
    "id": "yt_035",
@@ -240,11 +241,12 @@
    "sobe_privado": "2026-12-09 05:05",
    "fica_publico": "2026-12-09 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_004_mini.jpg",
-   "video_id": null,
+   "video_id": "V-xRAa3DPas",
    "miniatura": "pendente",
    "playlist": "PLdJnd0BfBJvw",
    "playlist_status": "via S&C",
-   "estrategia": "C_sem_introducao"
+   "estrategia": "C_sem_introducao",
+   "envio_confirmado": "2026-12-09 05:05 (S&C, privado até fica_publico)"
   },
   {
    "id": "yt_012",
