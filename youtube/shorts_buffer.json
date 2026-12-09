@@ -1,5 +1,5 @@
 {
- "regras": "Shorts do YouTube do RapVoz sobem pelo Buffer (conta rapvozofi@gmail.com, org 6b18d20a47ed1e7692870f32, canal 6b18d21d5ead0a865d663830). No máximo 10 na fila do Buffer. TikTok continua no Schedule & Chill (conta 477). video_url vazio = pegar a URL no Schedule & Chill (browse_media com o nome do arquivo <vid>.mp4).",
+ "regras": "Shorts do YouTube do RapVoz sobem pelo Buffer (conta rapvozofi@gmail.com, org 6b18d20a47ed1e7692870f32, canal 6b18d21d5ead0a865d663830). No máximo 10 na fila do Buffer. TikTok continua no Schedule & Chill (conta 477). video_url vazio = pegar a URL no Schedule & Chill (browse_media com o nome do arquivo <vid>.mp4). | Buffer: no maximo 3 posts de YouTube por dia e 10 na fila do plano gratis.",
  "fila": [
   {
    "vid": "rv_mulheres_006",
@@ -82,7 +82,7 @@
    "playlist": null,
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "fica_no_sc_youtube",
    "categoria": "20",
    "buffer_due": "2026-12-09 16:00"
   },
@@ -103,7 +103,7 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_004.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "fica_no_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-09 18:00"
   },
@@ -211,7 +211,7 @@
    "playlist": null,
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "fica_no_sc_youtube",
    "categoria": "20",
    "buffer_due": "2026-12-10 16:00"
   },
@@ -232,7 +232,7 @@
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_mulheres_010.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "fica_no_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-10 18:00"
   },
