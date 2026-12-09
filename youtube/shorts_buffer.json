@@ -1,5 +1,5 @@
 {
- "regras": "Shorts do YouTube do RapVoz sobem pelo Buffer (conta rapvozofi@gmail.com, org 6b18d20a47ed1e7692870f32, canal 6b18d21d5ead0a865d663830). No máximo 10 na fila do Buffer. TikTok continua no Schedule & Chill (conta 477). video_url vazio = pegar a URL no Schedule & Chill (browse_media com o nome do arquivo <vid>.mp4). | Buffer: no maximo 3 posts de YouTube por dia e 10 na fila do plano gratis.",
+ "regras": "YouTube Shorts: 3 por dia pelo Buffer (13h, 15h, 18h; limite do Buffer = 3 posts de YouTube por dia e 10 na fila). O 4º Short do dia vai pelo Schedule & Chill (conta 478), subindo às 05:10 como privado e ficando público às 16h (campo canal_yt='sc'). Quando um item com canal_yt='buffer' entra no Buffer, tirar o YouTube do post S&C correspondente (update_post account_ids=[477]). TikTok nunca muda.",
  "fila": [
   {
    "vid": "rv_mulheres_006",
@@ -16,11 +16,14 @@
    ],
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_mulheres_006.mp4",
-   "buffer_post": "6b18d3f09deff8d778e5879c",
-   "status": "agendado_buffer",
+   "buffer_post": null,
+   "status": "agendado_sc_youtube",
    "categoria": "27",
-   "buffer_due": "2026-12-09 11:00",
-   "atrasado": true
+   "buffer_due": null,
+   "atrasado": true,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16195,
+   "yt_publica": "2026-12-18 16:00"
   },
   {
    "vid": "rv_faixa_009",
@@ -41,7 +44,8 @@
    "buffer_post": "6b18d41494ff6218563b7d24",
    "status": "agendado_buffer",
    "categoria": "27",
-   "buffer_due": "2026-12-09 13:00"
+   "buffer_due": "2026-12-09 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_quebrada_006",
@@ -62,7 +66,8 @@
    "buffer_post": "6b18d4146c8b830c75f81943",
    "status": "agendado_buffer",
    "categoria": "27",
-   "buffer_due": "2026-12-09 15:00"
+   "buffer_due": "2026-12-09 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_gta_002",
@@ -82,9 +87,12 @@
    "playlist": null,
    "video_url": null,
    "buffer_post": null,
-   "status": "fica_no_sc_youtube",
+   "status": "agendado_sc_youtube",
    "categoria": "20",
-   "buffer_due": "2026-12-09 16:00"
+   "buffer_due": null,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16173,
+   "yt_publica": "2026-12-09 16:00"
   },
   {
    "vid": "rv_bronx_004",
@@ -102,10 +110,11 @@
    ],
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_004.mp4",
-   "buffer_post": null,
-   "status": "fica_no_sc_youtube",
+   "buffer_post": "6b18d5d86c8b830c75f929a2",
+   "status": "agendado_buffer",
    "categoria": "27",
-   "buffer_due": "2026-12-09 18:00"
+   "buffer_due": "2026-12-09 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_faixa_006",
@@ -124,10 +133,13 @@
    "playlist": "PLQfXbnU9Duas",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_faixa_006.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
-   "buffer_due": "2026-12-09 20:30",
-   "atrasado": true
+   "buffer_due": null,
+   "atrasado": true,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16196,
+   "yt_publica": "2026-12-19 16:00"
   },
   {
    "vid": "rv_sabia_008",
@@ -145,11 +157,14 @@
    ],
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_sabia_008.mp4",
-   "buffer_post": "6b18d4156c8b830c75f819ba",
-   "status": "agendado_buffer",
+   "buffer_post": null,
+   "status": "agendado_sc_youtube",
    "categoria": "27",
-   "buffer_due": "2026-12-10 11:00",
-   "atrasado": true
+   "buffer_due": null,
+   "atrasado": true,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16197,
+   "yt_publica": "2026-12-20 16:00"
   },
   {
    "vid": "rv_quebrada_009",
@@ -170,7 +185,8 @@
    "buffer_post": "6b18d4169deff8d778e59a49",
    "status": "agendado_buffer",
    "categoria": "27",
-   "buffer_due": "2026-12-10 13:00"
+   "buffer_due": "2026-12-10 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_bronx_005",
@@ -191,7 +207,8 @@
    "buffer_post": "6b18d41694ff6218563b7f16",
    "status": "agendado_buffer",
    "categoria": "27",
-   "buffer_due": "2026-12-10 15:00"
+   "buffer_due": "2026-12-10 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_gta_003",
@@ -211,9 +228,12 @@
    "playlist": null,
    "video_url": null,
    "buffer_post": null,
-   "status": "fica_no_sc_youtube",
+   "status": "agendado_sc_youtube",
    "categoria": "20",
-   "buffer_due": "2026-12-10 16:00"
+   "buffer_due": null,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16174,
+   "yt_publica": "2026-12-10 16:00"
   },
   {
    "vid": "rv_mulheres_010",
@@ -231,10 +251,11 @@
    ],
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_mulheres_010.mp4",
-   "buffer_post": null,
-   "status": "fica_no_sc_youtube",
+   "buffer_post": "6b18d5d894ff6218563c7849",
+   "status": "agendado_buffer",
    "categoria": "27",
-   "buffer_due": "2026-12-10 18:00"
+   "buffer_due": "2026-12-10 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_quebrada_008",
@@ -253,10 +274,13 @@
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_008.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
-   "buffer_due": "2026-12-10 20:30",
-   "atrasado": true
+   "buffer_due": null,
+   "atrasado": true,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16198,
+   "yt_publica": "2026-12-21 16:00"
   },
   {
    "vid": "rv_mulheres_008",
@@ -274,10 +298,13 @@
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_mulheres_008.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
-   "buffer_due": "2026-12-11 11:00",
-   "atrasado": true
+   "buffer_due": null,
+   "atrasado": true,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16199,
+   "yt_publica": "2026-12-22 16:00"
   },
   {
    "vid": "rv_raiz_010",
@@ -295,10 +322,11 @@
    ],
    "playlist": "PLdJnd0BfBJvw",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_raiz_010.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b18d7bf94ff6218563d4ad4",
+   "status": "agendado_buffer",
    "categoria": "27",
-   "buffer_due": "2026-12-11 13:00"
+   "buffer_due": "2026-12-11 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_sabia_010",
@@ -316,10 +344,11 @@
    ],
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_sabia_010.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b18d7bf94ff6218563d4b1a",
+   "status": "agendado_buffer",
    "categoria": "27",
-   "buffer_due": "2026-12-11 15:00"
+   "buffer_due": "2026-12-11 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_gta_004",
@@ -339,9 +368,12 @@
    "playlist": null,
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "20",
-   "buffer_due": "2026-12-11 16:00"
+   "buffer_due": null,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16175,
+   "yt_publica": "2026-12-11 16:00"
   },
   {
    "vid": "rv_bronx_006",
@@ -359,10 +391,11 @@
    ],
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_006.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b18d7bf6c8b830c75fa18bb",
+   "status": "agendado_buffer",
    "categoria": "27",
-   "buffer_due": "2026-12-11 18:00"
+   "buffer_due": "2026-12-11 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_raiz_009",
@@ -381,10 +414,13 @@
    "playlist": "PLdJnd0BfBJvw",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_raiz_009.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
-   "buffer_due": "2026-12-11 20:30",
-   "atrasado": true
+   "buffer_due": null,
+   "atrasado": true,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16200,
+   "yt_publica": "2026-12-23 16:00"
   },
   {
    "vid": "rv_sabia_009",
@@ -403,10 +439,13 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_sabia_009.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
-   "buffer_due": "2026-12-12 11:00",
-   "atrasado": true
+   "buffer_due": null,
+   "atrasado": true,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16204,
+   "yt_publica": "2026-12-27 16:00"
   },
   {
    "vid": "rv_quebrada_010",
@@ -424,10 +463,11 @@
    ],
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_010.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b18d7c0ee4647a4ea58814c",
+   "status": "agendado_buffer",
    "categoria": "27",
-   "buffer_due": "2026-12-12 13:00"
+   "buffer_due": "2026-12-12 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_bronx_007",
@@ -448,7 +488,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-12 15:00"
+   "buffer_due": "2026-12-12 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_gta_005",
@@ -468,9 +509,12 @@
    "playlist": null,
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "20",
-   "buffer_due": "2026-12-12 16:00"
+   "buffer_due": null,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16176,
+   "yt_publica": "2026-12-12 16:00"
   },
   {
    "vid": "rv_faixa_010",
@@ -491,7 +535,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-12 18:00"
+   "buffer_due": "2026-12-12 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_gta_001",
@@ -510,10 +555,13 @@
    "playlist": null,
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "20",
-   "buffer_due": "2026-12-12 20:30",
-   "atrasado": true
+   "buffer_due": null,
+   "atrasado": true,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16205,
+   "yt_publica": "2026-12-28 16:00"
   },
   {
    "vid": "rv_mulheres_009",
@@ -532,10 +580,13 @@
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_mulheres_009.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
-   "buffer_due": "2026-12-13 11:00",
-   "atrasado": true
+   "buffer_due": null,
+   "atrasado": true,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16206,
+   "yt_publica": "2026-12-29 16:00"
   },
   {
    "vid": "rv_raiz_011",
@@ -556,7 +607,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-13 13:00"
+   "buffer_due": "2026-12-13 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_sabia_011",
@@ -577,7 +629,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-13 15:00"
+   "buffer_due": "2026-12-13 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_gta_006",
@@ -597,9 +650,12 @@
    "playlist": null,
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "20",
-   "buffer_due": "2026-12-13 16:00"
+   "buffer_due": null,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16177,
+   "yt_publica": "2026-12-13 16:00"
   },
   {
    "vid": "rv_bronx_008",
@@ -620,7 +676,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-13 18:00"
+   "buffer_due": "2026-12-13 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_quebrada_011",
@@ -641,7 +698,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-14 13:00"
+   "buffer_due": "2026-12-14 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_bronx_009",
@@ -662,7 +720,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-14 15:00"
+   "buffer_due": "2026-12-14 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_gta_007",
@@ -682,9 +741,12 @@
    "playlist": null,
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "20",
-   "buffer_due": "2026-12-14 16:00"
+   "buffer_due": null,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16178,
+   "yt_publica": "2026-12-14 16:00"
   },
   {
    "vid": "rv_mulheres_011",
@@ -705,7 +767,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-14 18:00"
+   "buffer_due": "2026-12-14 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_raiz_012",
@@ -726,7 +789,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-15 13:00"
+   "buffer_due": "2026-12-15 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_faixa_011",
@@ -746,7 +810,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-15 15:00"
+   "buffer_due": "2026-12-15 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_gta_008",
@@ -766,9 +831,12 @@
    "playlist": null,
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "20",
-   "buffer_due": "2026-12-15 16:00"
+   "buffer_due": null,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16179,
+   "yt_publica": "2026-12-15 16:00"
   },
   {
    "vid": "rv_bronx_010",
@@ -789,7 +857,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-15 18:00"
+   "buffer_due": "2026-12-15 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_quebrada_012",
@@ -810,7 +879,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-16 13:00"
+   "buffer_due": "2026-12-16 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_bronx_011",
@@ -831,7 +901,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-16 15:00"
+   "buffer_due": "2026-12-16 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_gta_009",
@@ -851,9 +922,12 @@
    "playlist": null,
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "20",
-   "buffer_due": "2026-12-16 16:00"
+   "buffer_due": null,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16180,
+   "yt_publica": "2026-12-16 16:00"
   },
   {
    "vid": "rv_mulheres_012",
@@ -874,7 +948,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-16 18:00"
+   "buffer_due": "2026-12-16 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_sabia_012",
@@ -895,7 +970,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-17 13:00"
+   "buffer_due": "2026-12-17 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_faixa_012",
@@ -916,7 +992,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-17 15:00"
+   "buffer_due": "2026-12-17 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_gta_010",
@@ -936,9 +1013,12 @@
    "playlist": null,
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "20",
-   "buffer_due": "2026-12-17 16:00"
+   "buffer_due": null,
+   "canal_yt": "sc",
+   "sc_youtube_post": 16181,
+   "yt_publica": "2026-12-17 16:00"
   },
   {
    "vid": "rv_bronx_012",
@@ -959,7 +1039,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-17 18:00"
+   "buffer_due": "2026-12-17 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_quebrada_013",
@@ -980,7 +1061,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-18 13:00"
+   "buffer_due": "2026-12-18 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_mulheres_013",
@@ -1001,7 +1083,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-18 15:00"
+   "buffer_due": "2026-12-18 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_raiz_013",
@@ -1022,7 +1105,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-18 18:00"
+   "buffer_due": "2026-12-18 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_sabia_013",
@@ -1043,7 +1127,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-19 13:00"
+   "buffer_due": "2026-12-19 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_faixa_013",
@@ -1064,7 +1149,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-19 15:00"
+   "buffer_due": "2026-12-19 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_bronx_013",
@@ -1085,7 +1171,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-19 18:00"
+   "buffer_due": "2026-12-19 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_quebrada_014",
@@ -1106,7 +1193,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-20 13:00"
+   "buffer_due": "2026-12-20 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_mulheres_014",
@@ -1127,7 +1215,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-20 15:00"
+   "buffer_due": "2026-12-20 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_raiz_014",
@@ -1148,7 +1237,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-20 18:00"
+   "buffer_due": "2026-12-20 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_sabia_014",
@@ -1169,7 +1259,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-21 13:00"
+   "buffer_due": "2026-12-21 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_faixa_014",
@@ -1190,7 +1281,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-21 15:00"
+   "buffer_due": "2026-12-21 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_bronx_014",
@@ -1211,7 +1303,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-21 18:00"
+   "buffer_due": "2026-12-21 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_quebrada_015",
@@ -1232,7 +1325,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-22 13:00"
+   "buffer_due": "2026-12-22 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_mulheres_015",
@@ -1253,7 +1347,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-22 15:00"
+   "buffer_due": "2026-12-22 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_raiz_015",
@@ -1274,7 +1369,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-22 18:00"
+   "buffer_due": "2026-12-22 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_sabia_015",
@@ -1295,7 +1391,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-23 13:00"
+   "buffer_due": "2026-12-23 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_faixa_015",
@@ -1316,7 +1413,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-23 15:00"
+   "buffer_due": "2026-12-23 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_bronx_015",
@@ -1337,7 +1435,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-23 18:00"
+   "buffer_due": "2026-12-23 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_raiz_001",
@@ -1355,9 +1454,12 @@
    "playlist": "PLdJnd0BfBJvw",
    "video_url": "https://nasrgabrieldd-bit.github.io/rapvozofi/videos/rv_raiz_001.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
-   "buffer_due": "2026-12-24 11:00"
+   "buffer_due": null,
+   "canal_yt": "sc",
+   "sc_youtube_post": 11578,
+   "yt_publica": "2026-12-24 16:00"
   },
   {
    "vid": "rv_bronx_032",
@@ -1378,7 +1480,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-24 13:00"
+   "buffer_due": "2026-12-24 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_raiz_031",
@@ -1398,7 +1501,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-24 15:00"
+   "buffer_due": "2026-12-24 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_sabia_035",
@@ -1418,7 +1522,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-24 18:00"
+   "buffer_due": "2026-12-24 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_sabia_001",
@@ -1436,9 +1541,12 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://nasrgabrieldd-bit.github.io/rapvozofi/videos/rv_sabia_001.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
-   "buffer_due": "2026-12-25 11:00"
+   "buffer_due": null,
+   "canal_yt": "sc",
+   "sc_youtube_post": 11579,
+   "yt_publica": "2026-12-25 16:00"
   },
   {
    "vid": "rv_mulheres_034",
@@ -1458,7 +1566,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-25 13:00"
+   "buffer_due": "2026-12-25 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_quebrada_035",
@@ -1478,7 +1587,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-25 15:00"
+   "buffer_due": "2026-12-25 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_faixa_035",
@@ -1499,7 +1609,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-25 18:00"
+   "buffer_due": "2026-12-25 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_faixa_001",
@@ -1517,9 +1628,12 @@
    "playlist": "PLQfXbnU9Duas",
    "video_url": "https://nasrgabrieldd-bit.github.io/rapvozofi/videos/rv_faixa_001.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
-   "buffer_due": "2026-12-26 11:00"
+   "buffer_due": null,
+   "canal_yt": "sc",
+   "sc_youtube_post": 11580,
+   "yt_publica": "2026-12-26 16:00"
   },
   {
    "vid": "rv_sabia_036",
@@ -1539,7 +1653,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-26 13:00"
+   "buffer_due": "2026-12-26 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_bronx_031",
@@ -1560,7 +1675,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-26 15:00"
+   "buffer_due": "2026-12-26 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_raiz_035",
@@ -1580,7 +1696,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-26 18:00"
+   "buffer_due": "2026-12-26 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_quebrada_031",
@@ -1599,7 +1716,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-27 13:00"
+   "buffer_due": "2026-12-27 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_mulheres_033",
@@ -1619,7 +1737,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-27 15:00"
+   "buffer_due": "2026-12-27 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_faixa_044",
@@ -1639,7 +1758,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-27 18:00"
+   "buffer_due": "2026-12-27 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_raiz_033",
@@ -1660,7 +1780,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-28 13:00"
+   "buffer_due": "2026-12-28 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_sabia_037",
@@ -1680,7 +1801,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-28 15:00"
+   "buffer_due": "2026-12-28 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_bronx_034",
@@ -1701,7 +1823,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-28 18:00"
+   "buffer_due": "2026-12-28 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_raiz_034",
@@ -1721,7 +1844,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-29 13:00"
+   "buffer_due": "2026-12-29 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_quebrada_036",
@@ -1740,7 +1864,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-29 15:00"
+   "buffer_due": "2026-12-29 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_bronx_035",
@@ -1760,7 +1885,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-29 18:00"
+   "buffer_due": "2026-12-29 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_raiz_037",
@@ -1780,7 +1906,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-30 13:00"
+   "buffer_due": "2026-12-30 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_mulheres_036",
@@ -1800,7 +1927,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-30 15:00"
+   "buffer_due": "2026-12-30 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_bronx_038",
@@ -1820,7 +1948,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-30 18:00"
+   "buffer_due": "2026-12-30 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_raiz_043",
@@ -1840,7 +1969,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-31 13:00"
+   "buffer_due": "2026-12-31 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_mulheres_043",
@@ -1860,7 +1990,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-31 15:00"
+   "buffer_due": "2026-12-31 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_quebrada_042",
@@ -1880,7 +2011,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2026-12-31 18:00"
+   "buffer_due": "2026-12-31 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_sabia_041",
@@ -1900,7 +2032,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-01 13:00"
+   "buffer_due": "2027-01-01 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_quebrada_034",
@@ -1920,7 +2053,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-01 15:00"
+   "buffer_due": "2027-01-01 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_faixa_042",
@@ -1940,7 +2074,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-01 18:00"
+   "buffer_due": "2027-01-01 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_sabia_032",
@@ -1960,7 +2095,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-02 13:00"
+   "buffer_due": "2027-01-02 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_mulheres_044",
@@ -1980,7 +2116,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-02 15:00"
+   "buffer_due": "2027-01-02 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_sabia_043",
@@ -2000,7 +2137,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-02 18:00"
+   "buffer_due": "2027-01-02 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_sabia_033",
@@ -2020,7 +2158,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-03 13:00"
+   "buffer_due": "2027-01-03 13:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_sabia_034",
@@ -2040,7 +2179,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-03 15:00"
+   "buffer_due": "2027-01-03 15:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_tela_001",
@@ -2060,7 +2200,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-04 18:00"
+   "buffer_due": "2027-01-04 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_tela_002",
@@ -2080,7 +2221,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-05 18:00"
+   "buffer_due": "2027-01-05 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_tela_003",
@@ -2100,7 +2242,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-06 18:00"
+   "buffer_due": "2027-01-06 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_tela_004",
@@ -2120,7 +2263,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-07 18:00"
+   "buffer_due": "2027-01-07 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_tela_005",
@@ -2140,7 +2284,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-08 18:00"
+   "buffer_due": "2027-01-08 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_tela_006",
@@ -2160,7 +2305,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-09 18:00"
+   "buffer_due": "2027-01-09 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_tela_008",
@@ -2180,7 +2326,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-10 18:00"
+   "buffer_due": "2027-01-10 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_tela_009",
@@ -2200,7 +2347,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-11 18:00"
+   "buffer_due": "2027-01-11 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_tela_010",
@@ -2220,7 +2368,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-12 18:00"
+   "buffer_due": "2027-01-12 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_tela_011",
@@ -2240,7 +2389,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-13 18:00"
+   "buffer_due": "2027-01-13 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_tela_012",
@@ -2260,7 +2410,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-14 18:00"
+   "buffer_due": "2027-01-14 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_tela_013",
@@ -2280,7 +2431,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-15 18:00"
+   "buffer_due": "2027-01-15 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_tela_014",
@@ -2300,7 +2452,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-16 18:00"
+   "buffer_due": "2027-01-16 18:00",
+   "canal_yt": "buffer"
   },
   {
    "vid": "rv_tela_015",
@@ -2320,7 +2473,8 @@
    "buffer_post": null,
    "status": "pendente",
    "categoria": "27",
-   "buffer_due": "2027-01-17 18:00"
+   "buffer_due": "2027-01-17 18:00",
+   "canal_yt": "buffer"
   }
  ]
 }
