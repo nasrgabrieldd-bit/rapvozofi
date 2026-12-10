@@ -42,7 +42,7 @@
    "playlist": "PLQfXbnU9Duas",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_faixa_009.mp4",
    "buffer_post": "6b18d41494ff6218563b7d24",
-   "status": "agendado_buffer",
+   "status": "publico_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-09 13:00",
    "canal_yt": "buffer"
@@ -64,7 +64,7 @@
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_006.mp4",
    "buffer_post": "6b18d4146c8b830c75f81943",
-   "status": "agendado_buffer",
+   "status": "publico_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-09 15:00",
    "canal_yt": "buffer"
@@ -87,7 +87,7 @@
    "playlist": "PLb1bsoASn9ZA",
    "video_url": null,
    "buffer_post": null,
-   "status": "publicado_privado_ate_16h",
+   "status": "publico",
    "categoria": "20",
    "buffer_due": null,
    "canal_yt": "sc",
@@ -113,7 +113,7 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_004.mp4",
    "buffer_post": "6b18d5d86c8b830c75f929a2",
-   "status": "agendado_buffer",
+   "status": "publico_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-09 18:00",
    "canal_yt": "buffer"
@@ -230,12 +230,13 @@
    "playlist": "PLb1bsoASn9ZA",
    "video_url": null,
    "buffer_post": null,
-   "status": "agendado_sc_youtube",
+   "status": "publicado_privado_ate_16h",
    "categoria": "20",
    "buffer_due": null,
    "canal_yt": "sc",
    "sc_youtube_post": 16174,
-   "yt_publica": "2026-12-10 16:00"
+   "yt_publica": "2026-12-10 16:00",
+   "video_id": "mvktycKN_8o"
   },
   {
    "vid": "rv_mulheres_010",
@@ -487,8 +488,8 @@
    ],
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_007.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b1a660465cd15da0351874a",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-12 15:00",
    "canal_yt": "buffer"
@@ -534,8 +535,8 @@
    ],
    "playlist": "PLQfXbnU9Duas",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_faixa_010.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b1a660465cd15da0351874c",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-12 18:00",
    "canal_yt": "buffer"
@@ -606,8 +607,8 @@
    ],
    "playlist": "PLdJnd0BfBJvw",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_raiz_011.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b1a6604ededef7c06ecb5a9",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-13 13:00",
    "canal_yt": "buffer"
