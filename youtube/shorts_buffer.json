@@ -1,5 +1,5 @@
 {
- "regras": "YouTube Shorts: 3 por dia pelo Buffer (13h, 15h, 18h; limite do Buffer = 3 posts de YouTube por dia e 10 na fila). O 4º Short do dia vai pelo Schedule & Chill (conta 478), subindo às 05:10 como privado e ficando público às 16h (campo canal_yt='sc'). Quando um item com canal_yt='buffer' entra no Buffer, tirar o YouTube do post S&C correspondente (update_post account_ids=[477]). TikTok nunca muda.",
+ "regras": "Limite real: o canal do YouTube aceita ~5 envios em 24h corridas (somando S&C, Buffer e Studio; erro 'daily posting limit'). Por dia: S&C 05:06 longo, 05:08 longo, 05:10 Short (privado, público 16h); Buffer 13h e 18h (2 Shorts). Total 5 = 3 Shorts + 2 longos. Itens das 15h ficam com status 'sem_vaga' e voltam quando o limite subir. TikTok nunca muda.",
  "fila": [
   {
    "vid": "rv_mulheres_006",
@@ -42,7 +42,7 @@
    "playlist": "PLQfXbnU9Duas",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_faixa_009.mp4",
    "buffer_post": "6b18d41494ff6218563b7d24",
-   "status": "publico_buffer",
+   "status": "publicado_ou_conferir",
    "categoria": "27",
    "buffer_due": "2026-12-09 13:00",
    "canal_yt": "buffer"
@@ -64,7 +64,7 @@
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_006.mp4",
    "buffer_post": "6b18d4146c8b830c75f81943",
-   "status": "publico_buffer",
+   "status": "publicado_ou_conferir",
    "categoria": "27",
    "buffer_due": "2026-12-09 15:00",
    "canal_yt": "buffer"
@@ -113,7 +113,7 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_004.mp4",
    "buffer_post": "6b18d5d86c8b830c75f929a2",
-   "status": "publico_buffer",
+   "status": "publicado_ou_conferir",
    "categoria": "27",
    "buffer_due": "2026-12-09 18:00",
    "canal_yt": "buffer"
@@ -185,7 +185,7 @@
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_009.mp4",
    "buffer_post": "6b18d4169deff8d778e59a49",
-   "status": "agendado_buffer",
+   "status": "publicado_ou_conferir",
    "categoria": "27",
    "buffer_due": "2026-12-10 13:00",
    "canal_yt": "buffer"
@@ -207,7 +207,7 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_005.mp4",
    "buffer_post": "6b18d41694ff6218563b7f16",
-   "status": "agendado_buffer",
+   "status": "publicado_ou_conferir",
    "categoria": "27",
    "buffer_due": "2026-12-10 15:00",
    "canal_yt": "buffer"
@@ -255,7 +255,7 @@
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_mulheres_010.mp4",
    "buffer_post": "6b18d5d894ff6218563c7849",
-   "status": "agendado_buffer",
+   "status": "publicado_ou_conferir",
    "categoria": "27",
    "buffer_due": "2026-12-10 18:00",
    "canal_yt": "buffer"
@@ -326,7 +326,7 @@
    "playlist": "PLdJnd0BfBJvw",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_raiz_010.mp4",
    "buffer_post": "6b18d7bf94ff6218563d4ad4",
-   "status": "agendado_buffer",
+   "status": "publicado_ou_conferir",
    "categoria": "27",
    "buffer_due": "2026-12-11 13:00",
    "canal_yt": "buffer"
@@ -348,7 +348,7 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_sabia_010.mp4",
    "buffer_post": "6b18d7bf94ff6218563d4b1a",
-   "status": "agendado_buffer",
+   "status": "publicado_ou_conferir",
    "categoria": "27",
    "buffer_due": "2026-12-11 15:00",
    "canal_yt": "buffer"
@@ -395,7 +395,7 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_006.mp4",
    "buffer_post": "6b18d7bf6c8b830c75fa18bb",
-   "status": "agendado_buffer",
+   "status": "publicado_ou_conferir",
    "categoria": "27",
    "buffer_due": "2026-12-11 18:00",
    "canal_yt": "buffer"
@@ -467,7 +467,7 @@
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_010.mp4",
    "buffer_post": "6b18d7c0ee4647a4ea58814c",
-   "status": "agendado_buffer",
+   "status": "publicado_ou_conferir",
    "categoria": "27",
    "buffer_due": "2026-12-12 13:00",
    "canal_yt": "buffer"
@@ -677,10 +677,11 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_008.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-13 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga."
   },
   {
    "vid": "rv_quebrada_011",
@@ -699,10 +700,11 @@
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_011.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-14 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga."
   },
   {
    "vid": "rv_bronx_009",
@@ -721,10 +723,12 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_009.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-14 15:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 11548,
+   "yt_publica": "2026-12-15 13:00"
   },
   {
    "vid": "rv_gta_007",
@@ -768,10 +772,11 @@
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_mulheres_011.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-14 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga."
   },
   {
    "vid": "rv_raiz_012",
@@ -790,10 +795,11 @@
    "playlist": "PLdJnd0BfBJvw",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_raiz_012.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-15 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga."
   },
   {
    "vid": "rv_faixa_011",
@@ -811,10 +817,11 @@
    "playlist": "PLQfXbnU9Duas",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_faixa_011.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-15 15:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga."
   },
   {
    "vid": "rv_gta_008",
@@ -857,8 +864,8 @@
    ],
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_010.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b2056e78e94aac05a3a5032",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-15 18:00",
    "canal_yt": "buffer"
@@ -879,8 +886,8 @@
    ],
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_012.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b2056e7716257528b9ec674",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-16 13:00",
    "canal_yt": "buffer"
@@ -902,10 +909,11 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_011.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-16 15:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga."
   },
   {
    "vid": "rv_gta_009",
@@ -948,8 +956,8 @@
    ],
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_mulheres_012.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b2056e857d19cfb1656a656",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-16 18:00",
    "canal_yt": "buffer"
@@ -970,8 +978,8 @@
    ],
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_sabia_012.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b2056e88e94aac05a3a5033",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-17 13:00",
    "canal_yt": "buffer"
@@ -993,10 +1001,11 @@
    "playlist": "PLQfXbnU9Duas",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_faixa_012.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-17 15:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga."
   },
   {
    "vid": "rv_gta_010",
@@ -1039,8 +1048,8 @@
    ],
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_012.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b2056e8716257528b9ec675",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-17 18:00",
    "canal_yt": "buffer"
@@ -1061,8 +1070,8 @@
    ],
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_013.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b2056e957d19cfb1656a6e3",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-18 13:00",
    "canal_yt": "buffer"
@@ -1084,10 +1093,11 @@
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_mulheres_013.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-18 15:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga."
   },
   {
    "vid": "rv_raiz_013",
@@ -1105,8 +1115,8 @@
    ],
    "playlist": "PLdJnd0BfBJvw",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_raiz_013.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b2056e995f1294aacd99cc8",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-18 18:00",
    "canal_yt": "buffer"
@@ -1127,8 +1137,8 @@
    ],
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_sabia_013.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b2056ea57d19cfb1656a6e5",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-19 13:00",
    "canal_yt": "buffer"
@@ -1150,10 +1160,11 @@
    "playlist": "PLQfXbnU9Duas",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_faixa_013.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-19 15:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga."
   },
   {
    "vid": "rv_bronx_013",
@@ -1171,8 +1182,8 @@
    ],
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_013.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b2056ea8e94aac05a3a5037",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-19 18:00",
    "canal_yt": "buffer"

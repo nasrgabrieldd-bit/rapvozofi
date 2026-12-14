@@ -6,12 +6,13 @@ Meta do Gabriel: **todo dia, pelo menos 4 Shorts e 2 vídeos longos públicos no
 
 | O quê | Ferramenta | Horário de envio | Fica público |
 |---|---|---|---|
-| Short 1, 2 e 3 do dia | Buffer (canal "Rap Voz" 6b18d21d5ead0a865d663830, org 6b18d20a47ed1e7692870f32) | 13h, 15h, 18h (público na hora) | 13h, 15h, 18h |
+| Short 1 e 2 do dia | Buffer (canal "Rap Voz" 6b18d21d5ead0a865d663830, org 6b18d20a47ed1e7692870f32) | 13h e 18h (público na hora) | 13h e 18h |
 | Longo A | S&C conta 478 | 05:06 (privado) | 13h (ou 15h se for especial) |
 | Longo B | S&C conta 478 | 05:08 (privado) | 17h |
-| Short 4 do dia | S&C conta 478 | 05:10 (privado) | 16h |
+| Short 3 do dia | S&C conta 478 | 05:10 (privado) | 16h |
 
 Limites que motivaram isso:
+- **O próprio canal do YouTube aceita só ~5 envios em 24 horas corridas** (somando S&C, Buffer e Studio). Acima disso o Buffer dá erro "The daily posting limit for this channel has been reached" e o post se perde. Por isso o plano é 5 por dia: 2 longos + 3 Shorts. Os Shorts das 15h ficam com status "sem_vaga" no json. Quando o Gabriel liberar os recursos avançados no YouTube Studio (limite maior), voltar para 3 Shorts no Buffer (13h, 15h, 18h).
 - S&C: a cota de envio do YouTube é dividida entre todos os usuários e renova ~05:05 de Brasília. Na prática o canal consegue **~3 envios por dia, logo depois de 05:05**. Envio marcado para depois disso é empurrado para 05:05 do dia seguinte e, após 3 dias, falha.
 - Buffer (grátis): **no máximo 3 posts de YouTube por dia** e **10 posts na fila** ao todo. Não põe playlist nem miniatura.
 
@@ -25,8 +26,8 @@ Arquivos:
    - Tente o plano B pelo Composio (conta `youtube_awest-staver`, a única do canal Rap Voz): `YOUTUBE_UPLOAD_VIDEO` como privado, com o mesmo título, descrição, tags e categoria; depois defina `publishAt` para o horário previsto (status privado). URL do vídeo: Shorts em `https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/<vid>.mp4` quando existir; senão procure o arquivo na biblioteca do S&C (`browse_media`) e use o link files.schedulenchill.com.
    - Só se o Composio confirmar o envio: apague o post do S&C (`delete_post`, é reversível) para ele não subir de novo amanhã, e anote o videoId no json.
    - Se o Composio também falhar (cota), avise o Gabriel na hora (notificação) dizendo qual vídeo e o horário em que deveria ficar público, para ele subir pelo YouTube Studio.
-2. **Conferir ontem.** Conte o que ficou público ontem: posts do Buffer com status `sent` (list_posts com dueAt de ontem) + posts S&C conta 478 publicados. Meta: 4 Shorts e 2 longos. Registre em `youtube/conferencia.md` (uma linha por dia).
-3. **Reabastecer o Buffer.** Veja quantos posts estão agendados (list_posts status scheduled). Enquanto houver menos de 10, pegue o próximo item da fila com `canal_yt` "buffer" e status "pendente" (ordem de `buffer_due`, só horários no futuro e no máximo 3 por dia no Buffer):
+2. **Conferir ontem.** Conte o que ficou público ontem: posts do Buffer com status `sent` (list_posts com dueAt de ontem) + posts S&C conta 478 publicados. Meta atual: 3 Shorts e 2 longos (limite do canal). Registre em `youtube/conferencia.md` (uma linha por dia).
+3. **Reabastecer o Buffer.** Veja quantos posts estão agendados (list_posts status scheduled). Enquanto houver menos de 10, pegue o próximo item da fila com `canal_yt` "buffer" e status "pendente" (ordem de `buffer_due`, só horários no futuro e no máximo 2 por dia no Buffer, às 13h e 18h; o item das 15h vira "sem_vaga" e tem o YouTube tirado do S&C):
    - `upload_asset` com o `video_url` (ou link da biblioteca do S&C) e `create_post` (customScheduled, dueAt com -03:00, metadata.youtube {type short, title, categoryId do item, privacy public, madeForKids false, isAiGenerated true}; texto = description do item, # normal, nunca %23).
    - Depois de criado, tire o YouTube do post S&C correspondente: `update_post(post_id=sc_post, account_ids=[477])`. Confira que a resposta mostra só TikTok.
    - Grave `buffer_post` e status "agendado_buffer".
