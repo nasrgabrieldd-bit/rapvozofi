@@ -9,9 +9,10 @@
    "fica_publico": "2026-12-02 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_002_mini.jpg",
    "video_id": "8tWGLEG88fU",
-   "miniatura": "ok",
+   "miniatura": "pendente",
    "playlist": "PLQfXbnU9Duas",
-   "playlist_status": "ok (via API)"
+   "playlist_status": "ok (via API)",
+   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
   },
   {
    "id": "yt_008",
@@ -31,9 +32,10 @@
    "fica_publico": "2026-12-03 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_028_mini.jpg",
    "video_id": "fdkqC_3aoIs",
-   "miniatura": "ok",
+   "miniatura": "pendente",
    "playlist": "PLa3iAKvu1DVc",
-   "playlist_status": "no agendamento"
+   "playlist_status": "no agendamento",
+   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
   },
   {
    "id": "yt_021",
@@ -42,9 +44,10 @@
    "fica_publico": "2026-12-04 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_021_mini.jpg",
    "video_id": "0Y3pdsyQwMQ",
-   "miniatura": "ok",
+   "miniatura": "pendente",
    "playlist": "PLJJh6Sh3cW2g",
-   "playlist_status": "no agendamento"
+   "playlist_status": "no agendamento",
+   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
   },
   {
    "id": "yt_003",
@@ -53,9 +56,10 @@
    "fica_publico": "2026-12-05 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_003_mini.jpg",
    "video_id": "6kKEhW2oDkg",
-   "miniatura": "ok",
+   "miniatura": "pendente",
    "playlist": "PLdJnd0BfBJvw",
-   "playlist_status": "no agendamento"
+   "playlist_status": "no agendamento",
+   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
   },
   {
    "id": "yt_001",
@@ -64,9 +68,10 @@
    "fica_publico": "2026-12-06 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_001_mini.jpg",
    "video_id": "zT67jQC7Vn0",
-   "miniatura": "ok",
+   "miniatura": "pendente",
    "playlist": "PLdJnd0BfBJvw",
-   "playlist_status": "no agendamento"
+   "playlist_status": "no agendamento",
+   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
   },
   {
    "id": "yt_010",
@@ -75,9 +80,10 @@
    "fica_publico": "2026-12-07 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_010_mini.jpg",
    "video_id": "juMBATzL5nM",
-   "miniatura": "ok",
+   "miniatura": "pendente",
    "playlist": "PLQfXbnU9Duas",
-   "playlist_status": "no agendamento"
+   "playlist_status": "no agendamento",
+   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
   },
   {
    "id": "esp_01",
@@ -98,9 +104,10 @@
    "fica_publico": "2026-12-08 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_029_mini.jpg",
    "video_id": "oE-YtSdTyGY",
-   "miniatura": "ok",
+   "miniatura": "pendente",
    "playlist": "PLa3iAKvu1DVc",
-   "playlist_status": "no agendamento"
+   "playlist_status": "no agendamento",
+   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
   },
   {
    "id": "yt_022",
@@ -110,11 +117,11 @@
    "fica_publico": "2026-12-09 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_022_mini.jpg",
    "video_id": "UOdlzGJpfvA",
-   "miniatura": "ok",
+   "miniatura": "pendente",
    "playlist": "PLJJh6Sh3cW2g",
    "playlist_status": "via S&C",
    "estrategia": "A_controle",
-   "obs": "Cota diária do YouTube no S&C esgotada em 08/12; sobe 09/12 05:05.",
+   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git.",
    "envio_confirmado": "2026-12-09 05:05 (S&C, privado até fica_publico)"
   },
   {
@@ -246,11 +253,12 @@
    "fica_publico": "2026-12-09 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_004_mini.jpg",
    "video_id": "V-xRAa3DPas",
-   "miniatura": "ok",
+   "miniatura": "pendente",
    "playlist": "PLdJnd0BfBJvw",
    "playlist_status": "via S&C",
    "estrategia": "C_sem_introducao",
-   "envio_confirmado": "2026-12-09 05:05 (S&C, privado até fica_publico)"
+   "envio_confirmado": "2026-12-09 05:05 (S&C, privado até fica_publico)",
+   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
   },
   {
    "id": "yt_012",
