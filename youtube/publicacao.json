@@ -86,10 +86,10 @@
    "fica_publico": "2026-12-10 15:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/esp_01_mini.jpg",
    "video_id": "uHxEsLrdiBk",
-   "miniatura": "pendente",
+   "miniatura": "erro",
    "playlist": "PLbPqNaS3KoQA",
    "playlist_status": "no agendamento",
-   "obs": "Adiado: cota diária de uploads do S&C no YouTube atrasou a subida de 07/12; descrição sem Wikipedia."
+   "obs": "Adiado: cota diária de uploads do S&C no YouTube atrasou a subida de 07/12; descrição sem Wikipedia. | 14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
   },
   {
    "id": "yt_029",
@@ -125,10 +125,11 @@
    "fica_publico": "2026-12-10 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_035_mini.jpg",
    "video_id": "PPdoRJptKoo",
-   "miniatura": "pendente",
+   "miniatura": "erro",
    "playlist": "PLPN5BTWQvM1Q",
    "playlist_status": "via S&C",
-   "estrategia": "B_pergunta_aberta"
+   "estrategia": "B_pergunta_aberta",
+   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
   },
   {
    "id": "yt_023",
@@ -137,11 +138,12 @@
    "sobe_privado": "2026-12-11 05:08",
    "fica_publico": "2026-12-11 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_023_mini.jpg",
-   "video_id": null,
-   "miniatura": "pendente",
+   "video_id": "u2egzmRqIDM",
+   "miniatura": "erro",
    "playlist": "PLJJh6Sh3cW2g",
    "playlist_status": "via S&C",
-   "estrategia": "C_sem_introducao"
+   "estrategia": "C_sem_introducao",
+   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
   },
   {
    "id": "yt_016",
@@ -150,11 +152,12 @@
    "sobe_privado": "2026-12-13 05:06",
    "fica_publico": "2026-12-13 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_016_mini.jpg",
-   "video_id": null,
-   "miniatura": "pendente",
+   "video_id": "7H9jAafc_H0",
+   "miniatura": "erro",
    "playlist": "PLIzh5l6wFV-0",
    "playlist_status": "via S&C",
-   "estrategia": "D_contagem"
+   "estrategia": "D_contagem",
+   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
   },
   {
    "id": "yt_009",
@@ -163,11 +166,12 @@
    "sobe_privado": "2026-12-14 05:08",
    "fica_publico": "2026-12-14 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_009_mini.jpg",
-   "video_id": null,
-   "miniatura": "pendente",
+   "video_id": "Nt3qXpf1CwA",
+   "miniatura": "erro",
    "playlist": "PLQfXbnU9Duas",
    "playlist_status": "via S&C",
-   "estrategia": "A_controle"
+   "estrategia": "A_controle",
+   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
   },
   {
    "id": "yt_011",
@@ -255,11 +259,12 @@
    "sobe_privado": "2026-12-11 05:06",
    "fica_publico": "2026-12-11 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_012_mini.jpg",
-   "video_id": null,
-   "miniatura": "pendente",
+   "video_id": "rRbwEF7t1zY",
+   "miniatura": "erro",
    "playlist": "PLQfXbnU9Duas",
    "playlist_status": "via S&C",
-   "estrategia": "D_contagem"
+   "estrategia": "D_contagem",
+   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
   },
   {
    "id": "yt_031",
@@ -268,11 +273,12 @@
    "sobe_privado": "2026-12-12 05:08",
    "fica_publico": "2026-12-12 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_031_mini.jpg",
-   "video_id": null,
-   "miniatura": "pendente",
+   "video_id": "vaGOpPH_BJc",
+   "miniatura": "erro",
    "playlist": "PLa3iAKvu1DVc",
    "playlist_status": "via S&C",
-   "estrategia": "A_controle"
+   "estrategia": "A_controle",
+   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
   },
   {
    "id": "yt_037",
@@ -281,11 +287,12 @@
    "sobe_privado": "2026-12-13 05:08",
    "fica_publico": "2026-12-13 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_037_mini.jpg",
-   "video_id": null,
-   "miniatura": "pendente",
+   "video_id": "5weH3WSdiOk",
+   "miniatura": "erro",
    "playlist": "PLPN5BTWQvM1Q",
    "playlist_status": "via S&C",
-   "estrategia": "B_pergunta_aberta"
+   "estrategia": "B_pergunta_aberta",
+   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
   },
   {
    "id": "yt_025",
@@ -514,7 +521,9 @@
    "sobe_privado": "2026-12-12 05:06",
    "fica_publico": "2026-12-12 15:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/esp_02_mini.jpg",
-   "miniatura": "pendente"
+   "miniatura": "erro",
+   "video_id": "VmSKVQhwCRg",
+   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
   },
   {
    "id": "esp_03",
@@ -522,7 +531,9 @@
    "sobe_privado": "2026-12-14 05:06",
    "fica_publico": "2026-12-14 15:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/esp_03_mini.jpg",
-   "miniatura": "pendente"
+   "miniatura": "erro",
+   "video_id": "KL6Lyf5n-XM",
+   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
   },
   {
    "id": "esp_04",
