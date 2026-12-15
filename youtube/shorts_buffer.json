@@ -630,10 +630,12 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_sabia_011.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "publico",
    "categoria": "27",
    "buffer_due": "2026-12-13 15:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "video_id": "Qa8NTXJAMOc",
+   "obs": "Saiu pelo S&C em 14/12 às 05:16, público na hora."
   },
   {
    "vid": "rv_gta_006",
@@ -723,12 +725,13 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_009.mp4",
    "buffer_post": null,
-   "status": "agendado_sc_youtube",
+   "status": "falhou_conferir",
    "categoria": "27",
    "buffer_due": "2026-12-14 15:00",
    "canal_yt": "sc",
    "sc_youtube_post": 11548,
-   "yt_publica": "2026-12-15 13:00"
+   "yt_publica": "2026-12-15 13:00",
+   "obs": "15/12: travou pendente no S&C (05:11). Enviado pelo Composio às 05:46 (vfHn-IQy5yc, privado, publicação 13h), mas o vídeo foi apagado do canal em menos de 1 minuto, causa desconhecida. YouTube já tirado do post S&C 11548. Não reenviar sem o Gabriel confirmar."
   },
   {
    "vid": "rv_gta_007",
@@ -748,12 +751,13 @@
    "playlist": "PLb1bsoASn9ZA",
    "video_url": null,
    "buffer_post": null,
-   "status": "agendado_sc_youtube",
+   "status": "publico",
    "categoria": "20",
    "buffer_due": null,
    "canal_yt": "sc",
    "sc_youtube_post": 16178,
-   "yt_publica": "2026-12-14 16:00"
+   "yt_publica": "2026-12-14 16:00",
+   "video_id": "cPlo5ELFWPQ"
   },
   {
    "vid": "rv_mulheres_011",
@@ -841,12 +845,13 @@
    "playlist": "PLb1bsoASn9ZA",
    "video_url": null,
    "buffer_post": null,
-   "status": "agendado_sc_youtube",
+   "status": "publicado_privado_ate_16h",
    "categoria": "20",
    "buffer_due": null,
    "canal_yt": "sc",
    "sc_youtube_post": 16179,
-   "yt_publica": "2026-12-15 16:00"
+   "yt_publica": "2026-12-15 16:00",
+   "video_id": "hSrGyca5_bE"
   },
   {
    "vid": "rv_bronx_010",
@@ -1204,8 +1209,8 @@
    ],
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_014.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b20fe3f9500d71027406776",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-20 13:00",
    "canal_yt": "buffer"
