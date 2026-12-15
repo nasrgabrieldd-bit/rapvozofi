@@ -9,10 +9,10 @@
    "fica_publico": "2026-12-02 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_002_mini.jpg",
    "video_id": "8tWGLEG88fU",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLQfXbnU9Duas",
    "playlist_status": "ok (via API)",
-   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_008",
@@ -32,10 +32,10 @@
    "fica_publico": "2026-12-03 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_028_mini.jpg",
    "video_id": "fdkqC_3aoIs",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLa3iAKvu1DVc",
    "playlist_status": "no agendamento",
-   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_021",
@@ -44,10 +44,10 @@
    "fica_publico": "2026-12-04 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_021_mini.jpg",
    "video_id": "0Y3pdsyQwMQ",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLJJh6Sh3cW2g",
    "playlist_status": "no agendamento",
-   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_003",
@@ -56,10 +56,10 @@
    "fica_publico": "2026-12-05 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_003_mini.jpg",
    "video_id": "6kKEhW2oDkg",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLdJnd0BfBJvw",
    "playlist_status": "no agendamento",
-   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_001",
@@ -68,10 +68,10 @@
    "fica_publico": "2026-12-06 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_001_mini.jpg",
    "video_id": "zT67jQC7Vn0",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLdJnd0BfBJvw",
    "playlist_status": "no agendamento",
-   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_010",
@@ -80,10 +80,10 @@
    "fica_publico": "2026-12-07 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_010_mini.jpg",
    "video_id": "juMBATzL5nM",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLQfXbnU9Duas",
    "playlist_status": "no agendamento",
-   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "esp_01",
@@ -92,10 +92,10 @@
    "fica_publico": "2026-12-10 15:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/esp_01_mini.jpg",
    "video_id": "uHxEsLrdiBk",
-   "miniatura": "erro",
+   "miniatura": "ok",
    "playlist": "PLbPqNaS3KoQA",
    "playlist_status": "no agendamento",
-   "obs": "Adiado: cota diária de uploads do S&C no YouTube atrasou a subida de 07/12; descrição sem Wikipedia. | 14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
+   "obs": "Adiado: cota diária de uploads do S&C no YouTube atrasou a subida de 07/12; descrição sem Wikipedia. | 15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_029",
@@ -104,10 +104,10 @@
    "fica_publico": "2026-12-08 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_029_mini.jpg",
    "video_id": "oE-YtSdTyGY",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLa3iAKvu1DVc",
    "playlist_status": "no agendamento",
-   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_022",
@@ -117,11 +117,11 @@
    "fica_publico": "2026-12-09 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_022_mini.jpg",
    "video_id": "UOdlzGJpfvA",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLJJh6Sh3cW2g",
    "playlist_status": "via S&C",
    "estrategia": "A_controle",
-   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git.",
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado).",
    "envio_confirmado": "2026-12-09 05:05 (S&C, privado até fica_publico)"
   },
   {
@@ -132,11 +132,11 @@
    "fica_publico": "2026-12-10 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_035_mini.jpg",
    "video_id": "PPdoRJptKoo",
-   "miniatura": "erro",
+   "miniatura": "ok",
    "playlist": "PLPN5BTWQvM1Q",
    "playlist_status": "via S&C",
    "estrategia": "B_pergunta_aberta",
-   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_023",
@@ -146,11 +146,11 @@
    "fica_publico": "2026-12-11 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_023_mini.jpg",
    "video_id": "u2egzmRqIDM",
-   "miniatura": "erro",
+   "miniatura": "ok",
    "playlist": "PLJJh6Sh3cW2g",
    "playlist_status": "via S&C",
    "estrategia": "C_sem_introducao",
-   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_016",
@@ -160,11 +160,11 @@
    "fica_publico": "2026-12-13 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_016_mini.jpg",
    "video_id": "7H9jAafc_H0",
-   "miniatura": "erro",
+   "miniatura": "ok",
    "playlist": "PLIzh5l6wFV-0",
    "playlist_status": "via S&C",
    "estrategia": "D_contagem",
-   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_009",
@@ -174,11 +174,11 @@
    "fica_publico": "2026-12-14 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_009_mini.jpg",
    "video_id": "Nt3qXpf1CwA",
-   "miniatura": "erro",
+   "miniatura": "ok",
    "playlist": "PLQfXbnU9Duas",
    "playlist_status": "via S&C",
    "estrategia": "A_controle",
-   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_011",
@@ -188,10 +188,11 @@
    "fica_publico": "2026-12-15 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_011_mini.jpg",
    "video_id": "nOpC6b-_d0s",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLQfXbnU9Duas",
    "playlist_status": "via S&C",
-   "estrategia": "B_pergunta_aberta"
+   "estrategia": "B_pergunta_aberta",
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_030",
@@ -253,12 +254,12 @@
    "fica_publico": "2026-12-09 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_004_mini.jpg",
    "video_id": "V-xRAa3DPas",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLdJnd0BfBJvw",
    "playlist_status": "via S&C",
    "estrategia": "C_sem_introducao",
    "envio_confirmado": "2026-12-09 05:05 (S&C, privado até fica_publico)",
-   "obs": "14/12: trocar pela miniatura v2 (novo modelo). A versão antiga fica no histórico do git."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_012",
@@ -268,11 +269,11 @@
    "fica_publico": "2026-12-11 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_012_mini.jpg",
    "video_id": "rRbwEF7t1zY",
-   "miniatura": "erro",
+   "miniatura": "ok",
    "playlist": "PLQfXbnU9Duas",
    "playlist_status": "via S&C",
    "estrategia": "D_contagem",
-   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_031",
@@ -282,11 +283,11 @@
    "fica_publico": "2026-12-12 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_031_mini.jpg",
    "video_id": "vaGOpPH_BJc",
-   "miniatura": "erro",
+   "miniatura": "ok",
    "playlist": "PLa3iAKvu1DVc",
    "playlist_status": "via S&C",
    "estrategia": "A_controle",
-   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_037",
@@ -296,11 +297,11 @@
    "fica_publico": "2026-12-13 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_037_mini.jpg",
    "video_id": "5weH3WSdiOk",
-   "miniatura": "erro",
+   "miniatura": "ok",
    "playlist": "PLPN5BTWQvM1Q",
    "playlist_status": "via S&C",
    "estrategia": "B_pergunta_aberta",
-   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_025",
@@ -310,10 +311,11 @@
    "fica_publico": "2026-12-15 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_025_mini.jpg",
    "video_id": "OtzrUrSbdwg",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLJJh6Sh3cW2g",
    "playlist_status": "via S&C",
-   "estrategia": "C_sem_introducao"
+   "estrategia": "C_sem_introducao",
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_018",
@@ -529,9 +531,9 @@
    "sobe_privado": "2026-12-12 05:06",
    "fica_publico": "2026-12-12 15:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/esp_02_mini.jpg",
-   "miniatura": "erro",
+   "miniatura": "ok",
    "video_id": "VmSKVQhwCRg",
-   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "esp_03",
@@ -539,9 +541,9 @@
    "sobe_privado": "2026-12-14 05:06",
    "fica_publico": "2026-12-14 15:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/esp_03_mini.jpg",
-   "miniatura": "erro",
+   "miniatura": "ok",
    "video_id": "KL6Lyf5n-XM",
-   "obs": "14/12: YOUTUBE_UPDATE_THUMBNAIL recusado (403, cota diária da API do YouTube esgotada); tentar de novo na próxima rotina."
+   "obs": "15/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "esp_04",
