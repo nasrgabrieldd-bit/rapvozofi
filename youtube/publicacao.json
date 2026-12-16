@@ -325,10 +325,11 @@
    "fica_publico": "2026-12-16 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_018_mini.jpg",
    "video_id": "ckiCx7I9Ir8",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLIzh5l6wFV-0",
    "playlist_status": "via S&C",
-   "estrategia": "D_contagem"
+   "estrategia": "D_contagem",
+   "obs": "16/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_005",
@@ -551,8 +552,9 @@
    "sobe_privado": "2026-12-16 05:06",
    "fica_publico": "2026-12-16 15:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/esp_04_mini.jpg",
-   "miniatura": "pendente",
-   "video_id": "F8A7FkMh-Eg"
+   "miniatura": "ok",
+   "video_id": "F8A7FkMh-Eg",
+   "obs": "16/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "esp_05",
