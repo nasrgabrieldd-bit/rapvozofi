@@ -845,7 +845,7 @@
    "playlist": "PLb1bsoASn9ZA",
    "video_url": null,
    "buffer_post": null,
-   "status": "publicado_privado_ate_16h",
+   "status": "publico",
    "categoria": "20",
    "buffer_due": null,
    "canal_yt": "sc",
@@ -870,10 +870,11 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_010.mp4",
    "buffer_post": "6b2056e78e94aac05a3a5032",
-   "status": "agendado_buffer",
+   "status": "publico",
    "categoria": "27",
    "buffer_due": "2026-12-15 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "video_id": "3ukY2tL6exU"
   },
   {
    "vid": "rv_quebrada_012",
@@ -938,12 +939,13 @@
    "playlist": "PLb1bsoASn9ZA",
    "video_url": null,
    "buffer_post": null,
-   "status": "agendado_sc_youtube",
+   "status": "publicado_privado_ate_16h",
    "categoria": "20",
    "buffer_due": null,
    "canal_yt": "sc",
    "sc_youtube_post": 16180,
-   "yt_publica": "2026-12-16 16:00"
+   "yt_publica": "2026-12-16 16:00",
+   "video_id": "-dE8QHWWYzU"
   },
   {
    "vid": "rv_mulheres_012",
@@ -1232,10 +1234,11 @@
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_mulheres_014.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-20 15:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "16/12: YouTube tirado do S&C (item das 15h, limite do canal); TikTok sai normal. Volta quando houver vaga."
   },
   {
    "vid": "rv_raiz_014",
@@ -1257,7 +1260,8 @@
    "status": "pendente",
    "categoria": "27",
    "buffer_due": "2026-12-20 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "16/12: Buffer recusou (erro: máximo de 1 post de YouTube por dia; 20/12 já tem o das 13h). Vídeo já está no Buffer (asset 6b224fbcec08fab19beda852). YouTube continua no post S&C 11567 (20/12 18h). Aguarda decisão do Gabriel."
   },
   {
    "vid": "rv_sabia_014",
@@ -1275,8 +1279,8 @@
    ],
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_sabia_014.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b224fe61af6095928c432eb",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-21 13:00",
    "canal_yt": "buffer"
