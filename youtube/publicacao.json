@@ -202,11 +202,12 @@
    "fica_publico": "2026-12-17 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_030_mini.jpg",
    "video_id": "J18Se9t2RvU",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLa3iAKvu1DVc",
    "playlist_status": "via S&C",
    "estrategia": "C_sem_introducao",
-   "envio_confirmado": "2026-12-17 05:08 (S&C, privado até fica_publico)"
+   "envio_confirmado": "2026-12-17 05:08 (S&C, privado até fica_publico)",
+   "obs": "17/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_036",
@@ -581,12 +582,13 @@
    "fica_publico": "2026-12-17 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_040_mini.jpg",
    "video_id": "3jFzNwAJBjY",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": null,
    "playlist_status": "sem playlist (categoria 20, como os Shorts de GTA)",
    "estrategia": "H_ponte + B_pergunta_aberta",
    "nota": "Longo de GTA (lote 6), 4:51, só com fatos já checados nos 10 Shorts de GTA. Remarcado a pedido: seg 14/12 19h.",
-   "envio_confirmado": "2026-12-17 05:06 (S&C, privado até fica_publico)"
+   "envio_confirmado": "2026-12-17 05:06 (S&C, privado até fica_publico)",
+   "obs": "17/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "esp_07",
