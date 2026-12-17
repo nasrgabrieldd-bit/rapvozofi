@@ -725,13 +725,13 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_009.mp4",
    "buffer_post": null,
-   "status": "falhou_conferir",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-14 15:00",
    "canal_yt": "sc",
-   "sc_youtube_post": 11548,
-   "yt_publica": "2026-12-15 13:00",
-   "obs": "15/12: travou pendente no S&C (05:11). Enviado pelo Composio às 05:46 (vfHn-IQy5yc, privado, publicação 13h), mas o vídeo foi apagado do canal em menos de 1 minuto, causa desconhecida. YouTube já tirado do post S&C 11548. Não reenviar sem o Gabriel confirmar."
+   "sc_youtube_post": 24901,
+   "yt_publica": "2026-12-30 16:00",
+   "obs": "15/12: envio do S&C ficou com \"Processamento interrompido\" no YouTube Studio (arquivo original está íntegro). Reenvio agendado 30/12 05:10 (post 24901). Gabriel apaga o vídeo quebrado no Studio."
   },
   {
    "vid": "rv_gta_007",
