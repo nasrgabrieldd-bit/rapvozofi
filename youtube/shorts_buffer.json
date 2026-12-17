@@ -893,10 +893,11 @@
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_012.mp4",
    "buffer_post": "6b2056e7716257528b9ec674",
-   "status": "agendado_buffer",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-16 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "16/12 13h: Buffer deu erro \"daily posting limit\" (post 6b2056e7716257528b9ec674, status error). Não saiu no YouTube. Volta quando houver vaga."
   },
   {
    "vid": "rv_bronx_011",
@@ -939,13 +940,14 @@
    "playlist": "PLb1bsoASn9ZA",
    "video_url": null,
    "buffer_post": null,
-   "status": "publicado_privado_ate_16h",
+   "status": "publico",
    "categoria": "20",
    "buffer_due": null,
    "canal_yt": "sc",
    "sc_youtube_post": 16180,
    "yt_publica": "2026-12-16 16:00",
-   "video_id": "-dE8QHWWYzU"
+   "video_id": "-dE8QHWWYzU",
+   "obs": "videoId -dE8QHWWYzU, público em 16/12 16h (conferido na API do YouTube)."
   },
   {
    "vid": "rv_mulheres_012",
@@ -964,10 +966,11 @@
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_mulheres_012.mp4",
    "buffer_post": "6b2056e857d19cfb1656a656",
-   "status": "agendado_buffer",
+   "status": "publico",
    "categoria": "27",
    "buffer_due": "2026-12-16 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "videoId HpGvTLX4OIs, público em 16/12 18h (Buffer sent 18:03)."
   },
   {
    "vid": "rv_sabia_012",
@@ -1032,12 +1035,13 @@
    "playlist": "PLb1bsoASn9ZA",
    "video_url": null,
    "buffer_post": null,
-   "status": "agendado_sc_youtube",
+   "status": "publicado_privado_ate_16h",
    "categoria": "20",
    "buffer_due": null,
    "canal_yt": "sc",
    "sc_youtube_post": 16181,
-   "yt_publica": "2026-12-17 16:00"
+   "yt_publica": "2026-12-17 16:00",
+   "obs": "videoId v68pXt01YPc, enviado 17/12 05:10, publishAt 17/12 16h."
   },
   {
    "vid": "rv_bronx_012",
@@ -1261,7 +1265,7 @@
    "categoria": "27",
    "buffer_due": "2026-12-20 18:00",
    "canal_yt": "buffer",
-   "obs": "16/12: Buffer recusou (erro: máximo de 1 post de YouTube por dia; 20/12 já tem o das 13h). Vídeo já está no Buffer (asset 6b224fbcec08fab19beda852). YouTube continua no post S&C 11567 (20/12 18h). Aguarda decisão do Gabriel."
+   "obs": "16/12: Buffer recusou (erro: máximo de 1 post de YouTube por dia; 20/12 já tem o das 13h). Vídeo já está no Buffer (asset 6b224fbcec08fab19beda852). YouTube continua no post S&C 11567 (20/12 18h). Aguarda decisão do Gabriel. 17/12: nova tentativa, mesma recusa (máximo 1 por dia)."
   },
   {
    "vid": "rv_sabia_014",
@@ -1305,7 +1309,8 @@
    "status": "pendente",
    "categoria": "27",
    "buffer_due": "2026-12-21 15:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "17/12: item das 15h deveria virar sem_vaga, mas a retirada do YouTube do post S&C 11569 foi bloqueada pelo modo automático. O YouTube CONTINUA no post S&C 11569 (21/12 15h). Aguarda o Gabriel."
   },
   {
    "vid": "rv_bronx_014",
@@ -1345,8 +1350,8 @@
    ],
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_015.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b23a0a7965f1ed12f2059ab",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-22 13:00",
    "canal_yt": "buffer"
@@ -1371,7 +1376,8 @@
    "status": "pendente",
    "categoria": "27",
    "buffer_due": "2026-12-22 15:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "17/12: item das 15h deveria virar sem_vaga, mas a retirada do YouTube do post S&C 11572 foi bloqueada pelo modo automático. O YouTube CONTINUA no post S&C 11572 (22/12 15h). Aguarda o Gabriel."
   },
   {
    "vid": "rv_raiz_015",
@@ -1411,8 +1417,8 @@
    ],
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_sabia_015.mp4",
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b23a0bf965f1ed12f205e6a",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-23 13:00",
    "canal_yt": "buffer"
