@@ -17,13 +17,15 @@
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_mulheres_006.mp4",
    "buffer_post": null,
-   "status": "agendado_sc_youtube",
+   "status": "publicado_privado_ate_16h",
    "categoria": "27",
    "buffer_due": null,
    "atrasado": true,
    "canal_yt": "sc",
    "sc_youtube_post": 16195,
-   "yt_publica": "2026-12-18 16:00"
+   "yt_publica": "2026-12-18 16:00",
+   "video_id": "_qs8OgBTq3M",
+   "obs": "Enviado 18/12 05:10 (S&C), processado, publishAt 18/12 16h."
   },
   {
    "vid": "rv_faixa_009",
@@ -989,10 +991,11 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_sabia_012.mp4",
    "buffer_post": "6b2056e88e94aac05a3a5033",
-   "status": "agendado_buffer",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-17 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "17/12 13h: Buffer deu erro \"daily posting limit\" (post 6b2056e88e94aac05a3a5033, status error). Não saiu no YouTube. Volta quando houver vaga."
   },
   {
    "vid": "rv_faixa_012",
@@ -1035,13 +1038,14 @@
    "playlist": "PLb1bsoASn9ZA",
    "video_url": null,
    "buffer_post": null,
-   "status": "publicado_privado_ate_16h",
+   "status": "publico",
    "categoria": "20",
    "buffer_due": null,
    "canal_yt": "sc",
    "sc_youtube_post": 16181,
    "yt_publica": "2026-12-17 16:00",
-   "obs": "videoId v68pXt01YPc, enviado 17/12 05:10, publishAt 17/12 16h."
+   "obs": "Público em 17/12 16h (conferido na API do YouTube).",
+   "video_id": "v68pXt01YPc"
   },
   {
    "vid": "rv_bronx_012",
@@ -1060,10 +1064,12 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_012.mp4",
    "buffer_post": "6b2056e8716257528b9ec675",
-   "status": "agendado_buffer",
+   "status": "publico",
    "categoria": "27",
    "buffer_due": "2026-12-17 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "video_id": "z_REZiRl7Ps",
+   "obs": "Público em 17/12 18h04 (Buffer sent + API do YouTube)."
   },
   {
    "vid": "rv_quebrada_013",
@@ -1265,7 +1271,7 @@
    "categoria": "27",
    "buffer_due": "2026-12-20 18:00",
    "canal_yt": "buffer",
-   "obs": "16/12: Buffer recusou (erro: máximo de 1 post de YouTube por dia; 20/12 já tem o das 13h). Vídeo já está no Buffer (asset 6b224fbcec08fab19beda852). YouTube continua no post S&C 11567 (20/12 18h). Aguarda decisão do Gabriel. 17/12: nova tentativa, mesma recusa (máximo 1 por dia)."
+   "obs": "16/12: Buffer recusou (erro: máximo de 1 post de YouTube por dia; 20/12 já tem o das 13h). Vídeo já está no Buffer (asset 6b224fbcec08fab19beda852). YouTube continua no post S&C 11567 (20/12 18h). Aguarda decisão do Gabriel. 17/12: nova tentativa, mesma recusa (máximo 1 por dia). 18/12: terceira recusa, mesmo motivo."
   },
   {
    "vid": "rv_sabia_014",
@@ -1506,8 +1512,8 @@
    ],
    "playlist": "PLa3iAKvu1DVc",
    "video_url": null,
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b24f22eb91efb231725ae61",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-24 13:00",
    "canal_yt": "buffer"
@@ -1592,8 +1598,8 @@
    ],
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": null,
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b24f22f53ff05cb2912b750",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-25 13:00",
    "canal_yt": "buffer"
