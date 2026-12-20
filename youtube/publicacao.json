@@ -232,11 +232,12 @@
    "fica_publico": "2026-12-20 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_024_mini.jpg",
    "video_id": "DKJkoZ-Ap2A",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLJJh6Sh3cW2g",
    "playlist_status": "via S&C",
    "estrategia": "A_controle",
-   "envio_confirmado": "2026-12-20 05:08 (S&C, privado até fica_publico)"
+   "envio_confirmado": "2026-12-20 05:08 (S&C, privado até fica_publico)",
+   "obs": "20/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_017",
@@ -622,11 +623,12 @@
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_041_mini.jpg",
    "nota": "Longo GTA 2: Liberty City. Imagens novas do Codex (estilo lote 6).",
    "video_id": "9B0Za1VP6qY",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": null,
    "playlist_status": "aguardando criar a playlist Rap & GTA (cota da API esgotada em 08/12)",
    "estrategia": "H_ponte + B_pergunta_aberta",
-   "envio_confirmado": "2026-12-20 05:06 (S&C, privado até fica_publico)"
+   "envio_confirmado": "2026-12-20 05:06 (S&C, privado até fica_publico)",
+   "obs": "20/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_042",
