@@ -137,7 +137,7 @@
    "playlist": "PLQfXbnU9Duas",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_faixa_006.mp4",
    "buffer_post": null,
-   "status": "publicado_privado_ate_16h",
+   "status": "publico",
    "categoria": "27",
    "buffer_due": null,
    "atrasado": true,
@@ -145,7 +145,7 @@
    "sc_youtube_post": 16196,
    "yt_publica": "2026-12-19 16:00",
    "video_id": "A7qofBdx5AY",
-   "obs": "Enviado 19/12 05:10 (S&C), processado, publishAt 19/12 16h."
+   "obs": "Público em 19/12 16h (S&C publicado + detectado no canal pelo Buffer às 16:00:04)."
   },
   {
    "vid": "rv_sabia_008",
@@ -164,13 +164,15 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_sabia_008.mp4",
    "buffer_post": null,
-   "status": "agendado_sc_youtube",
+   "status": "publicado_privado_ate_16h",
    "categoria": "27",
    "buffer_due": null,
    "atrasado": true,
    "canal_yt": "sc",
    "sc_youtube_post": 16197,
-   "yt_publica": "2026-12-20 16:00"
+   "yt_publica": "2026-12-20 16:00",
+   "video_id": "uLpRHXW0v_8",
+   "obs": "Enviado 20/12 05:10 (S&C, status published), publicação prevista 20/12 16h."
   },
   {
    "vid": "rv_quebrada_009",
@@ -1159,10 +1161,11 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_sabia_013.mp4",
    "buffer_post": "6b2056ea57d19cfb1656a6e5",
-   "status": "agendado_buffer",
+   "status": "publico",
    "categoria": "27",
    "buffer_due": "2026-12-19 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "Público em 19/12 13h05 (Buffer, status sent)."
   },
   {
    "vid": "rv_faixa_013",
@@ -1204,10 +1207,11 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_013.mp4",
    "buffer_post": "6b2056ea8e94aac05a3a5037",
-   "status": "agendado_buffer",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-19 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "19/12 18h: Buffer deu erro \"daily posting limit\" (post 6b2056ea8e94aac05a3a5037, status error). Não saiu no YouTube. Volta quando houver vaga."
   },
   {
    "vid": "rv_quebrada_014",
@@ -1816,8 +1820,8 @@
    ],
    "playlist": "PLdJnd0BfBJvw",
    "video_url": null,
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b2795138853afb10b1ba3d1",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-28 13:00",
    "canal_yt": "buffer"
@@ -1880,8 +1884,8 @@
    ],
    "playlist": "PLdJnd0BfBJvw",
    "video_url": null,
-   "buffer_post": null,
-   "status": "pendente",
+   "buffer_post": "6b2795148853afb10b1ba3d3",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-29 13:00",
    "canal_yt": "buffer"
