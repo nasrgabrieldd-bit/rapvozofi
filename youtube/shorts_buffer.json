@@ -164,7 +164,7 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_sabia_008.mp4",
    "buffer_post": null,
-   "status": "publicado_privado_ate_16h",
+   "status": "publico",
    "categoria": "27",
    "buffer_due": null,
    "atrasado": true,
@@ -172,7 +172,7 @@
    "sc_youtube_post": 16197,
    "yt_publica": "2026-12-20 16:00",
    "video_id": "uLpRHXW0v_8",
-   "obs": "Enviado 20/12 05:10 (S&C, status published), publicação prevista 20/12 16h."
+   "obs": "Público em 20/12 16h (S&C; Buffer detectou o vídeo no canal às 16h)."
   },
   {
    "vid": "rv_quebrada_009",
@@ -283,13 +283,15 @@
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_008.mp4",
    "buffer_post": null,
-   "status": "agendado_sc_youtube",
+   "status": "publicado_privado_ate_16h",
    "categoria": "27",
    "buffer_due": null,
    "atrasado": true,
    "canal_yt": "sc",
    "sc_youtube_post": 16198,
-   "yt_publica": "2026-12-21 16:00"
+   "yt_publica": "2026-12-21 16:00",
+   "video_id": "K9mrW1qjYm4",
+   "envio_confirmado": "2026-12-21 05:10 (S&C, privado até 16h)"
   },
   {
    "vid": "rv_mulheres_008",
@@ -1230,10 +1232,11 @@
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_014.mp4",
    "buffer_post": "6b20fe3f9500d71027406776",
-   "status": "agendado_buffer",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-20 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "20/12 13h: Buffer deu erro \"daily posting limit\" (post 6b20fe3f9500d71027406776, status error). Não saiu no YouTube. Volta quando houver vaga."
   },
   {
    "vid": "rv_mulheres_014",
@@ -1279,7 +1282,7 @@
    "categoria": "27",
    "buffer_due": "2026-12-20 18:00",
    "canal_yt": "buffer",
-   "obs": "16/12: Buffer recusou (erro: máximo de 1 post de YouTube por dia; 20/12 já tem o das 13h). Vídeo já está no Buffer (asset 6b224fbcec08fab19beda852). YouTube continua no post S&C 11567 (20/12 18h). Aguarda decisão do Gabriel. 17/12: nova tentativa, mesma recusa (máximo 1 por dia). 18/12: terceira recusa, mesmo motivo."
+   "obs": "16/12: Buffer recusou (erro: máximo de 1 post de YouTube por dia; 20/12 já tem o das 13h). Vídeo já está no Buffer (asset 6b224fbcec08fab19beda852). YouTube continua no post S&C 11567 (20/12 18h). Aguarda decisão do Gabriel. 17/12: nova tentativa, mesma recusa (máximo 1 por dia). 18/12: terceira recusa, mesmo motivo. 21/12: S&C 11567 não subiu em 20/12 (cota do S&C); YouTube pendente, empurrado para 22/12 05:17 e vai disputar a cota da manhã."
   },
   {
    "vid": "rv_sabia_014",
@@ -1324,7 +1327,7 @@
    "categoria": "27",
    "buffer_due": "2026-12-21 15:00",
    "canal_yt": "buffer",
-   "obs": "17/12: item das 15h deveria virar sem_vaga, mas a retirada do YouTube do post S&C 11569 foi bloqueada pelo modo automático. O YouTube CONTINUA no post S&C 11569 (21/12 15h). Aguarda o Gabriel."
+   "obs": "17/12: item das 15h deveria virar sem_vaga, mas a retirada do YouTube do post S&C 11569 foi bloqueada pelo modo automático. O YouTube CONTINUA no post S&C 11569 (21/12 15h). Aguarda o Gabriel. 21/12: nova tentativa de tirar o YouTube do S&C 11569 bloqueada pelo modo automático."
   },
   {
    "vid": "rv_bronx_014",
@@ -1945,12 +1948,13 @@
     "rapvoz"
    ],
    "playlist": "PLdJnd0BfBJvw",
-   "video_url": null,
-   "buffer_post": null,
-   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/8ac5f462-e7b3-442c-8057-91603ab5fb4f.mp4",
+   "buffer_post": "6b28e6e97a0966409e062e6d",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2026-12-30 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "21/12: agendado no Buffer (30/12 13h, asset 6b28e6db7cb49ea133e24396); YouTube tirado do S&C 15949 (só TikTok)."
   },
   {
    "vid": "rv_mulheres_036",
