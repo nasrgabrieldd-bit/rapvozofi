@@ -247,11 +247,12 @@
    "fica_publico": "2026-12-21 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_017_mini.jpg",
    "video_id": "aIgigAkDmJQ",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLIzh5l6wFV-0",
    "playlist_status": "via S&C",
    "estrategia": "B_pergunta_aberta",
-   "envio_confirmado": "2026-12-21 05:08 (S&C, privado até fica_publico)"
+   "envio_confirmado": "2026-12-21 05:08 (S&C, privado até fica_publico)",
+   "obs": "21/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_004",
@@ -376,11 +377,12 @@
    "fica_publico": "2026-12-21 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_032_mini.jpg",
    "video_id": "ZROpSaJExM8",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLa3iAKvu1DVc",
    "playlist_status": "via S&C",
    "estrategia": "C_sem_introducao",
-   "envio_confirmado": "2026-12-21 05:06 (S&C, privado até fica_publico)"
+   "envio_confirmado": "2026-12-21 05:06 (S&C, privado até fica_publico)",
+   "obs": "21/12: miniatura aplicada via API do YouTube (sucesso confirmado)."
   },
   {
    "id": "yt_038",
