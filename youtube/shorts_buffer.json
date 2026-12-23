@@ -310,7 +310,7 @@
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_mulheres_008.mp4",
    "buffer_post": null,
-   "status": "publicado_privado_ate_16h",
+   "status": "publico",
    "categoria": "27",
    "buffer_due": null,
    "atrasado": true,
@@ -318,7 +318,8 @@
    "sc_youtube_post": 16199,
    "yt_publica": "2026-12-22 16:00",
    "video_id": "kIpcR4DIQzU",
-   "envio_confirmado": "2026-12-22 05:10 (S&C, privado até 16h)"
+   "envio_confirmado": "2026-12-22 05:10 (S&C, privado até 16h)",
+   "obs": "Público em 22/12 16h (S&C + API do YouTube)."
   },
   {
    "vid": "rv_raiz_010",
@@ -434,7 +435,8 @@
    "atrasado": true,
    "canal_yt": "sc",
    "sc_youtube_post": 16200,
-   "yt_publica": "2026-12-23 16:00"
+   "yt_publica": "2026-12-31 16:00",
+   "obs": "23/12: envio S&C remarcado para 31/12 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
   },
   {
    "vid": "rv_sabia_009",
@@ -459,7 +461,8 @@
    "atrasado": true,
    "canal_yt": "sc",
    "sc_youtube_post": 16204,
-   "yt_publica": "2026-12-27 16:00"
+   "yt_publica": "2027-01-04 16:00",
+   "obs": "23/12: envio S&C remarcado para 04/01 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
   },
   {
    "vid": "rv_quebrada_010",
@@ -575,7 +578,8 @@
    "atrasado": true,
    "canal_yt": "sc",
    "sc_youtube_post": 16205,
-   "yt_publica": "2026-12-28 16:00"
+   "yt_publica": "2027-01-05 16:00",
+   "obs": "23/12: envio S&C remarcado para 05/01 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
   },
   {
    "vid": "rv_mulheres_009",
@@ -600,7 +604,8 @@
    "atrasado": true,
    "canal_yt": "sc",
    "sc_youtube_post": 16206,
-   "yt_publica": "2026-12-29 16:00"
+   "yt_publica": "2027-01-06 16:00",
+   "obs": "23/12: envio S&C remarcado para 06/01 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
   },
   {
    "vid": "rv_raiz_011",
@@ -741,8 +746,8 @@
    "buffer_due": "2026-12-14 15:00",
    "canal_yt": "sc",
    "sc_youtube_post": 24901,
-   "yt_publica": "2026-12-30 16:00",
-   "obs": "15/12: envio do S&C ficou com \"Processamento interrompido\" no YouTube Studio (arquivo original está íntegro). Reenvio agendado 30/12 05:10 (post 24901). Gabriel apaga o vídeo quebrado no Studio."
+   "yt_publica": "2027-01-07 16:00",
+   "obs": "15/12: envio do S&C ficou com \"Processamento interrompido\" no YouTube Studio (arquivo original está íntegro). Reenvio agendado 30/12 05:10 (post 24901). Gabriel apaga o vídeo quebrado no Studio. 23/12: envio S&C remarcado para 07/01 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
   },
   {
    "vid": "rv_gta_007",
@@ -1373,10 +1378,11 @@
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_015.mp4",
    "buffer_post": "6b23a0a7965f1ed12f2059ab",
-   "status": "agendado_buffer",
+   "status": "publico",
    "categoria": "27",
    "buffer_due": "2026-12-22 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "Saiu 22/12 13h05 pelo Buffer (status sent)."
   },
   {
    "vid": "rv_mulheres_015",
@@ -1511,7 +1517,8 @@
    "buffer_due": null,
    "canal_yt": "sc",
    "sc_youtube_post": 11578,
-   "yt_publica": "2026-12-24 16:00"
+   "yt_publica": "2027-01-01 16:00",
+   "obs": "23/12: envio S&C remarcado para 01/01 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
   },
   {
    "vid": "rv_bronx_032",
@@ -1599,7 +1606,8 @@
    "buffer_due": null,
    "canal_yt": "sc",
    "sc_youtube_post": 11579,
-   "yt_publica": "2026-12-25 16:00"
+   "yt_publica": "2027-01-02 16:00",
+   "obs": "23/12: envio S&C remarcado para 02/01 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
   },
   {
    "vid": "rv_mulheres_034",
@@ -1687,7 +1695,8 @@
    "buffer_due": null,
    "canal_yt": "sc",
    "sc_youtube_post": 11580,
-   "yt_publica": "2026-12-26 16:00"
+   "yt_publica": "2027-01-03 16:00",
+   "obs": "23/12: envio S&C remarcado para 03/01 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
   },
   {
    "vid": "rv_sabia_036",
@@ -2090,12 +2099,13 @@
     "rapvoz"
    ],
    "playlist": "PLIzh5l6wFV-0",
-   "video_url": null,
-   "buffer_post": null,
-   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/95328ec0-598d-4c54-bf04-4efa89a327bf.mp4",
+   "buffer_post": "6b2b8adcf246ed45ed06d957",
+   "status": "agendado_buffer",
    "categoria": "27",
    "buffer_due": "2027-01-01 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "23/12: agendado no Buffer 01/01 13h; YouTube tirado do S&C 15965 (só TikTok)."
   },
   {
    "vid": "rv_quebrada_034",
@@ -2113,10 +2123,11 @@
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2027-01-01 15:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "23/12: YouTube tirado do S&C 15971 (só TikTok)."
   },
   {
    "vid": "rv_faixa_042",
@@ -2537,6 +2548,118 @@
    "categoria": "27",
    "buffer_due": "2027-01-17 18:00",
    "canal_yt": "buffer"
+  },
+  {
+   "vid": "rauls_sc_31657",
+   "sc_post": null,
+   "data_hora": "2026-12-23 05:10",
+   "title": "Short do Rauls (agendado fora da rotina)",
+   "canal_yt": "sc",
+   "sc_youtube_post": 31657,
+   "yt_publica": "2026-12-23 16:00",
+   "status": "publicado_privado_ate_16h",
+   "video_id": "IXNmXrY9zmI",
+   "buffer_post": null,
+   "buffer_due": null,
+   "obs": "Criado no S&C em 22/12 fora desta rotina. Enviado 23/12 05:10, privado com publishAt 16h (API do YouTube)."
+  },
+  {
+   "vid": "rauls_sc_31662",
+   "sc_post": null,
+   "data_hora": "2026-12-24 05:10",
+   "title": "Short do Rauls (agendado fora da rotina)",
+   "canal_yt": "sc",
+   "sc_youtube_post": 31662,
+   "yt_publica": "2026-12-24 16:00",
+   "status": "agendado_sc_youtube",
+   "video_id": null,
+   "buffer_post": null,
+   "buffer_due": null,
+   "obs": "Criado no S&C em 22/12 fora desta rotina. Horário público não conferido."
+  },
+  {
+   "vid": "rauls_sc_31683",
+   "sc_post": null,
+   "data_hora": "2026-12-25 05:10",
+   "title": "Short do Rauls (agendado fora da rotina)",
+   "canal_yt": "sc",
+   "sc_youtube_post": 31683,
+   "yt_publica": "2026-12-25 16:00",
+   "status": "agendado_sc_youtube",
+   "video_id": null,
+   "buffer_post": null,
+   "buffer_due": null,
+   "obs": "Criado no S&C em 22/12 fora desta rotina. Horário público não conferido."
+  },
+  {
+   "vid": "rauls_sc_31695",
+   "sc_post": null,
+   "data_hora": "2026-12-26 05:10",
+   "title": "Short do Rauls (agendado fora da rotina)",
+   "canal_yt": "sc",
+   "sc_youtube_post": 31695,
+   "yt_publica": "2026-12-26 16:00",
+   "status": "agendado_sc_youtube",
+   "video_id": null,
+   "buffer_post": null,
+   "buffer_due": null,
+   "obs": "Criado no S&C em 22/12 fora desta rotina. Horário público não conferido."
+  },
+  {
+   "vid": "rauls_sc_31697",
+   "sc_post": null,
+   "data_hora": "2026-12-27 05:10",
+   "title": "Short do Rauls (agendado fora da rotina)",
+   "canal_yt": "sc",
+   "sc_youtube_post": 31697,
+   "yt_publica": "2026-12-27 16:00",
+   "status": "agendado_sc_youtube",
+   "video_id": null,
+   "buffer_post": null,
+   "buffer_due": null,
+   "obs": "Criado no S&C em 22/12 fora desta rotina. Horário público não conferido."
+  },
+  {
+   "vid": "rauls_sc_31701",
+   "sc_post": null,
+   "data_hora": "2026-12-28 05:10",
+   "title": "Short do Rauls (agendado fora da rotina)",
+   "canal_yt": "sc",
+   "sc_youtube_post": 31701,
+   "yt_publica": "2026-12-28 16:00",
+   "status": "agendado_sc_youtube",
+   "video_id": null,
+   "buffer_post": null,
+   "buffer_due": null,
+   "obs": "Criado no S&C em 22/12 fora desta rotina. Horário público não conferido."
+  },
+  {
+   "vid": "rauls_sc_31703",
+   "sc_post": null,
+   "data_hora": "2026-12-29 05:10",
+   "title": "Short do Rauls (agendado fora da rotina)",
+   "canal_yt": "sc",
+   "sc_youtube_post": 31703,
+   "yt_publica": "2026-12-29 16:00",
+   "status": "agendado_sc_youtube",
+   "video_id": null,
+   "buffer_post": null,
+   "buffer_due": null,
+   "obs": "Criado no S&C em 22/12 fora desta rotina. Horário público não conferido."
+  },
+  {
+   "vid": "rauls_sc_31708",
+   "sc_post": null,
+   "data_hora": "2026-12-30 05:10",
+   "title": "Short do Rauls (agendado fora da rotina)",
+   "canal_yt": "sc",
+   "sc_youtube_post": 31708,
+   "yt_publica": "2026-12-30 16:00",
+   "status": "agendado_sc_youtube",
+   "video_id": null,
+   "buffer_post": null,
+   "buffer_due": null,
+   "obs": "Criado no S&C em 22/12 fora desta rotina. Horário público não conferido."
   }
  ]
 }

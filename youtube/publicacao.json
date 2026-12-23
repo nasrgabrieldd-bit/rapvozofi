@@ -406,11 +406,12 @@
    "sobe_privado": "2026-12-23 05:08",
    "fica_publico": "2026-12-23 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_026_mini.jpg",
-   "video_id": null,
+   "video_id": "rIZFEZBuHt4",
    "miniatura": "pendente",
    "playlist": "PLJJh6Sh3cW2g",
    "playlist_status": "via S&C",
-   "estrategia": "A_controle"
+   "estrategia": "A_controle",
+   "obs": "23/12: enviado 05:08, privado com publishAt 17h (API do YouTube)."
   },
   {
    "id": "yt_019",
@@ -647,11 +648,20 @@
    "fica_publico": "2026-12-23 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_042_mini.jpg",
    "nota": "Longo GTA 3: Los Santos 2013-2021. Imagens novas do Codex (estilo lote 6).",
-   "video_id": null,
+   "video_id": "JUtnbDOP-W8",
    "miniatura": "pendente",
    "playlist": null,
    "playlist_status": "aguardando criar a playlist Rap & GTA (cota da API esgotada em 08/12)",
-   "estrategia": "H_ponte + B_pergunta_aberta"
+   "estrategia": "H_ponte + B_pergunta_aberta",
+   "obs": "23/12: enviado 05:06, privado com publishAt 13h (API do YouTube)."
+  },
+  {
+   "id": "rauls_longo",
+   "post_id": 31552,
+   "sobe_privado": "2026-12-23 05:09",
+   "fica_publico": "2026-12-23 13:00",
+   "video_id": "Vq_LYe2iLX8",
+   "obs": "Agendado no S&C fora desta rotina (22/12). Enviado 23/12 05:09, privado com publishAt 13h, miniatura set (S&C + API do YouTube)."
   }
  ],
  "regra_horarios": "Desde 09/12/2026: no máximo 3 envios por dia no S&C (cota real do canal ~3/dia, só logo após ~05:05). 05:06 longo das 13h (ou especial das 15h), 05:08 longo das 17h, 05:10 o 4º Short do dia (privado, público às 16h). Cada vídeo sobe no mesmo dia em que fica público. Os outros 3 Shorts do dia (13h, 15h, 18h) vão pelo Buffer.",
