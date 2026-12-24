@@ -1,0 +1,3227 @@
+{
+ "cenas": [
+  {
+   "c": 0,
+   "p": 0,
+   "bg": "img:L1_1",
+   "els": [
+    {
+     "k": "big",
+     "t": "12 ANOS|SEM INÉDITAS",
+     "w": "doze",
+     "x": "L",
+     "y": 180,
+     "size": 140,
+     "hi": [
+      "12"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "DENTRO DE UM JOGO DE LUTA",
+     "w": "jogo",
+     "x": "L",
+     "y": 520
+    },
+    {
+     "k": "mono",
+     "t": "DEZEMBRO · 2026",
+     "w": "dezembro",
+     "x": "L",
+     "y": 620
+    }
+   ]
+  },
+  {
+   "c": 0,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 12,
+     "pre": "",
+     "suf": " ANOS",
+     "w": "doze",
+     "x": "L",
+     "y": 170,
+     "size": 150
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 5,
+     "pre": "",
+     "suf": " FAIXAS",
+     "w": "cinco",
+     "x": "L",
+     "y": 350,
+     "size": 150
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 3,
+     "pre": "",
+     "suf": " DIAS DE VANTAGEM",
+     "w": "dias",
+     "x": "L",
+     "y": 530,
+     "size": 110
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 0,
+   "p": 2,
+   "bg": "img:L1_5",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "MANO BROWN",
+       "mano"
+      ],
+      [
+       "ICE BLUE",
+       "ice"
+      ],
+      [
+       "EDI ROCK",
+       "edi"
+      ],
+      [
+       "KL JAY",
+       "kl"
+      ]
+     ],
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "stamp",
+     "t": "DOUTOR",
+     "w": "doutor",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 0,
+   "p": 3,
+   "bg": "img:L1_6",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "12 ANOS SEM INÉDITAS",
+       "doze"
+      ],
+      [
+       "POR QUE UM JOGO DE LUTA?",
+       "jogo"
+      ],
+      [
+       "O QUE AS 5 FAIXAS CONTAM",
+       "cinco"
+      ]
+     ],
+     "x": "L",
+     "y": 220
+    },
+    {
+     "k": "mono",
+     "t": "ÁLBUM PREVISTO · 2027",
+     "w": "previsto",
+     "x": "L",
+     "y": 600
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 0,
+   "p": 4,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE · DEZ/2014",
+     "w": "rolling",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "UMA BRECHA PARA UMA CONTINUAÇÃO",
+     "s": "Mano Brown, sobre o disco daquele ano",
+     "w": "brecha",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 12,
+     "pre": "",
+     "suf": "",
+     "w": "doze",
+     "x": "L",
+     "y": 570,
+     "size": 170
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 0,
+   "p": 5,
+   "bg": "img:L1_2",
+   "els": [
+    {
+     "k": "big",
+     "t": "A HISTÓRIA DOS|12 ANOS",
+     "w": "história",
+     "x": "L",
+     "y": 180,
+     "size": 130,
+     "hi": [
+      "12"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "SÃO PAULO · 2014",
+     "w": "são",
+     "x": "L",
+     "y": 560
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 1,
+   "p": 0,
+   "bg": "vid:lg_L1_1",
+   "tr": "iris",
+   "els": [
+    {
+     "k": "big",
+     "t": "2014: 15 FAIXAS|E UMA PORTA|ABERTA",
+     "w": "vinte",
+     "x": "L",
+     "y": 160,
+     "size": 110,
+     "hi": [
+      "PORTA",
+      "ABERTA"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "25/11/2014 · MEIA-NOITE",
+     "w": "meia",
+     "x": "L",
+     "y": 540
+    },
+    {
+     "k": "card",
+     "t": "CORES E VALORES",
+     "s": "o 8º álbum de estúdio",
+     "w": "cores",
+     "x": "L",
+     "y": 600
+    }
+   ]
+  },
+  {
+   "c": 1,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "2002 · NADA COMO UM DIA APÓS O OUTRO DIA",
+       "nada"
+      ],
+      [
+       "2014 · CORES E VALORES",
+       "cores"
+      ]
+     ],
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 12,
+     "pre": "",
+     "suf": " ANOS",
+     "w": "doze",
+     "x": "L",
+     "y": 450,
+     "size": 170
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 1,
+   "p": 2,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 15,
+     "pre": "",
+     "suf": " FAIXAS",
+     "w": "quinze",
+     "x": "L",
+     "y": 180,
+     "size": 150
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 35,
+     "pre": "~",
+     "suf": " MIN",
+     "w": "trinta",
+     "x": "R",
+     "y": 180,
+     "size": 150
+    },
+    {
+     "k": "card",
+     "t": "R$ 9,99",
+     "s": "o preço na venda de lançamento",
+     "w": "nove",
+     "x": "L",
+     "y": 420
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 1,
+   "p": 3,
+   "bg": "img:L1_3",
+   "els": [
+    {
+     "k": "mono",
+     "t": "CAPÃO REDONDO · ZONA SUL DE SP",
+     "w": "capão",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "QUAD",
+     "s": "um estúdio de Nova York · a mixagem",
+     "w": "quad",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 11,
+     "pre": "",
+     "suf": " ANOS DEPOIS",
+     "w": "onze",
+     "x": "L",
+     "y": 540,
+     "size": 110
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 1,
+   "p": 4,
+   "bg": "vid:lg_L1_2",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "revista",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "GRAVES",
+       "graves"
+      ],
+      [
+       "VIRADAS",
+       "viradas"
+      ],
+      [
+       "EFEITOS",
+       "efeitos"
+      ]
+     ],
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "lower",
+     "t": "DJ CIA",
+     "s": "um dos produtores dos beats",
+     "w": "dj",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 1,
+   "p": 5,
+   "bg": "img:L1_4",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 30,
+     "pre": "+",
+     "suf": " MÚSICAS",
+     "w": "trinta",
+     "x": "L",
+     "y": 180,
+     "size": 150
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "ALGUMAS DESDE 2010",
+       "dez"
+      ],
+      [
+       "3 OU 4 FEITAS EM 2014",
+       "três"
+      ]
+     ],
+     "x": "L",
+     "y": 380
+    },
+    {
+     "k": "stamp",
+     "t": "GUARDADO",
+     "w": "guardado",
+     "x": "R",
+     "y": 640
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 1,
+   "p": 6,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "card",
+     "t": "CORES E VALORES",
+     "s": "25/11/2014 · 15 faixas · cerca de 35 minutos",
+     "w": "porta",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "big",
+     "t": "UMA BRECHA PARA|UMA CONTINUAÇÃO",
+     "w": "brecha",
+     "x": "L",
+     "y": 400,
+     "size": 110,
+     "hi": [
+      "CONTINUAÇÃO"
+     ]
+    },
+    {
+     "k": "lower",
+     "t": "EDI ROCK",
+     "s": "o intervalo vai diminuir: de 3 meses a 1 ano",
+     "w": "edi",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 1,
+   "p": 7,
+   "bg": "img:L1_7",
+   "els": [
+    {
+     "k": "mono",
+     "t": "20/12/2014",
+     "w": "vinte",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "big",
+     "t": "BEM MAIS DO QUE|3 MESES",
+     "w": "bem",
+     "x": "L",
+     "y": 260,
+     "size": 120,
+     "hi": [
+      "MESES"
+     ]
+    },
+    {
+     "k": "lower",
+     "t": "ESPAÇO DAS AMÉRICAS",
+     "s": "show de lançamento · Barra Funda",
+     "w": "espaço",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 2,
+   "p": 0,
+   "bg": "dados",
+   "tr": "flash",
+   "els": [
+    {
+     "k": "big",
+     "t": "A ESTRADA E O|DISCO SOLO",
+     "w": "seis",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "SOLO"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "06/03/2015 · TURNÊ NACIONAL",
+     "w": "turnê",
+     "x": "L",
+     "y": 440
+    },
+    {
+     "k": "card",
+     "t": "SUMARÉ · 11/04",
+     "s": "a estrada começa no interior paulista · convidado: Rincon Sapiência",
+     "w": "sumaré",
+     "x": "L",
+     "y": 520
+    }
+   ]
+  },
+  {
+   "c": 2,
+   "p": 1,
+   "bg": "img:L1_9",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "CURITIBA",
+       "curitiba"
+      ],
+      [
+       "SOROCABA",
+       "sorocaba"
+      ],
+      [
+       "RIO DE JANEIRO",
+       "rio"
+      ],
+      [
+       "OSASCO",
+       "osasco"
+      ]
+     ],
+     "x": "L",
+     "y": 180
+    },
+    {
+     "k": "stamp",
+     "t": "AO VIVO",
+     "w": "vivo",
+     "x": "R",
+     "y": 640
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 2,
+   "p": 2,
+   "bg": "img:L1_10",
+   "els": [
+    {
+     "k": "tag",
+     "t": "UM DISCO SÓ DELE",
+     "w": "disco",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 5,
+     "pre": "+",
+     "suf": " ANOS",
+     "w": "cinco",
+     "x": "L",
+     "y": 250,
+     "size": 160
+    },
+    {
+     "k": "lower",
+     "t": "MANO BROWN",
+     "s": "produzindo havia pelo menos 5 anos",
+     "w": "mano",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 2,
+   "p": 3,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "mono",
+     "t": "09/12/2016",
+     "w": "nove",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "BOOGIE NAIPE",
+     "s": "o 1º disco solo de Mano Brown",
+     "w": "boogie",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "FUNK",
+       "funk"
+      ],
+      [
+       "SOUL",
+       "soul"
+      ],
+      [
+       "DISCO MUSIC",
+       "music"
+      ],
+      [
+       "R&B",
+       "rb"
+      ]
+     ],
+     "x": "R",
+     "y": 180
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 2,
+   "p": 4,
+   "bg": "img:L1_11",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 22,
+     "pre": "",
+     "suf": " FAIXAS",
+     "w": "vinte",
+     "x": "L",
+     "y": 180,
+     "size": 150
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "LEON WARE",
+       "leon"
+      ],
+      [
+       "HYLDON",
+       "hyldon"
+      ],
+      [
+       "SEU JORGE",
+       "seu"
+      ],
+      [
+       "WILLIAM MAGALHÃES",
+       "william"
+      ]
+     ],
+     "x": "L",
+     "y": 360
+    },
+    {
+     "k": "tag",
+     "t": "UM BAILE INTEIRO",
+     "w": "baile",
+     "x": "R",
+     "y": 170
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 2,
+   "p": 5,
+   "bg": "vid:lg_L1_3",
+   "els": [
+    {
+     "k": "card",
+     "t": "CORES E VALORES",
+     "s": "curto e cheio de graves",
+     "w": "curto",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "card",
+     "t": "BOOGIE NAIPE",
+     "s": "longo, romântico, de soul",
+     "w": "longo",
+     "x": "R",
+     "y": 200
+    },
+    {
+     "k": "stamp",
+     "t": "NÃO PARA",
+     "w": "para",
+     "x": "L",
+     "y": 620
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 2,
+   "p": 6,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "2 NOMES",
+     "w": "dois",
+     "x": "L",
+     "y": 170,
+     "size": 150,
+     "hi": [
+      "2"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "SEU JORGE",
+       "seu"
+      ],
+      [
+       "WILLIAM MAGALHÃES",
+       "william"
+      ]
+     ],
+     "x": "L",
+     "y": 400
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 10,
+     "pre": "",
+     "suf": " ANOS DEPOIS",
+     "w": "dez",
+     "x": "L",
+     "y": 640,
+     "size": 110
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 3,
+   "p": 0,
+   "bg": "img:L1_12",
+   "tr": "whip",
+   "els": [
+    {
+     "k": "big",
+     "t": "O DISCO|VIRA PROVA",
+     "w": "vinte",
+     "x": "L",
+     "y": 160,
+     "size": 140,
+     "hi": [
+      "PROVA"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "23/05/2018 · UNICAMP",
+     "w": "unicamp",
+     "x": "L",
+     "y": 480
+    },
+    {
+     "k": "card",
+     "t": "LEITURA OBRIGATÓRIA",
+     "s": "a lista de obras do vestibular de 2020",
+     "w": "lista",
+     "x": "L",
+     "y": 550
+    }
+   ]
+  },
+  {
+   "c": 3,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "JORNAL DO BRASIL",
+     "w": "doze",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "UM DISCO NA LISTA DE OBRAS",
+     "s": "Sobrevivendo no Inferno, de 1997, entre 12 obras",
+     "w": "disco",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "CAMÕES",
+       "camões"
+      ],
+      [
+       "MACHADO DE ASSIS",
+       "machado"
+      ],
+      [
+       "GUIMARÃES ROSA",
+       "guimarães"
+      ],
+      [
+       "CAROLINA MARIA DE JESUS",
+       "carolina"
+      ]
+     ],
+     "x": "R",
+     "y": 170
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 3,
+   "p": 2,
+   "bg": "img:L1_13",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ALMA PRETA",
+     "w": "alma",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "POESIA",
+     "s": "o disco entra na categoria, ao lado de Camões e Ana Cristina Cesar",
+     "w": "poesia",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "stamp",
+     "t": "É OBRA",
+     "w": "obra",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 3,
+   "p": 3,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "SEGUNDO A ALMA PRETA",
+     "w": "alma",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "O 1º DISCO NA LISTA",
+     "s": "o primeiro produto fonográfico nas leituras do vestibular da Unicamp",
+     "w": "primeiro",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "big",
+     "t": "UM DISCO,|NÃO UM LIVRO",
+     "w": "disco",
+     "x": "L",
+     "y": 520,
+     "size": 110,
+     "hi": [
+      "DISCO"
+     ]
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 3,
+   "p": 4,
+   "bg": "img:L1_14",
+   "els": [
+    {
+     "k": "mono",
+     "t": "31/10/2018",
+     "w": "trinta",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "SOBREVIVENDO NO INFERNO",
+     "s": "as letras do disco em formato de livro",
+     "w": "letras",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "lower",
+     "t": "ACAUAM OLIVEIRA",
+     "s": "professor · autor do prefácio",
+     "w": "acauam",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 3,
+   "p": 5,
+   "bg": "img:L1_15",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "2014 · DISCO NOVO",
+       "catorze"
+      ],
+      [
+       "2018 · PROVA E LIVRO",
+       "vestibular"
+      ]
+     ],
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "big",
+     "t": "O CATÁLOGO|TRABALHA|SOZINHO",
+     "w": "catálogo",
+     "x": "L",
+     "y": 430,
+     "size": 120,
+     "hi": [
+      "SOZINHO"
+     ]
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 3,
+   "p": 6,
+   "bg": "vid:lg_L1_4",
+   "els": [
+    {
+     "k": "tag",
+     "t": "UNICAMP",
+     "w": "unicamp",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "big",
+     "t": "MAIS DUAS|VEZES",
+     "w": "duas",
+     "x": "L",
+     "y": 250,
+     "size": 130,
+     "hi": [
+      "DUAS"
+     ]
+    },
+    {
+     "k": "stamp",
+     "t": "CERIMÔNIA",
+     "w": "cerimônia",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 4,
+   "p": 0,
+   "bg": "img:L1_16",
+   "tr": "cor",
+   "els": [
+    {
+     "k": "big",
+     "t": "3 DÉCADAS|NA ESTRADA",
+     "w": "abril",
+     "x": "L",
+     "y": 160,
+     "size": 130,
+     "hi": [
+      "3",
+      "DÉCADAS"
+     ]
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 30,
+     "pre": "",
+     "suf": " ANOS DE CARREIRA",
+     "w": "trinta",
+     "x": "L",
+     "y": 460,
+     "size": 110
+    },
+    {
+     "k": "mono",
+     "t": "O GRUPO SE FORMA EM 1988",
+     "w": "novecentos",
+     "x": "L",
+     "y": 610
+    }
+   ]
+  },
+  {
+   "c": 4,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "JORNAL DO BRASIL",
+     "w": "jornal",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "BRASÍLIA",
+       "brasília"
+      ],
+      [
+       "RECIFE",
+       "recife"
+      ],
+      [
+       "SALVADOR",
+       "salvador"
+      ],
+      [
+       "BELO HORIZONTE",
+       "belo"
+      ]
+     ],
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "card",
+     "t": "SÃO PAULO · 12/10/2019",
+     "s": "o último show, em casa",
+     "w": "casa",
+     "x": "R",
+     "y": 250
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 4,
+   "p": 2,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "BRASIL DE FATO",
+     "w": "brasil",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "A VITÓRIA DO HIP-HOP NO BRASIL",
+     "s": "a turnê comemora a expansão de uma cultura",
+     "w": "vitória",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "big",
+     "t": "ANIVERSÁRIO|DE UMA CULTURA",
+     "w": "cultura",
+     "x": "L",
+     "y": 580,
+     "size": 100,
+     "hi": [
+      "CULTURA"
+     ]
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 4,
+   "p": 3,
+   "bg": "img:L1_17",
+   "els": [
+    {
+     "k": "mono",
+     "t": "DESDE 2014",
+     "w": "desde",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "SÓ UM DVD",
+     "s": "a ideia inicial das imagens",
+     "w": "dvd",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "lower",
+     "t": "ELIANE DIAS",
+     "s": "vai produzir o documentário do grupo",
+     "w": "eliane",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 4,
+   "p": 4,
+   "bg": "img:L1_16",
+   "els": [
+    {
+     "k": "tag",
+     "t": "BILLBOARD",
+     "w": "billboard",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "RACIONAIS 3 DÉCADAS",
+     "s": "o DVD, gravado em São Paulo · lançado no fim de 2023",
+     "w": "dvd",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 17,
+     "pre": "",
+     "suf": " ANOS DEPOIS",
+     "w": "dezessete",
+     "x": "L",
+     "y": 540,
+     "size": 110
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 4,
+   "p": 5,
+   "bg": "vid:lg_L1_5",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 30,
+     "pre": "",
+     "suf": " ANOS",
+     "w": "trinta",
+     "x": "L",
+     "y": 180,
+     "size": 150
+    },
+    {
+     "k": "mono",
+     "t": "ÚLTIMAS INÉDITAS · 2014",
+     "w": "último",
+     "x": "L",
+     "y": 360
+    },
+    {
+     "k": "big",
+     "t": "CABE NUM|FONE DE OUVIDO",
+     "w": "cabe",
+     "x": "L",
+     "y": 450,
+     "size": 110,
+     "hi": [
+      "FONE"
+     ]
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 5,
+   "p": 0,
+   "bg": "img:L1_18",
+   "tr": "glitch",
+   "els": [
+    {
+     "k": "big",
+     "t": "MICROFONE|ABERTO E TELA|DE CINEMA",
+     "w": "dois",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "MICROFONE",
+      "CINEMA"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "2021",
+     "w": "dois",
+     "x": "L",
+     "y": 560
+    },
+    {
+     "k": "stamp",
+     "t": "SEM PALCO",
+     "w": "palco",
+     "x": "R",
+     "y": 620
+    }
+   ]
+  },
+  {
+   "c": 5,
+   "p": 1,
+   "bg": "img:L1_19",
+   "els": [
+    {
+     "k": "mono",
+     "t": "26/08/2021 · QUINTA-FEIRA",
+     "w": "vinte",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "MANO A MANO",
+     "s": "um podcast de entrevistas apresentado por Mano Brown",
+     "w": "mano",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "lower",
+     "t": "KAROL CONKÁ",
+     "s": "a 1ª convidada",
+     "w": "karol",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 5,
+   "p": 2,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "rolling",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "OUVIR E SER OUVIDO",
+     "s": "é como Brown vê o programa, segundo a revista",
+     "w": "ouvir",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 16,
+     "pre": "",
+     "suf": " EPISÓDIOS",
+     "w": "dezesseis",
+     "x": "L",
+     "y": 520,
+     "size": 130
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 5,
+   "p": 3,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "card",
+     "t": "2º PODCAST MAIS OUVIDO",
+     "s": "do Brasil, em 2021, segundo o Correio Braziliense",
+     "w": "podcast",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "mono",
+     "t": "2ª TEMPORADA · MARÇO DE 2022",
+     "w": "temporada",
+     "x": "L",
+     "y": 500
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 80,
+     "pre": "+",
+     "suf": " EPISÓDIOS",
+     "w": "oitenta",
+     "x": "L",
+     "y": 580,
+     "size": 130
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 5,
+   "p": 4,
+   "bg": "vid:lg_L1_6",
+   "els": [
+    {
+     "k": "big",
+     "t": "TODA|SEMANA",
+     "w": "toda",
+     "x": "L",
+     "y": 200,
+     "size": 150,
+     "hi": [
+      "SEMANA"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "E NÃO É CANTANDO",
+     "w": "cantando",
+     "x": "L",
+     "y": 560
+    },
+    {
+     "k": "stamp",
+     "t": "SEM DISCO",
+     "w": "disco",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 5,
+   "p": 5,
+   "bg": "img:L1_21",
+   "els": [
+    {
+     "k": "mono",
+     "t": "31/10/2022 · CINEMATECA BRASILEIRA",
+     "w": "trinta",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "tag",
+     "t": "46ª MOSTRA INTERNACIONAL DE CINEMA",
+     "w": "mostra",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "card",
+     "t": "RACIONAIS: DAS RUAS DE SÃO PAULO PRO MUNDO",
+     "s": "sessão única do documentário",
+     "w": "documentário",
+     "x": "L",
+     "y": 320,
+     "size": 60
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 5,
+   "p": 6,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 116,
+     "pre": "",
+     "suf": " MINUTOS",
+     "w": "cento",
+     "x": "L",
+     "y": 170,
+     "size": 150
+    },
+    {
+     "k": "card",
+     "t": "ENTREVISTAS + FITAS ANTIGAS",
+     "s": "com os quatro · estreia em 16/11/2022",
+     "w": "entrevistas",
+     "x": "L",
+     "y": 380
+    },
+    {
+     "k": "lower",
+     "t": "JULIANA VICENTE",
+     "s": "direção do documentário",
+     "w": "juliana",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 5,
+   "p": 7,
+   "bg": "img:L1_22",
+   "els": [
+    {
+     "k": "mono",
+     "t": "SÃO PAULO · FIM DOS ANOS 80",
+     "w": "fim",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "ESTAÇÃO SÃO BENTO",
+       "bento"
+      ],
+      [
+       "RUA 24 DE MAIO",
+       "rua"
+      ]
+     ],
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "stamp",
+     "t": "DESSE CHÃO",
+     "w": "chão",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 5,
+   "p": 8,
+   "bg": "img:L1_20",
+   "els": [
+    {
+     "k": "mono",
+     "t": "30/11/2022 · UNICAMP",
+     "w": "trinta",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "RACIONAIS MC'S NO PENSAMENTO SOCIAL BRASILEIRO",
+     "s": "disciplina de graduação · aula aberta, ao vivo",
+     "w": "pensamento",
+     "x": "L",
+     "y": 240,
+     "size": 60
+    },
+    {
+     "k": "stamp",
+     "t": "ESGOTADOS",
+     "w": "esgotam",
+     "x": "R",
+     "y": 640
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 5,
+   "p": 9,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "BILLBOARD",
+     "w": "billboard",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "2018 · PROVA",
+       "prova"
+      ],
+      [
+       "2022 · MATÉRIA DE FACULDADE",
+       "faculdade"
+      ],
+      [
+       "? · A PRÓXIMA VOLTA",
+       "próxima"
+      ]
+     ],
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "lower",
+     "t": "ICE BLUE · KL JAY · MANO BROWN",
+     "s": "na aula aberta da Unicamp",
+     "w": "ice",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 6,
+   "p": 0,
+   "bg": "img:L1_23",
+   "tr": "up",
+   "els": [
+    {
+     "k": "big",
+     "t": "CHUVA, ORQUESTRA|E 2 DOUTORADOS",
+     "w": "dois",
+     "x": "L",
+     "y": 160,
+     "size": 110,
+     "hi": [
+      "CHUVA",
+      "DOUTORADOS"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "02/09/2023 · AUTÓDROMO DE INTERLAGOS",
+     "w": "autódromo",
+     "x": "L",
+     "y": 420
+    },
+    {
+     "k": "card",
+     "t": "THE TOWN",
+     "s": "1ª noite · os Racionais encabeçam o palco The One",
+     "w": "town",
+     "x": "L",
+     "y": 490
+    }
+   ]
+  },
+  {
+   "c": 6,
+   "p": 1,
+   "bg": "img:L1_24",
+   "els": [
+    {
+     "k": "card",
+     "t": "ORQUESTRA SINFÔNICA HELIÓPOLIS",
+     "s": "sobe ao palco com o grupo",
+     "w": "orquestra",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "tag",
+     "t": "A 1ª DO MUNDO A SURGIR NUMA FAVELA",
+     "w": "primeira",
+     "x": "L",
+     "y": 460
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "RAP",
+       "rap"
+      ],
+      [
+       "CORDAS",
+       "cordas"
+      ],
+      [
+       "SOPROS",
+       "sopros"
+      ]
+     ],
+     "x": "R",
+     "y": 170
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 6,
+   "p": 2,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "BILLBOARD BRASIL",
+     "w": "billboard",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "CHUVA CORTA A ORQUESTRA",
+     "s": "as cordas saem antes do fim",
+     "w": "corda",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "stamp",
+     "t": "TEMPESTADE",
+     "w": "tempestade",
+     "x": "R",
+     "y": 640
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 6,
+   "p": 3,
+   "bg": "vid:lg_L1_7",
+   "els": [
+    {
+     "k": "tag",
+     "t": "DIÁRIO DO PARÁ",
+     "w": "diário",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "PROVA DE RESISTÊNCIA",
+     "s": "assim o jornal chama o show",
+     "w": "resistência",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "stamp",
+     "t": "SEGUE",
+     "w": "segue",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 6,
+   "p": 4,
+   "bg": "img:L1_25",
+   "els": [
+    {
+     "k": "big",
+     "t": "SUL DA BAHIA",
+     "w": "bahia",
+     "x": "L",
+     "y": 170,
+     "size": 130,
+     "hi": [
+      "BAHIA"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "01/11/2023 · ITABUNA",
+     "w": "itabuna",
+     "x": "L",
+     "y": 330
+    },
+    {
+     "k": "card",
+     "t": "DOUTOR HONORIS CAUSA",
+     "s": "Mano Brown · Universidade Federal do Sul da Bahia",
+     "w": "doutor",
+     "x": "L",
+     "y": 400
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 6,
+   "p": 5,
+   "bg": "img:L1_26",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "LIDERANÇA NO HIP-HOP",
+       "liderança"
+      ],
+      [
+       "EXPRESSÃO DA PERIFERIA",
+       "expressão"
+      ],
+      [
+       "10 ANOS DA UNIVERSIDADE",
+       "dez"
+      ]
+     ],
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "mono",
+     "t": "APROVADO EM AGOSTO",
+     "w": "agosto",
+     "x": "L",
+     "y": 600
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 6,
+   "p": 6,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "CNN BRASIL",
+     "w": "vinte",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "UNICAMP APROVA DOUTORADO DOS RACIONAIS",
+     "s": "título coletivo · 28/11/2023",
+     "w": "aprova",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "1ºS INTELECTUAIS NEGROS",
+       "intelectuais"
+      ],
+      [
+       "1ºS MÚSICOS",
+       "músicos"
+      ]
+     ],
+     "x": "L",
+     "y": 560
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 6,
+   "p": 7,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "BRASIL DE FATO",
+     "w": "brasil",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "2018 · PROVA",
+       "prova"
+      ],
+      [
+       "2022 · AULA",
+       "aula"
+      ],
+      [
+       "2023 · DOUTORADO",
+       "doutorado"
+      ]
+     ],
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "mono",
+     "t": "NASCE NUMA DISCIPLINA DE GRADUAÇÃO",
+     "w": "disciplina",
+     "x": "L",
+     "y": 620
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 6,
+   "p": 8,
+   "bg": "vid:lg_L1_8",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 2,
+     "pre": "",
+     "suf": " TÍTULOS DE DOUTOR",
+     "w": "dois",
+     "x": "L",
+     "y": 180,
+     "size": 110
+    },
+    {
+     "k": "big",
+     "t": "MAIS DE|UM ANO",
+     "w": "esperar",
+     "x": "L",
+     "y": 420,
+     "size": 120,
+     "hi": [
+      "ANO"
+     ]
+    },
+    {
+     "k": "stamp",
+     "t": "NENHUMA INÉDITA",
+     "w": "nenhuma",
+     "x": "R",
+     "y": 540
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 7,
+   "p": 0,
+   "bg": "vid:lg_L1_9",
+   "tr": "whip",
+   "els": [
+    {
+     "k": "big",
+     "t": "A CERIMÔNIA|E O ANÚNCIO",
+     "w": "dezoito",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "ANÚNCIO"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "18/02/2025",
+     "w": "fevereiro",
+     "x": "L",
+     "y": 440
+    },
+    {
+     "k": "card",
+     "t": "ANO DE DISCO NOVO",
+     "s": "escreve o produtor DJ Cia, com fotos de estúdio",
+     "w": "ano",
+     "x": "L",
+     "y": 510
+    }
+   ]
+  },
+  {
+   "c": 7,
+   "p": 1,
+   "bg": "img:L1_28",
+   "els": [
+    {
+     "k": "big",
+     "t": "DOUTORES|HONORIS CAUSA",
+     "w": "doutores",
+     "x": "L",
+     "y": 170,
+     "size": 120,
+     "hi": [
+      "DOUTORES"
+     ]
+    },
+    {
+     "k": "stamp",
+     "t": "JUNTOS",
+     "w": "juntos",
+     "x": "R",
+     "y": 620
+    },
+    {
+     "k": "lower",
+     "t": "CENTRO DE CONVENÇÕES DA UNICAMP",
+     "s": "Campinas · 06/03/2025",
+     "w": "centro",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 7,
+   "p": 2,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "FOLHAPRESS",
+     "w": "folhapress",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "“É MUITA REFLEXÃO”",
+     "s": "Mano Brown, sobre receber o título de doutor",
+     "w": "reflexão",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "card",
+     "t": "UM ACONTECIMENTO ESPIRITUAL",
+     "s": "KL Jay, sobre o hip-hop",
+     "w": "espiritual",
+     "x": "L",
+     "y": 500
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 7,
+   "p": 3,
+   "bg": "vid:lg_L1_10",
+   "els": [
+    {
+     "k": "mono",
+     "t": "JULHO · 2025",
+     "w": "julho",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "big",
+     "t": "GRAVANDO|EM NOVA YORK",
+     "w": "gravando",
+     "x": "L",
+     "y": 230,
+     "size": 120,
+     "hi": [
+      "NOVA",
+      "YORK"
+     ]
+    },
+    {
+     "k": "lower",
+     "t": "BUSTA RHYMES",
+     "s": "encontro no estúdio · sem parceria confirmada",
+     "w": "busta",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 7,
+   "p": 4,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "card",
+     "t": "QUAD · 2014",
+     "s": "a mixagem de Cores e Valores",
+     "w": "mixado",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "card",
+     "t": "QUAD · 2025",
+     "s": "a live de Ice Blue",
+     "w": "live",
+     "x": "R",
+     "y": 200
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 36,
+     "pre": "",
+     "suf": " FAIXAS INÉDITAS",
+     "w": "trinta",
+     "x": "L",
+     "y": 480,
+     "size": 110
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 7,
+   "p": 5,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "card",
+     "t": "ÁLBUM NOVO",
+     "s": "36 faixas citadas por Ice Blue · previsão de 2025, na época",
+     "w": "previsão",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "CRIOLO",
+       "criolo"
+      ],
+      [
+       "SEU JORGE",
+       "seu"
+      ],
+      [
+       "ED MOTTA",
+       "ed"
+      ],
+      [
+       "DJONGA",
+       "djonga"
+      ]
+     ],
+     "x": "R",
+     "y": 170
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 7,
+   "p": 6,
+   "bg": "img:L1_29",
+   "els": [
+    {
+     "k": "big",
+     "t": "SEM O ÁLBUM",
+     "w": "sem",
+     "x": "L",
+     "y": 170,
+     "size": 120,
+     "hi": [
+      "ÁLBUM"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "SOBREVIVENDO NO INFERNO",
+     "s": "reedição em vinil · box limitado",
+     "w": "reedição",
+     "x": "L",
+     "y": 330
+    },
+    {
+     "k": "stamp",
+     "t": "ESGOTA",
+     "w": "esgota",
+     "x": "R",
+     "y": 640
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 7,
+   "p": 7,
+   "bg": "vid:lg_L1_11",
+   "els": [
+    {
+     "k": "mono",
+     "t": "11/12/2025",
+     "w": "onze",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "HOJE, UMA BÚSSOLA",
+     "s": "pra novos artistas, dizem os Racionais sobre o disco de 2014",
+     "w": "bússola",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "lower",
+     "t": "EMICIDA",
+     "s": "disco de 10 faixas em homenagem a Cores e Valores",
+     "w": "emicida",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 7,
+   "p": 8,
+   "bg": "img:L1_30",
+   "els": [
+    {
+     "k": "mono",
+     "t": "23/05/2026 · PARQUE IBIRAPUERA",
+     "w": "maio",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "UMA DÉCADA DE BOOGIE NAIPE",
+     "s": "Brown sobe ao palco com Rincon Sapiência",
+     "w": "década",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "stamp",
+     "t": "DISCO NOVO",
+     "w": "anunciado",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 7,
+   "p": 9,
+   "bg": "img:L1_27",
+   "els": [
+    {
+     "k": "mono",
+     "t": "11/12/2026",
+     "w": "onze",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "TERRADENINGUEM.COM",
+     "s": "EP de 5 faixas · na terça seguinte, à meia-noite",
+     "w": "terradeninguem",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "lower",
+     "t": "PAULO NASCIMENTO + MANO BROWN",
+     "s": "direção do vídeo de 40 segundos",
+     "w": "paulo",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 7,
+   "p": 10,
+   "bg": "img:L1_31",
+   "els": [
+    {
+     "k": "big",
+     "t": "PARA OUVIR,|VAI SER PRECISO|LUTAR",
+     "w": "ouvir",
+     "x": "L",
+     "y": 200,
+     "size": 130,
+     "hi": [
+      "LUTAR"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "EM OUTRO LUGAR",
+     "w": "outro",
+     "x": "L",
+     "y": 650
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 8,
+   "p": 0,
+   "bg": "img:L1_32",
+   "tr": "flash",
+   "els": [
+    {
+     "k": "big",
+     "t": "SÓ QUEM JOGA|OUVE",
+     "w": "doze",
+     "x": "L",
+     "y": 160,
+     "size": 130,
+     "hi": [
+      "JOGA"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "12/12/2026 · SÁBADO",
+     "w": "sábado",
+     "x": "L",
+     "y": 460
+    },
+    {
+     "k": "card",
+     "t": "TERRA DE NINGUÉM",
+     "s": "jogo de luta grátis, direto no navegador do computador ou do celular",
+     "w": "terra",
+     "x": "L",
+     "y": 530
+    }
+   ]
+  },
+  {
+   "c": 8,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "notif",
+     "t": "Terra de Ninguém",
+     "s": "jogo grátis no navegador · 12/12",
+     "w": "modo",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "BASE",
+       "base"
+      ],
+      [
+       "CABELO",
+       "cabelo"
+      ],
+      [
+       "ROUPA",
+       "roupa"
+      ],
+      [
+       "APELIDO",
+       "apelido"
+      ]
+     ],
+     "x": "L",
+     "y": 340
+    },
+    {
+     "k": "stamp",
+     "t": "SEM PAGAR",
+     "w": "pagar",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 8,
+   "p": 2,
+   "bg": "img:L1_33",
+   "els": [
+    {
+     "k": "tag",
+     "t": "CENÁRIOS DA CAPITAL PAULISTA",
+     "w": "capital",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "KL JAY",
+       "kl"
+      ],
+      [
+       "ICE BLUE",
+       "ice"
+      ],
+      [
+       "EDI ROCK",
+       "edi"
+      ]
+     ],
+     "x": "L",
+     "y": 260
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 8,
+   "p": 3,
+   "bg": "img:L1_34",
+   "els": [
+    {
+     "k": "big",
+     "t": "É VENCENDO|QUE VOCÊ OUVE",
+     "w": "vencendo",
+     "x": "L",
+     "y": 170,
+     "size": 120,
+     "hi": [
+      "OUVE"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "DROPS DE JOGOS",
+     "w": "drops",
+     "x": "L",
+     "y": 460
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "ILUSÃO",
+       "ilusão"
+      ],
+      [
+       "HOMEM LIVRE",
+       "homem"
+      ]
+     ],
+     "x": "L",
+     "y": 540
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 8,
+   "p": 4,
+   "bg": "img:L1_36",
+   "els": [
+    {
+     "k": "tag",
+     "t": "MODO BATALHA",
+     "w": "batalha",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "DJONGA",
+       "djonga"
+      ],
+      [
+       "DUQUESA",
+       "duquesa"
+      ],
+      [
+       "SEU JORGE",
+       "seu"
+      ],
+      [
+       "SHARYLAINE",
+       "sharylaine"
+      ]
+     ],
+     "x": "L",
+     "y": 250
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 8,
+   "p": 5,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "card",
+     "t": "SHARYLAINE",
+     "s": "pioneira do rap feminino em São Paulo",
+     "w": "sharylaine",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "mono",
+     "t": "RAP GIRLS · 1ª MÚSICA EM 1986",
+     "w": "girls",
+     "x": "L",
+     "y": 430
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 40,
+     "pre": "",
+     "suf": " ANOS DEPOIS",
+     "w": "quarenta",
+     "x": "L",
+     "y": 510,
+     "size": 130
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 8,
+   "p": 6,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "PORRADÔMETRO",
+     "w": "porradômetro",
+     "x": "L",
+     "y": 170,
+     "size": 130,
+     "hi": [
+      "PORRADÔMETRO"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "O RANKING DOS JOGADORES",
+     "w": "ranqueia",
+     "x": "L",
+     "y": 340
+    },
+    {
+     "k": "stamp",
+     "t": "COMPETIÇÃO",
+     "w": "competição",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 8,
+   "p": 7,
+   "bg": "img:L1_32",
+   "els": [
+    {
+     "k": "tag",
+     "t": "JAM GAMES",
+     "w": "quem",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "QUEM ESTÁ POR TRÁS DO JOGO",
+     "s": "criação e desenvolvimento",
+     "w": "criação",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "AGÊNCIA + PRODUTORA DO GRUPO",
+       "agência"
+      ],
+      [
+       "DESENVOLVIMENTO EM PARCERIA",
+       "desenvolvimento"
+      ]
+     ],
+     "x": "L",
+     "y": 540
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 8,
+   "p": 8,
+   "bg": "vid:lg_L1_12",
+   "els": [
+    {
+     "k": "tag",
+     "t": "B9",
+     "w": "b9",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "OUVIR O EP ANTES DE TODO MUNDO",
+     "s": "um game pra quem quiser, resume o site",
+     "w": "antes",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "SÁBADO → TERÇA",
+       "sábado"
+      ],
+      [
+       "O CAMINHO PASSA PELA LUTA",
+       "luta"
+      ]
+     ],
+     "x": "L",
+     "y": 560
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 8,
+   "p": 9,
+   "bg": "vid:lg_L1_13",
+   "els": [
+    {
+     "k": "big",
+     "t": "A ESTREIA|EM FASES",
+     "w": "fases",
+     "x": "L",
+     "y": 170,
+     "size": 120,
+     "hi": [
+      "FASES"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "QUEM JOGA MAIS, OUVE MAIS",
+       "joga"
+      ],
+      [
+       "QUEM CHEGA AO FIM, OUVE PRIMEIRO",
+       "chega"
+      ]
+     ],
+     "x": "L",
+     "y": 460
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 9,
+   "p": 0,
+   "bg": "img:L1_37",
+   "tr": "cor",
+   "els": [
+    {
+     "k": "big",
+     "t": "5 FAIXAS E|3 RESPOSTAS",
+     "w": "terça",
+     "x": "L",
+     "y": 160,
+     "size": 130,
+     "hi": [
+      "5",
+      "3"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "15/12/2026 · MEIA-NOITE",
+     "w": "meia",
+     "x": "L",
+     "y": 460
+    },
+    {
+     "k": "tag",
+     "t": "NAS PLATAFORMAS DIGITAIS",
+     "w": "plataformas",
+     "x": "L",
+     "y": 530
+    }
+   ]
+  },
+  {
+   "c": 9,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 5,
+     "pre": "",
+     "suf": " FAIXAS",
+     "w": "cinco",
+     "x": "R",
+     "y": 170,
+     "size": 150
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "O CHEFE II",
+       "chefe"
+      ],
+      [
+       "TERRADENINGUEM.COM",
+       "terradeninguem"
+      ],
+      [
+       "ILUSÃO",
+       "ilusão"
+      ],
+      [
+       "HOMEM LIVRE",
+       "homem"
+      ]
+     ],
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "O CHEFE I",
+     "s": "Mano Brown, com Seu Jorge e Max de Castro",
+     "w": "um",
+     "x": "L",
+     "y": 600
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 9,
+   "p": 2,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "card",
+     "t": "BOOGIE NAIPE · 2016",
+     "s": "Seu Jorge e William Magalhães entre os convidados",
+     "w": "lembra",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "EP · 2026",
+     "s": "Seu Jorge em 2 faixas · William Magalhães produz Homem Livre com o DJ Cia",
+     "w": "seu",
+     "x": "R",
+     "y": 170
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 10,
+     "pre": "",
+     "suf": " ANOS DEPOIS",
+     "w": "dez",
+     "x": "L",
+     "y": 520,
+     "size": 130
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 9,
+   "p": 3,
+   "bg": "vid:lg_L1_14",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 200,
+     "pre": "+",
+     "suf": " TAKES",
+     "w": "duzentos",
+     "x": "L",
+     "y": 180,
+     "size": 150
+    },
+    {
+     "k": "mono",
+     "t": "SOZINHA, EM CASA, DE MADRUGADA",
+     "w": "sozinha",
+     "x": "L",
+     "y": 360
+    },
+    {
+     "k": "lower",
+     "t": "FLOR JORGE",
+     "s": "cantora · filha de Seu Jorge",
+     "w": "flor",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 9,
+   "p": 4,
+   "bg": "img:L1_35",
+   "els": [
+    {
+     "k": "tag",
+     "t": "SBT NEWS",
+     "w": "sbt",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "PICO NA MADRUGADA DO LANÇAMENTO",
+     "s": "o interesse pelo grupo sobe",
+     "w": "pico",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "mono",
+     "t": "COM VIDEOCLIPES DE O CHEFE",
+     "w": "videoclipes",
+     "x": "L",
+     "y": 560
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 9,
+   "p": 5,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "1ª RESPOSTA",
+     "w": "primeira",
+     "x": "L",
+     "y": 160,
+     "size": 110,
+     "hi": [
+      "1ª"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "A OBRA NUNCA PAROU DE TRABALHAR",
+     "s": "12 anos sem inéditas, e o grupo segue no centro",
+     "w": "obra",
+     "x": "L",
+     "y": 310
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "VESTIBULAR",
+       "vestibular"
+      ],
+      [
+       "LIVRO",
+       "livro"
+      ],
+      [
+       "PODCAST",
+       "podcast"
+      ],
+      [
+       "DOCUMENTÁRIO",
+       "documentário"
+      ]
+     ],
+     "x": "R",
+     "y": 170
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 9,
+   "p": 6,
+   "bg": "img:L1_6",
+   "els": [
+    {
+     "k": "big",
+     "t": "2ª RESPOSTA",
+     "w": "segunda",
+     "x": "L",
+     "y": 160,
+     "size": 110,
+     "hi": [
+      "2ª"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "A ESPERA VIROU DESAFIO",
+     "s": "por que um jogo de luta",
+     "w": "espera",
+     "x": "L",
+     "y": 310
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 3,
+     "pre": "",
+     "suf": " DIAS ANTES",
+     "w": "três",
+     "x": "L",
+     "y": 610,
+     "size": 130
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 9,
+   "p": 7,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "3ª RESPOSTA",
+     "w": "terceira",
+     "x": "L",
+     "y": 160,
+     "size": 110,
+     "hi": [
+      "3ª"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "SBT NEWS",
+     "w": "sbt",
+     "x": "L",
+     "y": 310
+    },
+    {
+     "k": "card",
+     "t": "ÁLBUM EM ABRIL OU MAIO DE 2027",
+     "s": "KL Jay, ao Estado de Minas · o EP é uma prévia",
+     "w": "abril",
+     "x": "L",
+     "y": 390
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 9,
+   "p": 8,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "card",
+     "t": "PRÓXIMO ÁLBUM",
+     "s": "previsão: abril–maio de 2027 · número de faixas não confirmado",
+     "w": "álbum",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 36,
+     "pre": "",
+     "suf": " FAIXAS?",
+     "w": "trinta",
+     "x": "L",
+     "y": 430,
+     "size": 150
+    },
+    {
+     "k": "stamp",
+     "t": "SEM CONFIRMAÇÃO",
+     "w": "confirmação",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 10,
+   "p": 0,
+   "bg": "img:L1_38",
+   "tr": "iris",
+   "els": [
+    {
+     "k": "big",
+     "t": "O QUE FICOU",
+     "w": "hoje",
+     "x": "L",
+     "y": 170,
+     "size": 140,
+     "hi": [
+      "FICOU"
+     ]
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 2,
+     "pre": "+",
+     "suf": ",9 BILHÕES",
+     "w": "vírgula",
+     "x": "L",
+     "y": 400,
+     "size": 130
+    },
+    {
+     "k": "mono",
+     "t": "DE VISUALIZAÇÕES NO CANAL DO GRUPO",
+     "w": "visualizações",
+     "x": "L",
+     "y": 550
+    }
+   ]
+  },
+  {
+   "c": 10,
+   "p": 1,
+   "bg": "img:L1_4",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE · 2014",
+     "w": "lembra",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "UMA BRECHA PARA UMA CONTINUAÇÃO",
+     "s": "Brown, sobre Cores e Valores",
+     "w": "brecha",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "big",
+     "t": "DEMOROU.|MAS VEIO.",
+     "w": "demorou",
+     "x": "L",
+     "y": 560,
+     "size": 110,
+     "hi": [
+      "VEIO"
+     ]
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 10,
+   "p": 2,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "2002 · NADA COMO UM DIA APÓS O OUTRO DIA",
+       "nada"
+      ],
+      [
+       "2014 · CORES E VALORES",
+       "cores"
+      ],
+      [
+       "2026 · EP NOVO",
+       "ep"
+      ]
+     ],
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "big",
+     "t": "DUAS VEZES O|MESMO INTERVALO",
+     "w": "duas",
+     "x": "L",
+     "y": 520,
+     "size": 100,
+     "hi": [
+      "MESMO",
+      "INTERVALO"
+     ]
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 12,
+     "pre": "",
+     "suf": " + 12",
+     "w": "doze",
+     "x": "R",
+     "y": 600,
+     "size": 130
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 10,
+   "p": 3,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "PLACAR FINAL",
+     "w": "placar",
+     "x": "L",
+     "y": 160,
+     "size": 110,
+     "hi": [
+      "PLACAR"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "15 FAIXAS · 2014",
+       "quinze"
+      ],
+      [
+       "22 FAIXAS · 2016",
+       "vinte"
+      ],
+      [
+       "1 VESTIBULAR",
+       "vestibular"
+      ],
+      [
+       "1 LIVRO",
+       "livro"
+      ]
+     ],
+     "x": "L",
+     "y": 320
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "+80 EPISÓDIOS",
+       "oitenta"
+      ],
+      [
+       "116 MINUTOS",
+       "cento"
+      ],
+      [
+       "2 DOUTORADOS",
+       "títulos"
+      ],
+      [
+       "1 JOGO · 5 FAIXAS",
+       "jogo"
+      ]
+     ],
+     "x": "R",
+     "y": 320
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 10,
+   "p": 4,
+   "bg": "img:L1_2",
+   "els": [
+    {
+     "k": "big",
+     "t": "O SILÊNCIO|NÃO É AUSÊNCIA",
+     "w": "silêncio",
+     "x": "L",
+     "y": 200,
+     "size": 120,
+     "hi": [
+      "SILÊNCIO"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "É A OBRA TRABALHANDO SOZINHA",
+     "w": "obra",
+     "x": "L",
+     "y": 500
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 10,
+   "p": 5,
+   "bg": "img:L1_1",
+   "els": [
+    {
+     "k": "big",
+     "t": "APROXIMA OU|AFASTA?",
+     "w": "aproxima",
+     "x": "L",
+     "y": 170,
+     "size": 120,
+     "hi": [
+      "AFASTA"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "A) APROXIMA O FÃ",
+       "aproxima"
+      ],
+      [
+       "B) AFASTA QUEM SÓ QUERIA O PLAY",
+       "afasta"
+      ]
+     ],
+     "x": "L",
+     "y": 450
+    },
+    {
+     "k": "notif",
+     "t": "Conta aqui",
+     "s": "nos comentários",
+     "w": "conta",
+     "x": "R",
+     "y": 650
+    }
+   ],
+   "tr": "up"
+  }
+ ]
+}
