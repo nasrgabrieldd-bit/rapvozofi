@@ -84,8 +84,8 @@ def circ(cx, cy, rx, ry):
 
 def counter(a, b, t, dur, style, fmt='mil', pre='', suf=''):
     i = nid('ct')
-    js.append(f'(function(){{const o={{v:{a}}};const el=document.getElementById("{i}");tl.fromTo(o,{{v:{a}}},{{v:{b},duration:{dur},ease:"power3.out",'
-              f'onUpdate:()=>{{el.textContent="{pre}"+fmt_{fmt}(o.v)+"{suf}";}}}},{r3(t)});}})();')
+    js.append(f'(function(){{const o={{v:{a}}};tl.fromTo(o,{{v:{a}}},{{v:{b},duration:{dur},ease:"power3.out",'
+              f'onUpdate:()=>{{const el=document.getElementById("{i}");if(el)el.textContent="{pre}"+fmt_{fmt}(o.v)+"{suf}";}}}},{r3(t)});}})();')
     n = max(6, int(dur * 9))
     for k in range(n): sfx(t + dur * (1 - (1 - k / n) ** 2), 'count', 0.5)
     v = f'{a:,}'.replace(',', '.') if fmt == 'mil' else str(a)
@@ -232,11 +232,16 @@ def frame(kind, name, t0, t1, x=None, y=None, cap='', rot=0):
 # ---------------- cenas ----------------
 SC = []  # (t0, entrada, fundo_html, lista_html_extra)
 def cena(t0, ent, fundo, *extras, cor=ROXO):
-    SC.append([t0, ent, fundo, list(extras), cor])
+    SC.append([t0, ent, fundo, list(extras), cor, len(html)])  # elementos criados depois desta chamada pertencem a esta cena
 def F(c, p, key=None, off=0.0): return at(c, p, key, off)
 E = 0.08
 exec(open('/home/claude/longos2/plano_spec_h.py').read())
 plano(globals())
+for k, sc in enumerate(SC):
+    fim_k = SC[k + 1][5] if k + 1 < len(SC) else len(html)
+    sc[3] += html[sc[5]:fim_k]
+SOLTOS = html[:SC[0][5]] if SC else html
+SC = [sc[:5] for sc in SC]
 
 # monta cenas: cada uma até a próxima (+0,25 s de sobreposição)
 SC.sort(key=lambda s: s[0])

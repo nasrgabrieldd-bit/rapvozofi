@@ -15,18 +15,27 @@ def plano(g):
         x = e.get('x', 'L')
         return XS.get(x, x) if isinstance(x, str) else x
 
+    import os as _os
+    ultimo = None
+    imgs_ord = [c['bg'][4:] for c in cs if c['bg'].startswith('img:')]
     for i, c in enumerate(cs):
         cc, p = c['c'], c['p']
         t0 = 0 if i == 0 else F(cc, p)
         t1 = F(cs[i + 1]['c'], cs[i + 1]['p']) if i + 1 < len(cs) else DUR
         kind, _, nm = c['bg'].partition(':')
         if kind == 'img':
+            ultimo = nm
             fundo = bg_img(nm + '.jpg', t0, t1, z0=1.04, z1=1.14, dark=c.get('dark', 0.35))
         elif kind == 'vid':
             g_ = f'linear-gradient(180deg,rgba(11,9,16,.55) 0%,rgba(11,9,16,.15) 35%,rgba(11,9,16,.2) 65%,rgba(11,9,16,.75) 100%)'
             fundo = f'<div class="full" style="overflow:hidden;background:{PRETO}">{vid(nm, t0, t1, 1920, 1080)}</div><div class="full" style="background:{g_}"></div>'
         else:
-            fundo = bg_blobs(t0, t1)
+            # cena de dados: a imagem mais próxima, desfocada e escura, com as manchas por cima
+            ref = ultimo or (imgs_ord[0] if imgs_ord else None)
+            if ref and _os.path.exists(f'{H}/hf/assets/img/{ref}_blur.jpg'):
+                fundo = bg_img(ref + '_blur.jpg', t0, t1, z0=1.02, z1=1.08, dark=0.1) + f'<div class="full" style="opacity:.55">{bg_blobs(t0, t1)}</div>'
+            else:
+                fundo = bg_blobs(t0, t1)
         ent = None if i == 0 else (c.get('tr') or trs[i % len(trs)])
         cena(t0 - (0 if i == 0 else E), ent, fundo)
         for e in c.get('els', []):
