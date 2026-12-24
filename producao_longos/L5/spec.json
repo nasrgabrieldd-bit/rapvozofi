@@ -1,0 +1,2760 @@
+{
+ "cenas": [
+  {
+   "c": 0,
+   "p": 0,
+   "bg": "img:L5_1",
+   "els": [
+    {
+     "k": "big",
+     "t": "UMA ESTAÇÃO|VIROU ESCOLA",
+     "w": "saída",
+     "x": "L",
+     "y": 170,
+     "size": 130,
+     "hi": [
+      "ESCOLA"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "SÃO PAULO · ANOS 80",
+     "w": "paulo",
+     "x": "L",
+     "y": 460
+    },
+    {
+     "k": "tag",
+     "t": "ESCOLA SEM PROFESSOR",
+     "w": "professor",
+     "x": "L",
+     "y": 530
+    }
+   ]
+  },
+  {
+   "c": 0,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "num",
+     "a": 1980,
+     "b": 1988,
+     "pre": "",
+     "suf": " · 1º DISCO",
+     "w": "mil",
+     "x": "L",
+     "y": 170,
+     "size": 130,
+     "fmt": "int"
+    },
+    {
+     "k": "num",
+     "a": 2000,
+     "b": 2024,
+     "pre": "",
+     "suf": " · PATRIMÔNIO",
+     "w": "dois",
+     "x": "L",
+     "y": 340,
+     "size": 130,
+     "fmt": "int"
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 3000,
+     "pre": "+",
+     "suf": " PEÇAS",
+     "w": "peças",
+     "x": "L",
+     "y": 510,
+     "size": 130
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 0,
+   "p": 2,
+   "bg": "vid:lg_L5_1",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "UM FILME E UMA ESQUINA",
+       "filme"
+      ],
+      [
+       "O 1º DISCO QUASE FOI DE UM GRUPO SÓ",
+       "disco"
+      ],
+      [
+       "QUEM FOI EMBORA E QUEM VOLTOU",
+       "embora"
+      ]
+     ],
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "mono",
+     "t": "E O QUE FALTA EM BRASÍLIA",
+     "w": "brasília",
+     "x": "L",
+     "y": 560
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 0,
+   "p": 3,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "BILLBOARD BRASIL",
+     "w": "billboard",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "FIZERAM HIP-HOP SEM SABER",
+     "s": "Gustavo Pandolfo, metade da dupla OSGEMEOS",
+     "w": "sem",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "mono",
+     "t": "GUARDA ESSA DATA · 11 DE AGOSTO",
+     "w": "onze",
+     "x": "L",
+     "y": 560
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 0,
+   "p": 4,
+   "bg": "img:L5_1",
+   "els": [
+    {
+     "k": "big",
+     "t": "A TURMA DA|SÃO BENTO",
+     "w": "turma",
+     "x": "L",
+     "y": 200,
+     "size": 140,
+     "hi": [
+      "SÃO",
+      "BENTO"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "SÃO PAULO · 1984",
+     "w": "mil",
+     "x": "L",
+     "y": 520
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 1,
+   "p": 0,
+   "bg": "vid:lg_L5_2",
+   "tr": "iris",
+   "els": [
+    {
+     "k": "big",
+     "t": "A FITA QUE|ATRAVESSOU|O OCEANO",
+     "w": "antes",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "OCEANO"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "BRONX · 11/08/1973",
+     "w": "onze",
+     "x": "L",
+     "y": 560
+    },
+    {
+     "k": "lower",
+     "t": "DJ KOOL HERC",
+     "s": "a festa de Cindy Campbell, lembra MC Who",
+     "w": "kool",
+     "x": 120,
+     "y": 760
+    }
+   ]
+  },
+  {
+   "c": 1,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "4 ELEMENTOS",
+     "w": "quatro",
+     "x": "L",
+     "y": 170,
+     "size": 130,
+     "hi": [
+      "4"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "DJ · NOS DISCOS",
+       "dj"
+      ],
+      [
+       "MC · NO MICROFONE",
+       "mc"
+      ],
+      [
+       "BREAK · NA DANÇA",
+       "break"
+      ],
+      [
+       "GRAFITE · NOS MUROS",
+       "grafite"
+      ]
+     ],
+     "x": "L",
+     "y": 340
+    },
+    {
+     "k": "stamp",
+     "t": "CINEMA",
+     "w": "cinema",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 1,
+   "p": 2,
+   "bg": "img:L5_2",
+   "els": [
+    {
+     "k": "mono",
+     "t": "CENTRO DE SÃO PAULO · 1984",
+     "w": "cinemas",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "BEAT STREET",
+     "s": "filme americano sobre jovens do Bronx que dançam, pintam e rimam",
+     "w": "beat",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "stamp",
+     "t": "VIRA AULA",
+     "w": "aula",
+     "x": "L",
+     "y": 620
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 1,
+   "p": 3,
+   "bg": "img:L5_4",
+   "els": [
+    {
+     "k": "card",
+     "t": "LOUCURAS DO RITMO",
+     "s": "o nome de Beat Street no Brasil",
+     "w": "loucuras",
+     "x": "R",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "DANÇA",
+       "dança"
+      ],
+      [
+       "GRAFITE",
+       "grafite"
+      ],
+      [
+       "RAP",
+       "rap"
+      ],
+      [
+       "DJ",
+       "dj"
+      ]
+     ],
+     "x": "R",
+     "y": 400
+    },
+    {
+     "k": "tag",
+     "t": "BEAT STREET E BREAKIN'",
+     "w": "breakin",
+     "x": "L",
+     "y": 170
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 1,
+   "p": 4,
+   "bg": "img:L5_3",
+   "els": [
+    {
+     "k": "big",
+     "t": "PRECISA DE|LUGAR",
+     "w": "lugar",
+     "x": "L",
+     "y": 170,
+     "size": 140,
+     "hi": [
+      "LUGAR"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "CENTRO DE SP · ANOS 80",
+     "w": "centro",
+     "x": "L",
+     "y": 480
+    },
+    {
+     "k": "tag",
+     "t": "PROGRAMA DE FAMÍLIA",
+     "w": "programa",
+     "x": "L",
+     "y": 550
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 1,
+   "p": 5,
+   "bg": "vid:lg_L5_3",
+   "els": [
+    {
+     "k": "mono",
+     "t": "RUA 24 DE MAIO",
+     "w": "rua",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "big",
+     "t": "JÁ EXISTE|ALGUÉM|DANÇANDO",
+     "w": "dançando",
+     "x": "L",
+     "y": 240,
+     "size": 120,
+     "hi": [
+      "DANÇANDO"
+     ]
+    },
+    {
+     "k": "stamp",
+     "t": "ANTES DO FILME",
+     "w": "antes",
+     "x": "R",
+     "y": 600
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 2,
+   "p": 0,
+   "bg": "img:L5_5",
+   "tr": "flash",
+   "els": [
+    {
+     "k": "big",
+     "t": "O HOMEM DO|CABELO BLACK",
+     "w": "sertão",
+     "x": "L",
+     "y": 170,
+     "size": 130,
+     "hi": [
+      "BLACK"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "NELSON TRIUNFO",
+     "s": "dançarino pernambucano · chega a São Paulo em 1977",
+     "w": "nelson",
+     "x": "L",
+     "y": 460
+    },
+    {
+     "k": "mono",
+     "t": "TRIUNFO · SERTÃO DE PERNAMBUCO",
+     "w": "triunfo",
+     "x": "L",
+     "y": 710
+    }
+   ]
+  },
+  {
+   "c": 2,
+   "p": 1,
+   "bg": "img:L5_6",
+   "els": [
+    {
+     "k": "big",
+     "t": "O CABELO",
+     "w": "cabelo",
+     "x": "L",
+     "y": 170,
+     "size": 140,
+     "hi": [
+      "CABELO"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "SEM CORTAR DESDE 1973",
+     "w": "desde",
+     "x": "L",
+     "y": 340
+    },
+    {
+     "k": "stamp",
+     "t": "MESMO ANO DO BRONX",
+     "w": "mesmo",
+     "x": "L",
+     "y": 560
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 2,
+   "p": 2,
+   "bg": "img:L5_7",
+   "els": [
+    {
+     "k": "mono",
+     "t": "SÃO PAULO · 1984",
+     "w": "mil",
+     "x": "R",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "FUNK E CIA",
+     "s": "o grupo de Nelson",
+     "w": "funk",
+     "x": "R",
+     "y": 240
+    },
+    {
+     "k": "lower",
+     "t": "DOM JOSÉ DE BARROS × 24 DE MAIO",
+     "s": "a esquina dos encontros",
+     "w": "dom",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 2,
+   "p": 3,
+   "bg": "img:L5_8",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "QUEM PASSA, PARA",
+       "passa"
+      ],
+      [
+       "QUEM PARA, OLHA",
+       "olha"
+      ],
+      [
+       "QUEM OLHA, ENTRA",
+       "entra"
+      ]
+     ],
+     "x": "L",
+     "y": 460
+    },
+    {
+     "k": "big",
+     "t": "A CALÇADA|É O PALCO",
+     "w": "calçada",
+     "x": "L",
+     "y": 170,
+     "size": 130,
+     "hi": [
+      "PALCO"
+     ]
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 2,
+   "p": 4,
+   "bg": "img:L5_9",
+   "els": [
+    {
+     "k": "mono",
+     "t": "1984 · NA TELEVISÃO",
+     "w": "televisão",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "PARTIDO ALTO",
+     "s": "a abertura da novela, com Nelson e o grupo · dança de rua com samba",
+     "w": "partido",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "stamp",
+     "t": "NA SALA",
+     "w": "sala",
+     "x": "L",
+     "y": 600
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 2,
+   "p": 5,
+   "bg": "vid:lg_L5_4",
+   "els": [
+    {
+     "k": "big",
+     "t": "MUITO MAIS|DO QUE PASSOS",
+     "w": "mais",
+     "x": "L",
+     "y": 200,
+     "size": 130,
+     "hi": [
+      "PASSOS"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "A ESQUINA VAI ENSINAR",
+     "w": "esquina",
+     "x": "L",
+     "y": 500
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 3,
+   "p": 0,
+   "bg": "img:L5_11",
+   "tr": "whip",
+   "els": [
+    {
+     "k": "big",
+     "t": "A ESQUINA|VIRA ESCOLA",
+     "w": "escola",
+     "x": "L",
+     "y": 160,
+     "size": 130,
+     "hi": [
+      "ESCOLA"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "SEM PRÉDIO",
+       "prédio"
+      ],
+      [
+       "SEM CHAMADA",
+       "chamada"
+      ],
+      [
+       "SEM MENSALIDADE",
+       "mensalidade"
+      ]
+     ],
+     "x": "L",
+     "y": 450
+    }
+   ]
+  },
+  {
+   "c": 3,
+   "p": 1,
+   "bg": "vid:lg_L5_5",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "rolling",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "DE OFFICE BOY A B-BOY",
+     "s": "muito office boy parou de trabalhar na 24 de Maio",
+     "w": "parou",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "lower",
+     "t": "KL JAY",
+     "s": "depois, DJ dos Racionais MC's · foi um deles",
+     "w": "kl",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 3,
+   "p": 2,
+   "bg": "img:L5_10",
+   "els": [
+    {
+     "k": "card",
+     "t": "THAÍDE",
+     "s": "Altair Gonçalves · b-boy da 24 de Maio e da São Bento",
+     "w": "altair",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "mono",
+     "t": "VILA MISSIONÁRIA · ZONA SUL",
+     "w": "vila",
+     "x": "L",
+     "y": 460
+    },
+    {
+     "k": "mono",
+     "t": "NASCIDO EM 1967",
+     "w": "nascido",
+     "x": "L",
+     "y": 530
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 3,
+   "p": 3,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "3 TURMAS",
+     "w": "três",
+     "x": "L",
+     "y": 170,
+     "size": 130,
+     "hi": [
+      "3"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "PANTERAS NEGRAS",
+       "panteras"
+      ],
+      [
+       "DRAGON BREAKERS",
+       "dragon"
+      ],
+      [
+       "BACK SPIN",
+       "back"
+      ]
+     ],
+     "x": "L",
+     "y": 340
+    },
+    {
+     "k": "stamp",
+     "t": "GUARDA ESSE NOME",
+     "w": "guarda",
+     "x": "R",
+     "y": 600
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 3,
+   "p": 4,
+   "bg": "vid:lg_L5_6",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "OS MAIS VELHOS CHEGAM",
+       "velhos"
+      ],
+      [
+       "OS MAIS NOVOS COPIAM",
+       "copiam"
+      ],
+      [
+       "E INVENTAM",
+       "inventam"
+      ]
+     ],
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "stamp",
+     "t": "PASSOS NOVOS",
+     "w": "passos",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 3,
+   "p": 5,
+   "bg": "img:L5_8",
+   "els": [
+    {
+     "k": "big",
+     "t": "PÁTIO MAIOR",
+     "w": "pátio",
+     "x": "L",
+     "y": 170,
+     "size": 140,
+     "hi": [
+      "MAIOR"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "PISO LISO",
+       "piso"
+      ],
+      [
+       "UM MOSTEIRO DO LADO",
+       "mosteiro"
+      ]
+     ],
+     "x": "L",
+     "y": 400
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 4,
+   "p": 0,
+   "bg": "img:L5_12",
+   "tr": "up",
+   "els": [
+    {
+     "k": "big",
+     "t": "PRÓXIMA PARADA:|SÃO BENTO",
+     "w": "estação",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "SÃO",
+      "BENTO"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "LARGO DE SÃO BENTO · 1985",
+     "w": "oitenta",
+     "x": "L",
+     "y": 430
+    },
+    {
+     "k": "stamp",
+     "t": "ESTOUROU",
+     "w": "estourou",
+     "x": "R",
+     "y": 600
+    }
+   ]
+  },
+  {
+   "c": 4,
+   "p": 1,
+   "bg": "img:L5_13",
+   "els": [
+    {
+     "k": "big",
+     "t": "POR QUE LÁ?",
+     "w": "por",
+     "x": "R",
+     "y": 170,
+     "size": 130,
+     "hi": [
+      "LÁ"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "LOCALIZAÇÃO CENTRAL",
+       "localização"
+      ],
+      [
+       "PISO IDEAL PRO BREAK",
+       "piso"
+      ]
+     ],
+     "x": "R",
+     "y": 360
+    },
+    {
+     "k": "tag",
+     "t": "CHÃO LISO VALE OURO",
+     "w": "ouro",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 4,
+   "p": 2,
+   "bg": "vid:lg_L5_7",
+   "els": [
+    {
+     "k": "card",
+     "t": "BREAK + PUNK",
+     "s": "os dançarinos dividem a estação com os punks",
+     "w": "punks",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "lower",
+     "t": "MC WHO",
+     "s": "à Agência Brasil: um movimento um pouquinho mais velho",
+     "w": "who",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 4,
+   "p": 3,
+   "bg": "img:L5_14",
+   "els": [
+    {
+     "k": "big",
+     "t": "TODO|SÁBADO",
+     "w": "sábado",
+     "x": "R",
+     "y": 170,
+     "size": 150,
+     "hi": [
+      "SÁBADO"
+     ]
+    },
+    {
+     "k": "stamp",
+     "t": "DIA DE BATALHA",
+     "w": "batalha",
+     "x": "R",
+     "y": 560
+    },
+    {
+     "k": "lower",
+     "t": "MC WHO",
+     "s": "Ruberval Marcelo Oliveira",
+     "w": "ruberval",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 4,
+   "p": 4,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "BACK SPIN",
+       "back"
+      ],
+      [
+       "NAÇÃO ZULU",
+       "nação"
+      ],
+      [
+       "CRAZY CREW",
+       "crazy"
+      ],
+      [
+       "STREET WARRIORS",
+       "street"
+      ]
+     ],
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "FANTASTIC FORCE",
+       "fantastic"
+      ]
+     ],
+     "x": "R",
+     "y": 170
+    },
+    {
+     "k": "mono",
+     "t": "1987 · PONTO DO HIP-HOP NA CIDADE E NO PAÍS",
+     "w": "mil",
+     "x": "L",
+     "y": 650
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 4,
+   "p": 5,
+   "bg": "img:L5_15",
+   "els": [
+    {
+     "k": "big",
+     "t": "4 ELEMENTOS|NO MESMO LUGAR",
+     "w": "quatro",
+     "x": "L",
+     "y": 170,
+     "size": 120,
+     "hi": [
+      "4"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "TERRITÓRIO CONQUISTADO",
+     "w": "território",
+     "x": "L",
+     "y": 450
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "RIMAS DE IMPROVISO",
+       "rimas"
+      ],
+      [
+       "DESENHO",
+       "desenhar"
+      ]
+     ],
+     "x": "L",
+     "y": 530
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 4,
+   "p": 6,
+   "bg": "vid:lg_L5_8",
+   "els": [
+    {
+     "k": "big",
+     "t": "FALTA|UM DISCO",
+     "w": "disco",
+     "x": "L",
+     "y": 170,
+     "size": 140,
+     "hi": [
+      "DISCO"
+     ]
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 12,
+     "pre": "",
+     "suf": " ANOS",
+     "w": "doze",
+     "x": "L",
+     "y": 480,
+     "size": 130
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 5,
+   "p": 0,
+   "bg": "img:L5_16",
+   "tr": "cor",
+   "els": [
+    {
+     "k": "big",
+     "t": "OS GÊMEOS|DA RODA",
+     "w": "gustavo",
+     "x": "L",
+     "y": 160,
+     "size": 130,
+     "hi": [
+      "GÊMEOS"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "OSGEMEOS",
+     "s": "Gustavo e Otávio Pandolfo · nascidos em 1974, no Cambuci",
+     "w": "otávio",
+     "x": "L",
+     "y": 440
+    },
+    {
+     "k": "mono",
+     "t": "CAMBUCI · BERÇO DO HIP-HOP",
+     "w": "cambuci",
+     "x": "L",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "c": 5,
+   "p": 1,
+   "bg": "img:L5_17",
+   "els": [
+    {
+     "k": "mono",
+     "t": "1986 · 12 ANOS",
+     "w": "doze",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "tag",
+     "t": "CONHECEM O GRAFITE",
+     "w": "grafite",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "card",
+     "t": "FOTO DE 1987",
+     "s": "os dois na São Bento, com o b-boy Rooneyoyo no meio",
+     "w": "foto",
+     "x": "L",
+     "y": 330
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 5,
+   "p": 2,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "card",
+     "t": "DJ HUM",
+     "s": "Humberto Martins · DJ e parceiro de Thaíde",
+     "w": "hum",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "big",
+     "t": "“OS GÊMEOS”",
+     "w": "primeira",
+     "x": "L",
+     "y": 450,
+     "size": 130,
+     "hi": [
+      "GÊMEOS”"
+     ]
+    },
+    {
+     "k": "stamp",
+     "t": "NOME ARTÍSTICO",
+     "w": "nome",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 5,
+   "p": 3,
+   "bg": "vid:lg_L5_21",
+   "els": [
+    {
+     "k": "big",
+     "t": "A ESCOLA|FUNCIONANDO",
+     "w": "escola",
+     "x": "L",
+     "y": 170,
+     "size": 130,
+     "hi": [
+      "FUNCIONANDO"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "GIRAR",
+       "girar"
+      ],
+      [
+       "DESENHAR",
+       "desenhar"
+      ]
+     ],
+     "x": "L",
+     "y": 460
+    },
+    {
+     "k": "mono",
+     "t": "86–87 · TODO MUNDO COMEÇANDO",
+     "w": "oitenta",
+     "x": "L",
+     "y": 700
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 5,
+   "p": 4,
+   "bg": "vid:lg_L5_9",
+   "els": [
+    {
+     "k": "mono",
+     "t": "2020–2022",
+     "w": "entre",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "PINACOTECA DE SÃO PAULO",
+       "pinacoteca"
+      ],
+      [
+       "MON · CURITIBA",
+       "mon"
+      ],
+      [
+       "RIO · QUASE MIL ITENS",
+       "rio"
+      ]
+     ],
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "stamp",
+     "t": "ELES VOLTAM",
+     "w": "voltam",
+     "x": "R",
+     "y": 640
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 6,
+   "p": 0,
+   "bg": "img:L5_18",
+   "tr": "glitch",
+   "els": [
+    {
+     "k": "big",
+     "t": "O DISCO QUE|QUASE ERA DE|UM GRUPO SÓ",
+     "w": "mil",
+     "x": "L",
+     "y": 160,
+     "size": 110,
+     "hi": [
+      "DISCO"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "RIMA BATENDO EM LATA DE LIXO",
+     "w": "latas",
+     "x": "L",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "c": 6,
+   "p": 1,
+   "bg": "img:L5_20",
+   "els": [
+    {
+     "k": "card",
+     "t": "MC WHO",
+     "s": "Ruberval Marcelo Oliveira · rapper d'O Credo e da Back Spin",
+     "w": "who",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "mono",
+     "t": "REAL PARQUE · PONTE DO MORUMBI",
+     "w": "real",
+     "x": "L",
+     "y": 430
+    },
+    {
+     "k": "tag",
+     "t": "OFFICE BOY, COMO KL JAY",
+     "w": "outra",
+     "x": "L",
+     "y": 500
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 6,
+   "p": 2,
+   "bg": "img:L5_21",
+   "els": [
+    {
+     "k": "tag",
+     "t": "JORNAL DA TARDE",
+     "w": "jornal",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "O CONVITE DA GRAVADORA",
+     "s": "o diretor pergunta se Who é poeta da rua",
+     "w": "convite",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "lower",
+     "t": "WAGNER GARCIA",
+     "s": "diretor da gravadora na época",
+     "w": "wagner",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 6,
+   "p": 3,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "AGÊNCIA BRASIL",
+     "w": "agência",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "UMA COLETÂNEA CONTEMPLA TODO MUNDO",
+     "s": "MC Who, sobre o disco: assim todas as gangues aparecem",
+     "w": "contempla",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "PLANO: SÓ O CREDO",
+       "plano"
+      ],
+      [
+       "SAÍDA: UMA COLETÂNEA",
+       "surge"
+      ]
+     ],
+     "x": "R",
+     "y": 600
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 6,
+   "p": 4,
+   "bg": "img:L5_22",
+   "els": [
+    {
+     "k": "card",
+     "t": "RAUL DE SOUZA",
+     "s": "o trombonista toca nas faixas d'O Credo",
+     "w": "raul",
+     "x": "R",
+     "y": 200
+    },
+    {
+     "k": "big",
+     "t": "DA LATA|AO ESTÚDIO",
+     "w": "estúdio",
+     "x": "R",
+     "y": 480,
+     "size": 120,
+     "hi": [
+      "ESTÚDIO"
+     ]
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 6,
+   "p": 5,
+   "bg": "img:L5_19",
+   "els": [
+    {
+     "k": "tag",
+     "t": "GAZETA DE SÃO PAULO",
+     "w": "gazeta",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "HIP-HOP CULTURA DE RUA",
+     "s": "4 nomes da estação, segundo a Gazeta de São Paulo",
+     "w": "sai",
+     "x": "R",
+     "y": 170,
+     "size": 60
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "CÓDIGO 13",
+       "código"
+      ],
+      [
+       "MC JACK",
+       "jack"
+      ],
+      [
+       "O CREDO",
+       "credo"
+      ],
+      [
+       "THAÍDE E DJ HUM",
+       "thaíde"
+      ]
+     ],
+     "x": "R",
+     "y": 400
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 6,
+   "p": 6,
+   "bg": "img:L5_23",
+   "els": [
+    {
+     "k": "card",
+     "t": "CORPO FECHADO",
+     "s": "a estreia de Thaíde e DJ Hum em vinil · com Marcos Telésforo",
+     "w": "corpo",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "big",
+     "t": "A TURMA|DO DISCO",
+     "w": "turma",
+     "x": "L",
+     "y": 440,
+     "size": 120,
+     "hi": [
+      "DISCO"
+     ]
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 6,
+   "p": 7,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "QUANTAS|FAIXAS?",
+     "w": "quantas",
+     "x": "L",
+     "y": 170,
+     "size": 130,
+     "hi": [
+      "FAIXAS"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "GAZETA DE SP · 14 FAIXAS",
+       "catorze"
+      ],
+      [
+       "AGÊNCIA BRASIL · 8 FAIXAS",
+       "oito"
+      ]
+     ],
+     "x": "L",
+     "y": 470
+    },
+    {
+     "k": "stamp",
+     "t": "AS DUAS",
+     "w": "duas",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 7,
+   "p": 0,
+   "bg": "vid:lg_L5_10",
+   "tr": "flash",
+   "els": [
+    {
+     "k": "big",
+     "t": "UMA SEMANA|DEPOIS",
+     "w": "semana",
+     "x": "L",
+     "y": 170,
+     "size": 140,
+     "hi": [
+      "SEMANA"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "SÃO PAULO · 1988",
+     "w": "mil",
+     "x": "L",
+     "y": 480
+    },
+    {
+     "k": "stamp",
+     "t": "NÃO FICA SOZINHO",
+     "w": "sozinho",
+     "x": "R",
+     "y": 620
+    }
+   ]
+  },
+  {
+   "c": 7,
+   "p": 1,
+   "bg": "img:L5_24",
+   "els": [
+    {
+     "k": "card",
+     "t": "HIP-HOP CULTURA DE RUA",
+     "s": "raríssimo, segundo a Gazeta de São Paulo",
+     "w": "raridade",
+     "x": "L",
+     "y": 170,
+     "size": 60
+    },
+    {
+     "k": "mono",
+     "t": "2023 · REPRENSAGEM PREVISTA",
+     "w": "reprensagem",
+     "x": "L",
+     "y": 440
+    },
+    {
+     "k": "tag",
+     "t": "FAIXAS REMASTERIZADAS",
+     "w": "remasterizadas",
+     "x": "L",
+     "y": 510
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 7,
+   "p": 2,
+   "bg": "img:L5_25",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "1988 · HIP-HOP CULTURA DE RUA",
+       "novidades"
+      ],
+      [
+       "1988 · O SOM DAS RUAS",
+       "som"
+      ],
+      [
+       "1988 · CONSCIÊNCIA BLACK VOL. 1",
+       "consciência"
+      ]
+     ],
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "stamp",
+     "t": "DA RUA PRAS LOJAS",
+     "w": "lojas",
+     "x": "R",
+     "y": 640
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 7,
+   "p": 3,
+   "bg": "vid:lg_L5_11",
+   "els": [
+    {
+     "k": "card",
+     "t": "RACIONAIS MC'S",
+     "s": "estreiam no Consciência Black · formados em 1988",
+     "w": "estreia",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "MANO BROWN",
+       "mano"
+      ],
+      [
+       "KL JAY",
+       "kl"
+      ],
+      [
+       "ICE BLUE",
+       "ice"
+      ],
+      [
+       "EDI ROCK",
+       "edi"
+      ]
+     ],
+     "x": "R",
+     "y": 170
+    },
+    {
+     "k": "tag",
+     "t": "UM ALUNO QUE IA LONGE",
+     "w": "longe",
+     "x": "L",
+     "y": 480
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 7,
+   "p": 4,
+   "bg": "img:L5_26",
+   "els": [
+    {
+     "k": "card",
+     "t": "SHARYLAINE",
+     "s": "rapper pioneira da zona leste de São Paulo",
+     "w": "sharylaine",
+     "x": "R",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "NOSSOS DIAS",
+     "s": "a única presença feminina do Consciência Black",
+     "w": "nossos",
+     "x": "R",
+     "y": 440
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 7,
+   "p": 5,
+   "bg": "vid:lg_L5_12",
+   "els": [
+    {
+     "k": "mono",
+     "t": "1986",
+     "w": "mil",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "RAP GIRLS",
+     "s": "Sharylaine e a prima City Lee · o 1º grupo de rap só de mulheres, segundo a Alma Preta",
+     "w": "rap",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "stamp",
+     "t": "E ENSINAVAM",
+     "w": "ensinavam",
+     "x": "R",
+     "y": 640
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 7,
+   "p": 6,
+   "bg": "vid:lg_L5_13",
+   "els": [
+    {
+     "k": "big",
+     "t": "O PISO|CONTINUA DO|MESMO TAMANHO",
+     "w": "piso",
+     "x": "L",
+     "y": 180,
+     "size": 120,
+     "hi": [
+      "MESMO",
+      "TAMANHO"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "DE SEMANA EM SEMANA",
+     "w": "semana",
+     "x": "L",
+     "y": 600
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 8,
+   "p": 0,
+   "bg": "img:L5_27",
+   "tr": "whip",
+   "els": [
+    {
+     "k": "big",
+     "t": "A ESTAÇÃO|FICOU PEQUENA",
+     "w": "quem",
+     "x": "L",
+     "y": 170,
+     "size": 130,
+     "hi": [
+      "PEQUENA"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "JÁ NÃO SUPORTAVA MAIS",
+     "w": "suportava",
+     "x": "L",
+     "y": 470
+    },
+    {
+     "k": "lower",
+     "t": "MC WHO",
+     "s": "à Agência Brasil",
+     "w": "who",
+     "x": 120,
+     "y": 760
+    }
+   ]
+  },
+  {
+   "c": 8,
+   "p": 1,
+   "bg": "img:L5_28",
+   "els": [
+    {
+     "k": "card",
+     "t": "PRAÇA ROOSEVELT",
+     "s": "a ideia de J.R. Brown: uma praça só do rap",
+     "w": "roosevelt",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "mono",
+     "t": "ACORDA HIP HOP · O LIVRO DE TR",
+     "w": "acorda",
+     "x": "L",
+     "y": 450
+    },
+    {
+     "k": "lower",
+     "t": "J.R. BROWN",
+     "s": "o rapper que sugere a mudança",
+     "w": "jr",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 8,
+   "p": 2,
+   "bg": "vid:lg_L5_14",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "A DANÇA FICA NA ESTAÇÃO",
+       "dança"
+      ],
+      [
+       "O RAP GANHA A PRAÇA",
+       "rap"
+      ]
+     ],
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "BATALHAS DE RIMA",
+     "s": "e o Slam Resistência, na mesma praça",
+     "w": "batalhas",
+     "x": "L",
+     "y": 450
+    },
+    {
+     "k": "stamp",
+     "t": "MAIS UMA SALA",
+     "w": "sala",
+     "x": "R",
+     "y": 560
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 8,
+   "p": 3,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "A ESCOLA SAI|DO CENTRO",
+     "w": "escola",
+     "x": "L",
+     "y": 170,
+     "size": 120,
+     "hi": [
+      "CENTRO"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "ANOS 90 · POSSES NOS BAIRROS",
+       "posses"
+      ],
+      [
+       "LIBERDADE · GELEDÉS",
+       "liberdade"
+      ],
+      [
+       "VILA BUARQUE · AÇÃO EDUCATIVA",
+       "vila"
+      ]
+     ],
+     "x": "L",
+     "y": 430
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 8,
+   "p": 4,
+   "bg": "img:L5_30",
+   "els": [
+    {
+     "k": "card",
+     "t": "CASA DO HIP HOP",
+     "s": "Diadema · Grande São Paulo",
+     "w": "casa",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "mono",
+     "t": "ANOS 1990",
+     "w": "noventa",
+     "x": "L",
+     "y": 400
+    },
+    {
+     "k": "big",
+     "t": "A ESCOLA GANHA|UM PRÉDIO",
+     "w": "prédio",
+     "x": "L",
+     "y": 470,
+     "size": 110,
+     "hi": [
+      "PRÉDIO"
+     ]
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 8,
+   "p": 5,
+   "bg": "img:L5_29",
+   "els": [
+    {
+     "k": "mono",
+     "t": "FIM DE 2000",
+     "w": "fim",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "THAÍDE · TV",
+       "thaíde"
+      ],
+      [
+       "DJ HUM · RÁDIO AOS SÁBADOS",
+       "hum"
+      ]
+     ],
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "card",
+     "t": "DEZ/2015 · O REENCONTRO",
+     "s": "os dois voltam a dividir um palco em São Paulo",
+     "w": "dezembro",
+     "x": "L",
+     "y": 470,
+     "size": 60
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 8,
+   "p": 6,
+   "bg": "vid:lg_L5_15",
+   "els": [
+    {
+     "k": "big",
+     "t": "A UNIVERSIDADE",
+     "w": "universidade",
+     "x": "L",
+     "y": 200,
+     "size": 130,
+     "hi": [
+      "UNIVERSIDADE"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "OUTRA ESCOLA",
+     "w": "outra",
+     "x": "L",
+     "y": 400
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 9,
+   "p": 0,
+   "bg": "img:L5_31",
+   "tr": "up",
+   "els": [
+    {
+     "k": "big",
+     "t": "DA RODA|PARA A TESE",
+     "w": "mil",
+     "x": "R",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "TESE"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "RAP E EDUCAÇÃO",
+     "s": "dissertação de Elaine Nunes de Andrade · Faculdade de Educação",
+     "w": "elaine",
+     "x": "R",
+     "y": 430
+    },
+    {
+     "k": "mono",
+     "t": "USP · 1996",
+     "w": "usp",
+     "x": "R",
+     "y": 730
+    }
+   ]
+  },
+  {
+   "c": 9,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 2,
+     "pre": "",
+     "suf": " TESES DE DOUTORADO",
+     "w": "duas",
+     "x": "L",
+     "y": 170,
+     "size": 130
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "1998 · UNICAMP · O RAP EM SP",
+       "unicamp"
+      ],
+      [
+       "1998 · UFRJ · FUNK E HIP-HOP",
+       "ufrj"
+      ]
+     ],
+     "x": "L",
+     "y": 400
+    },
+    {
+     "k": "lower",
+     "t": "JOSÉ CARLOS GOMES DA SILVA",
+     "s": "hoje professor da Unifesp",
+     "w": "josé",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 9,
+   "p": 2,
+   "bg": "vid:lg_L5_16",
+   "els": [
+    {
+     "k": "tag",
+     "t": "O CAMINHO AO CONTRÁRIO",
+     "w": "contrário",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "big",
+     "t": "A RODA VIRA|PESQUISADORA",
+     "w": "pesquisadora",
+     "x": "L",
+     "y": 260,
+     "size": 120,
+     "hi": [
+      "PESQUISADORA"
+     ]
+    },
+    {
+     "k": "lower",
+     "t": "DANIEL GARNET",
+     "s": "rapper · doutorado na Faculdade de Educação da USP",
+     "w": "daniel",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 9,
+   "p": 3,
+   "bg": "vid:lg_L5_17",
+   "els": [
+    {
+     "k": "tag",
+     "t": "PESQUISA FAPESP",
+     "w": "fapesp",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "50 ANOS DE HIP-HOP NA UNICAMP",
+     "s": "um festival internacional sobre o tema, em 2023",
+     "w": "festival",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "HIP-HOP É CULTURA",
+       "cultura"
+      ],
+      [
+       "MOVIMENTO É ORGANIZAÇÃO POLÍTICA",
+       "organização"
+      ]
+     ],
+     "x": "L",
+     "y": 590
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 9,
+   "p": 4,
+   "bg": "img:L5_32",
+   "els": [
+    {
+     "k": "big",
+     "t": "OS JOGOS|OLÍMPICOS",
+     "w": "jogos",
+     "x": "L",
+     "y": 170,
+     "size": 120,
+     "hi": [
+      "OLÍMPICOS"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "PARIS · 2024",
+     "w": "paris",
+     "x": "L",
+     "y": 440
+    },
+    {
+     "k": "card",
+     "t": "FINAL MASCULINA · 10/08",
+     "s": "um dia antes do 11 de agosto do Bronx",
+     "w": "final",
+     "x": "L",
+     "y": 510,
+     "size": 60
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 9,
+   "p": 5,
+   "bg": "vid:lg_L5_18",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "BRASIL: 2 NA SELETIVA, SEM VAGA",
+       "brasil"
+      ],
+      [
+       "FORA DE LOS ANGELES 2028",
+       "angeles"
+      ]
+     ],
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "big",
+     "t": "ABRIU E|FECHOU",
+     "w": "abriu",
+     "x": "L",
+     "y": 450,
+     "size": 130,
+     "hi": [
+      "FECHOU"
+     ]
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 9,
+   "p": 6,
+   "bg": "vid:lg_L5_19",
+   "els": [
+    {
+     "k": "big",
+     "t": "A PORTA QUE|MAIS INTERESSA",
+     "w": "porta",
+     "x": "L",
+     "y": 170,
+     "size": 120,
+     "hi": [
+      "INTERESSA"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "ASSEMBLEIA DE SP",
+       "assembleia"
+      ],
+      [
+       "CONGRESSO · BRASÍLIA",
+       "congresso"
+      ]
+     ],
+     "x": "L",
+     "y": 460
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 10,
+   "p": 0,
+   "bg": "dados",
+   "tr": "iris",
+   "els": [
+    {
+     "k": "big",
+     "t": "DA CALÇADA|PARA A LEI",
+     "w": "primeiro",
+     "x": "L",
+     "y": 160,
+     "size": 130,
+     "hi": [
+      "LEI"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "DIA DO RAP NACIONAL",
+     "s": "lei estadual de São Paulo · 10/09/2008 · todo 6 de agosto",
+     "w": "dia",
+     "x": "L",
+     "y": 440
+    },
+    {
+     "k": "stamp",
+     "t": "SÓ O RAP",
+     "w": "elementos",
+     "x": "R",
+     "y": 640
+    }
+   ]
+  },
+  {
+   "c": 10,
+   "p": 1,
+   "bg": "img:L5_33",
+   "els": [
+    {
+     "k": "mono",
+     "t": "CARNAVAL · FEVEREIRO DE 2024",
+     "w": "fevereiro",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "40 ANOS DO HIP-HOP EM SP",
+     "s": "o tema do desfile, segundo a CNN Brasil",
+     "w": "quarenta",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 240,
+     "pre": "",
+     "suf": " RITMISTAS",
+     "w": "duzentos",
+     "x": "L",
+     "y": 560,
+     "size": 130
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 10,
+   "p": 2,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ASSEMBLEIA LEGISLATIVA DE SP",
+     "w": "lei",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "HIP-HOP É PATRIMÔNIO IMATERIAL DE SP",
+     "s": "lei estadual de 09/04/2024",
+     "w": "patrimônio",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "lower",
+     "t": "LECI BRANDÃO",
+     "s": "deputada · autora do projeto, com outros 3 deputados",
+     "w": "leci",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 10,
+   "p": 3,
+   "bg": "vid:lg_L5_20",
+   "els": [
+    {
+     "k": "mono",
+     "t": "BRASÍLIA · 17/07/2023",
+     "w": "dezessete",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "PEDIDO AO IPHAN",
+     "s": "registro do hip-hop como patrimônio cultural do Brasil",
+     "w": "iphan",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 2000,
+     "pre": "+",
+     "suf": " PÁGINAS",
+     "w": "duas",
+     "x": "L",
+     "y": 540,
+     "size": 130
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 10,
+   "p": 4,
+   "bg": "vid:lg_L5_19",
+   "els": [
+    {
+     "k": "tag",
+     "t": "RÁDIO SENADO",
+     "w": "rádio",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "PL 5.660/2023",
+     "s": "projeto do governo federal: Dia Nacional do Hip-Hop em 11 de agosto",
+     "w": "projeto",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "mono",
+     "t": "11/08/1973 · BRONX",
+     "w": "bronx",
+     "x": "L",
+     "y": 570
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 10,
+   "p": 5,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "11/11/2025 · APROVADO NA CÂMARA",
+       "câmara"
+      ],
+      [
+       "03/03/2026 · APROVADO NA COMISSÃO DO SENADO",
+       "comissão"
+      ],
+      [
+       "DESDE MARÇO · PRONTO PARA O PLENÁRIO",
+       "plenário"
+      ],
+      [
+       "22/12 · CONTINUA A TRAMITAR",
+       "tramitar"
+      ]
+     ],
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "stamp",
+     "t": "EM TRAMITAÇÃO",
+     "w": "continua",
+     "x": "R",
+     "y": 700
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 10,
+   "p": 6,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "SENADO FEDERAL",
+     "w": "senado",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "PL 3.839/2024",
+     "s": "projeto que reconhece o hip-hop como manifestação da cultura nacional · Pastor Henrique Vieira",
+     "w": "projeto",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "15/07/2026 · APROVADO NA CÂMARA",
+       "câmara"
+      ],
+      [
+       "SENADO · AGUARDA RELATOR",
+       "relator"
+      ]
+     ],
+     "x": "L",
+     "y": 560
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 10,
+   "p": 7,
+   "bg": "img:L5_11",
+   "els": [
+    {
+     "k": "big",
+     "t": "40 ANOS",
+     "w": "quarenta",
+     "x": "L",
+     "y": 170,
+     "size": 150,
+     "hi": [
+      "40"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "DA 24 DE MAIO AO CARIMBO OFICIAL",
+     "w": "calçada",
+     "x": "L",
+     "y": 400
+    },
+    {
+     "k": "tag",
+     "t": "A TURMA VOLTA AO CENTRO",
+     "w": "voltar",
+     "x": "L",
+     "y": 480
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 11,
+   "p": 0,
+   "bg": "img:L5_34",
+   "tr": "iris",
+   "els": [
+    {
+     "k": "big",
+     "t": "O QUE FICOU",
+     "w": "vinte",
+     "x": "L",
+     "y": 160,
+     "size": 130,
+     "hi": [
+      "FICOU"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "CNN BRASIL",
+     "w": "exposição",
+     "x": "L",
+     "y": 330
+    },
+    {
+     "k": "card",
+     "t": "HIP-HOP 80 SP",
+     "s": "São Paulo na Onda do Break · +3 mil peças e um vagão cenográfico",
+     "w": "hip",
+     "x": "L",
+     "y": 410
+    }
+   ]
+  },
+  {
+   "c": 11,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "A CURADORIA",
+     "w": "curadoria",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "CURADORIA"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "OSGEMEOS",
+       "osgemeos"
+      ],
+      [
+       "THAÍDE",
+       "thaíde"
+      ],
+      [
+       "KL JAY",
+       "kl"
+      ],
+      [
+       "SHARYLAINE E ROSE MC",
+       "sharylaine"
+      ]
+     ],
+     "x": "L",
+     "y": 320
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "ALAM BEAT",
+       "alam"
+      ],
+      [
+       "ROONEYOYO O GUARDIÃO",
+       "rooneyoyo"
+      ]
+     ],
+     "x": "R",
+     "y": 320
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 11,
+   "p": 2,
+   "bg": "img:L5_35",
+   "els": [
+    {
+     "k": "mono",
+     "t": "ATÉ 29/03/2026",
+     "w": "vinte",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "MEXEU COM AS LEMBRANÇAS",
+     "s": "Sharylaine, sobre a mostra, ao Brasil de Fato",
+     "w": "mexeu",
+     "x": "L",
+     "y": 240,
+     "size": 60
+    },
+    {
+     "k": "lower",
+     "t": "ROONEYOYO",
+     "s": "à Billboard: um lugar para a turma sonhar",
+     "w": "rooneyoyo",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 11,
+   "p": 3,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "3 PROMESSAS",
+     "w": "promessas",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "3"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "1 · O FILME E A ESQUINA",
+       "filme"
+      ],
+      [
+       "2 · A TURMA INTEIRA NO VINIL",
+       "coletânea"
+      ],
+      [
+       "3 · QUEM FOI EMBORA VOLTOU",
+       "embora"
+      ]
+     ],
+     "x": "L",
+     "y": 320
+    },
+    {
+     "k": "mono",
+     "t": "2025 · DE VOLTA À 24 DE MAIO",
+     "w": "voltou",
+     "x": "L",
+     "y": 700
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 11,
+   "p": 4,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "11 DE AGOSTO",
+     "w": "onze",
+     "x": "L",
+     "y": 170,
+     "size": 140,
+     "hi": [
+      "11"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "DIA NACIONAL DO HIP-HOP",
+     "s": "aprovado na Câmara e numa comissão do Senado · ainda espera o Plenário",
+     "w": "dia",
+     "x": "L",
+     "y": 360,
+     "size": 60
+    },
+    {
+     "k": "stamp",
+     "t": "AGUARDA PLENÁRIO",
+     "w": "plenário",
+     "x": "R",
+     "y": 700
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 11,
+   "p": 5,
+   "bg": "img:L5_36",
+   "els": [
+    {
+     "k": "card",
+     "t": "FIZERAM HIP-HOP SEM SABER",
+     "s": "Gustavo Pandolfo, à Billboard Brasil",
+     "w": "fizeram",
+     "x": "L",
+     "y": 170,
+     "size": 60
+    },
+    {
+     "k": "big",
+     "t": "ESCOLA SEM|PROFESSOR",
+     "w": "escola",
+     "x": "L",
+     "y": 440,
+     "size": 130,
+     "hi": [
+      "PROFESSOR"
+     ]
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 11,
+   "p": 6,
+   "bg": "img:L5_1",
+   "els": [
+    {
+     "k": "big",
+     "t": "LEI OU RUA?",
+     "w": "pergunta",
+     "x": "L",
+     "y": 170,
+     "size": 140,
+     "hi": [
+      "RUA"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "A) UMA LEI, COM DATA NO CALENDÁRIO",
+       "lei"
+      ],
+      [
+       "B) A RUA, TODO SÁBADO",
+       "rua"
+      ]
+     ],
+     "x": "L",
+     "y": 360
+    },
+    {
+     "k": "notif",
+     "t": "Conta aqui",
+     "s": "nos comentários",
+     "w": "conta",
+     "x": "R",
+     "y": 650
+    }
+   ],
+   "tr": "whip"
+  }
+ ]
+}
