@@ -1,0 +1,3504 @@
+{
+ "cenas": [
+  {
+   "c": 0,
+   "p": 0,
+   "bg": "img:L4_1",
+   "els": [
+    {
+     "k": "mono",
+     "t": "2006",
+     "w": "dois",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "big",
+     "t": "SÓ 500|CÓPIAS",
+     "w": "quinhentas",
+     "x": "L",
+     "y": 230,
+     "size": 150,
+     "hi": [
+      "500"
+     ]
+    }
+   ]
+  },
+  {
+   "c": 0,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "mono",
+     "t": "5 ANOS DEPOIS",
+     "w": "cinco",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 3,
+     "pre": "",
+     "suf": " TROFÉUS",
+     "w": "três",
+     "x": "L",
+     "y": 240,
+     "size": 190
+    },
+    {
+     "k": "stamp",
+     "t": "O ÚLTIMO",
+     "w": "último",
+     "x": "R",
+     "y": 600
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 0,
+   "p": 2,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "3 NÚMEROS",
+     "w": "números",
+     "x": "L",
+     "y": 150,
+     "size": 110,
+     "hi": []
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "500 CÓPIAS · 2006",
+       "quinhentas"
+      ],
+      [
+       "3 PRÊMIOS VMB · 2011",
+       "prêmios"
+      ],
+      [
+       "GRAMMY LATINO · 2026",
+       "grammy"
+      ]
+     ],
+     "x": "L",
+     "y": 320
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 0,
+   "p": 3,
+   "bg": "vid:lg_L4_12",
+   "els": [
+    {
+     "k": "tag",
+     "t": "TRIBUNA DE MINAS · 2016",
+     "w": "jornal",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "card",
+     "t": "SÓ 500 CÓPIAS",
+     "s": "a estreia do rapper, segundo o jornal de Juiz de Fora",
+     "w": "tiragem",
+     "x": "L",
+     "y": 280
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 0,
+   "p": 4,
+   "bg": "img:L4_2",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "PALCO COM CAETANO",
+       "palco"
+      ],
+      [
+       "DESPEDIDA → COMEÇO",
+       "despedida"
+      ],
+      [
+       "E AS 500 CÓPIAS?",
+       "aquelas"
+      ]
+     ],
+     "x": "R",
+     "y": 300
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 0,
+   "p": 5,
+   "bg": "img:L4_9",
+   "els": [
+    {
+     "k": "big",
+     "t": "GUARDA ESSE|NÚMERO",
+     "w": "guarda",
+     "x": "L",
+     "y": 160,
+     "size": 110,
+     "hi": []
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 500,
+     "pre": "",
+     "suf": "",
+     "w": "quinhentas",
+     "x": "L",
+     "y": 420,
+     "size": 190
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 0,
+   "p": 6,
+   "bg": "vid:lg_L4_8",
+   "els": [
+    {
+     "k": "big",
+     "t": "CRIOLO",
+     "w": "criolo",
+     "x": "L",
+     "y": 280,
+     "size": 150,
+     "hi": []
+    },
+    {
+     "k": "mono",
+     "t": "SÃO PAULO · ZONA SUL",
+     "w": "são",
+     "x": "L",
+     "y": 460
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 1,
+   "p": 0,
+   "bg": "img:L4_3",
+   "tr": "iris",
+   "els": [
+    {
+     "k": "big",
+     "t": "GRAJAÚ|FIM DOS ANOS 80",
+     "w": "mil",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "GRAJAÚ"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "DISTRITO MAIS POPULOSO DE SP",
+     "w": "populoso",
+     "x": "L",
+     "y": 440
+    },
+    {
+     "k": "lower",
+     "t": "KLEBER GOMES",
+     "s": "nasce em São Paulo · 1975",
+     "w": "kleber",
+     "x": 120,
+     "y": 760
+    }
+   ]
+  },
+  {
+   "c": 1,
+   "p": 1,
+   "bg": "img:L4_5",
+   "els": [
+    {
+     "k": "tag",
+     "t": "SESC",
+     "w": "sesc",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "NAT KING COLE",
+       "nat"
+      ],
+      [
+       "LUIZ GONZAGA",
+       "luiz"
+      ],
+      [
+       "RAUL SEIXAS",
+       "raul"
+      ]
+     ],
+     "x": "L",
+     "y": 250
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 1,
+   "p": 2,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "PORTAL UAI",
+     "w": "uai",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "SEU CLEON",
+     "s": "o pai · apaixonado por Martinho da Vila",
+     "w": "cleon",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "stamp",
+     "t": "SAMBA",
+     "w": "samba",
+     "x": "R",
+     "y": 600
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 1,
+   "p": 3,
+   "bg": "img:L4_4",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "FILOSOFIA",
+       "filosofia"
+      ],
+      [
+       "PEDAGOGIA",
+       "pedagogia"
+      ],
+      [
+       "PÓS-GRADUAÇÃO",
+       "pós"
+      ]
+     ],
+     "x": "L",
+     "y": 220
+    },
+    {
+     "k": "lower",
+     "t": "DONA MARIA VILANI",
+     "s": "do Ceará para São Paulo",
+     "w": "maria",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 1,
+   "p": 4,
+   "bg": "img:L4_7",
+   "els": [
+    {
+     "k": "big",
+     "t": "MÃE E FILHO|NO ENSINO MÉDIO",
+     "w": "mãe",
+     "x": "L",
+     "y": 200,
+     "size": 110,
+     "hi": []
+    },
+    {
+     "k": "card",
+     "t": "O CONVITE",
+     "s": "foi o filho quem chamou a mãe",
+     "w": "convidou",
+     "x": "L",
+     "y": 470
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 1,
+   "p": 5,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "card",
+     "t": "CAPS",
+     "s": "arte e promoção social no Grajaú",
+     "w": "funda",
+     "x": "L",
+     "y": 190
+    },
+    {
+     "k": "tag",
+     "t": "BILLBOARD · 2025",
+     "w": "billboard",
+     "x": "L",
+     "y": 430
+    },
+    {
+     "k": "card",
+     "t": "UM LIVRO",
+     "s": "mãe e filho, juntos",
+     "w": "livro",
+     "x": "L",
+     "y": 510
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 1,
+   "p": 6,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 23,
+     "pre": "",
+     "suf": " ANOS",
+     "w": "vinte",
+     "x": "L",
+     "y": 230,
+     "size": 170
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 37,
+     "pre": "",
+     "suf": " ANOS",
+     "w": "trinta",
+     "x": "R",
+     "y": 230,
+     "size": 170
+    },
+    {
+     "k": "stamp",
+     "t": "ANOS 80",
+     "w": "oitenta",
+     "x": "L",
+     "y": 580
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 1,
+   "p": 7,
+   "bg": "img:L4_6",
+   "els": [
+    {
+     "k": "mono",
+     "t": "SÃO PAULO · FIM DOS ANOS 80",
+     "w": "nessa",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "FITA GRAVADA",
+       "fita"
+      ],
+      [
+       "BAILE",
+       "baile"
+      ],
+      [
+       "CADERNO DE RIMA",
+       "caderno"
+      ]
+     ],
+     "x": "L",
+     "y": 230
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 1,
+   "p": 8,
+   "bg": "vid:lg_L4_1",
+   "els": [
+    {
+     "k": "big",
+     "t": "RAP NÃO PAGA|AS CONTAS",
+     "w": "rap",
+     "x": "L",
+     "y": 150,
+     "size": 100,
+     "hi": []
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "EMPACOTADOR",
+       "empacotador"
+      ],
+      [
+       "REPOSITOR",
+       "repositor"
+      ],
+      [
+       "HOMEM-PLACA",
+       "homem"
+      ],
+      [
+       "VENDEDOR DE COCADA",
+       "cocada"
+      ]
+     ],
+     "x": "L",
+     "y": 375
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 1,
+   "p": 9,
+   "bg": "img:L4_7",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 13,
+     "pre": "",
+     "suf": " ANOS",
+     "w": "treze",
+     "x": "R",
+     "y": 200,
+     "size": 170
+    },
+    {
+     "k": "card",
+     "t": "EDUCADOR SOCIAL",
+     "s": "professor de crianças e adolescentes",
+     "w": "professor",
+     "x": "R",
+     "y": 410
+    },
+    {
+     "k": "tag",
+     "t": "FALTA DE DINHEIRO",
+     "w": "falta",
+     "x": "R",
+     "y": 660
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 1,
+   "p": 10,
+   "bg": "img:L4_8",
+   "els": [
+    {
+     "k": "big",
+     "t": "CRIOLO|DOIDO",
+     "w": "criolo",
+     "x": "L",
+     "y": 200,
+     "size": 150,
+     "hi": [
+      "DOIDO"
+     ]
+    },
+    {
+     "k": "stamp",
+     "t": "VAI SUMIR",
+     "w": "sumir",
+     "x": "R",
+     "y": 540
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 2,
+   "p": 0,
+   "bg": "vid:lg_L4_13",
+   "tr": "flash",
+   "els": [
+    {
+     "k": "big",
+     "t": "QUINHENTAS|CÓPIAS",
+     "w": "dois",
+     "x": "L",
+     "y": 160,
+     "size": 130,
+     "hi": []
+    },
+    {
+     "k": "mono",
+     "t": "2002",
+     "w": "segundo",
+     "x": "L",
+     "y": 440
+    },
+    {
+     "k": "card",
+     "t": "SEM GRAVADORA",
+     "s": "independente, gravando aos poucos",
+     "w": "gravadora",
+     "x": "L",
+     "y": 510
+    }
+   ]
+  },
+  {
+   "c": 2,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "card",
+     "t": "AINDA HÁ TEMPO",
+     "s": "o disco de estreia · 2006",
+     "w": "ainda",
+     "x": "L",
+     "y": 190
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 22,
+     "pre": "",
+     "suf": " FAIXAS",
+     "w": "vinte",
+     "x": "L",
+     "y": 430,
+     "size": 170
+    },
+    {
+     "k": "tag",
+     "t": "+ DE 1 HORA DE MÚSICA",
+     "w": "hora",
+     "x": "L",
+     "y": 640
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 2,
+   "p": 2,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ESTADO DE MINAS · 2016",
+     "w": "estado",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "card",
+     "t": "TRABALHO DE TODA UMA VIDA",
+     "s": "Criolo, sobre a estreia",
+     "w": "trabalho",
+     "x": "L",
+     "y": 280
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 2,
+   "p": 3,
+   "bg": "vid:lg_L4_11",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 500,
+     "pre": "",
+     "suf": " CÓPIAS",
+     "w": "quinhentas",
+     "x": "L",
+     "y": 200,
+     "size": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "ESTADO DE MINAS",
+       "estado"
+      ],
+      [
+       "TRIBUNA DE MINAS",
+       "tribuna"
+      ],
+      [
+       "BANDCAMP OFICIAL",
+       "bandcamp"
+      ]
+     ],
+     "x": "L",
+     "y": 420
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 2,
+   "p": 4,
+   "bg": "img:L4_1",
+   "els": [
+    {
+     "k": "big",
+     "t": "500 CÓPIAS|EM POUCAS|CAIXAS",
+     "w": "quinhentas",
+     "x": "L",
+     "y": 180,
+     "size": 130,
+     "hi": [
+      "500"
+     ]
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 2,
+   "p": 5,
+   "bg": "img:L4_11",
+   "els": [
+    {
+     "k": "tag",
+     "t": "TRIBUNA DE MINAS",
+     "w": "tribuna",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "INTERNET · 2006",
+     "s": "ajudava, mas não chegava igual para todo mundo",
+     "w": "internet",
+     "x": "L",
+     "y": 250
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 2,
+   "p": 6,
+   "bg": "img:L4_12",
+   "els": [
+    {
+     "k": "big",
+     "t": "AS FONTES|NÃO DETALHAM",
+     "w": "fontes",
+     "x": "R",
+     "y": 200,
+     "size": 120,
+     "hi": []
+    },
+    {
+     "k": "stamp",
+     "t": "RESULTADO",
+     "w": "resultado",
+     "x": "R",
+     "y": 600
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 2,
+   "p": 7,
+   "bg": "img:L4_9",
+   "els": [
+    {
+     "k": "stamp",
+     "t": "ESGOTADO",
+     "w": "esgotam",
+     "x": "L",
+     "y": 290
+    },
+    {
+     "k": "tag",
+     "t": "VICE · 2010",
+     "w": "vice",
+     "x": "L",
+     "y": 400
+    },
+    {
+     "k": "card",
+     "t": "FAVORITO",
+     "s": "dos fãs de hip-hop",
+     "w": "favoritos",
+     "x": "L",
+     "y": 480
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 2,
+   "p": 8,
+   "bg": "img:L4_34",
+   "els": [
+    {
+     "k": "tag",
+     "t": "TRIBUNA DE MINAS",
+     "w": "tribuna",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "big",
+     "t": "AS MASTERS|SE PERDEM",
+     "w": "masters",
+     "x": "L",
+     "y": 250,
+     "size": 130,
+     "hi": [
+      "PERDEM"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "UM PEDAÇO RARO",
+     "s": "quem tinha uma das 500 cópias",
+     "w": "raro",
+     "x": "L",
+     "y": 540
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 2,
+   "p": 9,
+   "bg": "vid:lg_L4_2",
+   "els": [
+    {
+     "k": "tag",
+     "t": "CRIOLO DOIDO",
+     "w": "criolo",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "big",
+     "t": "VAI MUDAR|A CENA DE SP",
+     "w": "mudar",
+     "x": "L",
+     "y": 270,
+     "size": 130,
+     "hi": []
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 3,
+   "p": 0,
+   "bg": "img:L4_14",
+   "tr": "whip",
+   "els": [
+    {
+     "k": "mono",
+     "t": "2006",
+     "w": "dois",
+     "x": "L",
+     "y": 150
+    },
+    {
+     "k": "big",
+     "t": "A RINHA",
+     "w": "também",
+     "x": "L",
+     "y": 210,
+     "size": 150,
+     "hi": [
+      "RINHA"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "RINHA DOS MCS",
+     "s": "Criolo e DJ Dan Dan criam a batalha",
+     "w": "rinha",
+     "x": "L",
+     "y": 420
+    }
+   ]
+  },
+  {
+   "c": 3,
+   "p": 1,
+   "bg": "img:L4_17",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "UMA RODA",
+       "roda"
+      ],
+      [
+       "UM DJ",
+       "dj"
+      ],
+      [
+       "DOIS MCS",
+       "dois"
+      ],
+      [
+       "RIMA DE IMPROVISO",
+       "improviso"
+      ]
+     ],
+     "x": "L",
+     "y": 220
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 3,
+   "p": 2,
+   "bg": "img:L4_16",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "DJ",
+       "tocando"
+      ],
+      [
+       "DANÇA",
+       "dança"
+      ],
+      [
+       "GRAFITE",
+       "grafite"
+      ]
+     ],
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "tag",
+     "t": "VICE · 2010",
+     "w": "vice",
+     "x": "R",
+     "y": 200
+    },
+    {
+     "k": "card",
+     "t": "UMA DAS PRINCIPAIS",
+     "s": "batalhas de freestyle do país",
+     "w": "principais",
+     "x": "R",
+     "y": 280
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 3,
+   "p": 3,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "rolling",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "EMICIDA",
+     "s": "lançado pela Rinha dos MCs",
+     "w": "emicida",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "mono",
+     "t": "NA NOITE DOS 3 TROFÉUS",
+     "w": "noite",
+     "x": "L",
+     "y": 480
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 3,
+   "p": 4,
+   "bg": "vid:lg_L4_14",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "2016",
+       "dezesseis"
+      ],
+      [
+       "2026",
+       "vinte"
+      ]
+     ],
+     "x": "L",
+     "y": 300
+    },
+    {
+     "k": "lower",
+     "t": "DJ DAN DAN",
+     "s": "nos shows e discos de Criolo",
+     "w": "dan",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 3,
+   "p": 5,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE · 2015",
+     "w": "pula",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 9,
+     "pre": "",
+     "suf": " ANOS DE RINHA",
+     "w": "nove",
+     "x": "L",
+     "y": 240,
+     "size": 150
+    },
+    {
+     "k": "card",
+     "t": "ENTRADA GRATUITA",
+     "s": "Centro Cultural da Juventude · zona norte",
+     "w": "entrada",
+     "x": "L",
+     "y": 450
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 3,
+   "p": 6,
+   "bg": "img:L4_14",
+   "els": [
+    {
+     "k": "mono",
+     "t": "FIM DE 2010",
+     "w": "agora",
+     "x": "R",
+     "y": 160
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "DVD LIVE IN SP",
+       "dvd"
+      ],
+      [
+       "UMA BATALHA",
+       "batalha"
+      ],
+      [
+       "DISCO ESGOTADO",
+       "esgotou"
+      ],
+      [
+       "+20 ANOS DE RAP",
+       "vinte"
+      ]
+     ],
+     "x": "R",
+     "y": 230
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 3,
+   "p": 7,
+   "bg": "img:L4_18",
+   "els": [
+    {
+     "k": "big",
+     "t": "PENSANDO|EM PARAR",
+     "w": "pensando",
+     "x": "L",
+     "y": 260,
+     "size": 140,
+     "hi": [
+      "PARAR"
+     ]
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 4,
+   "p": 0,
+   "bg": "img:L4_18",
+   "tr": "cor",
+   "els": [
+    {
+     "k": "big",
+     "t": "O DISCO DE|DESPEDIDA",
+     "w": "esse",
+     "x": "R",
+     "y": 160,
+     "size": 130,
+     "hi": [
+      "DESPEDIDA"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "ROLLING STONE · 2012",
+     "w": "rolling",
+     "x": "R",
+     "y": 450
+    },
+    {
+     "k": "card",
+     "t": "COMPOR, SIM",
+     "s": "cantar deixaria de ser o centro da vida",
+     "w": "compondo",
+     "x": "R",
+     "y": 520
+    }
+   ]
+  },
+  {
+   "c": 4,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE · 2014",
+     "w": "rolling",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "UM MUITO OBRIGADO",
+     "s": "aos fãs · uma despedida definitiva",
+     "w": "muito",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "stamp",
+     "t": "DESPEDIDA",
+     "w": "despedida",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 4,
+   "p": 2,
+   "bg": "img:L4_19",
+   "els": [
+    {
+     "k": "tag",
+     "t": "BILLBOARD",
+     "w": "billboard",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "big",
+     "t": "ÚLTIMA|TENTATIVA",
+     "w": "última",
+     "x": "L",
+     "y": 240,
+     "size": 130,
+     "hi": [
+      "ÚLTIMA"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "ESTÚDIO IMPROVISADO",
+     "w": "improvisado",
+     "x": "L",
+     "y": 530
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 4,
+   "p": 3,
+   "bg": "vid:lg_L4_3",
+   "els": [
+    {
+     "k": "card",
+     "t": "UM REGISTRO",
+     "s": "para ele e para a família",
+     "w": "registro",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "big",
+     "t": "ÁLBUM DE|FAMÍLIA",
+     "w": "álbum",
+     "x": "L",
+     "y": 470,
+     "size": 120,
+     "hi": []
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 4,
+   "p": 4,
+   "bg": "img:L4_20",
+   "els": [
+    {
+     "k": "card",
+     "t": "MARCELO CABRAL",
+     "s": "contrabaixista",
+     "w": "marcelo",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "card",
+     "t": "DANIEL GANJAMAN",
+     "s": "produtor, vindo do grupo Instituto",
+     "w": "daniel",
+     "x": "L",
+     "y": 430
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 4,
+   "p": 5,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "GANJAMAN",
+       "ganjaman"
+      ],
+      [
+       "CABRAL",
+       "cabral"
+      ]
+     ],
+     "x": "L",
+     "y": 190
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 15,
+     "pre": "",
+     "suf": " ANOS DEPOIS",
+     "w": "quinze",
+     "x": "L",
+     "y": 430,
+     "size": 150
+    },
+    {
+     "k": "stamp",
+     "t": "NO PALCO",
+     "w": "palco",
+     "x": "R",
+     "y": 300
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 4,
+   "p": 6,
+   "bg": "img:L4_21",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "SAMBA",
+       "samba"
+      ],
+      [
+       "AFROBEAT",
+       "afrobeat"
+      ],
+      [
+       "BOLERO",
+       "bolero"
+      ],
+      [
+       "SOUL COM CORDAS",
+       "soul"
+      ]
+     ],
+     "x": "L",
+     "y": 180
+    },
+    {
+     "k": "lower",
+     "t": "PARTICIPAÇÕES",
+     "s": "Kiko Dinucci · Rodrigo Campos · Thiago França · Juçara Marçal",
+     "w": "kiko",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 4,
+   "p": 7,
+   "bg": "img:L4_22",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 10,
+     "pre": "",
+     "suf": " FAIXAS",
+     "w": "dez",
+     "x": "L",
+     "y": 200,
+     "size": 170
+    },
+    {
+     "k": "card",
+     "t": "NÓ NA ORELHA",
+     "s": "o disco que era para ser despedida",
+     "w": "nó",
+     "x": "L",
+     "y": 430
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 4,
+   "p": 8,
+   "bg": "img:L4_8",
+   "els": [
+    {
+     "k": "mono",
+     "t": "2011",
+     "w": "dois",
+     "x": "R",
+     "y": 170
+    },
+    {
+     "k": "tag",
+     "t": "SOUNDS AND COLOURS",
+     "w": "sounds",
+     "x": "R",
+     "y": 240
+    },
+    {
+     "k": "big",
+     "t": "O DOIDO|FICOU|PARA TRÁS",
+     "w": "ficou",
+     "x": "R",
+     "y": 330,
+     "size": 120,
+     "hi": [
+      "DOIDO"
+     ]
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 4,
+   "p": 9,
+   "bg": "img:L4_26",
+   "els": [
+    {
+     "k": "card",
+     "t": "NÃO EXISTE AMOR EM SP",
+     "s": "divulgada na internet durante a produção",
+     "w": "existe",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "tag",
+     "t": "FOLHA DE PERNAMBUCO",
+     "w": "folha",
+     "x": "L",
+     "y": 500
+    },
+    {
+     "k": "mono",
+     "t": "EM 1ª MÃO NO ESTADÃO",
+     "w": "estadão",
+     "x": "L",
+     "y": 580
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 4,
+   "p": 10,
+   "bg": "vid:lg_L4_4",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "OBRA",
+       "obra"
+      ],
+      [
+       "ESCOMBRO DO METRÔ",
+       "escombro"
+      ],
+      [
+       "CAMELÔ",
+       "camelô"
+      ],
+      [
+       "CARTAZ DE PROPAGANDA",
+       "cartaz"
+      ]
+     ],
+     "x": "L",
+     "y": 180
+    },
+    {
+     "k": "mono",
+     "t": "LARGO DA BATATA",
+     "w": "largo",
+     "x": "L",
+     "y": 620
+    },
+    {
+     "k": "lower",
+     "t": "GRAJAÚ → OSASCO",
+     "s": "o trajeto de trem",
+     "w": "trem",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 4,
+   "p": 11,
+   "bg": "img:L4_23",
+   "els": [
+    {
+     "k": "big",
+     "t": "O OPOSTO|DE 500|CÓPIAS",
+     "w": "oposto",
+     "x": "L",
+     "y": 200,
+     "size": 130,
+     "hi": [
+      "500"
+     ]
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 5,
+   "p": 0,
+   "bg": "dados",
+   "tr": "iris",
+   "els": [
+    {
+     "k": "big",
+     "t": "25 DE ABRIL:|DE GRAÇA",
+     "w": "vinte",
+     "x": "L",
+     "y": 160,
+     "size": 130,
+     "hi": [
+      "GRAÇA"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "SOUNDS AND COLOURS",
+     "w": "sounds",
+     "x": "L",
+     "y": 470
+    },
+    {
+     "k": "card",
+     "t": "NÓ NA ORELHA NO AR",
+     "s": "download de graça no site do artista",
+     "w": "avisa",
+     "x": "L",
+     "y": 540
+    }
+   ]
+  },
+  {
+   "c": 5,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "card",
+     "t": "2006",
+     "s": "500 cópias prensadas",
+     "w": "lá",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "card",
+     "t": "2011",
+     "s": "sem limite de cópias",
+     "w": "aqui",
+     "x": "R",
+     "y": 240
+    },
+    {
+     "k": "mono",
+     "t": "UM COMPUTADOR + UMA CONEXÃO",
+     "w": "computador",
+     "x": "L",
+     "y": 560
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 5,
+   "p": 2,
+   "bg": "vid:lg_L4_17",
+   "els": [
+    {
+     "k": "mono",
+     "t": "2011 · MADRUGADA",
+     "w": "notebook",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "big",
+     "t": "A PORTA|DE ENTRADA",
+     "w": "porta",
+     "x": "L",
+     "y": 240,
+     "size": 130,
+     "hi": []
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 5,
+   "p": 3,
+   "bg": "vid:lg_L4_5",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE · JUNHO",
+     "w": "rolling",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "CD",
+       "cd"
+      ],
+      [
+       "VINIL",
+       "vinil"
+      ]
+     ],
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "card",
+     "t": "GRÁTIS E NA LOJA",
+     "s": "ao mesmo tempo",
+     "w": "loja",
+     "x": "L",
+     "y": 500
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 5,
+   "p": 4,
+   "bg": "img:L4_24",
+   "els": [
+    {
+     "k": "stamp",
+     "t": "ESGOTADO",
+     "w": "esgotam",
+     "x": "L",
+     "y": 290
+    },
+    {
+     "k": "mono",
+     "t": "EM POUCAS HORAS",
+     "w": "poucas",
+     "x": "L",
+     "y": 400
+    },
+    {
+     "k": "card",
+     "t": "DATA EXTRA",
+     "s": "esgota também",
+     "w": "extra",
+     "x": "L",
+     "y": 480
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 5,
+   "p": 5,
+   "bg": "img:L4_25",
+   "els": [
+    {
+     "k": "big",
+     "t": "SHOW NA RUA",
+     "w": "show",
+     "x": "L",
+     "y": 180,
+     "size": 130,
+     "hi": []
+    },
+    {
+     "k": "card",
+     "t": "GRÁTIS",
+     "s": "com os DJs Mr. Brown e Dan Dan",
+     "w": "gratuito",
+     "x": "L",
+     "y": 370
+    },
+    {
+     "k": "lower",
+     "t": "PRAÇA VICTOR CIVITA",
+     "s": "Pinheiros · 11/06/2011 · das 17h às 19h",
+     "w": "praça",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 5,
+   "p": 6,
+   "bg": "vid:lg_L4_6",
+   "els": [
+    {
+     "k": "card",
+     "t": "ROCK GOL",
+     "s": "torneio de futebol entre artistas da MTV",
+     "w": "rock",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "stamp",
+     "t": "CAPITÃO",
+     "w": "capitão",
+     "x": "R",
+     "y": 560
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 5,
+   "p": 7,
+   "bg": "img:L4_36",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "disse",
+     "x": "L",
+     "y": 190
+    },
+    {
+     "k": "card",
+     "t": "“NUNCA FIZ MÚSICA PENSANDO NO FINANCEIRO”",
+     "s": "Criolo",
+     "w": "nunca",
+     "x": "L",
+     "y": 270,
+     "size": 62
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 5,
+   "p": 8,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "JORNAL DO BRASIL · 26/08/2011",
+     "w": "jornal",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "card",
+     "t": "O GRANDE INDICADO",
+     "s": "Criolo no VMB 2011",
+     "w": "grande",
+     "x": "L",
+     "y": 230
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 5,
+     "pre": "",
+     "suf": " CATEGORIAS",
+     "w": "cinco",
+     "x": "L",
+     "y": 470,
+     "size": 150
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 5,
+   "p": 9,
+   "bg": "img:L4_27",
+   "els": [
+    {
+     "k": "big",
+     "t": "INDICAÇÃO|NÃO É TROFÉU",
+     "w": "indicação",
+     "x": "L",
+     "y": 220,
+     "size": 120,
+     "hi": [
+      "TROFÉU"
+     ]
+    },
+    {
+     "k": "stamp",
+     "t": "SURPRESA",
+     "w": "surpresa",
+     "x": "L",
+     "y": 600
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 6,
+   "p": 0,
+   "bg": "vid:lg_L4_19",
+   "tr": "glitch",
+   "els": [
+    {
+     "k": "big",
+     "t": "20 DE OUTUBRO|3 TROFÉUS",
+     "w": "vinte",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "3",
+      "TROFÉUS"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "QUINTA · 22H · ESTÚDIOS QUANTA",
+     "w": "quinta",
+     "x": "L",
+     "y": 430
+    },
+    {
+     "k": "card",
+     "t": "VMB 2011",
+     "s": "17ª edição",
+     "w": "décima",
+     "x": "L",
+     "y": 500
+    }
+   ]
+  },
+  {
+   "c": 6,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "rolling",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "ACADEMIA VMB",
+     "s": "o júri das categorias principais",
+     "w": "academia",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 104,
+     "pre": "",
+     "suf": " JURADOS",
+     "w": "cento",
+     "x": "L",
+     "y": 480,
+     "size": 170
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 6,
+   "p": 2,
+   "bg": "img:L4_27",
+   "els": [
+    {
+     "k": "stamp",
+     "t": "TROFÉU 1",
+     "w": "primeiro",
+     "x": "R",
+     "y": 300
+    },
+    {
+     "k": "card",
+     "t": "MÚSICA DO ANO",
+     "s": "Não Existe Amor em SP",
+     "w": "música",
+     "x": "L",
+     "y": 230
+    },
+    {
+     "k": "tag",
+     "t": "DIÁRIO DO GRANDE ABC",
+     "w": "diário",
+     "x": "L",
+     "y": 470
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 6,
+   "p": 3,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "card",
+     "t": "REVELAÇÃO",
+     "s": "troféu 2",
+     "w": "revelação",
+     "x": "L",
+     "y": 180
+    },
+    {
+     "k": "stamp",
+     "t": "IRONIA",
+     "w": "ironia",
+     "x": "R",
+     "y": 300
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "+20 ANOS DE ESTRADA",
+       "vinte"
+      ],
+      [
+       "500 CÓPIAS",
+       "quinhentas"
+      ],
+      [
+       "UMA BATALHA DE RIMA",
+       "batalha"
+      ]
+     ],
+     "x": "L",
+     "y": 420
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 6,
+   "p": 4,
+   "bg": "img:L4_29",
+   "els": [
+    {
+     "k": "mono",
+     "t": "COM 2 TROFÉUS NA MÃO",
+     "w": "dois",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "tag",
+     "t": "MV BILL CHAMA CRIOLO",
+     "w": "bill",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "lower",
+     "t": "CAETANO VELOSO",
+     "s": "no palco com Criolo",
+     "w": "caetano",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 6,
+   "p": 5,
+   "bg": "img:L4_29",
+   "els": [
+    {
+     "k": "big",
+     "t": "O AUTOR DE|SAMPA",
+     "w": "autor",
+     "x": "R",
+     "y": 200,
+     "size": 130,
+     "hi": [
+      "SAMPA"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "A MESMA CIDADE",
+     "s": "Caetano canta o rapper do Grajaú",
+     "w": "mesma",
+     "x": "R",
+     "y": 470
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 6,
+   "p": 6,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "card",
+     "t": "DISCO DO ANO",
+     "s": "Nó na Orelha",
+     "w": "disco",
+     "x": "L",
+     "y": 230
+    },
+    {
+     "k": "stamp",
+     "t": "TROFÉU 3",
+     "w": "terceiro",
+     "x": "R",
+     "y": 300
+    },
+    {
+     "k": "tag",
+     "t": "ERA A DESPEDIDA",
+     "w": "despedida",
+     "x": "L",
+     "y": 470
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 6,
+   "p": 7,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 3,
+     "pre": "",
+     "suf": " DE 5",
+     "w": "três",
+     "x": "L",
+     "y": 200,
+     "size": 190
+    },
+    {
+     "k": "tag",
+     "t": "VICE",
+     "w": "vice",
+     "x": "L",
+     "y": 450
+    },
+    {
+     "k": "card",
+     "t": "3 PRÊMIOS NO VMB",
+     "s": "a manchete, em inglês",
+     "w": "manchete",
+     "x": "L",
+     "y": 520
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 6,
+   "p": 8,
+   "bg": "img:L4_28",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "CLIPE DO ANO",
+       "clipe"
+      ],
+      [
+       "ARTISTA DO ANO",
+       "artista"
+      ]
+     ],
+     "x": "L",
+     "y": 220
+    },
+    {
+     "k": "card",
+     "t": "COM O AMIGO",
+     "s": "as 2 categorias que Criolo não levou",
+     "w": "categorias",
+     "x": "L",
+     "y": 460
+    },
+    {
+     "k": "lower",
+     "t": "EMICIDA",
+     "s": "sobe ao palco duas vezes",
+     "w": "emicida",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 6,
+   "p": 9,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "rolling",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "card",
+     "t": "O HIP-HOP DE SP DÁ O TOM",
+     "s": "2 MCs da mesma batalha dividem os prêmios",
+     "w": "hip",
+     "x": "L",
+     "y": 280
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 6,
+   "p": 10,
+   "bg": "vid:lg_L4_18",
+   "els": [
+    {
+     "k": "mono",
+     "t": "05/11/2011 · BELO HORIZONTE",
+     "w": "cinco",
+     "x": "L",
+     "y": 180
+    },
+    {
+     "k": "card",
+     "t": "A VOLTA",
+     "s": "aos palcos depois de 5 anos · portal Vermelho",
+     "w": "volta",
+     "x": "L",
+     "y": 260
+    },
+    {
+     "k": "lower",
+     "t": "CHICO BUARQUE",
+     "s": "estreia turnê nova",
+     "w": "chico",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 6,
+   "p": 11,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "card",
+     "t": "CÁLICE EM RAP",
+     "s": "a versão de improviso de Criolo",
+     "w": "versão",
+     "x": "L",
+     "y": 190
+    },
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "rolling",
+     "x": "L",
+     "y": 440
+    },
+    {
+     "k": "card",
+     "t": "A GRANDE SURPRESA",
+     "s": "Chico canta um trecho da versão",
+     "w": "surpresa",
+     "x": "L",
+     "y": 510
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 6,
+   "p": 12,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ESTADO DE MINAS · 2016",
+     "w": "estado",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "MILTON NASCIMENTO",
+       "milton"
+      ],
+      [
+       "CAETANO VELOSO",
+       "caetano"
+      ],
+      [
+       "CHICO BUARQUE",
+       "chico"
+      ],
+      [
+       "TOM ZÉ E NEY MATOGROSSO",
+       "tom"
+      ]
+     ],
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "big",
+     "t": "O RESPEITO",
+     "w": "respeito",
+     "x": "R",
+     "y": 300,
+     "size": 130,
+     "hi": []
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 6,
+   "p": 13,
+   "bg": "img:L4_30",
+   "els": [
+    {
+     "k": "card",
+     "t": "MELHOR DISCO NACIONAL",
+     "s": "2011 · Rolling Stone",
+     "w": "melhor",
+     "x": "L",
+     "y": 190
+    },
+    {
+     "k": "mono",
+     "t": "SESC · 2014",
+     "w": "sesc",
+     "x": "L",
+     "y": 440
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 15,
+     "pre": "+",
+     "suf": " PRÊMIOS",
+     "w": "quinze",
+     "x": "L",
+     "y": 500,
+     "size": 170
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 6,
+   "p": 14,
+   "bg": "img:L4_19",
+   "els": [
+    {
+     "k": "big",
+     "t": "PARAR OU|CONTINUAR?",
+     "w": "parar",
+     "x": "L",
+     "y": 240,
+     "size": 140,
+     "hi": [
+      "CONTINUAR"
+     ]
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 7,
+   "p": 0,
+   "bg": "img:L4_31",
+   "tr": "up",
+   "els": [
+    {
+     "k": "big",
+     "t": "DEPOIS|DO NÓ",
+     "w": "resposta",
+     "x": "L",
+     "y": 160,
+     "size": 140,
+     "hi": [
+      "NÓ"
+     ]
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 11,
+     "pre": "+",
+     "suf": " PAÍSES",
+     "w": "onze",
+     "x": "L",
+     "y": 460,
+     "size": 150
+    },
+    {
+     "k": "lower",
+     "t": "ROSKILDE · CENTRAL PARK",
+     "s": "Dinamarca e Nova York · 2012",
+     "w": "roskilde",
+     "x": 120,
+     "y": 760
+    }
+   ]
+  },
+  {
+   "c": 7,
+   "p": 1,
+   "bg": "vid:lg_L4_7",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE · 2012",
+     "w": "disse",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "big",
+     "t": "SÓ É NOVIDADE|UMA VEZ",
+     "w": "gente",
+     "x": "L",
+     "y": 280,
+     "size": 130,
+     "hi": [
+      "UMA",
+      "VEZ"
+     ]
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 7,
+   "p": 2,
+   "bg": "img:L4_35",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "2013 · DUAS DE CINCO",
+       "duas"
+      ],
+      [
+       "2013 · CÓCCIX-ÊNCIA",
+       "cóccix"
+      ]
+     ],
+     "x": "L",
+     "y": 220
+    },
+    {
+     "k": "lower",
+     "t": "ESTÚDIO EL ROCHA",
+     "s": "São Paulo · 2014 · o terceiro disco",
+     "w": "rocha",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 7,
+   "p": 3,
+   "bg": "img:L4_10",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE · 2014",
+     "w": "rolling",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "APOSENTAR?",
+     "s": "a ideia sai da cabeça, mas não desaparece",
+     "w": "aposentar",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "stamp",
+     "t": "VIVO",
+     "w": "vivo",
+     "x": "R",
+     "y": 560
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 7,
+   "p": 4,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "SESC SÃO PAULO",
+     "w": "disco",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "card",
+     "t": "CONVOQUE SEU BUDA",
+     "s": "2014 · 10 músicas · Ganjaman e Cabral",
+     "w": "convoque",
+     "x": "L",
+     "y": 230
+    },
+    {
+     "k": "stamp",
+     "t": "GRÁTIS",
+     "w": "download",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 7,
+   "p": 5,
+   "bg": "vid:lg_L4_20",
+   "els": [
+    {
+     "k": "big",
+     "t": "O SAMBA|DO PAI",
+     "w": "xodó",
+     "x": "L",
+     "y": 170,
+     "size": 130,
+     "hi": [
+      "SAMBA"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "NÓ NA ORELHA → LINHA DE FRENTE",
+       "linha"
+      ],
+      [
+       "CONVOQUE SEU BUDA → FERMENTO PRA MASSA",
+       "fermento"
+      ]
+     ],
+     "x": "L",
+     "y": 470
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 7,
+   "p": 6,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "vinte",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "ESPIRAL DE ILUSÃO",
+     "s": "28/04/2017 · 10 sambas inéditos",
+     "w": "espiral",
+     "x": "L",
+     "y": 240
+    },
+    {
+     "k": "mono",
+     "t": "CAPA: ELIFAS ANDREATO",
+     "w": "elifas",
+     "x": "L",
+     "y": 500
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 7,
+   "p": 7,
+   "bg": "img:L4_32",
+   "els": [
+    {
+     "k": "tag",
+     "t": "PORTAL UAI",
+     "w": "uai",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "stamp",
+     "t": "APRENDIZ",
+     "w": "aprendiz",
+     "x": "L",
+     "y": 310
+    },
+    {
+     "k": "card",
+     "t": "O BIG BEN DA MÚSICA BRASILEIRA",
+     "s": "Criolo, sobre o samba",
+     "w": "big",
+     "x": "L",
+     "y": 430
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 7,
+   "p": 8,
+   "bg": "img:L4_38",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "PENSOU EM PARAR",
+       "parar"
+      ],
+      [
+       "FESTIVAL INTERNACIONAL",
+       "festival"
+      ],
+      [
+       "DISCO DE SAMBA",
+       "samba"
+      ]
+     ],
+     "x": "L",
+     "y": 240
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 7,
+   "p": 9,
+   "bg": "img:L4_34",
+   "els": [
+    {
+     "k": "big",
+     "t": "FICOU PARA|TRÁS",
+     "w": "ficou",
+     "x": "L",
+     "y": 200,
+     "size": 130,
+     "hi": []
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 500,
+     "pre": "",
+     "suf": " CÓPIAS",
+     "w": "quinhentas",
+     "x": "L",
+     "y": 470,
+     "size": 170
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 8,
+   "p": 0,
+   "bg": "img:L4_9",
+   "tr": "cor",
+   "els": [
+    {
+     "k": "big",
+     "t": "A VOLTA|PARA 2006",
+     "w": "dois",
+     "x": "L",
+     "y": 160,
+     "size": 130,
+     "hi": [
+      "2006"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "AINDA HÁ TEMPO",
+     "s": "10 anos · 2016",
+     "w": "ainda",
+     "x": "L",
+     "y": 440
+    },
+    {
+     "k": "tag",
+     "t": "TRIBUNA + ESTADO DE MINAS",
+     "w": "tribuna",
+     "x": "L",
+     "y": 660
+    }
+   ]
+  },
+  {
+   "c": 8,
+   "p": 1,
+   "bg": "img:L4_34",
+   "els": [
+    {
+     "k": "big",
+     "t": "AS MASTERS|SE PERDERAM",
+     "w": "masters",
+     "x": "R",
+     "y": 220,
+     "size": 120,
+     "hi": [
+      "PERDERAM"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "TRIBUNA DE MINAS",
+     "w": "tribuna",
+     "x": "R",
+     "y": 500
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 8,
+   "p": 2,
+   "bg": "img:L4_35",
+   "els": [
+    {
+     "k": "big",
+     "t": "GRAVAR|DE NOVO",
+     "w": "gravar",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": []
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 8,
+     "pre": "",
+     "suf": " MÚSICAS",
+     "w": "oito",
+     "x": "L",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "k": "lower",
+     "t": "UM PRODUTOR POR FAIXA",
+     "s": "Papatinho · Tropkillaz · Deryck Cabrera · Ganjaman e Cabral",
+     "w": "papatinho",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 8,
+   "p": 3,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "rolling",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "card",
+     "t": "REDUZIDO, REGRAVADO E REFEITO",
+     "s": "o resultado da regravação",
+     "w": "reduzido",
+     "x": "L",
+     "y": 230
+    },
+    {
+     "k": "mono",
+     "t": "MENOS DA METADE DA DURAÇÃO",
+     "w": "metade",
+     "x": "L",
+     "y": 600
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 8,
+   "p": 4,
+   "bg": "img:L4_15",
+   "els": [
+    {
+     "k": "card",
+     "t": "TÔ PRA VER",
+     "s": "com participação do Rael",
+     "w": "rael",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "DJ DAN DAN",
+       "dan"
+      ],
+      [
+       "DJ MARCO",
+       "marco"
+      ]
+     ],
+     "x": "L",
+     "y": 440
+    },
+    {
+     "k": "stamp",
+     "t": "A TURMA",
+     "w": "turma",
+     "x": "R",
+     "y": 560
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 8,
+   "p": 5,
+   "bg": "img:L4_1",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 500,
+     "pre": "",
+     "suf": " CÓPIAS",
+     "w": "quinhentas",
+     "x": "L",
+     "y": 180,
+     "size": 150
+    },
+    {
+     "k": "mono",
+     "t": "MAIO · 2016",
+     "w": "maio",
+     "x": "L",
+     "y": 380
+    },
+    {
+     "k": "stamp",
+     "t": "GRÁTIS",
+     "w": "download",
+     "x": "R",
+     "y": 540
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 8,
+   "p": 6,
+   "bg": "img:L4_36",
+   "els": [
+    {
+     "k": "big",
+     "t": "AGORA ELA|ESTÁ VAZIA",
+     "w": "agora",
+     "x": "L",
+     "y": 200,
+     "size": 130,
+     "hi": [
+      "VAZIA"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "SEM CAIXA",
+     "s": "o disco não precisa mais dela",
+     "w": "precisa",
+     "x": "L",
+     "y": 480
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 8,
+   "p": 7,
+   "bg": "img:L4_37",
+   "els": [
+    {
+     "k": "mono",
+     "t": "MINAS GERAIS · MAIO 2016",
+     "w": "minas",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "CRIOLO",
+       "criolo"
+      ],
+      [
+       "DAN DAN",
+       "dan"
+      ],
+      [
+       "DJ MARCO",
+       "marco"
+      ],
+      [
+       "GANJAMAN AO VIVO",
+       "ganjaman"
+      ]
+     ],
+     "x": "L",
+     "y": 230
+    },
+    {
+     "k": "lower",
+     "t": "ALEXANDRE ÓRION",
+     "s": "animações no painel de LED",
+     "w": "alexandre",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 8,
+   "p": 8,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ESTADO DE MINAS · 2016",
+     "w": "estado",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "NINGUÉM DEVE SE AFASTAR DO PRÓPRIO SONHO",
+     "s": "Criolo, sobre a turnê",
+     "w": "ninguém",
+     "x": "L",
+     "y": 250,
+     "size": 62
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 8,
+   "p": 9,
+   "bg": "img:L4_12",
+   "els": [
+    {
+     "k": "mono",
+     "t": "JANEIRO · 2017",
+     "w": "janeiro",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 9,
+     "pre": "",
+     "suf": " FAIXAS",
+     "w": "nove",
+     "x": "L",
+     "y": 220,
+     "size": 150
+    },
+    {
+     "k": "card",
+     "t": "ENTRE OS MELHORES",
+     "s": "hip-hop nacional de 2016 · Rolling Stone",
+     "w": "melhores",
+     "x": "L",
+     "y": 440
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 8,
+   "p": 10,
+   "bg": "img:L4_38",
+   "els": [
+    {
+     "k": "mono",
+     "t": "2026",
+     "w": "vinte",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "big",
+     "t": "AS DATAS|SE EMPILHAM",
+     "w": "datas",
+     "x": "L",
+     "y": 230,
+     "size": 130,
+     "hi": []
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 9,
+   "p": 0,
+   "bg": "dados",
+   "tr": "iris",
+   "els": [
+    {
+     "k": "big",
+     "t": "2026: AS TRÊS|RESPOSTAS",
+     "w": "em",
+     "x": "L",
+     "y": 150,
+     "size": 120,
+     "hi": [
+      "TRÊS"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "BILLBOARD · JUNHO 2025",
+     "w": "billboard",
+     "x": "L",
+     "y": 430
+    },
+    {
+     "k": "card",
+     "t": "CRIOLO CINQUENTA",
+     "s": "um agradecimento a quem estendeu a mão",
+     "w": "cinquenta",
+     "x": "L",
+     "y": 500
+    }
+   ]
+  },
+  {
+   "c": 9,
+   "p": 1,
+   "bg": "img:L4_39",
+   "els": [
+    {
+     "k": "mono",
+     "t": "13/09/2026 · SÃO PAULO",
+     "w": "treze",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "card",
+     "t": "NÓ NA ORELHA NA ÍNTEGRA",
+     "s": "direção artística de Ganjaman",
+     "w": "íntegra",
+     "x": "L",
+     "y": 230
+    },
+    {
+     "k": "lower",
+     "t": "MEMORIAL DA AMÉRICA LATINA",
+     "s": "Coala Festival",
+     "w": "memorial",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 9,
+   "p": 2,
+   "bg": "vid:lg_L4_21",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 15,
+     "pre": "",
+     "suf": " ANOS",
+     "w": "quinze",
+     "x": "L",
+     "y": 160,
+     "size": 150
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "SALVADOR · NOV",
+       "salvador"
+      ],
+      [
+       "BELÉM · DEZ",
+       "belém"
+      ],
+      [
+       "2027: RIO, BH, CURITIBA",
+       "rio"
+      ],
+      [
+       "PORTO ALEGRE E SP",
+       "porto"
+      ]
+     ],
+     "x": "L",
+     "y": 360
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 9,
+   "p": 3,
+   "bg": "img:L4_40",
+   "els": [
+    {
+     "k": "mono",
+     "t": "06/10/2026",
+     "w": "seis",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "card",
+     "t": "TINY DESK BRASIL",
+     "s": "estreia o episódio de Criolo",
+     "w": "tiny",
+     "x": "L",
+     "y": 230
+    },
+    {
+     "k": "lower",
+     "t": "A BANDA",
+     "s": "Ganjaman · Cabral · Dan Dan · Thiago França no sax",
+     "w": "banda",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 9,
+   "p": 4,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "rolling",
+     "x": "L",
+     "y": 180
+    },
+    {
+     "k": "card",
+     "t": "“É COMO ME ESCUTAR PELA PRIMEIRA VEZ”",
+     "s": "Criolo, sobre revisitar o disco",
+     "w": "resumiu",
+     "x": "L",
+     "y": 260,
+     "size": 64
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 9,
+   "p": 5,
+   "bg": "img:L4_33",
+   "els": [
+    {
+     "k": "mono",
+     "t": "12/11/2026 · LAS VEGAS",
+     "w": "doze",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "card",
+     "t": "GRAMMY LATINO",
+     "s": "melhor álbum de MPB e música afro portuguesa brasileira",
+     "w": "vence",
+     "x": "L",
+     "y": 230
+    },
+    {
+     "k": "lower",
+     "t": "CRIOLO, AMARO E DINO",
+     "s": "com Amaro Freitas e Dino d'Santiago",
+     "w": "pianista",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 9,
+   "p": 6,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "DIÁRIO DE NOTÍCIAS · LISBOA",
+     "w": "diário",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "card",
+     "t": "CELEBRAR A AMIZADE",
+     "s": "a música tem o poder de cura",
+     "w": "amizade",
+     "x": "L",
+     "y": 280
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 9,
+   "p": 7,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "AS 3|RESPOSTAS",
+     "w": "três",
+     "x": "L",
+     "y": 250,
+     "size": 150,
+     "hi": [
+      "3"
+     ]
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 9,
+   "p": 8,
+   "bg": "img:L4_14",
+   "els": [
+    {
+     "k": "tag",
+     "t": "1ª RESPOSTA",
+     "w": "primeira",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "big",
+     "t": "PELO CAMINHO|DE BAIXO",
+     "w": "caminho",
+     "x": "L",
+     "y": 230,
+     "size": 120,
+     "hi": []
+    },
+    {
+     "k": "card",
+     "t": "A RINHA",
+     "s": "forma público e mantém Criolo na cena",
+     "w": "rinha",
+     "x": "L",
+     "y": 500
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 9,
+   "p": 9,
+   "bg": "img:L4_22",
+   "els": [
+    {
+     "k": "tag",
+     "t": "2ª RESPOSTA",
+     "w": "segunda",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "big",
+     "t": "DESPEDIDA|VIRA COMEÇO",
+     "w": "despedida",
+     "x": "L",
+     "y": 230,
+     "size": 120,
+     "hi": [
+      "COMEÇO"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "DE GRAÇA",
+     "s": "chega a qualquer computador",
+     "w": "graça",
+     "x": "L",
+     "y": 500
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 9,
+   "p": 10,
+   "bg": "img:L4_36",
+   "els": [
+    {
+     "k": "tag",
+     "t": "3ª RESPOSTA",
+     "w": "terceira",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "card",
+     "t": "AS MÚSICAS FICARAM",
+     "s": "regravadas em 2016, de graça",
+     "w": "músicas",
+     "x": "L",
+     "y": 230
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 20,
+     "pre": "",
+     "suf": " ANOS",
+     "w": "completa",
+     "x": "L",
+     "y": 470,
+     "size": 160
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 10,
+   "p": 0,
+   "bg": "img:L4_1",
+   "tr": "flash",
+   "els": [
+    {
+     "k": "big",
+     "t": "O QUE|FICOU",
+     "w": "lembra",
+     "x": "L",
+     "y": 170,
+     "size": 140,
+     "hi": []
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 500,
+     "pre": "",
+     "suf": "",
+     "w": "quinhentas",
+     "x": "L",
+     "y": 480,
+     "size": 200
+    }
+   ]
+  },
+  {
+   "c": 10,
+   "p": 1,
+   "bg": "img:L4_24",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "2006 · 500 CÓPIAS",
+       "quinhentas"
+      ],
+      [
+       "2026 · DE GRAÇA NA INTERNET",
+       "graça"
+      ],
+      [
+       "2026 · PALCO DE FESTIVAL",
+       "festival"
+      ]
+     ],
+     "x": "L",
+     "y": 240
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 10,
+   "p": 2,
+   "bg": "img:L4_8",
+   "els": [
+    {
+     "k": "big",
+     "t": "CRIOLO|DOIDO",
+     "w": "doido",
+     "x": "L",
+     "y": 200,
+     "size": 150,
+     "hi": [
+      "DOIDO"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "PORTAL VERMELHO · 2011",
+     "w": "vermelho",
+     "x": "L",
+     "y": 520
+    },
+    {
+     "k": "stamp",
+     "t": "ARQUIVO",
+     "w": "arquivo",
+     "x": "R",
+     "y": 540
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 10,
+   "p": 3,
+   "bg": "img:L4_40",
+   "els": [
+    {
+     "k": "big",
+     "t": "A TURMA",
+     "w": "turma",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": []
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "DAN DAN · RINHA 2006",
+       "dan"
+      ],
+      [
+       "GANJAMAN E CABRAL",
+       "ganjaman"
+      ]
+     ],
+     "x": "L",
+     "y": 320
+    },
+    {
+     "k": "card",
+     "t": "TODOS NO PALCO",
+     "s": "2026",
+     "w": "todos",
+     "x": "L",
+     "y": 570
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 10,
+   "p": 4,
+   "bg": "img:L4_4",
+   "els": [
+    {
+     "k": "card",
+     "t": "DONA VILANI",
+     "s": "o livro com o filho",
+     "w": "vilani",
+     "x": "L",
+     "y": 220
+    },
+    {
+     "k": "card",
+     "t": "SEU CLEON",
+     "s": "o samba virou disco inteiro",
+     "w": "cleon",
+     "x": "L",
+     "y": 470
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 10,
+   "p": 5,
+   "bg": "vid:lg_L4_24",
+   "els": [
+    {
+     "k": "tag",
+     "t": "A MORAL",
+     "w": "moral",
+     "x": "L",
+     "y": 150
+    },
+    {
+     "k": "big",
+     "t": "O REGISTRO|MAIS HONESTO",
+     "w": "registro",
+     "x": "L",
+     "y": 220,
+     "size": 130,
+     "hi": [
+      "HONESTO"
+     ]
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 10,
+   "p": 6,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "REGRAVAR SALVA|A OBRA?",
+     "w": "pergunta",
+     "x": "L",
+     "y": 160,
+     "size": 110,
+     "hi": [
+      "OBRA?",
+      "OBRA"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "A) SALVA A OBRA",
+       "salvando"
+      ],
+      [
+       "B) TROCA A HISTÓRIA",
+       "trocando"
+      ]
+     ],
+     "x": "L",
+     "y": 430
+    },
+    {
+     "k": "notif",
+     "t": "Escreve o seu",
+     "s": "nos comentários",
+     "w": "escreve",
+     "x": "R",
+     "y": 660
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 10,
+   "p": 7,
+   "bg": "img:L4_9",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 500,
+     "pre": "",
+     "suf": " CÓPIAS",
+     "w": "quinhentas",
+     "x": "L",
+     "y": 230,
+     "size": 170
+    },
+    {
+     "k": "card",
+     "t": "MANDA ESSE VÍDEO",
+     "s": "para quem guarda uma das 500",
+     "w": "manda",
+     "x": "L",
+     "y": 470
+    }
+   ],
+   "tr": "flash"
+  }
+ ]
+}
