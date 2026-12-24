@@ -1,0 +1,2816 @@
+{
+ "cenas": [
+  {
+   "c": 0,
+   "p": 0,
+   "bg": "img:L2_1",
+   "els": [
+    {
+     "k": "tag",
+     "t": "PEDREIRO DA ZONA NORTE",
+     "w": "pedreiro",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "big",
+     "t": "MATADOR|DE MC",
+     "w": "matador",
+     "x": "L",
+     "y": 250,
+     "size": 150,
+     "hi": [
+      "MATADOR"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "SÃO PAULO",
+       "paulo"
+      ],
+      [
+       "RIO DE JANEIRO",
+       "rio"
+      ]
+     ],
+     "x": "L",
+     "y": 600
+    }
+   ]
+  },
+  {
+   "c": 0,
+   "p": 1,
+   "bg": "img:L2_2",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 300,
+     "pre": "",
+     "suf": " CDs",
+     "w": "trezentos",
+     "x": "L",
+     "y": 200,
+     "size": 170
+    },
+    {
+     "k": "card",
+     "t": "ENVELOPE AMARELO",
+     "s": "a capa de cada CD",
+     "w": "envelope",
+     "x": "L",
+     "y": 420
+    },
+    {
+     "k": "stamp",
+     "t": "VENDE TODOS",
+     "w": "todos",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 0,
+   "p": 2,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "2009 · MIXTAPE A R$ 2",
+       "mixtape"
+      ],
+      [
+       "+10 MIL CÓPIAS",
+       "dez"
+      ],
+      [
+       "2011 · COACHELLA",
+       "coachella"
+      ],
+      [
+       "2016 · SÃO PAULO FASHION WEEK",
+       "fashion"
+      ]
+     ],
+     "x": "L",
+     "y": 220
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 0,
+   "p": 3,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "rolling",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "“A GENTE CANTAVA SOBRE UMA CONFIANÇA QUE NEM TINHA”",
+     "s": "Emicida, sobre aquele começo",
+     "w": "cantava",
+     "x": "L",
+     "y": 250,
+     "size": 62
+    },
+    {
+     "k": "stamp",
+     "t": "GUARDA",
+     "w": "guarda",
+     "x": "R",
+     "y": 650
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 0,
+   "p": 4,
+   "bg": "img:L2_10",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "GIBI → MC MAIS TEMIDO",
+       "gibis"
+      ],
+      [
+       "RINHA → CD DE R$ 2",
+       "dois"
+      ],
+      [
+       "E UM SAMURAI AFRICANO?",
+       "samurai"
+      ]
+     ],
+     "x": "L",
+     "y": 260
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 0,
+   "p": 5,
+   "bg": "img:L2_9",
+   "els": [
+    {
+     "k": "big",
+     "t": "EMICIDA",
+     "w": "emicida",
+     "x": "L",
+     "y": 260,
+     "size": 150,
+     "hi": []
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 21,
+     "pre": "",
+     "suf": " ANOS ATRÁS",
+     "w": "vinte",
+     "x": "L",
+     "y": 440,
+     "size": 130
+    },
+    {
+     "k": "mono",
+     "t": "SÃO PAULO · 1985",
+     "w": "mil",
+     "x": "L",
+     "y": 610
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 1,
+   "p": 0,
+   "bg": "img:L2_3",
+   "tr": "iris",
+   "els": [
+    {
+     "k": "big",
+     "t": "ZONA NORTE,|ANTES DO NOME",
+     "w": "dezessete",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "NOME"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "TUCURUVI → JARDIM FONTALIS",
+     "w": "tucuruvi",
+     "x": "L",
+     "y": 440
+    },
+    {
+     "k": "lower",
+     "t": "LEANDRO ROQUE DE OLIVEIRA",
+     "s": "nasce em São Paulo · 17/08/1985",
+     "w": "leandro",
+     "x": 120,
+     "y": 760
+    }
+   ]
+  },
+  {
+   "c": 1,
+   "p": 1,
+   "bg": "vid:lg_L2_1",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 4,
+     "pre": "",
+     "suf": " FILHOS",
+     "w": "quatro",
+     "x": "L",
+     "y": 220,
+     "size": 170
+    },
+    {
+     "k": "lower",
+     "t": "DONA JACIRA",
+     "s": "a mãe · empregada doméstica",
+     "w": "jacira",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 1,
+   "p": 2,
+   "bg": "img:L2_4",
+   "els": [
+    {
+     "k": "tag",
+     "t": "NOVA BRASIL",
+     "w": "nova",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "DJ DE BAILE BLACK",
+     "s": "o pai, no bairro",
+     "w": "dj",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 800,
+     "pre": "~",
+     "suf": " VINIS",
+     "w": "oitocentos",
+     "x": "L",
+     "y": 500,
+     "size": 150
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 1,
+   "p": 3,
+   "bg": "vid:lg_L2_2",
+   "els": [
+    {
+     "k": "big",
+     "t": "O MENINO DOS|QUADRINHOS",
+     "w": "menino",
+     "x": "L",
+     "y": 180,
+     "size": 120,
+     "hi": [
+      "QUADRINHOS"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "rolling",
+     "x": "L",
+     "y": 450
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "ROBÔ DE PREGADOR",
+       "robô"
+      ],
+      [
+       "COMPUTADOR COM TAMPA DE FOGÃO",
+       "computador"
+      ]
+     ],
+     "x": "L",
+     "y": 540
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 1,
+   "p": 4,
+   "bg": "img:L2_5",
+   "els": [
+    {
+     "k": "tag",
+     "t": "NOVA BRASIL",
+     "w": "nova",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "SESC",
+       "sesc"
+      ],
+      [
+       "PROJETO GURI",
+       "guri"
+      ]
+     ],
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "big",
+     "t": "SEGURAR|UMA PLATEIA",
+     "w": "segurar",
+     "x": "L",
+     "y": 490,
+     "size": 110,
+     "hi": [
+      "PLATEIA"
+     ]
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 1,
+   "p": 5,
+   "bg": "img:L2_6",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "PEDREIRO",
+       "pedreiro"
+      ],
+      [
+       "FEIRA",
+       "feira"
+      ],
+      [
+       "CACHORRO-QUENTE",
+       "cachorro"
+      ],
+      [
+       "DESIGN GRÁFICO",
+       "design"
+      ]
+     ],
+     "x": "L",
+     "y": 180
+    },
+    {
+     "k": "stamp",
+     "t": "RIMA",
+     "w": "rima",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 1,
+   "p": 6,
+   "bg": "vid:lg_L2_3",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 17,
+     "pre": "",
+     "suf": " ANOS",
+     "w": "dezessete",
+     "x": "L",
+     "y": 200,
+     "size": 170
+    },
+    {
+     "k": "stamp",
+     "t": "TREMEU",
+     "w": "tremeu",
+     "x": "R",
+     "y": 540
+    },
+    {
+     "k": "lower",
+     "t": "MC KAMAU",
+     "s": "a 1ª batalha · numa rádio de rap",
+     "w": "kamau",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 2,
+   "p": 0,
+   "bg": "img:L2_9",
+   "tr": "flash",
+   "els": [
+    {
+     "k": "big",
+     "t": "A RODA NA|BOCA DO METRÔ",
+     "w": "sábado",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "METRÔ"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "CARTACAPITAL",
+     "w": "cartacapital",
+     "x": "L",
+     "y": 430
+    },
+    {
+     "k": "card",
+     "t": "NASCE A BATALHA DO SANTA CRUZ",
+     "s": "sábado, 18/02/2006 · Zona Sul",
+     "w": "nasce",
+     "x": "L",
+     "y": 510
+    }
+   ]
+  },
+  {
+   "c": 2,
+   "p": 1,
+   "bg": "vid:lg_L2_4",
+   "els": [
+    {
+     "k": "card",
+     "t": "“A GENTE FEZ SEM PRETENSÃO NENHUMA”",
+     "s": "Flow MC, à CartaCapital",
+     "w": "pretensão",
+     "x": "L",
+     "y": 200,
+     "size": 62
+    },
+    {
+     "k": "stamp",
+     "t": "SEM PATROCÍNIO",
+     "w": "patrocínio",
+     "x": "R",
+     "y": 560
+    },
+    {
+     "k": "lower",
+     "t": "FLOW MC",
+     "s": "um dos criadores da batalha",
+     "w": "flow",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 2,
+   "p": 2,
+   "bg": "img:L2_10",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "2 MCS",
+       "dois"
+      ],
+      [
+       "1 BATIDA",
+       "batida"
+      ],
+      [
+       "NENHUM VERSO ENSAIADO",
+       "nenhum"
+      ]
+     ],
+     "x": "L",
+     "y": 180
+    },
+    {
+     "k": "big",
+     "t": "A RODA|NÃO PERDOA",
+     "w": "perdoa",
+     "x": "L",
+     "y": 530,
+     "size": 110,
+     "hi": [
+      "PERDOA"
+     ]
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 2,
+   "p": 3,
+   "bg": "img:L2_11",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "RASHID",
+       "rashid"
+      ],
+      [
+       "PROJOTA",
+       "projota"
+      ],
+      [
+       "DRIK BARBOSA",
+       "drik"
+      ],
+      [
+       "BIVOLT",
+       "bivolt"
+      ]
+     ],
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "tag",
+     "t": "O FUNDAMENTO DO HIP HOP",
+     "w": "fundamento",
+     "x": "L",
+     "y": 640
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 2,
+   "p": 4,
+   "bg": "vid:lg_L2_5",
+   "els": [
+    {
+     "k": "big",
+     "t": "GUARDA ESSE|NOME:|SANTA CRUZ",
+     "w": "guarda",
+     "x": "L",
+     "y": 180,
+     "size": 130,
+     "hi": [
+      "SANTA",
+      "CRUZ"
+     ]
+    },
+    {
+     "k": "stamp",
+     "t": "VOLTA",
+     "w": "volta",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 2,
+   "p": 5,
+   "bg": "vid:lg_L2_6",
+   "els": [
+    {
+     "k": "tag",
+     "t": "NOVA BRASIL",
+     "w": "nova",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "A MÃE NÃO APOIA MUITO",
+     "s": "no começo, Dona Jacira não gosta da escolha",
+     "w": "jacira",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 4,
+     "pre": "",
+     "suf": " ANOS",
+     "w": "quatro",
+     "x": "L",
+     "y": 520,
+     "size": 150
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 3,
+   "p": 0,
+   "bg": "img:L2_14",
+   "tr": "whip",
+   "els": [
+    {
+     "k": "big",
+     "t": "O NOME QUE|NASCE DA RINHA",
+     "w": "dois",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "RINHA"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "CRIOLO",
+     "s": "rapper · cria a Rinha dos MCs com o DJ DanDan · 2006",
+     "w": "criolo",
+     "x": "L",
+     "y": 430
+    },
+    {
+     "k": "mono",
+     "t": "GRAJAÚ · NUM ESTÁBULO",
+     "w": "grajaú",
+     "x": "L",
+     "y": 690
+    }
+   ]
+  },
+  {
+   "c": 3,
+   "p": 1,
+   "bg": "img:L2_13",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 10,
+     "pre": "",
+     "suf": " × 1",
+     "w": "dez",
+     "x": "L",
+     "y": 180,
+     "size": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "11 TÍTULOS SEGUIDOS · SANTA CRUZ",
+       "onze"
+      ],
+      [
+       "12 TÍTULOS · RINHA",
+       "doze"
+      ]
+     ],
+     "x": "L",
+     "y": 400
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 3,
+   "p": 2,
+   "bg": "img:L2_12",
+   "els": [
+    {
+     "k": "big",
+     "t": "HOMICIDA|VIRA EMICIDA",
+     "w": "homicida",
+     "x": "L",
+     "y": 200,
+     "size": 130,
+     "hi": [
+      "EMICIDA"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "ISTOÉ DINHEIRO + NOVA BRASIL",
+     "w": "istoé",
+     "x": "L",
+     "y": 490
+    },
+    {
+     "k": "stamp",
+     "t": "NA BATALHA",
+     "w": "batalha",
+     "x": "R",
+     "y": 640
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 3,
+   "p": 3,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "big",
+     "t": "E.M.I.C.I.D.A.",
+     "w": "pontinhos",
+     "x": "L",
+     "y": 160,
+     "size": 150,
+     "hi": [
+      "E.M.I.C.I.D.A."
+     ]
+    },
+    {
+     "k": "card",
+     "t": "ENQUANTO MINHA IMAGINAÇÃO COMPUSER INSANIDADES DOMINO A ARTE",
+     "s": "a sigla veio depois do apelido",
+     "w": "enquanto",
+     "x": "L",
+     "y": 350,
+     "size": 56
+    },
+    {
+     "k": "tag",
+     "t": "ROLLING STONE · 2009",
+     "w": "rolling",
+     "x": "L",
+     "y": 680
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 3,
+   "p": 4,
+   "bg": "img:L2_7",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "rolling",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "4 MANDAMENTOS",
+     "s": "do código dos samurais, tatuados no antebraço esquerdo",
+     "w": "quatro",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "stamp",
+     "t": "1º SINAL",
+     "w": "sinal",
+     "x": "L",
+     "y": 600
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 3,
+   "p": 5,
+   "bg": "vid:lg_L2_7",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "NOME",
+       "nome"
+      ],
+      [
+       "RESPEITO",
+       "respeito"
+      ],
+      [
+       "GRITO DA PLATEIA",
+       "grito"
+      ]
+     ],
+     "x": "L",
+     "y": 180
+    },
+    {
+     "k": "big",
+     "t": "NÃO DÁ|SALÁRIO",
+     "w": "salário",
+     "x": "L",
+     "y": 530,
+     "size": 110,
+     "hi": [
+      "SALÁRIO"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "AINDA PEDREIRO",
+     "w": "pedreiro",
+     "x": "R",
+     "y": 200
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 4,
+   "p": 0,
+   "bg": "img:L2_8",
+   "tr": "cor",
+   "els": [
+    {
+     "k": "big",
+     "t": "RIO DE JANEIRO:|A LIGA",
+     "w": "fama",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "LIGA"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "PESQUISA DA USP",
+     "w": "pesquisa",
+     "x": "L",
+     "y": 430
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "LIGA DOS MCS",
+       "liga"
+      ],
+      [
+       "BRUTAL CREW",
+       "brutal"
+      ]
+     ],
+     "x": "L",
+     "y": 510
+    }
+   ]
+  },
+  {
+   "c": 4,
+   "p": 1,
+   "bg": "img:L2_16",
+   "els": [
+    {
+     "k": "mono",
+     "t": "RIO DE JANEIRO · 2006",
+     "w": "dois",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 21,
+     "pre": "",
+     "suf": " ANOS",
+     "w": "vinte",
+     "x": "L",
+     "y": 230,
+     "size": 170
+    },
+    {
+     "k": "card",
+     "t": "1º RAPPER DE SP",
+     "s": "a ganhar a Liga dos MCs",
+     "w": "primeiro",
+     "x": "L",
+     "y": 450
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 4,
+   "p": 2,
+   "bg": "vid:lg_L2_8",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE · 2011",
+     "w": "rolling",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "big",
+     "t": "MATADOR|DE MCS",
+     "w": "matador",
+     "x": "L",
+     "y": 250,
+     "size": 150,
+     "hi": [
+      "MATADOR"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "SÃO PAULO → RIO DE JANEIRO",
+     "w": "primeiro",
+     "x": "L",
+     "y": 600
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 4,
+   "p": 3,
+   "bg": "img:L2_15",
+   "els": [
+    {
+     "k": "tag",
+     "t": "VICE · 2011",
+     "w": "vice",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "O RAPPER QUE SE FEZ SOZINHO",
+     "s": "e ficou famoso pelos vídeos na internet",
+     "w": "sozinho",
+     "x": "L",
+     "y": 250
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 4,
+   "p": 4,
+   "bg": "img:L2_19",
+   "els": [
+    {
+     "k": "tag",
+     "t": "NOVA BRASIL",
+     "w": "nova",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "O ÚNICO ESPAÇO",
+     "s": "a batalha era praticamente o único espaço de carreira pro MC",
+     "w": "único",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "big",
+     "t": "IR MAIS|LONGE",
+     "w": "longe",
+     "x": "L",
+     "y": 520,
+     "size": 120,
+     "hi": [
+      "LONGE"
+     ]
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 5,
+   "p": 0,
+   "bg": "vid:lg_L2_9",
+   "tr": "glitch",
+   "els": [
+    {
+     "k": "big",
+     "t": "TRIUNFO:|300 ENVELOPES",
+     "w": "dois",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "300"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "ROLLING STONE · 2018",
+     "w": "rolling",
+     "x": "L",
+     "y": 430
+    },
+    {
+     "k": "card",
+     "t": "“NÃO TINHA HORIZONTE”",
+     "s": "Emicida, sobre o rap em 2008",
+     "w": "horizonte",
+     "x": "L",
+     "y": 510
+    }
+   ]
+  },
+  {
+   "c": 5,
+   "p": 1,
+   "bg": "img:L2_20",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "SAMPLES DE JAZZ",
+       "jazz"
+      ],
+      [
+       "UM SAMPLER CLÁSSICO",
+       "sampler"
+      ]
+     ],
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "card",
+     "t": "TRIUNFO",
+     "s": "o nome da faixa",
+     "w": "triunfo",
+     "x": "L",
+     "y": 460
+    },
+    {
+     "k": "lower",
+     "t": "FELIPE VASSÃO",
+     "s": "produtor",
+     "w": "felipe",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 5,
+   "p": 2,
+   "bg": "img:L2_21",
+   "els": [
+    {
+     "k": "mono",
+     "t": "A 2 RUAS DA AVENIDA PAULISTA",
+     "w": "duas",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 300,
+     "pre": "",
+     "suf": " CDs",
+     "w": "trezentos",
+     "x": "L",
+     "y": 230,
+     "size": 170
+    },
+    {
+     "k": "card",
+     "t": "PAPEL DE CARTA",
+     "s": "a capa de cada CD",
+     "w": "papel",
+     "x": "L",
+     "y": 450
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 5,
+   "p": 3,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "rolling",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 294,
+     "pre": "",
+     "suf": " DE 300",
+     "w": "duzentas",
+     "x": "L",
+     "y": 230,
+     "size": 170
+    },
+    {
+     "k": "card",
+     "t": "OS 300 CDS ACABAM",
+     "s": "todos eles, na noite de Triunfo",
+     "w": "acabam",
+     "x": "L",
+     "y": 460
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 5,
+   "p": 4,
+   "bg": "vid:lg_L2_10",
+   "els": [
+    {
+     "k": "card",
+     "t": "PULSEIRINHA DE PLÁSTICO",
+     "s": "controlava a entrada do show",
+     "w": "pulseirinha",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 10,
+     "pre": "",
+     "suf": " MINUTOS",
+     "w": "dez",
+     "x": "L",
+     "y": 480,
+     "size": 150
+    },
+    {
+     "k": "stamp",
+     "t": "IMPROVISO",
+     "w": "improviso",
+     "x": "R",
+     "y": 560
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 5,
+   "p": 5,
+   "bg": "img:L2_23",
+   "els": [
+    {
+     "k": "card",
+     "t": "VMB 2009",
+     "s": "indicado a Melhor Vídeo · segundo a Nova Brasil",
+     "w": "vmb",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 3600000,
+     "pre": "",
+     "suf": "",
+     "w": "três",
+     "x": "L",
+     "y": 430,
+     "size": 130
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 10000000,
+     "pre": "+",
+     "suf": "",
+     "w": "dez",
+     "x": "L",
+     "y": 600,
+     "size": 130
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 5,
+   "p": 6,
+   "bg": "vid:lg_L2_11",
+   "els": [
+    {
+     "k": "card",
+     "t": "PRIMEIRO MANIFESTO",
+     "s": "como ele chama Triunfo, mais tarde",
+     "w": "manifesto",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "big",
+     "t": "UM CD DE|DOIS REAIS",
+     "w": "dois",
+     "x": "L",
+     "y": 460,
+     "size": 120,
+     "hi": [
+      "DOIS",
+      "REAIS"
+     ]
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 6,
+   "p": 0,
+   "bg": "vid:lg_L2_12",
+   "tr": "iris",
+   "els": [
+    {
+     "k": "big",
+     "t": "DOIS REAIS,|DE MÃO EM MÃO",
+     "w": "dois",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "REAIS"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "PRA QUEM JÁ MORDEU UM CACHORRO POR COMIDA, ATÉ QUE EU CHEGUEI LONGE",
+     "s": "a 1ª mixtape · 2009",
+     "w": "pra",
+     "x": "L",
+     "y": 430,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "c": 6,
+   "p": 1,
+   "bg": "img:L2_24",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 20,
+     "pre": "+",
+     "suf": " FAIXAS",
+     "w": "vinte",
+     "x": "L",
+     "y": 200,
+     "size": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "DJ NYACK",
+       "nyack"
+      ],
+      [
+       "SLIM RIMOGRAFIA",
+       "slim"
+      ],
+      [
+       "PROJETO NAVE",
+       "projeto"
+      ]
+     ],
+     "x": "L",
+     "y": 420
+    },
+    {
+     "k": "stamp",
+     "t": "CASEIRA",
+     "w": "caseira",
+     "x": "R",
+     "y": 560
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 6,
+   "p": 2,
+   "bg": "img:L2_25",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 2,
+     "pre": "R$ ",
+     "suf": " · FÃ",
+     "w": "dois",
+     "x": "L",
+     "y": 200,
+     "size": 150
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 10,
+     "pre": "R$ ",
+     "suf": " · LOJA",
+     "w": "dez",
+     "x": "R",
+     "y": 200,
+     "size": 150
+    },
+    {
+     "k": "mono",
+     "t": "NO METRÔ, EMBALADO EM PAPEL",
+     "w": "metrô",
+     "x": "L",
+     "y": 420
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 6,
+   "p": 3,
+   "bg": "vid:lg_L2_13",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 15,
+     "pre": "R$ ",
+     "suf": "",
+     "w": "quinze",
+     "x": "L",
+     "y": 200,
+     "size": 170
+    },
+    {
+     "k": "card",
+     "t": "ELE RECOLHE TODAS AS CÓPIAS",
+     "s": "segundo a Rolling Stone",
+     "w": "recolhe",
+     "x": "L",
+     "y": 420
+    },
+    {
+     "k": "stamp",
+     "t": "É REGRA",
+     "w": "regra",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 6,
+   "p": 4,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "SEXTA · 30",
+       "sexta"
+      ],
+      [
+       "SEGUNDA · 1.000",
+       "segunda"
+      ],
+      [
+       "AGOSTO DE 2009 · +3.000",
+       "agosto"
+      ]
+     ],
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 3000,
+     "pre": "+",
+     "suf": " CÓPIAS",
+     "w": "três",
+     "x": "L",
+     "y": 560,
+     "size": 150
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 6,
+   "p": 5,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 10000,
+     "pre": "+",
+     "suf": " NO 1º ANO",
+     "w": "dez",
+     "x": "L",
+     "y": 200,
+     "size": 130
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 30000,
+     "pre": "+",
+     "suf": " EM 2012",
+     "w": "trinta",
+     "x": "L",
+     "y": 380,
+     "size": 130
+    },
+    {
+     "k": "stamp",
+     "t": "PRA CIMA",
+     "w": "cima",
+     "x": "R",
+     "y": 650
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 6,
+   "p": 6,
+   "bg": "vid:lg_L2_14",
+   "els": [
+    {
+     "k": "tag",
+     "t": "LE MONDE DIPLOMATIQUE BRASIL",
+     "w": "diplomatique",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "O ÚLTIMO ÔNIBUS",
+     "s": "do terminal Santana, fazendo conta da passagem",
+     "w": "último",
+     "x": "L",
+     "y": 250
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 7,
+   "p": 0,
+   "bg": "img:L2_28",
+   "tr": "cor",
+   "els": [
+    {
+     "k": "big",
+     "t": "O LABORATÓRIO",
+     "w": "ainda",
+     "x": "L",
+     "y": 160,
+     "size": 140,
+     "hi": [
+      "LABORATÓRIO"
+     ]
+    },
+    {
+     "k": "card",
+     "t": "LABORATÓRIO FANTASMA",
+     "s": "Emicida e o irmão e cofundador · 2009",
+     "w": "funda",
+     "x": "L",
+     "y": 350
+    },
+    {
+     "k": "stamp",
+     "t": "GIBI",
+     "w": "gibi",
+     "x": "R",
+     "y": 620
+    }
+   ]
+  },
+  {
+   "c": 7,
+   "p": 1,
+   "bg": "img:L2_29",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "CAMISETAS",
+       "camisetas"
+      ],
+      [
+       "SELO",
+       "selo"
+      ],
+      [
+       "PRODUTORA",
+       "produtora"
+      ],
+      [
+       "MARCA DE ROUPA",
+       "roupa"
+      ]
+     ],
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "lower",
+     "t": "PRÉDIO DE 2 ANDARES",
+     "s": "a 3 quarteirões do metrô Santana · 2011",
+     "w": "prédio",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 7,
+   "p": 2,
+   "bg": "img:L2_26",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 4,
+     "pre": "",
+     "suf": " LIGAÇÕES",
+     "w": "quatro",
+     "x": "L",
+     "y": 200,
+     "size": 170
+    },
+    {
+     "k": "card",
+     "t": "GRANDES GRAVADORAS",
+     "s": "em 2009, segundo a Rolling Stone",
+     "w": "gravadoras",
+     "x": "L",
+     "y": 420
+    },
+    {
+     "k": "stamp",
+     "t": "SEM INTERESSE",
+     "w": "interesse",
+     "x": "R",
+     "y": 640
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 7,
+   "p": 3,
+   "bg": "vid:lg_L2_15",
+   "els": [
+    {
+     "k": "num",
+     "a": 12,
+     "b": 16,
+     "pre": "",
+     "suf": " SHOWS POR MÊS",
+     "w": "doze",
+     "x": "L",
+     "y": 200,
+     "size": 130
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "SÃO PAULO",
+       "são"
+      ],
+      [
+       "RIO DE JANEIRO",
+       "rio"
+      ],
+      [
+       "CURITIBA",
+       "curitiba"
+      ]
+     ],
+     "x": "L",
+     "y": 400
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 7,
+   "p": 4,
+   "bg": "img:L2_27",
+   "els": [
+    {
+     "k": "mono",
+     "t": "2010",
+     "w": "dois",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "card",
+     "t": "EMICÍDIO",
+     "s": "2ª mixtape · show esgotado uma semana antes",
+     "w": "emicídio",
+     "x": "L",
+     "y": 230
+    },
+    {
+     "k": "lower",
+     "t": "NAQUELA NOITE",
+     "s": "Criolo · Rael · Kamau · Flora Matos · Rincon Sapiência",
+     "w": "criolo",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 7,
+   "p": 5,
+   "bg": "img:L2_31",
+   "els": [
+    {
+     "k": "card",
+     "t": "FAÇA VOCÊ MESMO",
+     "s": "a um ponto que a cena independente nunca tinha visto",
+     "w": "faça",
+     "x": "L",
+     "y": 200
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "A RUA",
+       "rua"
+      ],
+      [
+       "A PLANILHA",
+       "planilha"
+      ]
+     ],
+     "x": "L",
+     "y": 470
+    },
+    {
+     "k": "lower",
+     "t": "DANIEL GANJAMAN",
+     "s": "produtor, à VICE",
+     "w": "daniel",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 8,
+   "p": 0,
+   "bg": "img:L2_32",
+   "tr": "up",
+   "els": [
+    {
+     "k": "big",
+     "t": "COACHELLA|ABRIL DE 2011",
+     "w": "abril",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "COACHELLA"
+     ]
+    },
+    {
+     "k": "mono",
+     "t": "SUL DA CALIFÓRNIA",
+     "w": "deserto",
+     "x": "L",
+     "y": 430
+    },
+    {
+     "k": "card",
+     "t": "1ª VIAGEM AOS EUA",
+     "s": "e não é pra passear",
+     "w": "primeira",
+     "x": "L",
+     "y": 510
+    }
+   ]
+  },
+  {
+   "c": 8,
+   "p": 1,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "tag",
+     "t": "BILLBOARD BRASIL",
+     "w": "billboard",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "O 1º RAPPER BRASILEIRO NO COACHELLA",
+     "s": "segundo a Billboard e a Nova Brasil",
+     "w": "primeiro",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "stamp",
+     "t": "SEM ÁLBUM",
+     "w": "álbum",
+     "x": "R",
+     "y": 650
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 8,
+   "p": 2,
+   "bg": "vid:lg_L2_16",
+   "els": [
+    {
+     "k": "tag",
+     "t": "BILLBOARD + VICE",
+     "w": "billboard",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "VÉSPERA · VISTO",
+       "visto"
+      ],
+      [
+       "LÁ · IMIGRAÇÃO",
+       "imigração"
+      ]
+     ],
+     "x": "L",
+     "y": 260
+    },
+    {
+     "k": "stamp",
+     "t": "DEU CERTO",
+     "w": "certo",
+     "x": "R",
+     "y": 580
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 8,
+   "p": 3,
+   "bg": "img:L2_34",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "rolling",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "BRASIL",
+     "s": "show esgotado uma semana antes",
+     "w": "brasil",
+     "x": "L",
+     "y": 450
+    },
+    {
+     "k": "card",
+     "t": "CALIFÓRNIA",
+     "s": "algumas dezenas de pessoas",
+     "w": "califórnia",
+     "x": "R",
+     "y": 450
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 8,
+   "p": 4,
+   "bg": "vid:lg_L2_17",
+   "els": [
+    {
+     "k": "tag",
+     "t": "VICE",
+     "w": "vice",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "A PAIXÃO NÃO SE PERDE NA TRADUÇÃO",
+     "s": "sobre o freestyle improvisado, por lá",
+     "w": "paixão",
+     "x": "L",
+     "y": 250,
+     "size": 62
+    },
+    {
+     "k": "stamp",
+     "t": "FREESTYLE",
+     "w": "freestyle",
+     "x": "R",
+     "y": 620
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 8,
+   "p": 5,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 5,
+     "pre": "",
+     "suf": " ANOS",
+     "w": "cinco",
+     "x": "L",
+     "y": 180,
+     "size": 150
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "2006 · METRÔ SANTA CRUZ",
+       "santa"
+      ],
+      [
+       "2011 · CALIFÓRNIA",
+       "califórnia"
+      ]
+     ],
+     "x": "L",
+     "y": 380
+    },
+    {
+     "k": "stamp",
+     "t": "NEGÓCIO",
+     "w": "negócio",
+     "x": "R",
+     "y": 660
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 9,
+   "p": 0,
+   "bg": "dados",
+   "tr": "whip",
+   "els": [
+    {
+     "k": "big",
+     "t": "O NOME VIRA|MARCA",
+     "w": "dois",
+     "x": "L",
+     "y": 150,
+     "size": 110,
+     "hi": [
+      "MARCA"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "ISTOÉ DINHEIRO",
+     "w": "istoé",
+     "x": "L",
+     "y": 400
+    },
+    {
+     "k": "card",
+     "t": "O RAPPER EMPRESÁRIO",
+     "s": "R$ 1,4 milhão em 2012 · +400% ao ano",
+     "w": "rapper",
+     "x": "L",
+     "y": 490
+    }
+   ]
+  },
+  {
+   "c": 9,
+   "p": 1,
+   "bg": "img:L2_30",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 10,
+     "pre": "",
+     "suf": " FUNCIONÁRIOS",
+     "w": "dez",
+     "x": "L",
+     "y": 180,
+     "size": 130
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "SELO",
+       "selo"
+      ],
+      [
+       "AGENCIAMENTO",
+       "agenciamento"
+      ],
+      [
+       "REDES SOCIAIS",
+       "redes"
+      ],
+      [
+       "LOJA ON-LINE",
+       "loja"
+      ]
+     ],
+     "x": "L",
+     "y": 360
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 9,
+   "p": 2,
+   "bg": "vid:lg_L2_18",
+   "els": [
+    {
+     "k": "card",
+     "t": "NA BATALHA",
+     "s": "um aviso pro adversário",
+     "w": "batalha",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "big",
+     "t": "NA LOJA,|VIRA MARCA",
+     "w": "loja",
+     "x": "L",
+     "y": 400,
+     "size": 120,
+     "hi": [
+      "MARCA"
+     ]
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 9,
+   "p": 3,
+   "bg": "vid:lg_L2_19",
+   "els": [
+    {
+     "k": "tag",
+     "t": "ISTOÉ DINHEIRO",
+     "w": "istoé",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "UM PROCESSADOR",
+       "processador"
+      ],
+      [
+       "MÚSICA PRA UM JOGO",
+       "jogo"
+      ]
+     ],
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "big",
+     "t": "FECHA|CONTRATO",
+     "w": "contrato",
+     "x": "L",
+     "y": 510,
+     "size": 120,
+     "hi": [
+      "CONTRATO"
+     ]
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 9,
+   "p": 4,
+   "bg": "img:L2_36",
+   "els": [
+    {
+     "k": "mono",
+     "t": "2013",
+     "w": "dois",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "card",
+     "t": "O GLORIOSO RETORNO DE QUEM NUNCA ESTEVE AQUI",
+     "s": "o 1º álbum de estúdio",
+     "w": "glorioso",
+     "x": "L",
+     "y": 230,
+     "size": 56
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "2 MIXTAPES + 2 EPS",
+       "mixtapes"
+      ],
+      [
+       "SELO PRÓPRIO",
+       "selo"
+      ]
+     ],
+     "x": "L",
+     "y": 500
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 9,
+   "p": 5,
+   "bg": "img:L2_35",
+   "els": [
+    {
+     "k": "tag",
+     "t": "SANTA CRUZ CONTINUA",
+     "w": "santa",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "ESTÚDIO",
+       "estúdio"
+      ],
+      [
+       "LOJA",
+       "loja"
+      ],
+      [
+       "FUNCIONÁRIOS",
+       "funcionários"
+      ],
+      [
+       "TURNÊ",
+       "turnê"
+      ]
+     ],
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "stamp",
+     "t": "MUDOU",
+     "w": "mudou",
+     "x": "R",
+     "y": 650
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 10,
+   "p": 0,
+   "bg": "img:L2_39",
+   "tr": "flash",
+   "els": [
+    {
+     "k": "big",
+     "t": "O SAMURAI|NA PASSARELA",
+     "w": "segunda",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "SAMURAI"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "ROLLING STONE",
+     "w": "rolling",
+     "x": "L",
+     "y": 430
+    },
+    {
+     "k": "card",
+     "t": "A LAB ESTREIA NO SPFW",
+     "s": "24/10/2016 · Ibirapuera · 2º dia",
+     "w": "estreia",
+     "x": "L",
+     "y": 510
+    }
+   ]
+  },
+  {
+   "c": 10,
+   "p": 1,
+   "bg": "vid:lg_L2_20",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "PRETO",
+       "preto"
+      ],
+      [
+       "BRANCO",
+       "branco"
+      ],
+      [
+       "VERMELHO",
+       "vermelho"
+      ]
+     ],
+     "x": "L",
+     "y": 180
+    },
+    {
+     "k": "big",
+     "t": "YASUKE",
+     "w": "yasuke",
+     "x": "L",
+     "y": 540,
+     "size": 150,
+     "hi": [
+      "YASUKE"
+     ]
+    },
+    {
+     "k": "lower",
+     "t": "JOÃO PIMENTA",
+     "s": "estilista",
+     "w": "joão",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 10,
+   "p": 2,
+   "bg": "img:L2_38",
+   "els": [
+    {
+     "k": "big",
+     "t": "QUEM FOI|YASUKE?",
+     "w": "quem",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "YASUKE"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "1579 · CHEGA AO JAPÃO",
+       "japão"
+      ],
+      [
+       "1581 · SERVE A ODA NOBUNAGA",
+       "oda"
+      ]
+     ],
+     "x": "L",
+     "y": 430
+    },
+    {
+     "k": "tag",
+     "t": "O SAMURAI AFRICANO",
+     "w": "samurai",
+     "x": "L",
+     "y": 690
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 10,
+   "p": 3,
+   "bg": "img:L2_7",
+   "els": [
+    {
+     "k": "tag",
+     "t": "O CÓDIGO DOS SAMURAIS",
+     "w": "código",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "DO ANTEBRAÇO À PASSARELA",
+     "s": "em 2016, na maior semana de moda do país",
+     "w": "samurai",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "big",
+     "t": "3ª PROMESSA",
+     "w": "terceira",
+     "x": "L",
+     "y": 580,
+     "size": 120,
+     "hi": [
+      "3ª"
+     ]
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 10,
+   "p": 4,
+   "bg": "vid:lg_L2_21",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "PLUS SIZE",
+       "plus"
+      ],
+      [
+       "CARECAS",
+       "carecas"
+      ],
+      [
+       "BLACK POWER",
+       "black"
+      ],
+      [
+       "VITILIGO",
+       "vitiligo"
+      ]
+     ],
+     "x": "L",
+     "y": 180
+    },
+    {
+     "k": "tag",
+     "t": "VICE · TAMANHO 60 OU MAIS",
+     "w": "vice",
+     "x": "R",
+     "y": 200
+    },
+    {
+     "k": "lower",
+     "t": "SEU JORGE",
+     "s": "também desfila",
+     "w": "jorge",
+     "x": 120,
+     "y": 760
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 10,
+   "p": 5,
+   "bg": "img:L2_41",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "CRIOLO",
+       "criolo"
+      ],
+      [
+       "RASHID",
+       "rashid"
+      ],
+      [
+       "RAEL",
+       "rael"
+      ]
+     ],
+     "x": "L",
+     "y": 180
+    },
+    {
+     "k": "card",
+     "t": "“ESTAMOS FAZENDO HISTÓRIA”",
+     "s": "Emicida, no fim do desfile",
+     "w": "estamos",
+     "x": "L",
+     "y": 530,
+     "size": 62
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 10,
+   "p": 6,
+   "bg": "dados",
+   "els": [
+    {
+     "k": "pills",
+     "items": [
+      [
+       "APELIDO NA RINHA",
+       "aviso"
+      ],
+      [
+       "SIGLA",
+       "sigla"
+      ],
+      [
+       "SELO · 2009",
+       "selo"
+      ],
+      [
+       "SEMANA DE MODA · 2016",
+       "semana"
+      ]
+     ],
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "big",
+     "t": "O MESMO|APELIDO",
+     "w": "mesmo",
+     "x": "L",
+     "y": 600,
+     "size": 100,
+     "hi": [
+      "APELIDO"
+     ]
+    }
+   ],
+   "tr": "cor"
+  },
+  {
+   "c": 11,
+   "p": 0,
+   "bg": "img:L2_1",
+   "tr": "iris",
+   "els": [
+    {
+     "k": "big",
+     "t": "20 ANOS|DEPOIS",
+     "w": "dois",
+     "x": "L",
+     "y": 160,
+     "size": 140,
+     "hi": [
+      "20"
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "CARTACAPITAL",
+     "w": "cartacapital",
+     "x": "L",
+     "y": 455
+    },
+    {
+     "k": "card",
+     "t": "O BERÇO DE EMICIDA E RASHID",
+     "s": "a Batalha do Santa Cruz faz 20 anos",
+     "w": "berço",
+     "x": "L",
+     "y": 530,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "c": 11,
+   "p": 1,
+   "bg": "vid:lg_L2_22",
+   "els": [
+    {
+     "k": "mono",
+     "t": "30/04/2026 · SÃO PAULO",
+     "w": "trinta",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "card",
+     "t": "RACIONAL MCMV",
+     "s": "a turnê estreia com casa cheia",
+     "w": "racional",
+     "x": "L",
+     "y": 230
+    },
+    {
+     "k": "card",
+     "t": "OS TRÊS TEMORES",
+     "s": "Emicida, Rashid e Projota · quase 20 anos de amizade",
+     "w": "temores",
+     "x": "L",
+     "y": 450
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 11,
+   "p": 2,
+   "bg": "img:L2_42",
+   "els": [
+    {
+     "k": "tag",
+     "t": "BILLBOARD BRASIL",
+     "w": "vinte",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "BATALHA DA ALDEIA: 10 ANOS",
+     "s": "29/08/2026 · Vale do Anhangabaú",
+     "w": "aldeia",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 516000,
+     "pre": "",
+     "suf": " PESSOAS",
+     "w": "quinhentas",
+     "x": "L",
+     "y": 550,
+     "size": 150
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 11,
+   "p": 3,
+   "bg": "img:L2_43",
+   "els": [
+    {
+     "k": "num",
+     "a": 0,
+     "b": 20,
+     "pre": "",
+     "suf": " ANOS DEPOIS",
+     "w": "vinte",
+     "x": "L",
+     "y": 180,
+     "size": 130
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "2006 · RODA SEM PATROCÍNIO",
+       "patrocínio"
+      ],
+      [
+       "2026 · CENTRO DA CIDADE",
+       "centro"
+      ]
+     ],
+     "x": "L",
+     "y": 370
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 11,
+   "p": 4,
+   "bg": "vid:lg_L2_23",
+   "els": [
+    {
+     "k": "mono",
+     "t": "NOVEMBRO · 2026",
+     "w": "novembro",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "card",
+     "t": "GRAMMY LATINO",
+     "s": "Melhor Álbum de Música Urbana em Língua Portuguesa",
+     "w": "grammy",
+     "x": "L",
+     "y": 230
+    },
+    {
+     "k": "card",
+     "t": "EMICIDA RACIONAL VOL. 2",
+     "s": "Mesmas Cores e Mesmos Valores",
+     "w": "racional",
+     "x": "L",
+     "y": 490,
+     "size": 56
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 11,
+   "p": 5,
+   "bg": "img:L2_47",
+   "els": [
+    {
+     "k": "tag",
+     "t": "BRASIL DE FATO",
+     "w": "brasil",
+     "x": "L",
+     "y": 170
+    },
+    {
+     "k": "card",
+     "t": "EMICIDA NO CONGRESSO DAS BATALHAS",
+     "s": "19/11 · embaixo do Viaduto Santa Tereza, em BH",
+     "w": "congresso",
+     "x": "L",
+     "y": 250
+    },
+    {
+     "k": "notif",
+     "t": "Emicida",
+     "s": "“14 anos depois, de volta ao solo sagrado do freestyle”",
+     "w": "quatorze",
+     "x": "R",
+     "y": 650
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 11,
+   "p": 6,
+   "bg": "vid:lg_L2_24",
+   "els": [
+    {
+     "k": "mono",
+     "t": "25/11/2026",
+     "w": "vinte",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "card",
+     "t": "OURO, MIRRA E INCENSO",
+     "s": "clipe de Rashid com Emicida e Projota · 20 anos do Santa Cruz",
+     "w": "ouro",
+     "x": "L",
+     "y": 230
+    },
+    {
+     "k": "big",
+     "t": "SANTA CRUZ",
+     "w": "taí",
+     "x": "L",
+     "y": 520,
+     "size": 150,
+     "hi": [
+      "SANTA",
+      "CRUZ"
+     ]
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 11,
+   "p": 7,
+   "bg": "img:L2_11",
+   "els": [
+    {
+     "k": "tag",
+     "t": "1ª PROMESSA",
+     "w": "promessas",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "big",
+     "t": "DO GIBI AO|MC MAIS TEMIDO",
+     "w": "gibi",
+     "x": "L",
+     "y": 230,
+     "size": 120,
+     "hi": [
+      "TEMIDO"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "SANTA CRUZ",
+       "santa"
+      ],
+      [
+       "RINHA",
+       "rinha"
+      ],
+      [
+       "LIGA",
+       "liga"
+      ]
+     ],
+     "x": "L",
+     "y": 510
+    }
+   ],
+   "tr": "up"
+  },
+  {
+   "c": 11,
+   "p": 8,
+   "bg": "img:L2_45",
+   "els": [
+    {
+     "k": "tag",
+     "t": "2ª PROMESSA",
+     "w": "por",
+     "x": "L",
+     "y": 160
+    },
+    {
+     "k": "card",
+     "t": "MAIS LONGE, DO PRÓPRIO JEITO",
+     "s": "selo próprio e preço de fã",
+     "w": "próprio",
+     "x": "L",
+     "y": 230
+    },
+    {
+     "k": "tag",
+     "t": "3ª PROMESSA · YASUKE",
+     "w": "yasuke",
+     "x": "L",
+     "y": 540
+    }
+   ],
+   "tr": "whip"
+  },
+  {
+   "c": 11,
+   "p": 9,
+   "bg": "img:L2_2",
+   "els": [
+    {
+     "k": "card",
+     "t": "“A GENTE CANTAVA SOBRE UMA CONFIANÇA QUE NEM TINHA”",
+     "s": "a frase do começo",
+     "w": "gente",
+     "x": "L",
+     "y": 200,
+     "size": 62
+    },
+    {
+     "k": "num",
+     "a": 0,
+     "b": 300,
+     "pre": "",
+     "suf": " ENVELOPES",
+     "w": "trezentos",
+     "x": "L",
+     "y": 560,
+     "size": 150
+    }
+   ],
+   "tr": "flash"
+  },
+  {
+   "c": 11,
+   "p": 10,
+   "bg": "img:L2_45",
+   "els": [
+    {
+     "k": "big",
+     "t": "LARGAR A RODA|OU VOLTAR?",
+     "w": "largar",
+     "x": "L",
+     "y": 160,
+     "size": 120,
+     "hi": [
+      "VOLTAR"
+     ]
+    },
+    {
+     "k": "pills",
+     "items": [
+      [
+       "A) LARGAR PRA CRESCER",
+       "crescer"
+      ],
+      [
+       "B) SEMPRE VOLTAR",
+       "sempre"
+      ]
+     ],
+     "x": "L",
+     "y": 430
+    },
+    {
+     "k": "notif",
+     "t": "Escreve aí",
+     "s": "nos comentários",
+     "w": "escreve",
+     "x": "R",
+     "y": 660
+    }
+   ],
+   "tr": "up"
+  }
+ ]
+}
