@@ -1,0 +1,686 @@
+[
+ {
+  "cap": "Abertura",
+  "pars": [
+   "Pedreiro da Zona Norte, ele virou o terror das batalhas de rima. Depois, largou a roda. Ganhava em São Paulo, ganhava no Rio de Janeiro, e ganhou até apelido: matador de MC.",
+   "Só que, no auge da rinha, ele grava uma música, prensa trezentos CDs, coloca cada um num envelope amarelo de carta e, segundo a Rolling Stone, vende todos.",
+   "Um ano depois, vende uma mixtape a dois reais, de mão em mão, e passa de dez mil cópias. Em dois mil e onze, toca no Coachella, na Califórnia. Em dois mil e dezesseis, a marca dele desfila na São Paulo Fashion Week.",
+   "Anos depois, ele resume aquele começo à Rolling Stone: \"A gente cantava sobre uma confiança que nem tinha.\" Guarda essa frase. Ela volta no final.",
+   "Você vai ver como um garoto que desenhava os próprios gibis virou o MC mais temido das rodas de São Paulo. Vai entender por que ele trocou a rinha, onde quase nunca perdia, por um CD de dois reais. E vai descobrir o que um samurai africano do século dezesseis tem a ver com essa história.",
+   "Essa é a história de Emicida. Mas pra chegar na roda, a gente precisa voltar vinte e um anos. São Paulo, mil novecentos e oitenta e cinco."
+  ],
+  "cenas": [
+   [
+    [
+     "CODEX",
+     "L2_1 roda de rima na saída do metrô, MC jovem de boné no centro, luz amarela de poste"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_2 pilha de CDs em envelopes de papel pardo e amarelo sobre mesa de madeira"
+    ]
+   ],
+   [
+    [
+     "GRÁFICO",
+     "linha do tempo · 2008 Triunfo · 2009 mixtape a R$ 2 · 2011 Coachella · 2016 SPFW"
+    ]
+   ],
+   [
+    [
+     "PRINT",
+     "Rolling Stone Brasil · https://rollingstone.com.br/artigo/o-primeiro-manifesto/"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_10 dois MCs frente a frente numa roda de rua, plateia de braços erguidos"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_9 acesso de estação de metrô paulistana numa tarde de sábado, poucas pessoas em roda"
+    ]
+   ]
+  ]
+ },
+ {
+  "cap": "Zona Norte, antes do nome",
+  "pars": [
+   "Dezessete de agosto de mil novecentos e oitenta e cinco. Nasce em São Paulo Leandro Roque de Oliveira. Ele vem ao mundo no Tucuruvi e cresce no Jardim Fontalis, um bairro simples da Zona Norte da cidade. É ali, entre laje, fio de poste e pipa no céu, que o futuro Emicida aprende a olhar a rua.",
+   "A casa é cheia de gente. A mãe, Dona Jacira, trabalha como empregada doméstica e cria quatro filhos: duas meninas mais velhas, Leandro e o caçula, Evandro.",
+   "Do pai, vem a trilha sonora. Segundo a rádio Nova Brasil, ele era DJ de baile black no bairro. E disco é coisa que nunca falta na vida do filho. Em dois mil e nove, segundo a Rolling Stone, Emicida já tem cerca de oitocentos vinis em casa.",
+   "Na infância, Leandro é o menino dos quadrinhos. Lê gibi e desenha as próprias histórias, como ele contou à Rolling Stone. É uma cabeça que monta coisa do nada. Segundo a Rolling Stone, ele fazia robô com pregador de roupa e, com o irmão, montou um computador improvisado com uma tampa de vidro de fogão e um teclado achados na rua.",
+   "Segundo a Nova Brasil, os dois irmãos passam por projetos sociais e culturais, como o Sesc e o Projeto Guri. Microfone, palco pequeno, cadeira de plástico. Ninguém ali sabe ainda, mas o menino que desenhava gibi está aprendendo a segurar uma plateia.",
+   "Só que talento não paga as contas. Antes de viver de música, Leandro trabalha como pedreiro, ao lado do padrasto. Segundo a Nova Brasil, ele também trabalha em feira, vende cachorro-quente e, mais tarde, se forma em design gráfico. De dia, massa de cimento. De noite, caderno de rima.",
+   "A primeira batalha vem perto dos dezessete anos, numa rádio de rap de um amigo, contra o MC Kamau. Segundo a Rolling Stone, ele lembra que tremeu na hora. Pois é. O futuro matador de MC começa a carreira com a perna bamba."
+  ],
+  "cenas": [
+   [
+    [
+     "CODEX",
+     "L2_3 rua de bairro de periferia da Zona Norte ao entardecer, criança de costas empinando pipa"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "brazilian favela houses rooftops sunset"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_4 estante de madeira cheia de discos de vinil, toca-discos em primeiro plano"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "hands drawing comic book sketch pencil"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_5 palco pequeno improvisado num salão comunitário, adolescente de boné com microfone"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_6 mãos jovens sujas de cimento segurando caderno espiral aberto, colher de pedreiro ao lado"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "vintage radio studio microphone close up"
+    ]
+   ]
+  ]
+ },
+ {
+  "cap": "A roda na boca do metrô",
+  "pars": [
+   "Sábado, dezoito de fevereiro de dois mil e seis. Num dos acessos da estação Santa Cruz do metrô, na Zona Sul de São Paulo, um pequeno grupo de jovens se junta pra improvisar rima. Segundo a CartaCapital, é assim que nasce a Batalha do Santa Cruz.",
+   "Um dos criadores, o Flow MC, conta à revista que, naquele primeiro encontro, estavam ele, Leandro e mais alguns. \"A gente fez sem pretensão nenhuma\", ele lembra. Não tinha estrutura, não tinha patrocínio, não tinha expectativa. Tinha a vontade de rimar.",
+   "A regra é simples. Dois MCs, uma batida e nenhum verso ensaiado. Cada um tem o seu tempo pra atacar e pra responder, e quem decide o vencedor é o grito da plateia. Não tem jurado, não tem nota no papel. Tem a roda, e a roda não perdoa quem trava.",
+   "E a roda cresce. Pela Batalha do Santa Cruz passam nomes que depois ganham o país, como Rashid, Projota, Drik Barbosa e Bivolt. A rapper Drik Barbosa resume pra CartaCapital: foi lá que ela aprendeu o fundamento do hip hop. A plateia, diz a revista, é majoritariamente negra e de periferia.",
+   "Guarda o nome dessa estação: Santa Cruz. Ela também volta no final, e de um jeito que ninguém naquela primeira roda poderia imaginar.",
+   "Só que, em casa, a escolha não é tão bem recebida. Segundo a Nova Brasil, no começo, Dona Jacira não apoia muito a decisão do filho. Leandro vai mesmo assim. E, segundo a mesma rádio, ele passa uns quatro anos batalhando praticamente todo dia."
+  ],
+  "cenas": [
+   [
+    [
+     "CODEX",
+     "L2_9 acesso de estação de metrô paulistana, escada e corrimão, poucas pessoas em roda"
+    ],
+    [
+     "PRINT",
+     "CartaCapital · https://www.cartacapital.com.br/blogs/augusto-diniz/batalha-do-santa-cruz-berco-de-nomes-como-emicida-e-rashid-completa-20-anos/"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "subway station entrance stairs city evening"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_10 dois MCs frente a frente numa roda de rua, um de boné e um de capuz"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_11 plateia jovem de batalha vista de trás, braços erguidos, luz de celulares"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "hip hop freestyle circle street night"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "young man hoodie walking alone city night"
+    ]
+   ]
+  ]
+ },
+ {
+  "cap": "O nome que nasce da rinha",
+  "pars": [
+   "Dois mil e seis é o ano em que São Paulo ganha mais de uma roda. Na Zona Sul, o rapper Criolo e o DJ DanDan criam a Rinha dos MCs. Segundo uma pesquisa publicada pela USP, ela começa no Grajaú, num estábulo, e depois vira uma batalha itinerante, mudando de endereço pela cidade.",
+   "É na Rinha e no Santa Cruz que Leandro ganha fama, diz a mesma pesquisa. E é fama de quem não perde. Em dois mil e nove, a Rolling Stone faz a conta: dez vitórias pra cada derrota. A rádio Nova Brasil vai além e fala em onze títulos seguidos no Santa Cruz e doze títulos na Rinha.",
+   "Com esse placar, os amigos arrumam um apelido. Quem acaba com todo mundo na roda é um homicida de MC. Ele mesmo propõe juntar as duas coisas, e o homicida vira Emicida. A história aparece na IstoÉ Dinheiro e na Nova Brasil. O nome artístico nasce, literalmente, dentro da batalha.",
+   "Depois, o nome ganha pontinhos e vira sigla: Enquanto Minha Imaginação Compuser Insanidades Domino a Arte. Em dois mil e nove, ele explica à Rolling Stone que, no começo, não tinha esses pontinhos. A sigla veio depois, em cima de um apelido que a própria roda deu.",
+   "E tem um detalhe no braço dele. Segundo a Rolling Stone, no antebraço esquerdo, Emicida tem tatuado um círculo com quatro mandamentos do código dos samurais. Um deles diz pra nunca ser superado no meio do caminho. Lembra do samurai que eu prometi lá no começo? Esse é o primeiro sinal dele.",
+   "Só que tem um problema que nenhum título resolve. Batalha dá nome, dá respeito, dá grito da plateia. Mas não dá salário. Segundo a Rolling Stone, quando já é conhecido nas batalhas, ele ainda trabalha de pedreiro com o padrasto."
+  ],
+  "cenas": [
+   [
+    [
+     "FICHA",
+     "CRIOLO · rapper paulistano, criou a Rinha dos MCs com o DJ DanDan em 2006"
+    ],
+    [
+     "CODEX",
+     "L2_14 galpão cultural com grafites abstratos, DJ na mesa de som, dançarinos de break, roda de MCs ao fundo"
+    ]
+   ],
+   [
+    [
+     "GRÁFICO",
+     "placar · 10 vitórias × 1 derrota · 11 títulos seguidos no Santa Cruz · 12 títulos na Rinha"
+    ],
+    [
+     "CODEX",
+     "L2_13 microfone com fio caído no centro de uma roda vazia marcada com giz"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_12 caderno aberto sobre mesa com letras de madeira espalhadas, sem formar palavra"
+    ]
+   ],
+   [
+    [
+     "GRÁFICO",
+     "letras acendendo uma a uma · E.M.I.C.I.D.A. · Enquanto Minha Imaginação Compuser Insanidades Domino a Arte"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_7 close de antebraço com tatuagem de ideogramas inventados, luz lateral"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "construction worker bricklayer sunset"
+    ]
+   ]
+  ]
+ },
+ {
+  "cap": "Rio de Janeiro: a Liga",
+  "pars": [
+   "A fama atravessa a Dutra. No Rio de Janeiro, as batalhas também estão fervendo. Na pesquisa da USP, o próprio Criolo cita a Liga dos MCs e a Brutal Crew como batalhas pioneiras no Rio, que surgem junto com a Rinha paulistana.",
+   "Dois mil e seis. Segundo a Rolling Stone, aos vinte e um anos, Emicida vence a Liga dos MCs. E, segundo a Nova Brasil, ele é o primeiro rapper de São Paulo a ganhar a Liga. Pra um MC de fora, é tipo time visitante levantando a taça longe de casa.",
+   "Em dois mil e onze, a Rolling Stone resume essa fase: ele ganhava quase todas as batalhas, primeiro em São Paulo, depois no Rio de Janeiro. E a revista o chama de matador de MCs, fama que ele fez nas rinhas de freestyle.",
+   "Enquanto isso, o nome dele ganha uma tela e passa de bairro em bairro. Em dois mil e onze, um texto da VICE em inglês o descreve como o rapper que se fez sozinho e ficou famoso pelo YouTube.",
+   "Só que é aqui que a história vira. Segundo a Nova Brasil, naquela época a batalha é praticamente o único espaço de carreira pro MC. E ele quer ir mais longe. Pra quem ganhou quase tudo na roda, o próximo passo não é mais uma final. É outra coisa."
+  ],
+  "cenas": [
+   [
+    [
+     "CODEX",
+     "L2_8 Arcos da Lapa à noite, pequena roda de jovens embaixo, vira-lata assistindo"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_16 palco escuro de casa de shows carioca, holofote sobre MC de boné de braço erguido"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "rio de janeiro street at night lights"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_15 monitor antigo de tubo num quarto escuro com vídeo borrado de uma roda de rima"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_19 jovem de boné sentado de costas na escada de estação de metrô vazia de madrugada"
+    ]
+   ]
+  ]
+ },
+ {
+  "cap": "Triunfo: trezentos envelopes",
+  "pars": [
+   "Dois mil e oito. O clima no rap nacional não é dos melhores. Numa entrevista de dois mil e dezoito, Emicida lembra à Rolling Stone que o rap estava meio morto, meio vivo, com muita gente desistindo. Nas palavras dele, não tinha horizonte.",
+   "É nesse clima que ele entra no estúdio do produtor Felipe Vassão. A base nasce de experiências com samples de jazz numa MPC sessenta, um sampler clássico. Segundo a Rolling Stone, a introdução sai de um vinil chamado O Melhor do Bang Bang à Italiana. A faixa ganha o nome de Triunfo.",
+   "Pra lançar, ele marca um show num clube a duas ruas da Avenida Paulista. Prensa trezentos CDs. E a capa de cada um é um envelope amarelo de carta. Papel de carta, CD e coragem.",
+   "A conta que ele guarda na memória, segundo a Rolling Stone, é de duzentas e noventa e quatro pessoas presentes, de trezentas possíveis. E os trezentos CDs acabam. Todos eles.",
+   "Detalhe de bastidor: a entrada é controlada com uma pulseirinha de plástico tão apertada que, segundo o próprio Emicida à Rolling Stone, as mãos do público ficavam roxas em uns dez minutos. Começo de artista independente é assim. Tudo no improviso, até a pulseira.",
+   "Triunfo não fica só no clube. O clipe vai pra internet e, segundo a Nova Brasil, concorre a Melhor Vídeo no VMB de dois mil e nove, a premiação da MTV. Em dois mil e doze, a IstoÉ Dinheiro conta três milhões e seiscentas mil visualizações. Em dois mil e vinte e dois, a Nova Brasil já fala em mais de dez milhões.",
+   "Mais tarde, ele chama Triunfo de primeiro manifesto da Laboratório Fantasma. Mas calma, que a gente ainda não chegou no laboratório. Antes dele, vem um CD de dois reais."
+  ],
+  "cenas": [
+   [
+    [
+     "BANCO",
+     "empty city street night rain"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_20 sampler de bateria antigo com pads de borracha, discos de vinil ao lado"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_21 mão entregando um CD dentro de envelope amarelo de carta, fila ao fundo, luz de balada"
+    ]
+   ],
+   [
+    [
+     "GRÁFICO",
+     "contador · 294 de 300 presentes · 300 CDs vendidos"
+    ],
+    [
+     "PRINT",
+     "Rolling Stone Brasil · https://rollingstone.com.br/noticia/dez-anos-de-triunfo-emicida-reuniu-agressividade-batalhas-fome-vitoria-primeiro-recado/"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "party wristband hand nightclub lights"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_18 TV antiga de tubo numa sala escura exibindo cena borrada de dois MCs"
+    ],
+    [
+     "CODEX",
+     "L2_23 mosaico de celulares e monitores em quartos de periferia exibindo o mesmo vídeo"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "yellow paper envelope close up"
+    ]
+   ]
+  ]
+ },
+ {
+  "cap": "Dois reais, de mão em mão",
+  "pars": [
+   "Dois mil e nove. Sai a primeira mixtape, com um nome do tamanho de uma frase: Pra Quem Já Mordeu um Cachorro por Comida, Até que Eu Cheguei Longe. O título vem de uma história de infância que ele conta à Rolling Stone e à Nova Brasil: na disputa por um pedaço de pão com a cadela da casa, ele levou uma mordida e mordeu o bicho de volta.",
+   "São mais de vinte faixas, com bases de DJ Nyack, Slim Rimografia e do Projeto Nave, segundo a Rolling Stone. E, segundo a Nova Brasil, os CDs são prensados em casa e vendidos de mão em mão. Nada de fábrica: a produção é caseira.",
+   "Agora vem a jogada. O preço: dois reais. Segundo a Nova Brasil, é praticamente o preço de custo pro fã, e dez reais pra loja e pro camelô. Segundo a IstoÉ Dinheiro, ele vende nas estações de metrô, embalado em papel, e o disco é tão barato que tem gente achando que é CD virgem.",
+   "Só que o preço escapa do controle. Segundo a Nova Brasil, algumas lojas revendem o CD por quinze, vinte reais. A Rolling Stone conta que, quando descobre o disco sendo vendido a quinze numa loja, ele vai lá e recolhe todas as cópias. Pra ele, dois reais não é promoção. É regra.",
+   "E a conta começa a girar. Segundo a Nova Brasil, no fim de semana de lançamento, a sexta-feira termina com umas trinta cópias vendidas. Na segunda, já são cerca de mil. Em agosto de dois mil e nove, a Rolling Stone fala em mais de três mil cópias, quase tudo no boca a boca.",
+   "No primeiro ano, passa de dez mil cópias, número que aparece na Rolling Stone, na Nova Brasil e no programa americano Good Morning America. Em dois mil e doze, o próprio Emicida já fala em mais de trinta mil, segundo a IstoÉ Dinheiro. As contas variam, mas a direção é uma só: pra cima.",
+   "E pra quem acha que foi fácil: numa entrevista ao Le Monde Diplomatique Brasil, ele lembra de sentar no último banco do último ônibus do terminal Santana, fazendo conta de como ia pagar a passagem pra gravar essa primeira mixtape."
+  ],
+  "cenas": [
+   [
+    [
+     "BANCO",
+     "stray dog street brazil"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_24 quarto pequeno virado estúdio caseiro, colchão na parede, microfone com espuma, computador antigo"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_25 banca improvisada de CDs em envelopes de papel numa mesa dobrável na porta de casa de show"
+    ],
+    [
+     "GRÁFICO",
+     "lado a lado · fã R$ 2 · loja e camelô R$ 10"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "old cd shop shelf discs"
+    ]
+   ],
+   [
+    [
+     "GRÁFICO",
+     "contador · 30 → 1.000 → 3.000 cópias"
+    ]
+   ],
+   [
+    [
+     "GRÁFICO",
+     "barras · +3 mil (ago/2009) · +10 mil (1º ano) · +30 mil (fala de 2012, IstoÉ Dinheiro)"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "empty bus interior at night"
+    ]
+   ]
+  ]
+ },
+ {
+  "cap": "O laboratório",
+  "pars": [
+   "Ainda em dois mil e nove, nasce a empresa que vai segurar tudo isso. Emicida funda a Laboratório Fantasma ao lado do irmão e cofundador, Evandro Fióti. Segundo a Nova Brasil, o nome vem do Motoqueiro Fantasma, o super-herói favorito do rapper. Aquele menino que desenhava gibi nunca foi embora.",
+   "No começo, segundo a VICE, a marca vende camisetas feitas ali mesmo, no laboratório. Depois, vira selo, produtora e marca de roupa. Em dois mil e onze, a Rolling Stone descreve o endereço: um prédio de dois andares, a três quarteirões do metrô Santana, na Zona Norte.",
+   "E aí o telefone começa a tocar. Segundo a Rolling Stone, só em dois mil e nove ele recebe umas quatro ligações importantes de grandes gravadoras. A resposta, naquele momento, é que não tem interesse. O plano é fazer do próprio jeito.",
+   "A agenda explode. Na mesma reportagem, ele calcula de doze a dezesseis shows por mês, entre São Paulo, Rio de Janeiro, Curitiba e outras cidades. O MC da roda de sábado agora divide a semana com a estrada.",
+   "Dois mil e dez. Sai a segunda mixtape, Emicídio. Segundo a VICE, o show de lançamento esgota com uma semana de antecedência, e ainda tem gente na porta pedindo ingresso. Entre os nomes daquela noite estão Criolo, Rael, Kamau, Flora Matos e Rincon Sapiência.",
+   "O produtor Daniel Ganjaman, ouvido pela VICE, diz que os dois irmãos levaram o faça você mesmo a um ponto que a cena independente brasileira nunca tinha visto. De um lado, a rua. Do outro, caixa de mercadoria, nota e planilha."
+  ],
+  "cenas": [
+   [
+    [
+     "CODEX",
+     "L2_28 bancada de laboratório antiga com frascos de vidro, fumaça branca em forma de vulto fantasma, luz roxa"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_29 sobrado de dois andares numa rua da Zona Norte, portão de ferro, luz acesa em cima, linha elevada de metrô ao fundo"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_26 celular antigo de teclado tocando sobre a mesa, tela acesa, ninguém atende"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "highway at night from bus window"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_27 bastidor de palco pequeno, MC de boné de costas espiando a plateia cheia pela cortina"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_31 tela dividida, à esquerda roda de rima de rua à noite, à direita escritório simples com caixas de papelão"
+    ]
+   ]
+  ]
+ },
+ {
+  "cap": "Coachella, abril de dois mil e onze",
+  "pars": [
+   "Abril de dois mil e onze. Deserto do sul da Califórnia. Emicida viaja pela primeira vez aos Estados Unidos, e não é pra passear. Ele está escalado no Coachella, um dos festivais de música mais famosos do mundo.",
+   "Segundo a Billboard Brasil e a Nova Brasil, ele é o primeiro rapper brasileiro a tocar no festival. E repara: ele ainda nem lançou o primeiro álbum de estúdio. A CNN Brasil lembra que, no Coachella de dois mil e onze, ele ainda não tinha o primeiro álbum, mas já colecionava sucesso por aqui.",
+   "Só que a viagem quase dá errado. Na véspera da viagem, segundo a Billboard, a equipe tem problema com o visto americano. Lá, segundo a VICE, uma pequena demora na imigração atrasa o show. A Billboard resume que, no final, deu tudo certo.",
+   "E vem o choque de realidade. Segundo a Rolling Stone, o show acontece no primeiro dia do festival, pra algumas dezenas de pessoas. No Brasil, show esgotado com uma semana de antecedência. Na Califórnia, algumas dezenas de pessoas.",
+   "Ele não se abala. A VICE registra um freestyle improvisado dele por lá, e escreve que a paixão não se perde na tradução. É a escola da roda funcionando longe de casa, em outra língua.",
+   "Pensa no tamanho do salto. Em cinco anos, da saída do metrô Santa Cruz pra um palco na Califórnia. Mas o passo seguinte não é outra viagem. É transformar um apelido de batalha num negócio de verdade."
+  ],
+  "cenas": [
+   [
+    [
+     "CODEX",
+     "L2_32 deserto do sul da Califórnia ao pôr do sol, palmeiras, tendas brancas de festival, palco ao longe"
+    ]
+   ],
+   [
+    [
+     "PRINT",
+     "Billboard Brasil · https://billboard.com.br/quais-atos-brasileiros-ja-se-apresentaram-no-coachella/"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "airport passport control queue"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_34 tenda de festival meio vazia à tarde, poucas dezenas de pessoas, MC de boné de braço erguido no palco"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "festival crowd sunset desert palm trees"
+    ]
+   ],
+   [
+    [
+     "GRÁFICO",
+     "mapa · São Paulo → Califórnia · 2006 → 2011"
+    ]
+   ]
+  ]
+ },
+ {
+  "cap": "O nome de batalha vira marca",
+  "pars": [
+   "Dois mil e doze. A IstoÉ Dinheiro publica uma reportagem com o título O rapper empresário. Segundo a revista, a Laboratório Fantasma deve faturar um milhão e quatrocentos mil reais naquele ano, com crescimento médio de quatrocentos por cento ao ano.",
+   "Segundo a mesma reportagem, a empresa tem dez funcionários e planeja contratar mais quatro. Cuida de selo, de agenciamento, de redes sociais e de uma loja on-line que vende CD, camiseta, boné e moletom. E, desde dois mil e onze, são esses produtos da loja que trazem a maior parte do faturamento.",
+   "Repara na virada. O nome que nasceu como apelido na rinha agora vai parar em produto. Na batalha, o nome era um aviso pro adversário. Na loja, vira marca.",
+   "O mercado grande também bate na porta. Segundo a IstoÉ Dinheiro, em dois mil e onze uma empresa de tecnologia faz um projeto com ele pra divulgar um processador, e um estúdio de videogame internacional o convida pra criar uma música pra um jogo. O nome de batalha agora fecha contrato.",
+   "Dois mil e treze. Sai, enfim, o primeiro álbum de estúdio: O Glorioso Retorno de Quem Nunca Esteve Aqui. Segundo o portal Uai, antes dele foram duas mixtapes e dois EPs. E o disco sai pelo próprio selo, a Laboratório Fantasma, como registra o Catraca Livre.",
+   "E a saída do metrô? A Batalha do Santa Cruz continua lá, revelando gente nova. Mas o MC que dominava a rinha agora tem estúdio, loja, funcionários e turnê. A vida dele mudou de endereço."
+  ],
+  "cenas": [
+   [
+    [
+     "PRINT",
+     "IstoÉ Dinheiro · https://istoedinheiro.com.br/o-rapper-empresario"
+    ],
+    [
+     "GRÁFICO",
+     "contador · R$ 1,4 milhão em 2012 · crescimento médio de 400% ao ano"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_30 arara com camisetas, bonés e moletons lisos numa pequena loja de bairro"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "clothing store rack hoodies minimal"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "video game controller dark room"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_36 estúdio profissional com mesa de som grande e luz âmbar, cadeira vazia diante do microfone"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_35 a mesma saída de metrô vazia de madrugada, microfone esquecido no corrimão, luz fria"
+    ]
+   ]
+  ]
+ },
+ {
+  "cap": "O samurai na passarela",
+  "pars": [
+   "Segunda-feira, vinte e quatro de outubro de dois mil e dezesseis. Parque do Ibirapuera, São Paulo Fashion Week, a maior semana de moda do país. Segundo a Rolling Stone, fechando a noite do segundo dia, estreia a LAB, a marca da Laboratório Fantasma.",
+   "A coleção é criada com o estilista João Pimenta, um nome forte da moda masculina independente. Preto, branco e vermelho. Roupa de rua com influência japonesa e africana. E um nome escolhido a dedo: Yasuke.",
+   "Quem foi Yasuke? Segundo a revista Smithsonian, um africano que chega ao Japão em mil quinhentos e setenta e nove, com o missionário jesuíta Alessandro Valignano. Em mil quinhentos e oitenta e um, ele conhece o senhor da guerra Oda Nobunaga e passa a servir a ele. Segundo a National Geographic, historiadores ainda discutem se ele foi samurai no sentido técnico, mas é assim que ele ficou conhecido: o samurai africano.",
+   "Lembra da tatuagem no antebraço, com o código dos samurais? Pois é. O MC que tatuou a disciplina do samurai lá atrás leva, em dois mil e dezesseis, um samurai africano pra maior semana de moda do país. Essa é a resposta da terceira promessa.",
+   "O elenco também chama atenção. A maioria dos modelos é negra. Tem modelos plus size, carecas, de cabelo black power e com vitiligo. Segundo a VICE, desfilam modelos de tamanho sessenta ou mais. O cantor Seu Jorge também desfila.",
+   "Na primeira fila, segundo a Rolling Stone, estão os rappers Criolo, Rashid e Rael. Gente que passou pela roda, agora sentada na beira da passarela. No fim do desfile, segundo a mesma revista, Emicida resume a noite: \"Estamos fazendo história.\"",
+   "Repara no caminho do nome. Começou como aviso na rinha, virou sigla, virou selo, virou marca de roupa e agora está na semana de moda. Tudo saindo do mesmo apelido de batalha."
+  ],
+  "cenas": [
+   [
+    [
+     "CODEX",
+     "L2_39 passarela de moda longa e escura com luz branca lateral, plateia em silhueta"
+    ],
+    [
+     "PRINT",
+     "Rolling Stone Brasil · https://rollingstone.com.br/?p=64197"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "fashion runway model black clothes"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_38 ilustração original de um samurai africano do século XVI em armadura japonesa, de perfil"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_7 close de antebraço com tatuagem de ideogramas inventados, luz lateral"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "diverse models fashion show backstage"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_41 primeira fila de desfile em silhueta, pessoas de boné e gorro sentadas lado a lado"
+    ]
+   ],
+   [
+    [
+     "GRÁFICO",
+     "linha do tempo · 2006 apelido na roda · 2009 Laboratório Fantasma · 2013 primeiro álbum · 2016 SPFW"
+    ]
+   ]
+  ]
+ },
+ {
+  "cap": "Vinte anos depois, de volta à roda",
+  "pars": [
+   "Dois mil e vinte e seis. A Batalha do Santa Cruz completa vinte anos, e a CartaCapital chama a roda de berço de nomes como Emicida e Rashid. Segundo o portal BNews, um projeto de lei na Assembleia Legislativa de São Paulo propõe até dar à estação o nome da batalha.",
+   "Trinta de abril. Emicida estreia em São Paulo a turnê Racional MCMV, com casa cheia no Espaço Unimed. No palco, convidados como Rashid e Projota. Segundo a divulgação da turnê, os três somam quase vinte anos de amizade, ficaram conhecidos como os Três Temores, e a base dessa amizade são as batalhas de freestyle e a admiração pelos Racionais MC's.",
+   "Vinte e nove de agosto. Vale do Anhangabaú, centro de São Paulo. A Batalha da Aldeia comemora dez anos com um grande evento. Quem abre o dia? Emicida, Rashid e Projota, num freestyle. Segundo o site Space Money, os apresentadores vão às lágrimas, e a transmissão ao vivo no canal Podpah chega a um pico de quinhentas e dezesseis mil pessoas assistindo ao mesmo tempo.",
+   "Pensa na cena. Vinte anos depois de uma roda sem patrocínio na saída do metrô, os mesmos nomes improvisando no centro da cidade e pra centenas de milhares de telas ligadas ao mesmo tempo.",
+   "Novembro. No Grammy Latino, Emicida vence a categoria de Melhor Álbum de Música Urbana em Língua Portuguesa com Emicida Racional volume dois, Mesmas Cores e Mesmos Valores, um disco inspirado no legado dos Racionais MC's. Do envelope de papel ao Grammy Latino.",
+   "Dezenove de novembro, Belo Horizonte. Segundo o Brasil de Fato, a programação do segundo Congresso Brasileiro das Batalhas de Rima, embaixo do Viaduto Santa Tereza, a casa do Duelo de MCs, marca uma palestra de Emicida sobre que futuro dá pra construir por meio das batalhas. Em agosto de dois mil e doze, ele tinha feito um show surpresa ali, na primeira edição do Duelo Nacional de MCs. Ao anunciar a volta, escreve nas redes: \"Quatorze anos depois, estamos de volta ao solo sagrado do freestyle brasileiro.\"",
+   "E, segundo a Rolling Stone, no dia vinte e cinco de novembro, Rashid lança o clipe de Ouro, Mirra e Incenso, com Emicida e Projota, celebrando os vinte anos da Batalha do Santa Cruz. Emicida diz à revista que poder reunir amigos pra celebrar uma relação de verdade com música é um privilégio. Lembra quando eu pedi pra guardar o nome da estação? Taí.",
+   "Agora, as três promessas, uma por uma. Como um garoto que desenhava gibi vira o MC mais temido das rodas? Com anos de batalha quase todo dia, no Santa Cruz, na Rinha e na Liga, até o apelido de matador virar nome artístico.",
+   "Por que ele troca a rinha por um CD de dois reais? Porque a batalha dava respeito, mas era praticamente o único espaço de carreira pro MC, e ele queria ir mais longe, do próprio jeito, com selo próprio e preço de fã. E o samurai africano? É o Yasuke, que saiu do código tatuado no braço e foi parar na passarela.",
+   "E lembra da frase do começo? \"A gente cantava sobre uma confiança que nem tinha.\" Na mesma entrevista, ele completa: quando lançaram Triunfo, a desconfiança se dissipou. Trezentos envelopes amarelos foram o primeiro passo.",
+   "No fim, a roda nunca foi o lugar de ficar. Foi o lugar de aprender, e de voltar. E pra você: o MC de batalha precisa largar a roda pra crescer, ou a roda é o lugar pra onde ele sempre tem que voltar? Os dois lados têm argumento. Escreve aí nos comentários. E manda esse vídeo pra aquele amigo que vive no freestyle."
+  ],
+  "cenas": [
+   [
+    [
+     "CODEX",
+     "L2_1 roda de rima na saída do metrô à noite, MC jovem de boné no centro"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "concert stage lights crowd hands up"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_42 vista aérea do Vale do Anhangabaú lotado ao entardecer, palco no centro"
+    ],
+    [
+     "PRINT",
+     "Billboard Brasil · https://billboard.com.br/batalha-da-aldeia-emicida-rashid-e-projota/"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_43 três MCs de costas no centro de um palco circular, microfones erguidos, multidão enorme à frente"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "golden award trophy stage lights"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_47 viaduto de concreto com arcos no centro de Belo Horizonte à noite, plateia sentada no chão embaixo"
+    ],
+    [
+     "PRINT",
+     "Brasil de Fato · https://www.brasildefato.com.br/2026/11/17/emicida-participa-de-congresso-sobre-batalhas-de-rima-em-bh-nesta-quinta-19/"
+    ]
+   ],
+   [
+    [
+     "BANCO",
+     "three friends walking city street night"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_11 plateia jovem de batalha vista de trás, braços erguidos"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_45 microfone num pedestal no centro de uma roda de giz no concreto, ao amanhecer"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_2 pilha de CDs em envelopes de papel pardo e amarelo"
+    ]
+   ],
+   [
+    [
+     "CODEX",
+     "L2_45 microfone num pedestal no centro de uma roda de giz, cidade acordando ao fundo"
+    ]
+   ]
+  ]
+ }
+]
