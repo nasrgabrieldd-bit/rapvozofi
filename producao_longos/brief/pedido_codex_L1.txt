@@ -1,0 +1,78 @@
+PEDIDO PARA O CODEX — IMAGENS DO VÍDEO LONGO L1 (RapVoz) — Racionais ficaram 12 anos sem inéditas… até voltar dentro de um jogo de luta
+
+Salvar em: C:\Users\User\Downloads\RAPVOZ\rapvoz_longos\L1\   (nomes: exatamente o código do item + .png, ex.: L1_1.png)
+
+REGRAS PARA TODAS AS IMAGENS
+- Formato HORIZONTAL 1920x1080 (16:9).
+- Lugares, objetos e multidões genéricas: FOTORREALISTA (foto de câmera, luz natural ou noturna, cor natural). Época certa quando o item pedir (anos 80/90/2000).
+- Pessoa real citada: ILUSTRAÇÃO estilizada (pintura digital marcante), semelhança pela referência, NUNCA foto realista. Expressão respeitosa.
+- Use as REFERÊNCIAS listadas no fim só para semelhança de rosto, lugar e época. Não copie a foto. Se um link não abrir, siga só pela descrição (e, se for pessoa, prefira silhueta).
+- PROIBIDO: texto, letras ou números na imagem (salvo quando o item pedir); logos, marcas e escudos (inclusive em roupas, bonés, tênis e no metrô); capas de disco reais; obras de arte reais; armas, polícia, violência; crianças com rosto visível.
+- Assunto principal no centro; deixe uma faixa mais calma no terço de baixo (entra legenda).
+
+LISTA DE IMAGENS
+Formato de todas: **horizontal 1920x1080**, ilustração digital com acabamento fotorrealista para lugares e objetos. Pessoas reais só como **ilustração estilizada** (contorno forte, cores saturadas, semelhança sem foto realista). Sem logos, marcas, capas de disco, arte do jogo real, obras reais, letreiros legíveis ou qualquer texto na imagem. Paleta do canal: noite de São Paulo, chuva, neon rosa e âmbar, preto profundo.
+
+- **L1_1** — Fliperama genérico, sem marca, com a tela acesa só com luz colorida, num beco de São Paulo à noite. Chuva, poças refletindo neon rosa, pichações ilegíveis. Sem pessoas.
+- **L1_2** — Skyline de São Paulo à noite visto de uma laje molhada de chuva na periferia, caixas d'água e antenas em primeiro plano, prédios do centro ao fundo.
+- **L1_3** — Estúdio caseiro de gravação num sobrado de periferia: microfone condensador com pop filter, espuma acústica, monitores, luz quente de abajur. Sem pessoas.
+- **L1_4** — Gaveta de madeira aberta, cheia de HDs externos e fitas master genéricas, sem rótulos legíveis, luz lateral dramática.
+- **L1_5** — Ilustração estilizada dos quatro integrantes dos Racionais (Mano Brown, Ice Blue, Edi Rock, KL Jay) lado a lado num palco escuro, contraluz branco, fumaça. Sem rosto em close; postura e figurino de palco (boné, camisa larga, correntes discretas).
+- **L1_6** — Luvas de boxe genéricas penduradas nas cordas de um ringue vazio, um holofote de cima, poeira no ar. Sem marcas.
+- **L1_7** — Casa de shows grande vista do fundo, público em silhueta com braços para cima, luz vermelha no palco.
+- **L1_9** — Multidão numa praça do centro de São Paulo à noite, vista do alto, palco iluminado ao longe, prédios antigos em volta.
+- **L1_10** — Ilustração estilizada de Mano Brown, de terno claro, num estúdio com estética soul dos anos setenta, toca-discos ao lado, luz âmbar.
+- **L1_11** — Pista de dança de um baile black dos anos setenta, globo espelhado, luz âmbar, pessoas dançando em silhueta.
+- **L1_12** — Praça arborizada de campus universitário em Campinas, prédios baixos de concreto, manhã, estudantes ao longe desfocados, sem placas.
+- **L1_13** — Carteira escolar com folha de prova em branco, lápis e borracha, luz da manhã entrando pela janela.
+- **L1_14** — Livro de capa preta lisa fechado sobre uma mesa de madeira, um fone de ouvido ao lado, luz de abajur. Sem título na capa.
+- **L1_15** — Estante de biblioteca com livros antigos e um único fone de ouvido pendurado numa prateleira, luz entrando de lado.
+- **L1_16** — Arena de show lotada vista do fundo, telão aceso só com luz branca, fumaça, feixes de luz.
+- **L1_17** — Bastidor de palco: cases de equipamento fechados, cabos enrolados no chão, luz de serviço azul.
+- **L1_18** — Estúdio de podcast com dois microfones de braço frente a frente, duas cadeiras vazias, mesa de madeira, luz baixa e quente.
+- **L1_19** — Ilustração estilizada de Mano Brown de fone de ouvido, falando num microfone de podcast, expressão atenta, fundo escuro desfocado.
+- **L1_20** — Sala de aula universitária com quadro-negro vazio e carteiras enfileiradas, luz de fim de tarde.
+- **L1_21** — Sala de cinema antiga e vazia, poltronas vermelhas, tela acesa só com luz branca, feixe do projetor visível.
+- **L1_22** — Escadarias de uma estação de metrô no centro de São Paulo nos anos oitenta, jovens de agasalho dançando break em silhueta, estilo ilustração de época.
+- **L1_23** — Palco gigante de festival num autódromo, vista do alto, público com capas de chuva coloridas, tempestade e raios de luz cortando a chuva.
+- **L1_24** — Jovens músicos de orquestra com violinos e violoncelos num palco molhado, gotas na luz azul, rostos não identificáveis.
+- **L1_25** — Teatro municipal pequeno de cidade do interior da Bahia, plateia de pé aplaudindo em silhueta, luz quente no palco vazio.
+- **L1_26** — Beca preta e capelo sobre uma cadeira vazia num palco de cerimônia acadêmica, luz dourada, cortina ao fundo.
+- **L1_27** — Câmera de filmagem profissional num tripé no fosso de um palco de show, telão desfocado ao fundo, luzes de palco.
+- **L1_28** — Ilustração estilizada dos quatro integrantes dos Racionais de beca preta num palco acadêmico, plateia de pé ao fundo, luz dourada. Sem diplomas legíveis.
+- **L1_29** — Toca-discos com um vinil sem rótulo girando, luz rosa e azul, poeira no ar.
+- **L1_30** — Palco ao ar livre num parque de São Paulo à noite, árvores iluminadas em volta, público em silhueta.
+- **L1_31** — Topo de prédio no centro de São Paulo à noite, quatro silhuetas de costas olhando a cidade, vento nas roupas, sem rosto.
+- **L1_32** — Monitor de computador num quarto escuro mostrando uma tela de criação de personagem genérica de jogo de luta (silhueta sem rosto, opções em ícones, sem texto).
+- **L1_33** — Skyline de São Paulo à noite visto de uma laje molhada, quatro silhuetas genéricas de costas se reunindo, sem rosto.
+- **L1_34** — Mesa de som num galpão escuro, um único fader iluminado, poeira na luz.
+- **L1_35** — Rádio de carro aceso à noite, painel brilhando, para-brisa molhado de chuva com luzes da cidade borradas.
+- **L1_36** — Tela de seleção de lutadores com oito molduras e silhuetas desenhadas, nenhuma identificável, sem logotipos nem texto.
+- **L1_37** — Mão segurando um celular num quarto escuro, tela acesa com uma barra de progresso genérica, relógio de parede analógico marcando meia-noite.
+- **L1_38** — O mesmo fliperama do L1_1, agora visto de longe, amanhecendo em São Paulo, rua molhada refletindo o céu laranja.
+
+(Não há L1_8: a cena de estrada virou mapa animado. Total: 37 imagens.)
+
+REFERÊNCIAS REAIS (links e crédito)
+Aviso: as páginas do Wikimedia Commons e o domínio upload.wikimedia.org não abriram neste ambiente (bloqueio do proxy). As URLs diretas foram montadas pelo esquema oficial do Commons (hash MD5 do nome do arquivo); o arquivo de grupo `Racionais_MC's_(12197897183).jpg` gera a mesma URL já usada nas thumbs, o que confirma o esquema. Autor e licença exata estão na página `commons.wikimedia.org/wiki/File:…`. As fotos de imprensa servem só de referência de semelhança e não vão no vídeo.
+
+- **L1_5 e L1_28 (os quatro integrantes)**
+  - https://upload.wikimedia.org/wikipedia/commons/a/a6/Racionais_MC%27s_%2812197897183%29.jpg — Wikimedia Commons, grupo em show · página: https://commons.wikimedia.org/wiki/File:Racionais_MC%27s_(12197897183).jpg
+  - https://upload.wikimedia.org/wikipedia/commons/5/59/Racionais_MCs_na_Virada_Cultural.jpg — Wikimedia Commons, grupo na Virada Cultural · página: https://commons.wikimedia.org/wiki/File:Racionais_MCs_na_Virada_Cultural.jpg
+  - https://upload.wikimedia.org/wikipedia/commons/e/ec/%281%29_Show_Racionais_MC%27s_-_Boogie_Napie.jpg — Wikimedia Commons, show (o nome do arquivo cita Boogie Naipe) · página: https://commons.wikimedia.org/wiki/File:(1)_Show_Racionais_MC%27s_-_Boogie_Napie.jpg
+- **L1_10 e L1_19 (Mano Brown)**
+  - https://upload.wikimedia.org/wikipedia/commons/2/22/2023-07-17_Pr%C3%AAmio_APCA_2023%2C_Mano_Brown.jpg — Wikimedia Commons, Mano Brown no Prêmio APCA 2023 · página: https://commons.wikimedia.org/wiki/File:2023-07-17_Pr%C3%AAmio_APCA_2023,_Mano_Brown.jpg
+  - https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2025/10/03120321/mano-brown.jpg — Divulgação · Billboard Brasil (Mano a Mano; recortar só o Brown) · fonte: https://billboard.com.br/mano-brown-nova-temporada-mano-a-mano-spotify/
+- **L1_3 e L1_2 (Capão Redondo / periferia da zona sul)**
+  - https://upload.wikimedia.org/wikipedia/commons/3/39/Imagem_a%C3%A9rea_Cap%C3%A3o_Redondo.jpg — Wikimedia Commons, vista aérea do Capão Redondo · página: https://commons.wikimedia.org/wiki/File:Imagem_a%C3%A9rea_Cap%C3%A3o_Redondo.jpg
+- **L1_12, L1_20 e L1_26 (Unicamp)**
+  - https://upload.wikimedia.org/wikipedia/commons/b/b0/Pra%C3%A7a_CB_Unicamp.jpg — Wikimedia Commons, praça do Ciclo Básico · página: https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_CB_Unicamp.jpg
+  - https://upload.wikimedia.org/wikipedia/commons/7/73/Unicamp_BC.jpg — Wikimedia Commons, Biblioteca Central · página: https://commons.wikimedia.org/wiki/File:Unicamp_BC.jpg
+  - https://upload.wikimedia.org/wikipedia/commons/d/d5/IFCH_lateral_%28visto_da_entrada_do_IMECC%29_-_panoramio.jpg — Wikimedia Commons, prédio do IFCH (instituto da disciplina sobre o grupo) · página: https://commons.wikimedia.org/wiki/File:IFCH_lateral_(visto_da_entrada_do_IMECC)_-_panoramio.jpg
+- **L1_21 (Cinemateca Brasileira, sessão de 31/10/2022)**
+  - https://upload.wikimedia.org/wikipedia/commons/c/c1/Cinemateca_Brasileira.jpg — Wikimedia Commons · página: https://commons.wikimedia.org/wiki/File:Cinemateca_Brasileira.jpg
+- **L1_23 (Autódromo de Interlagos, The Town 2023)**
+  - https://upload.wikimedia.org/wikipedia/commons/e/e6/Vista_a%C3%A9rea_del_Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace_01.jpg — Wikimedia Commons, vista aérea do autódromo · página: https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_del_Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace_01.jpg
+- **L1_32, L1_36 (jogo):** SEM referência (v2). A imagem do jogo real é obra da W+K/Boogie Naipe e não vai para o Codex, para ele não copiar personagens, cenários nem interface. Descrever só em texto: tela genérica, silhuetas sem rosto, sem texto.
+- Sem referência necessária (cenas genéricas): L1_1, L1_4, L1_6, L1_7, L1_9, L1_11, L1_13–L1_18, L1_22, L1_24, L1_25, L1_27, L1_29–L1_31, L1_33–L1_35, L1_37, L1_38.
+
