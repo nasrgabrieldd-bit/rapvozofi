@@ -1,0 +1,97 @@
+PEDIDO PARA O CODEX — PERSONAGENS DO VÍDEO LONGO L5 (RapVoz) — Como o hip-hop brasileiro nasceu numa estação de metrô: a história da São Bento
+
+Salvar em: C:\Users\User\Downloads\RAPVOZ\rapvoz_longos\L5\   (nomes: exatamente o código do item + .png, ex.: L5_P1.png)
+Este é um lote EXTRA, só de pessoas. Ele não substitui as imagens L5_1, L5_2… que você já fez: as novas entram ao lado delas no mesmo vídeo.
+
+ANTES DE DESENHAR: REFERÊNCIA DE CADA PESSOA
+- As fotos de referência estão em C:\Users\User\Downloads\RAPVOZ\refs_personagens\L5\<nome_da_pessoa>\ (o nome da pasta de cada pessoa vem no fim de cada item, ex.: refs_personagens\L5\nelson_triunfo\).
+- Abra todas as fotos da pasta antes de desenhar a pessoa e use as da época pedida no item (idade, cabelo, barba, porte).
+- Se a pasta de uma pessoa estiver vazia ou não existir, busque você mesmo fotos públicas de referência dessa pessoa (nome + época/evento do item) antes de desenhar. Prefira fotos de divulgação, de agência ou do Wikimedia Commons. Se mesmo assim não achar foto confiável, desenhe uma figura coerente com a descrição, sem inventar traço marcante, e anote o código do item no fim da entrega.
+- A foto serve só para a semelhança do rosto. Não copie pose, enquadramento, roupa com marca nem fundo da foto.
+
+REGRAS PARA TODAS AS IMAGENS DESTE LOTE
+- Formato HORIZONTAL 1920x1080 (16:9).
+- Estilo: ilustração em traço de quadrinho, a mesma paleta do quadro Raiz do lote L5: preto, papel de jornal, amarelo #FFD500, P&B com retícula nas cenas de época. Mesma luz e mesmo acabamento dos lotes anteriores do L5, para o vídeo não mudar de cara.
+- Pessoa real: ILUSTRAÇÃO, nunca foto realista. Neste lote o rosto TEM de ser reconhecível (semelhança pela referência), mas desenhado. Isto muda a regra dos lotes anteriores, que pediam rosto sem detalhe: aqui a pessoa aparece de frente ou em três quartos, com expressão respeitosa.
+- Respeito: nada de caricatura, deboche, exagero de traço ou estereótipo. Pele, cabelo e corpo fiéis à referência.
+- PROIBIDO: texto, letras ou números na imagem; logos, marcas e escudos (inclusive em roupas, bonés, tênis, instrumentos, palco e metrô); capas de disco reais; letras de música; troféus reais (use troféu de forma abstrata); obras de arte reais; armas, polícia, prisão, crime ou violência; crianças com rosto visível (criança só de costas ou sem rosto).
+- Composição: a pessoa fica no terço indicado; o outro lado fica calmo e escuro porque o texto do vídeo entra ali. Deixe também uma faixa calma no terço de baixo (entra legenda).
+
+LISTA DE IMAGENS (15)
+- **L5_P1** — Nelson Triunfo na esquina da 24 de Maio · 1984
+  Onde entra: cena 2,2 (3:50).
+  Nelson Triunfo (alto, magro, black power enorme) dançando soul/funk na calçada de pedra portuguesa; aparelho de som prateado no chão; dançarinos do Funk & Cia ao lado; transeuntes parando para olhar; prédios antigos do centro; tarde. Traço de quadrinho, P&B com retícula e amarelo de destaque. Plano aberto. Nelson no terço ESQUERDO; espaço livre à DIREITA (o texto desta cena fica à direita).
+  Texto do vídeo fica à DIREITA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L5\nelson_triunfo\
+- **L5_P2** — Nelson Triunfo leva a roda para a São Bento · 1985
+  Onde entra: cena 4,0 (6:10).
+  Nelson Triunfo no centro de uma roda no piso liso diante da saída de uma estação, mosteiro de pedra ao fundo, jovens b-boys em volta batendo palmas; sem logo do metrô, sem placas. P&B com retícula e amarelo. Plano aberto. Roda do centro para a direita; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L5\nelson_triunfo\
+- **L5_P3** — OSGEMEOS (Gustavo e Otávio Pandolfo) · adultos, hoje
+  Onde entra: cena 0,3 (0:50); cena 11,5 (21:45).
+  Os dois irmãos lado a lado, sorrindo, num ateliê com latas de spray e paredes com manchas abstratas de tinta; NENHUMA obra ou personagem deles (nada do personagem amarelo). Plano médio. Os dois no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L5\osgemeos\
+- **L5_P4** — Thaíde e a Back Spin · meados/fim dos anos 1980
+  Onde entra: cena 3,3 (5:37); cena 4,4 (7:18).
+  Thaíde jovem à frente de um grupo de b-boys posando no piso da estação, braços cruzados; atrás, colegas em poses de break; jaquetas e tênis sem nomes nem logos. P&B com retícula e amarelo. Plano médio-aberto. Grupo do centro para a direita; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L5\thaide\
+- **L5_P5** — KL Jay, o office boy que virou b-boy · c. 1985
+  Onde entra: cena 3,1 (4:57); cena 7,3 (12:35).
+  KL Jay rapaz (ainda bem jovem) de camisa social e pasta debaixo do braço, parado na calçada da 24 de Maio, olhando fascinado uma roda de break; prédios antigos; tarde. P&B com retícula e amarelo. Plano médio. KL Jay no terço direito; espaço livre à esquerda. Substitui os vídeos de banco dessas cenas.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L5\kl_jay\
+- **L5_P6** — DJ Hum e os gêmeos · 1986–1987
+  Onde entra: cena 5,2 (8:36).
+  DJ Hum jovem nos toca-discos sobre caixas de som na calçada da estação, rindo e apontando para dois garotos iguais de boné, vistos DE COSTAS (rostos não visíveis): o momento em que o apelido nasce. P&B com retícula e amarelo. Plano médio. DJ Hum no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L5\dj_hum\
+- **L5_P7** — MC Who jovem, office boy · c. 1988
+  Onde entra: cena 6,1 (9:41).
+  MC Who jovem encostado num muro do centro, pasta de documentos debaixo do braço e caderno de rimas na mão, olhar confiante; rua dos anos 80 com ônibus sem marca ao fundo. P&B com retícula e amarelo. Plano médio. Who no terço direito; espaço livre à esquerda. Substitui o L5_20 (genérico) nesta cena.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L5\mc_who\
+- **L5_P8** — MC Who e O Credo no estúdio · 1988, gravação da coletânea
+  Onde entra: cena 6,3 (10:12).
+  Estúdio antigo: MC Who ao microfone de fio, a banda O Credo tocando ao fundo, um trombonista de terno (Raul de Souza, se houver referência; se não, músico genérico); fita de rolo girando; luz âmbar. Plano médio-aberto. Who no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L5\mc_who\ · refs_personagens\L5\raul_de_souza\
+- **L5_P9** — MC Who hoje, contando a história · 2023
+  Onde entra: cena 9,3 (16:12).
+  MC Who veterano sentado em frente a uma parede com fotos P&B genéricas, gesticulando e sorrindo, como em entrevista; luz suave com acento amarelo. Plano médio-próximo. Who no terço direito; espaço livre à esquerda. Substitui o vídeo de banco desta cena.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L5\mc_who\
+- **L5_P10** — Sharylaine jovem (Rap Girls) · 1986–1988
+  Onde entra: cena 7,4 (12:52); cena 7,5 (13:11).
+  Sharylaine jovem no microfone de fio num baile, a prima City Lee ao lado (se houver referência; se não, só Sharylaine); roupas de época sem logos; luz amarela de baile, fundo escuro. Plano médio. Sharylaine no terço ESQUERDO; espaço livre à DIREITA (o texto da cena 7,4 fica à direita). Substitui a silhueta L5_26 na cena 7,4 e o vídeo de banco da 7,5.
+  Texto do vídeo fica à DIREITA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L5\sharylaine\ · refs_personagens\L5\city_lee\
+- **L5_P11** — Thaíde e DJ Hum juntos de novo · dezembro de 2015
+  Onde entra: cena 8,5 (14:54).
+  Palco: Thaíde ao microfone e DJ Hum nos toca-discos, os dois maduros, trocando um sorriso; plateia de braços erguidos; luz amarela. Substitui o L5_29 nesta cena. Plano médio. Os dois no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L5\thaide\ · refs_personagens\L5\dj_hum\
+- **L5_P12** — DJ Kool Herc e Cindy Campbell na festa do Bronx · 11 de agosto de 1973
+  Onde entra: cena 1,0 (1:16); cena 10,4 (18:31).
+  Salão de recreação de um prédio do Bronx: Kool Herc jovem atrás de dois toca-discos (sem marca), jovens dançando; Cindy Campbell perto da porta recebendo os convidados; P&B com retícula e amarelo de destaque. Plano aberto. Herc no terço direito; espaço livre à esquerda. Substitui os vídeos de banco dessas cenas.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L5\kool_herc\ · refs_personagens\L5\cindy_campbell\
+- **L5_P13** — A turma do disco na São Bento · 1988
+  Onde entra: cena 6,7 (11:27); cena 11,3 (20:56).
+  Retrato de turma: Marcos Telésforo, DJ Hum, Thaíde e MC Who posando juntos no piso da estação, cada um com sua pose, inspirado no clima das fotos da época (sem copiar nenhuma foto); P&B com retícula e amarelo. Plano médio-aberto. Grupo do centro para a direita; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L5\marcos_telesforo\ · refs_personagens\L5\dj_hum\ · refs_personagens\L5\thaide\ · refs_personagens\L5\mc_who\
+- **L5_P14** — Os curadores da exposição de 2025 · julho de 2025, Sesc 24 de Maio
+  Onde entra: cena 11,1 (20:18).
+  Dentro de um vagão de metrô cenográfico de exposição: OSGEMEOS, Thaíde, KL Jay, Sharylaine, Rose MC, ALAM Beat e Rooneyoyo reunidos, sorrindo, como numa foto de turma; rostos reconhecíveis pelo menos de Thaíde, KL Jay, Sharylaine e dos gêmeos (os outros podem ficar mais ao fundo); fotos P&B genéricas nas paredes; sem logo do Sesc nem do metrô. Plano aberto. Grupo do centro para a direita; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L5\osgemeos\ · refs_personagens\L5\thaide\ · refs_personagens\L5\kl_jay\ · refs_personagens\L5\sharylaine\ · refs_personagens\L5\rose_mc\ · refs_personagens\L5\alam_beat\ · refs_personagens\L5\rooneyoyo\
+- **L5_P15** — Nelson Triunfo hoje, de volta à esquina · anos 2020
+  Onde entra: cena 10,7 (19:41).
+  Nelson Triunfo veterano, black power grisalho, de pé na calçada da 24 de Maio de hoje, olhando a rua com sorriso sereno; gente passando desfocada; luz dourada. Substitui o L5_11 nesta cena. Plano médio. Nelson no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L5\nelson_triunfo\
+
+NO FIM DA ENTREGA: liste os itens em que você não achou referência confiável da pessoa (código + nome), para a gente conferir antes de montar o vídeo.

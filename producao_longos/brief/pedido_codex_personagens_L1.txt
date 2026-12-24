@@ -1,0 +1,102 @@
+PEDIDO PARA O CODEX — PERSONAGENS DO VÍDEO LONGO L1 (RapVoz) — Racionais ficaram 12 anos sem inéditas… até voltar dentro de um jogo de luta
+
+Salvar em: C:\Users\User\Downloads\RAPVOZ\rapvoz_longos\L1\   (nomes: exatamente o código do item + .png, ex.: L1_P1.png)
+Este é um lote EXTRA, só de pessoas. Ele não substitui as imagens L1_1, L1_2… que você já fez: as novas entram ao lado delas no mesmo vídeo.
+
+ANTES DE DESENHAR: REFERÊNCIA DE CADA PESSOA
+- As fotos de referência estão em C:\Users\User\Downloads\RAPVOZ\refs_personagens\L1\<nome_da_pessoa>\ (o nome da pasta de cada pessoa vem no fim de cada item, ex.: refs_personagens\L1\mano_brown\).
+- Abra todas as fotos da pasta antes de desenhar a pessoa e use as da época pedida no item (idade, cabelo, barba, porte).
+- Se a pasta de uma pessoa estiver vazia ou não existir, busque você mesmo fotos públicas de referência dessa pessoa (nome + época/evento do item) antes de desenhar. Prefira fotos de divulgação, de agência ou do Wikimedia Commons. Se mesmo assim não achar foto confiável, desenhe uma figura coerente com a descrição, sem inventar traço marcante, e anote o código do item no fim da entrega.
+- A foto serve só para a semelhança do rosto. Não copie pose, enquadramento, roupa com marca nem fundo da foto.
+
+REGRAS PARA TODAS AS IMAGENS DESTE LOTE
+- Formato HORIZONTAL 1920x1080 (16:9).
+- Estilo: ilustração digital com contorno forte e cores saturadas, a mesma paleta do lote L1: noite de São Paulo, chuva, neon rosa e âmbar, preto profundo. Mesma luz e mesmo acabamento dos lotes anteriores do L1, para o vídeo não mudar de cara.
+- Pessoa real: ILUSTRAÇÃO, nunca foto realista. Neste lote o rosto TEM de ser reconhecível (semelhança pela referência), mas desenhado. Isto muda a regra dos lotes anteriores, que pediam rosto sem detalhe: aqui a pessoa aparece de frente ou em três quartos, com expressão respeitosa.
+- Respeito: nada de caricatura, deboche, exagero de traço ou estereótipo. Pele, cabelo e corpo fiéis à referência.
+- PROIBIDO: texto, letras ou números na imagem; logos, marcas e escudos (inclusive em roupas, bonés, tênis, instrumentos, palco e metrô); capas de disco reais; letras de música; troféus reais (use troféu de forma abstrata); obras de arte reais; armas, polícia, prisão, crime ou violência; crianças com rosto visível (criança só de costas ou sem rosto).
+- Composição: a pessoa fica no terço indicado; o outro lado fica calmo e escuro porque o texto do vídeo entra ali. Deixe também uma faixa calma no terço de baixo (entra legenda).
+
+LISTA DE IMAGENS (16)
+- **L1_P1** — Mano Brown · 2014, entrevista sobre "Cores e Valores"
+  Onde entra: cena 0,4 (1:07); cena 1,6 (3:06); cena 10,1 (20:34).
+  Mano Brown sentado numa poltrona num estúdio escuro, boné, olhar direto e calmo, uma mão gesticulando como quem explica algo; fundo com neon âmbar e rosa difuso e janela molhada de chuva. Plano médio-próximo. Brown no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\mano_brown\
+- **L1_P2** — Os quatro Racionais no estúdio · 2014, gravação de "Cores e Valores" no Capão Redondo
+  Onde entra: cena 1,1 (1:46); cena 1,2 (2:00).
+  Mano Brown, Ice Blue, Edi Rock e KL Jay em volta da mesa de som de um estúdio caseiro de sobrado (mesmo clima do L1_3): KL Jay com fone, Edi Rock de pé com caderno, Ice Blue apoiado na parede, Brown sentado ouvindo; sem marcas; luz âmbar, janela com chuva e luzes do bairro. Plano médio-aberto. Grupo do centro para a direita; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\mano_brown\ · refs_personagens\L1\ice_blue\ · refs_personagens\L1\edi_rock\ · refs_personagens\L1\kl_jay\
+- **L1_P3** — Mano Brown no palco soul do Boogie Naipe · 2016 (vale também para o C6 Fest de 2026)
+  Onde entra: cena 2,3 (4:18); cena 7,8 (15:02).
+  Mano Brown de roupa elegante de baile black cantando num microfone de pedestal, corpo em movimento; atrás, banda com metais e backing vocals desfocados; globo espelhado, luz âmbar e rosa. Diferente do L1_10 (que é estúdio). Plano médio. Brown no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\mano_brown\
+- **L1_P4** — Seu Jorge e William Magalhães com Mano Brown · 2016 (Boogie Naipe) e 2026 (EP): aparência atual
+  Onde entra: cena 2,6 (5:04); cena 9,2 (18:29).
+  Estúdio aconchegante: Seu Jorge sentado com um violão sem marca, William Magalhães ao teclado, Mano Brown de pé entre os dois, sorrindo, ouvindo; luz âmbar com reflexo rosa. Plano médio-aberto. Trio do centro para a direita; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\seu_jorge\ · refs_personagens\L1\william_magalhaes\ · refs_personagens\L1\mano_brown\
+- **L1_P5** — Os quatro Racionais jovens · fim dos anos 1990 (época de "Sobrevivendo no Inferno", 1997)
+  Onde entra: cena 3,1 (5:28); cena 3,3 (5:57); cena 5,6 (9:48).
+  Retrato de grupo: os quatro jovens de pé lado a lado numa laje do Capão Redondo ao entardecer, roupas largas dos anos 90 sem marcas, olhar sério e digno; caixas d'água e o bairro ao fundo; grão leve de época. Sem armas, sem cenas de crime, sem símbolos religiosos, sem capa de disco. Plano médio-aberto. Grupo do centro para a direita; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\mano_brown\ · refs_personagens\L1\ice_blue\ · refs_personagens\L1\edi_rock\ · refs_personagens\L1\kl_jay\
+- **L1_P6** — Racionais no palco em turnê · 2015–2019 (turnê de "Cores e Valores" e "Racionais 3 Décadas")
+  Onde entra: cena 2,0 (3:37); cena 4,1 (7:11); cena 4,2 (7:25).
+  Os quatro no palco de uma arena: KL Jay nos toca-discos ao fundo, Brown, Ice Blue e Edi Rock à frente com microfones; público em silhueta de braços erguidos, feixes de luz e fumaça; sem telão com texto. Plano aberto, de frente. Grupo do centro para a direita; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\mano_brown\ · refs_personagens\L1\ice_blue\ · refs_personagens\L1\edi_rock\ · refs_personagens\L1\kl_jay\
+- **L1_P7** — Eliane Dias nos bastidores · 2014–2019 (gravando o material que vira o documentário)
+  Onde entra: cena 4,3 (7:38).
+  Eliane Dias de pé entre cases de equipamento fechados, filmando o palco iluminado ao fundo com uma câmera de vídeo, expressão concentrada; luz de serviço azul e contraluz quente do palco. Plano médio. Eliane no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\eliane_dias\
+- **L1_P8** — Mano Brown no podcast, ouvindo o convidado · 2021–2022 ("Mano a Mano")
+  Onde entra: cena 5,2 (8:46); cena 5,3 (9:01).
+  Dois microfones de braço frente a frente numa mesa de madeira: Mano Brown de fone de ouvido, inclinado para a frente, ouvindo com atenção; o convidado de costas e fora de foco (ninguém identificável); luz baixa e quente. Diferente do L1_19 (Brown sozinho falando). Plano médio. Brown no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\mano_brown\
+- **L1_P9** — Ice Blue, KL Jay e Mano Brown na aula aberta da Unicamp · 30 de novembro de 2022
+  Onde entra: cena 5,8 (10:20); cena 5,9 (10:40).
+  Os três sentados a uma mesa na frente de um auditório universitário lotado, microfones de mesa, quadro-negro vazio ao fundo; estudantes de costas em primeiro plano; luz de fim de tarde. Sem brasão nem placa. Plano aberto. Mesa do centro para a direita; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\ice_blue\ · refs_personagens\L1\kl_jay\ · refs_personagens\L1\mano_brown\
+- **L1_P10** — Racionais na tempestade do The Town · 2 de setembro de 2023
+  Onde entra: cena 6,2 (11:16).
+  Palco gigante sob chuva forte: os quatro encharcados e sorrindo, Brown ao microfone; ao fundo, jovens músicos de orquestra protegendo violinos e violoncelos; gotas brilhando nos feixes de luz rosa e azul; sem marca do festival. Plano aberto. Grupo do centro para a direita; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\mano_brown\ · refs_personagens\L1\ice_blue\ · refs_personagens\L1\edi_rock\ · refs_personagens\L1\kl_jay\
+- **L1_P11** — Mano Brown recebe o doutorado da UFSB · 1º de novembro de 2023, Itabuna
+  Onde entra: cena 6,5 (12:02).
+  Mano Brown de beca preta, de pé no palco de um teatro pequeno, segurando um canudo de diploma sem texto, emocionado; plateia de pé aplaudindo em silhueta; luz dourada, cortina ao fundo. Substitui o L1_26 nesta cena. Sem brasão. Plano médio. Brown no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\mano_brown\
+- **L1_P12** — Mano Brown discursa na Unicamp, KL Jay ao lado · 6 de março de 2025
+  Onde entra: cena 7,2 (13:32).
+  Mano Brown de beca preta falando num púlpito sem brasão nem texto, KL Jay de beca ao lado, ouvindo; telão desfocado ao fundo; luz dourada. Plano médio. Os dois no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\mano_brown\ · refs_personagens\L1\kl_jay\
+- **L1_P13** — Ice Blue faz live do estúdio em Nova York · 2025
+  Onde entra: cena 7,4 (13:57).
+  Ice Blue sentado num estúdio profissional à noite, segurando o celular à frente como quem faz live (tela sem texto), sorrindo; mesa de som atrás; janela com prédios de Nova York iluminados. Sem marcas. Plano médio. Ice Blue no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\ice_blue\
+- **L1_P14** — Sharylaine · hoje, com a jovem dos anos 1980 ao fundo
+  Onde entra: cena 8,5 (16:52).
+  Retrato de Sharylaine hoje, digna, com um microfone na mão; ao fundo, em dupla exposição desbotada (sépia/rosa), a jovem Sharylaine dos anos 80 rimando num baile. Plano médio-próximo. Ela no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\sharylaine\
+- **L1_P15** — KL Jay · 2026
+  Onde entra: cena 9,7 (19:42); cena 9,8 (20:02).
+  KL Jay nos toca-discos num estúdio, fone num ouvido, olhando para a frente com meio sorriso; vinis de capa lisa ao redor; luz rosa e âmbar. Plano médio. KL Jay no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\kl_jay\
+- **L1_P16** — Os quatro Racionais hoje · 2026
+  Onde entra: cena 9,5 (19:11); cena 10,3 (20:59).
+  Mano Brown, Ice Blue, Edi Rock e KL Jay lado a lado no topo de um prédio no centro de São Paulo à noite, DE FRENTE (o L1_31 é de costas), chuva fina, neon refletindo nas roupas; postura serena de veteranos. Plano médio-aberto. Grupo do centro para a direita; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L1\mano_brown\ · refs_personagens\L1\ice_blue\ · refs_personagens\L1\edi_rock\ · refs_personagens\L1\kl_jay\
+
+NO FIM DA ENTREGA: liste os itens em que você não achou referência confiável da pessoa (código + nome), para a gente conferir antes de montar o vídeo.

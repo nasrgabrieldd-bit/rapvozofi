@@ -1,0 +1,386 @@
+[
+ {
+  "id": "L2_P1",
+  "pessoa": "Emicida",
+  "epoca": "2018, entrevista em que lembra o começo",
+  "cenas": [
+   [
+    0,
+    3
+   ],
+   [
+    11,
+    9
+   ]
+  ],
+  "descricao": "Retrato reflexivo de Emicida adulto: sentado num estúdio escuro, mãos entrelaçadas, olhando para o lado com leve sorriso; luz amarela lateral, fundo preto com grão. Plano médio-próximo. Emicida no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Emicida 2018; Emicida entrevista 2018; Emicida retrato",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "emicida"
+  ],
+  "substitui": [
+   "dados",
+   "img:L2_2"
+  ]
+ },
+ {
+  "id": "L2_P2",
+  "pessoa": "Dona Jacira com os filhos",
+  "epoca": "anos 1990, Jardim Fontalis (Zona Norte)",
+  "cenas": [
+   [
+    1,
+    1
+   ]
+  ],
+  "descricao": "Dona Jacira de pé na porta de uma casa simples de bloco, sorriso cansado e firme, mão no ombro de um dos filhos; as quatro crianças de costas ou de perfil sem rosto, brincando na calçada; fim de tarde, pipa no céu, fios de poste. Plano médio-aberto. Dona Jacira no terço direito; espaço livre à esquerda. Substitui o vídeo de banco desta cena.",
+  "referencia_busca": "Dona Jacira mãe do Emicida; Jacira Roque de Oliveira escritora; Dona Jacira anos 90",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "dona_jacira"
+  ],
+  "substitui": [
+   "vid:lg_L2_1"
+  ]
+ },
+ {
+  "id": "L2_P3",
+  "pessoa": "Dona Jacira e Leandro jovem",
+  "epoca": "2005–2006, quando ele começa nas batalhas",
+  "cenas": [
+   [
+    2,
+    5
+   ]
+  ],
+  "descricao": "Cozinha simples à noite: Dona Jacira sentada à mesa, olhar de preocupação e carinho; Leandro (uns 20 anos), de boné e caderno de rima na mão, se despede na porta para ir à batalha. Respeitoso, sem briga. Luz de lâmpada amarela. Plano médio. Os dois do centro para a direita; espaço livre à esquerda.",
+  "referencia_busca": "Dona Jacira; Emicida jovem 2006; Emicida e a mãe",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "dona_jacira",
+   "emicida"
+  ],
+  "substitui": [
+   "vid:lg_L2_6"
+  ]
+ },
+ {
+  "id": "L2_P4",
+  "pessoa": "Leandro jovem, pedreiro",
+  "epoca": "começo dos anos 2000 (uns 18–20 anos)",
+  "cenas": [
+   [
+    1,
+    5
+   ],
+   [
+    3,
+    5
+   ]
+  ],
+  "descricao": "Leandro de camiseta suja de cimento, sentado numa pilha de tijolos na pausa da obra, escrevendo rimas num caderno espiral; colher de pedreiro ao lado; laje e céu de fim de tarde. Plano médio. Leandro no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Emicida jovem; Emicida começo de carreira; Emicida 2006",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "emicida"
+  ],
+  "substitui": [
+   "img:L2_6",
+   "vid:lg_L2_7"
+  ]
+ },
+ {
+  "id": "L2_P5",
+  "pessoa": "Leandro na primeira roda do Santa Cruz",
+  "epoca": "18 de fevereiro de 2006",
+  "cenas": [
+   [
+    2,
+    1
+   ]
+  ],
+  "descricao": "Acesso de estação de metrô numa tarde de sábado: Leandro (20 anos) rimando com um microfone simples, poucos jovens em volta, um deles Flow MC (se houver referência; se não, jovem genérico); sem placas, sem logo do metrô. Plano médio-aberto. Leandro no terço direito; espaço livre à esquerda. Substitui o vídeo de banco desta cena.",
+  "referencia_busca": "Emicida Batalha do Santa Cruz 2006; Flow MC Batalha do Santa Cruz",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "emicida",
+   "flow_mc"
+  ],
+  "substitui": [
+   "vid:lg_L2_4"
+  ]
+ },
+ {
+  "id": "L2_P6",
+  "pessoa": "Rashid, Projota e Drik Barbosa na roda do Santa Cruz",
+  "epoca": "primeiros anos da Batalha do Santa Cruz",
+  "cenas": [
+   [
+    2,
+    3
+   ]
+  ],
+  "descricao": "Roda de batalha à noite sob luz amarela de poste: Drik Barbosa com o microfone rimando, Rashid e Projota jovens ao lado na roda, rindo e reagindo; plateia jovem negra e de periferia, digna. Plano médio-aberto. Grupo do centro para a direita; espaço livre à esquerda.",
+  "referencia_busca": "Rashid jovem batalha; Projota jovem batalha; Drik Barbosa Batalha do Santa Cruz",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "rashid",
+   "projota",
+   "drik_barbosa"
+  ],
+  "substitui": [
+   "img:L2_11"
+  ]
+ },
+ {
+  "id": "L2_P7",
+  "pessoa": "Emicida, o \"matador de MC\"",
+  "epoca": "2006–2008, auge das batalhas",
+  "cenas": [
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "descricao": "Centro da roda: Emicida de braço erguido logo depois de vencer, plateia gritando em volta; o adversário de costas, tranquilo (sem humilhação); luz amarela de poste, noite. Plano médio. Emicida no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Emicida batalha de rima 2007 2008; Emicida Rinha dos MCs; Emicida Liga dos MCs",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "emicida"
+  ],
+  "substitui": [
+   "img:L2_13",
+   "dados"
+  ]
+ },
+ {
+  "id": "L2_P8",
+  "pessoa": "Emicida e Felipe Vassão no estúdio",
+  "epoca": "2008, gravação de \"Triunfo\"",
+  "cenas": [
+   [
+    5,
+    1
+   ]
+  ],
+  "descricao": "Estúdio caseiro: Felipe Vassão batendo nos pads de um sampler sem marca, Emicida de pé com fone ouvindo a batida; vinis em volta; luz âmbar e amarela. Plano médio. Os dois no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Felipe Vassão produtor; Emicida Triunfo 2008; Emicida e Felipe Vassão",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "emicida",
+   "felipe_vassao"
+  ],
+  "substitui": [
+   "img:L2_20"
+  ]
+ },
+ {
+  "id": "L2_P9",
+  "pessoa": "Emicida no show de lançamento de \"Triunfo\"",
+  "epoca": "2008",
+  "cenas": [
+   [
+    5,
+    3
+   ]
+  ],
+  "descricao": "Palco baixo de um clube lotado (umas 300 pessoas): Emicida de braço erguido, público com pulseirinhas de plástico; na frente do palco, uma caixa de papelão vazia onde estavam os envelopes amarelos. Luz amarela e preta. Plano médio-aberto. Emicida no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Emicida 2008 show; Emicida Triunfo 2008",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "emicida"
+  ],
+  "substitui": [
+   "dados"
+  ]
+ },
+ {
+  "id": "L2_P10",
+  "pessoa": "Emicida vendendo a mixtape de mão em mão",
+  "epoca": "2009",
+  "cenas": [
+   [
+    6,
+    2
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    6,
+    5
+   ]
+  ],
+  "descricao": "Saída de estação de metrô: Emicida sorrindo entrega um CD num envelope de papel a um jovem; mochila aberta cheia de envelopes iguais; gente passando desfocada; sem logo do metrô, sem texto. Plano médio. Emicida no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Emicida 2009; Emicida mixtape 2009; Emicida vendendo CD",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "emicida"
+  ],
+  "substitui": [
+   "img:L2_25",
+   "dados",
+   "dados"
+  ]
+ },
+ {
+  "id": "L2_P11",
+  "pessoa": "Emicida e Evandro Fióti na Laboratório Fantasma",
+  "epoca": "2009–2011, começo da empresa",
+  "cenas": [
+   [
+    7,
+    1
+   ],
+   [
+    7,
+    5
+   ]
+  ],
+  "descricao": "Os dois irmãos no sobrado, entre caixas de papelão e camisetas lisas dobradas: Fióti com caderno de contas, Emicida dobrando uma camiseta; clima de começo e união; luz de janela. Sem estampa, sem logo. Plano médio. Os dois no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Evandro Fióti; Emicida e Fióti 2011; Laboratório Fantasma começo",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "emicida",
+   "evandro_fioti"
+  ],
+  "substitui": [
+   "img:L2_29",
+   "img:L2_31"
+  ]
+ },
+ {
+  "id": "L2_P12",
+  "pessoa": "Emicida no Coachella",
+  "epoca": "abril de 2011",
+  "cenas": [
+   [
+    8,
+    1
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    8,
+    5
+   ]
+  ],
+  "descricao": "Palco de tenda de festival: Emicida fazendo freestyle, sorriso largo, público pequeno à frente; pela abertura da tenda, deserto e palmeiras à luz da tarde; sem logos. Mais perto e com rosto reconhecível (o L2_34 é de longe). Plano médio. Emicida no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Emicida Coachella 2011; Emicida 2011 show",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "emicida"
+  ],
+  "substitui": [
+   "dados",
+   "vid:lg_L2_17",
+   "dados"
+  ]
+ },
+ {
+  "id": "L2_P13",
+  "pessoa": "Emicida empresário",
+  "epoca": "2012",
+  "cenas": [
+   [
+    9,
+    0
+   ],
+   [
+    9,
+    1
+   ]
+  ],
+  "descricao": "Loja/escritório da Laboratório Fantasma: Emicida de pé com um boné liso na mão, conversando com dois funcionários (sem rosto definido); araras de roupa lisa e caixas ao fundo; luz clara com acento amarelo. Plano médio. Emicida no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Emicida 2012; Emicida rapper empresário; Emicida Laboratório Fantasma 2012",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "emicida"
+  ],
+  "substitui": [
+   "dados",
+   "img:L2_30"
+  ]
+ },
+ {
+  "id": "L2_P14",
+  "pessoa": "Emicida e João Pimenta nos bastidores do desfile",
+  "epoca": "24 de outubro de 2016, SPFW",
+  "cenas": [
+   [
+    10,
+    1
+   ],
+   [
+    10,
+    6
+   ]
+  ],
+  "descricao": "Bastidor de desfile: Emicida e João Pimenta ajustando juntos uma peça preta, branca e vermelha num manequim; modelos desfocados ao fundo; sem logos, sem texto. Plano médio. Os dois no terço direito; espaço livre à esquerda. Substitui o vídeo de banco da cena 10,1.",
+  "referencia_busca": "Emicida João Pimenta SPFW 2016; Emicida LAB Yasuke 2016; João Pimenta estilista",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "emicida",
+   "joao_pimenta"
+  ],
+  "substitui": [
+   "vid:lg_L2_20",
+   "dados"
+  ]
+ },
+ {
+  "id": "L2_P15",
+  "pessoa": "Emicida, Rashid e Projota",
+  "epoca": "2026",
+  "cenas": [
+   [
+    11,
+    1
+   ],
+   [
+    11,
+    6
+   ]
+  ],
+  "descricao": "Os três de frente num palco, lado a lado, microfones na mão, rindo juntos; multidão à frente; luz amarela. O L2_43 é de costas; este é de frente, com rostos reconhecíveis. Plano médio-aberto. Trio do centro para a direita; espaço livre à esquerda.",
+  "referencia_busca": "Emicida Rashid Projota 2026; Três Temores; Emicida 2026",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "emicida",
+   "rashid",
+   "projota"
+  ],
+  "substitui": [
+   "vid:lg_L2_22",
+   "vid:lg_L2_24"
+  ]
+ },
+ {
+  "id": "L2_P16",
+  "pessoa": "Emicida sob o Viaduto Santa Tereza",
+  "epoca": "19 de novembro de 2026, Belo Horizonte",
+  "cenas": [
+   [
+    11,
+    5
+   ]
+  ],
+  "descricao": "Emicida de pé num palco pequeno, microfone na mão, gesticulando enquanto fala; jovens sentados no chão ouvindo; arcos de concreto do viaduto iluminados; noite. Sem placas. Substitui o L2_47 nesta cena. Plano médio-aberto. Emicida no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Emicida 2026; Emicida Duelo de MCs; Emicida palestra",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "emicida"
+  ],
+  "substitui": [
+   "img:L2_47"
+  ]
+ }
+]

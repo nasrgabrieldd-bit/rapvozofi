@@ -1,0 +1,420 @@
+[
+ {
+  "id": "L4_P1",
+  "pessoa": "Seu Cleon (pai de Criolo)",
+  "epoca": "anos 1980, casa da família no Grajaú",
+  "cenas": [
+   [
+    1,
+    2
+   ],
+   [
+    7,
+    5
+   ]
+  ],
+  "descricao": "Homem de meia-idade sentado numa poltrona simples da sala, olhos fechados e sorriso leve, ouvindo samba num toca-discos antigo sobre um móvel de madeira; discos guardados de lombada lisa na estante (nenhuma capa visível); cortina de chita, luz âmbar de abajur e sombras profundas. Plano médio. Seu Cleon no terço direito; terço esquerdo calmo (parede escura) para o texto. Não desenhar Martinho da Vila nem capa de disco.",
+  "referencia_busca": "Cleon pai do Criolo; \"Criolo e o pai\"; \"Criolo pais Cleon e Maria Vilani\"; Criolo família Grajaú",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "seu_cleon"
+  ],
+  "substitui": [
+   "dados",
+   "vid:lg_L4_20"
+  ]
+ },
+ {
+  "id": "L4_P2",
+  "pessoa": "Dona Maria Vilani (mãe de Criolo)",
+  "epoca": "anos 2000, professora de filosofia numa escola estadual",
+  "cenas": [
+   [
+    1,
+    3
+   ]
+  ],
+  "descricao": "Dona Vilani de pé diante de uma lousa verde (só traços de giz abstratos, nenhuma palavra), livro aberto na mão, olhar acolhedor para a turma; alunos adolescentes de costas e desfocados em primeiro plano; luz alaranjada de fim de tarde entrando pelas janelas basculantes. Plano médio. Ela no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Maria Vilani; \"Dona Vilani\" mãe do Criolo; Maria Vilani poeta e educadora; Maria Vilani CAPS Grajaú",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "maria_vilani"
+  ],
+  "substitui": [
+   "img:L4_4"
+  ]
+ },
+ {
+  "id": "L4_P3",
+  "pessoa": "Dona Maria Vilani e o filho Kleber (Criolo jovem)",
+  "epoca": "época do ensino médio feito juntos (as fontes não dão o ano: desenhar Kleber como jovem adulto, nunca criança)",
+  "cenas": [
+   [
+    1,
+    4
+   ]
+  ],
+  "descricao": "Sala de aula noturna de escola pública: mãe e filho sentados lado a lado em carteiras vizinhas, cadernos abertos (escrita ilegível), ela sorrindo para ele enquanto ele aponta algo no caderno dela; colegas adultos desfocados ao fundo; luz fria de lâmpada fluorescente misturada ao azul da noite na janela. Plano médio. Os dois no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Criolo jovem anos 1990; Maria Vilani jovem; Criolo e a mãe Maria Vilani",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "maria_vilani",
+   "criolo"
+  ],
+  "substitui": [
+   "img:L4_7"
+  ]
+ },
+ {
+  "id": "L4_P4",
+  "pessoa": "Dona Maria Vilani e Criolo hoje",
+  "epoca": "2025, preparando o livro que fazem juntos",
+  "cenas": [
+   [
+    1,
+    5
+   ],
+   [
+    10,
+    4
+   ]
+  ],
+  "descricao": "Mãe e filho lado a lado numa mesa de cozinha, folhas de manuscrito e um livro sem título nem texto na capa; a mão dela sobre as páginas, ele de barba, sorrindo para ela; janela ao fundo com as lajes do Grajaú desfocadas; luz clara da manhã, tons quentes. Plano médio. Os dois no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Criolo e Maria Vilani 2025; Criolo e a mãe livro; Maria Vilani 2024 2025",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "maria_vilani",
+   "criolo"
+  ],
+  "substitui": [
+   "dados",
+   "img:L4_4"
+  ]
+ },
+ {
+  "id": "L4_P5",
+  "pessoa": "Criolo jovem, educador social",
+  "epoca": "anos 1990 e 2000 (13 anos como professor e educador social)",
+  "cenas": [
+   [
+    1,
+    9
+   ]
+  ],
+  "descricao": "Criolo jovem agachado no pátio de um projeto social de bairro, mostrando um caderno a um grupo de crianças e adolescentes (todos de costas ou de perfil sem rosto visível); muro pintado com formas abstratas coloridas; luz de tarde. Plano médio. Criolo no terço ESQUERDO; espaço livre à DIREITA (o texto desta cena fica à direita).",
+  "referencia_busca": "Criolo jovem anos 2000; Criolo Doido início de carreira; Criolo educador social",
+  "lado_texto": "direita",
+  "pastas_ref": [
+   "criolo"
+  ],
+  "substitui": [
+   "img:L4_7"
+  ]
+ },
+ {
+  "id": "L4_P6",
+  "pessoa": "Criolo Doido no palco da quebrada",
+  "epoca": "fim dos anos 1990 / começo dos anos 2000",
+  "cenas": [
+   [
+    1,
+    10
+   ],
+   [
+    6,
+    3
+   ]
+  ],
+  "descricao": "Palco pequeno e baixo num salão comunitário de bairro: Criolo jovem com microfone de fio, olhos fechados, punho erguido, rimando; público colado ao palco em silhueta; lâmpadas coloridas baratas (vermelho e âmbar) e fumaça leve. Plano médio-aberto. Criolo no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Criolo Doido anos 2000; Criolo Doido show; Criolo jovem palco Grajaú",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "criolo"
+  ],
+  "substitui": [
+   "img:L4_8",
+   "dados"
+  ]
+ },
+ {
+  "id": "L4_P7",
+  "pessoa": "Criolo Doido com o disco de estreia",
+  "epoca": "2006, lançamento de \"Ainda Há Tempo\" (500 cópias)",
+  "cenas": [
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ]
+  ],
+  "descricao": "Criolo sentado na beira de uma cama num quarto simples, segurando com as duas mãos um CD num estojo de plástico com encarte BRANCO SEM ARTE (não reproduzir a capa real), olhar orgulhoso e cansado; caixas de papelão abertas com CDs iguais no chão; luz de fim de tarde pela janela, poeira no ar (mesmo clima do L4_1). Plano médio. Criolo no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Criolo Doido 2006; Criolo Ainda Há Tempo 2006; Criolo jovem 2006 2007",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "criolo"
+  ],
+  "substitui": [
+   "dados",
+   "dados"
+  ]
+ },
+ {
+  "id": "L4_P8",
+  "pessoa": "Criolo, DJ Dan Dan e Emicida jovem na Rinha dos MCs",
+  "epoca": "2006–2010 (serve também para a Rinha de 2015)",
+  "cenas": [
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    3,
+    5
+   ]
+  ],
+  "descricao": "Roda da Rinha dos MCs num espaço cultural: no centro, um MC jovem rimando com o microfone (Emicida, uns 21–23 anos); Criolo de pé na borda da roda, apresentando, com outro microfone; atrás, DJ Dan Dan nos toca-discos (mixer genérico sem marca); público em círculo, braços erguidos; muro com grafite abstrato (sem letras); luz quente. Plano aberto. Grupo do centro para a direita; espaço livre à esquerda.",
+  "referencia_busca": "Criolo Rinha dos MCs 2006 2008 2010; DJ Dan Dan; DJ Dan Dan Rinha dos MCs; Emicida jovem batalha 2007 2008",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "criolo",
+   "dj_dan_dan",
+   "emicida"
+  ],
+  "substitui": [
+   "img:L4_14",
+   "dados",
+   "dados"
+  ]
+ },
+ {
+  "id": "L4_P9",
+  "pessoa": "Criolo pensando em parar",
+  "epoca": "fim de 2010, pouco antes de gravar \"Nó na Orelha\" (a mesma imagem volta no fim de 2011, quando a pergunta é se ele continua)",
+  "cenas": [
+   [
+    4,
+    1
+   ],
+   [
+    6,
+    14
+   ]
+  ],
+  "descricao": "O mesmo palco pequeno vazio do L4_18, agora com Criolo sentado sozinho na borda, cotovelos nos joelhos, microfone apoiado no chão ao lado, olhar baixo e pensativo; só a luz de serviço acesa; clima melancólico e digno, sem drama exagerado. Plano médio-aberto. Criolo no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Criolo 2010; Criolo Live in SP 2010; Criolo 2011 retrato",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "criolo"
+  ],
+  "substitui": [
+   "dados",
+   "img:L4_19"
+  ]
+ },
+ {
+  "id": "L4_P10",
+  "pessoa": "Criolo com Daniel Ganjaman e Marcelo Cabral no estúdio",
+  "epoca": "2010–2011 (\"Nó na Orelha\"); vale também para 2014 (\"Convoque Seu Buda\")",
+  "cenas": [
+   [
+    4,
+    5
+   ],
+   [
+    7,
+    4
+   ]
+  ],
+  "descricao": "Sala de estúdio improvisada com espuma nas paredes: Marcelo Cabral sentado com um baixo elétrico no colo, Daniel Ganjaman nos controles de uma mesa de som/computador (telas sem texto), Criolo de pé com fone de ouvido e um caderno na mão, ouvindo de olhos fechados; instrumentos sem marca; luz âmbar. Plano médio-aberto. Os três do centro para a direita; espaço livre à esquerda.",
+  "referencia_busca": "Daniel Ganjaman produtor; Marcelo Cabral baixista; Criolo Ganjaman Cabral Nó na Orelha 2011; Criolo Convoque Seu Buda 2014 estúdio",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "criolo",
+   "daniel_ganjaman",
+   "marcelo_cabral"
+  ],
+  "substitui": [
+   "dados",
+   "dados"
+  ]
+ },
+ {
+  "id": "L4_P11",
+  "pessoa": "Criolo (já sem o \"Doido\")",
+  "epoca": "2011",
+  "cenas": [
+   [
+    4,
+    8
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    5,
+    7
+   ]
+  ],
+  "descricao": "Retrato de Criolo em três quartos, plano médio-próximo, numa rua do centro de São Paulo à noite com tapumes de obra e postes (sem texto, sem marcas, sem metrô identificável); luz de poste âmbar e reflexo roxo; expressão serena e firme. Criolo no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Criolo 2011; Criolo Nó na Orelha 2011 foto; Criolo 2011 entrevista",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "criolo"
+  ],
+  "substitui": [
+   "img:L4_8",
+   "dados",
+   "img:L4_36"
+  ]
+ },
+ {
+  "id": "L4_P12",
+  "pessoa": "Criolo com troféu no VMB, Emicida ao fundo",
+  "epoca": "20 de outubro de 2011, VMB",
+  "cenas": [
+   [
+    0,
+    1
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    6,
+    9
+   ]
+  ],
+  "descricao": "Palco de premiação com luzes roxas e azuis: Criolo segurando um troféu GENÉRICO (forma abstrata dourada, não o troféu real da MTV), braço erguido, emocionado; logo atrás, Emicida aplaudindo e sorrindo; plateia escura com celulares acesos. Sem logos nem telão com texto. Plano médio. Os dois no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Criolo VMB 2011; Criolo três prêmios VMB 2011; Emicida VMB 2011",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "criolo",
+   "emicida"
+  ],
+  "substitui": [
+   "dados",
+   "dados",
+   "dados",
+   "dados"
+  ]
+ },
+ {
+  "id": "L4_P13",
+  "pessoa": "Criolo e Caetano Veloso cantando juntos",
+  "epoca": "20 de outubro de 2011, VMB",
+  "cenas": [
+   [
+    6,
+    4
+   ],
+   [
+    6,
+    5
+   ]
+  ],
+  "descricao": "Palco escuro, um único foco de luz quente sobre os dois: Caetano Veloso (magro, cabelos grisalhos, quase 70 anos) e Criolo lado a lado, cada um com seu microfone, trocando um olhar cúmplice enquanto cantam; plateia desfocada; fumaça leve. Substitui o L4_29 nessas cenas, agora com rostos reconhecíveis (ilustrados). Plano médio. Os dois no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Criolo e Caetano Veloso VMB 2011; Caetano Veloso 2011; Criolo 2011 palco",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "criolo",
+   "caetano_veloso"
+  ],
+  "substitui": [
+   "img:L4_29",
+   "img:L4_29"
+  ]
+ },
+ {
+  "id": "L4_P14",
+  "pessoa": "Criolo na turnê de dez anos do disco de estreia",
+  "epoca": "maio de 2016",
+  "cenas": [
+   [
+    8,
+    3
+   ],
+   [
+    8,
+    8
+   ]
+  ],
+  "descricao": "Palco de casa de show: Criolo cantando à frente; atrás, DJ Dan Dan e DJ Marco nos toca-discos; na lateral, Daniel Ganjaman numa mesa de som; ao fundo um painel de LED com formas abstratas (não reproduzir obra do Alexandre Órion); fumaça, luz azul e âmbar. Plano aberto. Criolo no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Criolo turnê Ainda Há Tempo 2016; Criolo 2016 show; DJ Dan Dan 2016; DJ Marco; Daniel Ganjaman ao vivo",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "criolo",
+   "dj_dan_dan",
+   "dj_marco",
+   "daniel_ganjaman"
+  ],
+  "substitui": [
+   "dados",
+   "dados"
+  ]
+ },
+ {
+  "id": "L4_P15",
+  "pessoa": "Criolo maduro, emocionado",
+  "epoca": "2025–2026 (turnê \"Criolo 50\" e Tiny Desk Brasil)",
+  "cenas": [
+   [
+    9,
+    0
+   ],
+   [
+    9,
+    4
+   ]
+  ],
+  "descricao": "Escritório cheio de estantes de livros (mesmo cenário do L4_40), Criolo de barba grisalha sentado com o microfone, olhos marejados e um sorriso, a banda desfocada em volta; luz aconchegante. Sem logo da NPR nem de programa. Plano médio-próximo. Criolo no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Criolo 2025; Criolo 50 turnê; Criolo Tiny Desk Brasil 2026",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "criolo"
+  ],
+  "substitui": [
+   "dados",
+   "dados"
+  ]
+ },
+ {
+  "id": "L4_P16",
+  "pessoa": "Criolo, Amaro Freitas e Dino d'Santiago",
+  "epoca": "2026 (álbum \"Criolo, Amaro e Dino\", Grammy Latino)",
+  "cenas": [
+   [
+    9,
+    5
+   ],
+   [
+    9,
+    6
+   ]
+  ],
+  "descricao": "Os três tocando juntos num palco com luz dourada: Amaro Freitas ao piano de cauda (sem marca), Dino d'Santiago de pé cantando, Criolo ao centro com o microfone, os três trocando sorrisos de amizade; fundo escuro com bokeh dourado. Nenhum troféu real (nada de gramofone). Plano médio-aberto. Trio do centro para a direita; espaço livre à esquerda.",
+  "referencia_busca": "Criolo Amaro Freitas Dino d'Santiago 2026; Amaro Freitas pianista; Dino d'Santiago cantor",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "criolo",
+   "amaro_freitas",
+   "dino_dsantiago"
+  ],
+  "substitui": [
+   "img:L4_33",
+   "dados"
+  ]
+ }
+]

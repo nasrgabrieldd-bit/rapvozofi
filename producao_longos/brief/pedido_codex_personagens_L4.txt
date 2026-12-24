@@ -1,0 +1,102 @@
+PEDIDO PARA O CODEX — PERSONAGENS DO VÍDEO LONGO L4 (RapVoz) — Criolo Doido tinha só 500 cópias… até Nó na Orelha
+
+Salvar em: C:\Users\User\Downloads\RAPVOZ\rapvoz_longos\L4\   (nomes: exatamente o código do item + .png, ex.: L4_P1.png)
+Este é um lote EXTRA, só de pessoas. Ele não substitui as imagens L4_1, L4_2… que você já fez: as novas entram ao lado delas no mesmo vídeo.
+
+ANTES DE DESENHAR: REFERÊNCIA DE CADA PESSOA
+- As fotos de referência estão em C:\Users\User\Downloads\RAPVOZ\refs_personagens\L4\<nome_da_pessoa>\ (o nome da pasta de cada pessoa vem no fim de cada item, ex.: refs_personagens\L4\seu_cleon\).
+- Abra todas as fotos da pasta antes de desenhar a pessoa e use as da época pedida no item (idade, cabelo, barba, porte).
+- Se a pasta de uma pessoa estiver vazia ou não existir, busque você mesmo fotos públicas de referência dessa pessoa (nome + época/evento do item) antes de desenhar. Prefira fotos de divulgação, de agência ou do Wikimedia Commons. Se mesmo assim não achar foto confiável, desenhe uma figura coerente com a descrição, sem inventar traço marcante, e anote o código do item no fim da entrega.
+- A foto serve só para a semelhança do rosto. Não copie pose, enquadramento, roupa com marca nem fundo da foto.
+
+REGRAS PARA TODAS AS IMAGENS DESTE LOTE
+- Formato HORIZONTAL 1920x1080 (16:9).
+- Estilo: ilustração digital pintada (pintura digital marcante), a mesma paleta do lote L4: tons quentes com sombras profundas, luz de fim de tarde ou de luminária. Mesma luz e mesmo acabamento dos lotes anteriores do L4, para o vídeo não mudar de cara.
+- Pessoa real: ILUSTRAÇÃO, nunca foto realista. Neste lote o rosto TEM de ser reconhecível (semelhança pela referência), mas desenhado. Isto muda a regra dos lotes anteriores, que pediam rosto sem detalhe: aqui a pessoa aparece de frente ou em três quartos, com expressão respeitosa.
+- Respeito: nada de caricatura, deboche, exagero de traço ou estereótipo. Pele, cabelo e corpo fiéis à referência.
+- PROIBIDO: texto, letras ou números na imagem; logos, marcas e escudos (inclusive em roupas, bonés, tênis, instrumentos, palco e metrô); capas de disco reais; letras de música; troféus reais (use troféu de forma abstrata); obras de arte reais; armas, polícia, prisão, crime ou violência; crianças com rosto visível (criança só de costas ou sem rosto).
+- Composição: a pessoa fica no terço indicado; o outro lado fica calmo e escuro porque o texto do vídeo entra ali. Deixe também uma faixa calma no terço de baixo (entra legenda).
+
+LISTA DE IMAGENS (16)
+- **L4_P1** — Seu Cleon (pai de Criolo) · anos 1980, casa da família no Grajaú
+  Onde entra: cena 1,2 (1:40); cena 7,5 (15:36).
+  Homem de meia-idade sentado numa poltrona simples da sala, olhos fechados e sorriso leve, ouvindo samba num toca-discos antigo sobre um móvel de madeira; discos guardados de lombada lisa na estante (nenhuma capa visível); cortina de chita, luz âmbar de abajur e sombras profundas. Plano médio. Seu Cleon no terço direito; terço esquerdo calmo (parede escura) para o texto. Não desenhar Martinho da Vila nem capa de disco.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\seu_cleon\
+- **L4_P2** — Dona Maria Vilani (mãe de Criolo) · anos 2000, professora de filosofia numa escola estadual
+  Onde entra: cena 1,3 (1:50).
+  Dona Vilani de pé diante de uma lousa verde (só traços de giz abstratos, nenhuma palavra), livro aberto na mão, olhar acolhedor para a turma; alunos adolescentes de costas e desfocados em primeiro plano; luz alaranjada de fim de tarde entrando pelas janelas basculantes. Plano médio. Ela no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\maria_vilani\
+- **L4_P3** — Dona Maria Vilani e o filho Kleber (Criolo jovem) · época do ensino médio feito juntos (as fontes não dão o ano: desenhar Kleber como jovem adulto, nunca criança)
+  Onde entra: cena 1,4 (2:09).
+  Sala de aula noturna de escola pública: mãe e filho sentados lado a lado em carteiras vizinhas, cadernos abertos (escrita ilegível), ela sorrindo para ele enquanto ele aponta algo no caderno dela; colegas adultos desfocados ao fundo; luz fria de lâmpada fluorescente misturada ao azul da noite na janela. Plano médio. Os dois no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\maria_vilani\ · refs_personagens\L4\criolo\
+- **L4_P4** — Dona Maria Vilani e Criolo hoje · 2025, preparando o livro que fazem juntos
+  Onde entra: cena 1,5 (2:20); cena 10,4 (22:11).
+  Mãe e filho lado a lado numa mesa de cozinha, folhas de manuscrito e um livro sem título nem texto na capa; a mão dela sobre as páginas, ele de barba, sorrindo para ela; janela ao fundo com as lajes do Grajaú desfocadas; luz clara da manhã, tons quentes. Plano médio. Os dois no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\maria_vilani\ · refs_personagens\L4\criolo\
+- **L4_P5** — Criolo jovem, educador social · anos 1990 e 2000 (13 anos como professor e educador social)
+  Onde entra: cena 1,9 (3:16).
+  Criolo jovem agachado no pátio de um projeto social de bairro, mostrando um caderno a um grupo de crianças e adolescentes (todos de costas ou de perfil sem rosto visível); muro pintado com formas abstratas coloridas; luz de tarde. Plano médio. Criolo no terço ESQUERDO; espaço livre à DIREITA (o texto desta cena fica à direita).
+  Texto do vídeo fica à DIREITA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\criolo\
+- **L4_P6** — Criolo Doido no palco da quebrada · fim dos anos 1990 / começo dos anos 2000
+  Onde entra: cena 1,10 (3:31); cena 6,3 (12:02).
+  Palco pequeno e baixo num salão comunitário de bairro: Criolo jovem com microfone de fio, olhos fechados, punho erguido, rimando; público colado ao palco em silhueta; lâmpadas coloridas baratas (vermelho e âmbar) e fumaça leve. Plano médio-aberto. Criolo no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\criolo\
+- **L4_P7** — Criolo Doido com o disco de estreia · 2006, lançamento de "Ainda Há Tempo" (500 cópias)
+  Onde entra: cena 2,1 (3:52); cena 2,2 (4:04).
+  Criolo sentado na beira de uma cama num quarto simples, segurando com as duas mãos um CD num estojo de plástico com encarte BRANCO SEM ARTE (não reproduzir a capa real), olhar orgulhoso e cansado; caixas de papelão abertas com CDs iguais no chão; luz de fim de tarde pela janela, poeira no ar (mesmo clima do L4_1). Plano médio. Criolo no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\criolo\
+- **L4_P8** — Criolo, DJ Dan Dan e Emicida jovem na Rinha dos MCs · 2006–2010 (serve também para a Rinha de 2015)
+  Onde entra: cena 3,0 (5:27); cena 3,3 (5:56); cena 3,5 (6:23).
+  Roda da Rinha dos MCs num espaço cultural: no centro, um MC jovem rimando com o microfone (Emicida, uns 21–23 anos); Criolo de pé na borda da roda, apresentando, com outro microfone; atrás, DJ Dan Dan nos toca-discos (mixer genérico sem marca); público em círculo, braços erguidos; muro com grafite abstrato (sem letras); luz quente. Plano aberto. Grupo do centro para a direita; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\criolo\ · refs_personagens\L4\dj_dan_dan\ · refs_personagens\L4\emicida\
+- **L4_P9** — Criolo pensando em parar · fim de 2010, pouco antes de gravar "Nó na Orelha" (a mesma imagem volta no fim de 2011, quando a pergunta é se ele continua)
+  Onde entra: cena 4,1 (7:12); cena 6,14 (14:22).
+  O mesmo palco pequeno vazio do L4_18, agora com Criolo sentado sozinho na borda, cotovelos nos joelhos, microfone apoiado no chão ao lado, olhar baixo e pensativo; só a luz de serviço acesa; clima melancólico e digno, sem drama exagerado. Plano médio-aberto. Criolo no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\criolo\
+- **L4_P10** — Criolo com Daniel Ganjaman e Marcelo Cabral no estúdio · 2010–2011 ("Nó na Orelha"); vale também para 2014 ("Convoque Seu Buda")
+  Onde entra: cena 4,5 (8:02); cena 7,4 (15:19).
+  Sala de estúdio improvisada com espuma nas paredes: Marcelo Cabral sentado com um baixo elétrico no colo, Daniel Ganjaman nos controles de uma mesa de som/computador (telas sem texto), Criolo de pé com fone de ouvido e um caderno na mão, ouvindo de olhos fechados; instrumentos sem marca; luz âmbar. Plano médio-aberto. Os três do centro para a direita; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\criolo\ · refs_personagens\L4\daniel_ganjaman\ · refs_personagens\L4\marcelo_cabral\
+- **L4_P11** — Criolo (já sem o "Doido") · 2011
+  Onde entra: cena 4,8 (8:30); cena 5,0 (9:27); cena 5,7 (10:58).
+  Retrato de Criolo em três quartos, plano médio-próximo, numa rua do centro de São Paulo à noite com tapumes de obra e postes (sem texto, sem marcas, sem metrô identificável); luz de poste âmbar e reflexo roxo; expressão serena e firme. Criolo no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\criolo\
+- **L4_P12** — Criolo com troféu no VMB, Emicida ao fundo · 20 de outubro de 2011, VMB
+  Onde entra: cena 0,1 (0:04); cena 6,6 (12:37); cena 6,7 (12:46); cena 6,9 (13:12).
+  Palco de premiação com luzes roxas e azuis: Criolo segurando um troféu GENÉRICO (forma abstrata dourada, não o troféu real da MTV), braço erguido, emocionado; logo atrás, Emicida aplaudindo e sorrindo; plateia escura com celulares acesos. Sem logos nem telão com texto. Plano médio. Os dois no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\criolo\ · refs_personagens\L4\emicida\
+- **L4_P13** — Criolo e Caetano Veloso cantando juntos · 20 de outubro de 2011, VMB
+  Onde entra: cena 6,4 (12:17); cena 6,5 (12:28).
+  Palco escuro, um único foco de luz quente sobre os dois: Caetano Veloso (magro, cabelos grisalhos, quase 70 anos) e Criolo lado a lado, cada um com seu microfone, trocando um olhar cúmplice enquanto cantam; plateia desfocada; fumaça leve. Substitui o L4_29 nessas cenas, agora com rostos reconhecíveis (ilustrados). Plano médio. Os dois no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\criolo\ · refs_personagens\L4\caetano_veloso\
+- **L4_P14** — Criolo na turnê de dez anos do disco de estreia · maio de 2016
+  Onde entra: cena 8,3 (17:08); cena 8,8 (18:11).
+  Palco de casa de show: Criolo cantando à frente; atrás, DJ Dan Dan e DJ Marco nos toca-discos; na lateral, Daniel Ganjaman numa mesa de som; ao fundo um painel de LED com formas abstratas (não reproduzir obra do Alexandre Órion); fumaça, luz azul e âmbar. Plano aberto. Criolo no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\criolo\ · refs_personagens\L4\dj_dan_dan\ · refs_personagens\L4\dj_marco\ · refs_personagens\L4\daniel_ganjaman\
+- **L4_P15** — Criolo maduro, emocionado · 2025–2026 (turnê "Criolo 50" e Tiny Desk Brasil)
+  Onde entra: cena 9,0 (18:44); cena 9,4 (19:57).
+  Escritório cheio de estantes de livros (mesmo cenário do L4_40), Criolo de barba grisalha sentado com o microfone, olhos marejados e um sorriso, a banda desfocada em volta; luz aconchegante. Sem logo da NPR nem de programa. Plano médio-próximo. Criolo no terço direito; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\criolo\
+- **L4_P16** — Criolo, Amaro Freitas e Dino d'Santiago · 2026 (álbum "Criolo, Amaro e Dino", Grammy Latino)
+  Onde entra: cena 9,5 (20:09); cena 9,6 (20:30).
+  Os três tocando juntos num palco com luz dourada: Amaro Freitas ao piano de cauda (sem marca), Dino d'Santiago de pé cantando, Criolo ao centro com o microfone, os três trocando sorrisos de amizade; fundo escuro com bokeh dourado. Nenhum troféu real (nada de gramofone). Plano médio-aberto. Trio do centro para a direita; espaço livre à esquerda.
+  Texto do vídeo fica à ESQUERDA: deixe esse lado calmo e escuro, sem rosto nem detalhe importante.
+  Referência de rosto: refs_personagens\L4\criolo\ · refs_personagens\L4\amaro_freitas\ · refs_personagens\L4\dino_dsantiago\
+
+NO FIM DA ENTREGA: liste os itens em que você não achou referência confiável da pessoa (código + nome), para a gente conferir antes de montar o vídeo.

@@ -1,0 +1,407 @@
+[
+ {
+  "id": "L1_P1",
+  "pessoa": "Mano Brown",
+  "epoca": "2014, entrevista sobre \"Cores e Valores\"",
+  "cenas": [
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    10,
+    1
+   ]
+  ],
+  "descricao": "Mano Brown sentado numa poltrona num estúdio escuro, boné, olhar direto e calmo, uma mão gesticulando como quem explica algo; fundo com neon âmbar e rosa difuso e janela molhada de chuva. Plano médio-próximo. Brown no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Mano Brown 2014; Mano Brown entrevista 2014 Cores e Valores",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "mano_brown"
+  ],
+  "substitui": [
+   "dados",
+   "dados",
+   "img:L1_4"
+  ]
+ },
+ {
+  "id": "L1_P2",
+  "pessoa": "Os quatro Racionais no estúdio",
+  "epoca": "2014, gravação de \"Cores e Valores\" no Capão Redondo",
+  "cenas": [
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "descricao": "Mano Brown, Ice Blue, Edi Rock e KL Jay em volta da mesa de som de um estúdio caseiro de sobrado (mesmo clima do L1_3): KL Jay com fone, Edi Rock de pé com caderno, Ice Blue apoiado na parede, Brown sentado ouvindo; sem marcas; luz âmbar, janela com chuva e luzes do bairro. Plano médio-aberto. Grupo do centro para a direita; espaço livre à esquerda.",
+  "referencia_busca": "Racionais MC's 2014; Racionais Cores e Valores 2014 estúdio; Mano Brown Ice Blue Edi Rock KL Jay 2014",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "mano_brown",
+   "ice_blue",
+   "edi_rock",
+   "kl_jay"
+  ],
+  "substitui": [
+   "dados",
+   "dados"
+  ]
+ },
+ {
+  "id": "L1_P3",
+  "pessoa": "Mano Brown no palco soul do Boogie Naipe",
+  "epoca": "2016 (vale também para o C6 Fest de 2026)",
+  "cenas": [
+   [
+    2,
+    3
+   ],
+   [
+    7,
+    8
+   ]
+  ],
+  "descricao": "Mano Brown de roupa elegante de baile black cantando num microfone de pedestal, corpo em movimento; atrás, banda com metais e backing vocals desfocados; globo espelhado, luz âmbar e rosa. Diferente do L1_10 (que é estúdio). Plano médio. Brown no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Mano Brown Boogie Naipe 2016 show; Mano Brown 2017 palco; Mano Brown C6 Fest 2026",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "mano_brown"
+  ],
+  "substitui": [
+   "dados",
+   "img:L1_30"
+  ]
+ },
+ {
+  "id": "L1_P4",
+  "pessoa": "Seu Jorge e William Magalhães com Mano Brown",
+  "epoca": "2016 (Boogie Naipe) e 2026 (EP): aparência atual",
+  "cenas": [
+   [
+    2,
+    6
+   ],
+   [
+    9,
+    2
+   ]
+  ],
+  "descricao": "Estúdio aconchegante: Seu Jorge sentado com um violão sem marca, William Magalhães ao teclado, Mano Brown de pé entre os dois, sorrindo, ouvindo; luz âmbar com reflexo rosa. Plano médio-aberto. Trio do centro para a direita; espaço livre à esquerda.",
+  "referencia_busca": "Seu Jorge; William Magalhães Banda Black Rio; Mano Brown e Seu Jorge",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "seu_jorge",
+   "william_magalhaes",
+   "mano_brown"
+  ],
+  "substitui": [
+   "dados",
+   "dados"
+  ]
+ },
+ {
+  "id": "L1_P5",
+  "pessoa": "Os quatro Racionais jovens",
+  "epoca": "fim dos anos 1990 (época de \"Sobrevivendo no Inferno\", 1997)",
+  "cenas": [
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "descricao": "Retrato de grupo: os quatro jovens de pé lado a lado numa laje do Capão Redondo ao entardecer, roupas largas dos anos 90 sem marcas, olhar sério e digno; caixas d'água e o bairro ao fundo; grão leve de época. Sem armas, sem cenas de crime, sem símbolos religiosos, sem capa de disco. Plano médio-aberto. Grupo do centro para a direita; espaço livre à esquerda.",
+  "referencia_busca": "Racionais MC's 1997; Racionais MC's anos 90; Mano Brown 1997; KL Jay anos 90; Edi Rock anos 90; Ice Blue anos 90",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "mano_brown",
+   "ice_blue",
+   "edi_rock",
+   "kl_jay"
+  ],
+  "substitui": [
+   "dados",
+   "dados",
+   "dados"
+  ]
+ },
+ {
+  "id": "L1_P6",
+  "pessoa": "Racionais no palco em turnê",
+  "epoca": "2015–2019 (turnê de \"Cores e Valores\" e \"Racionais 3 Décadas\")",
+  "cenas": [
+   [
+    2,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ]
+  ],
+  "descricao": "Os quatro no palco de uma arena: KL Jay nos toca-discos ao fundo, Brown, Ice Blue e Edi Rock à frente com microfones; público em silhueta de braços erguidos, feixes de luz e fumaça; sem telão com texto. Plano aberto, de frente. Grupo do centro para a direita; espaço livre à esquerda.",
+  "referencia_busca": "Racionais 3 Décadas 2019 show; Racionais turnê 2015; Racionais ao vivo 2019",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "mano_brown",
+   "ice_blue",
+   "edi_rock",
+   "kl_jay"
+  ],
+  "substitui": [
+   "dados",
+   "dados",
+   "dados"
+  ]
+ },
+ {
+  "id": "L1_P7",
+  "pessoa": "Eliane Dias nos bastidores",
+  "epoca": "2014–2019 (gravando o material que vira o documentário)",
+  "cenas": [
+   [
+    4,
+    3
+   ]
+  ],
+  "descricao": "Eliane Dias de pé entre cases de equipamento fechados, filmando o palco iluminado ao fundo com uma câmera de vídeo, expressão concentrada; luz de serviço azul e contraluz quente do palco. Plano médio. Eliane no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Eliane Dias Boogie Naipe; Eliane Dias produtora Racionais; Eliane Dias documentário",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "eliane_dias"
+  ],
+  "substitui": [
+   "img:L1_17"
+  ]
+ },
+ {
+  "id": "L1_P8",
+  "pessoa": "Mano Brown no podcast, ouvindo o convidado",
+  "epoca": "2021–2022 (\"Mano a Mano\")",
+  "cenas": [
+   [
+    5,
+    2
+   ],
+   [
+    5,
+    3
+   ]
+  ],
+  "descricao": "Dois microfones de braço frente a frente numa mesa de madeira: Mano Brown de fone de ouvido, inclinado para a frente, ouvindo com atenção; o convidado de costas e fora de foco (ninguém identificável); luz baixa e quente. Diferente do L1_19 (Brown sozinho falando). Plano médio. Brown no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Mano Brown Mano a Mano podcast 2021; Mano Brown podcast 2022",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "mano_brown"
+  ],
+  "substitui": [
+   "dados",
+   "dados"
+  ]
+ },
+ {
+  "id": "L1_P9",
+  "pessoa": "Ice Blue, KL Jay e Mano Brown na aula aberta da Unicamp",
+  "epoca": "30 de novembro de 2022",
+  "cenas": [
+   [
+    5,
+    8
+   ],
+   [
+    5,
+    9
+   ]
+  ],
+  "descricao": "Os três sentados a uma mesa na frente de um auditório universitário lotado, microfones de mesa, quadro-negro vazio ao fundo; estudantes de costas em primeiro plano; luz de fim de tarde. Sem brasão nem placa. Plano aberto. Mesa do centro para a direita; espaço livre à esquerda.",
+  "referencia_busca": "Racionais aula Unicamp 2022; Racionais MC's Unicamp novembro 2022",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "ice_blue",
+   "kl_jay",
+   "mano_brown"
+  ],
+  "substitui": [
+   "img:L1_20",
+   "dados"
+  ]
+ },
+ {
+  "id": "L1_P10",
+  "pessoa": "Racionais na tempestade do The Town",
+  "epoca": "2 de setembro de 2023",
+  "cenas": [
+   [
+    6,
+    2
+   ]
+  ],
+  "descricao": "Palco gigante sob chuva forte: os quatro encharcados e sorrindo, Brown ao microfone; ao fundo, jovens músicos de orquestra protegendo violinos e violoncelos; gotas brilhando nos feixes de luz rosa e azul; sem marca do festival. Plano aberto. Grupo do centro para a direita; espaço livre à esquerda.",
+  "referencia_busca": "Racionais The Town 2023 chuva; Racionais Orquestra Heliópolis The Town",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "mano_brown",
+   "ice_blue",
+   "edi_rock",
+   "kl_jay"
+  ],
+  "substitui": [
+   "dados"
+  ]
+ },
+ {
+  "id": "L1_P11",
+  "pessoa": "Mano Brown recebe o doutorado da UFSB",
+  "epoca": "1º de novembro de 2023, Itabuna",
+  "cenas": [
+   [
+    6,
+    5
+   ]
+  ],
+  "descricao": "Mano Brown de beca preta, de pé no palco de um teatro pequeno, segurando um canudo de diploma sem texto, emocionado; plateia de pé aplaudindo em silhueta; luz dourada, cortina ao fundo. Substitui o L1_26 nesta cena. Sem brasão. Plano médio. Brown no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Mano Brown honoris causa UFSB 2023; Mano Brown beca Itabuna",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "mano_brown"
+  ],
+  "substitui": [
+   "img:L1_26"
+  ]
+ },
+ {
+  "id": "L1_P12",
+  "pessoa": "Mano Brown discursa na Unicamp, KL Jay ao lado",
+  "epoca": "6 de março de 2025",
+  "cenas": [
+   [
+    7,
+    2
+   ]
+  ],
+  "descricao": "Mano Brown de beca preta falando num púlpito sem brasão nem texto, KL Jay de beca ao lado, ouvindo; telão desfocado ao fundo; luz dourada. Plano médio. Os dois no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Racionais doutores honoris causa Unicamp 2025; Mano Brown discurso Unicamp; KL Jay Unicamp 2025",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "mano_brown",
+   "kl_jay"
+  ],
+  "substitui": [
+   "dados"
+  ]
+ },
+ {
+  "id": "L1_P13",
+  "pessoa": "Ice Blue faz live do estúdio em Nova York",
+  "epoca": "2025",
+  "cenas": [
+   [
+    7,
+    4
+   ]
+  ],
+  "descricao": "Ice Blue sentado num estúdio profissional à noite, segurando o celular à frente como quem faz live (tela sem texto), sorrindo; mesa de som atrás; janela com prédios de Nova York iluminados. Sem marcas. Plano médio. Ice Blue no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Ice Blue 2025; Ice Blue Racionais Nova York 2025; Ice Blue retrato",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "ice_blue"
+  ],
+  "substitui": [
+   "dados"
+  ]
+ },
+ {
+  "id": "L1_P14",
+  "pessoa": "Sharylaine",
+  "epoca": "hoje, com a jovem dos anos 1980 ao fundo",
+  "cenas": [
+   [
+    8,
+    5
+   ]
+  ],
+  "descricao": "Retrato de Sharylaine hoje, digna, com um microfone na mão; ao fundo, em dupla exposição desbotada (sépia/rosa), a jovem Sharylaine dos anos 80 rimando num baile. Plano médio-próximo. Ela no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "Sharylaine rapper; Sharylaine Rap Girls anos 80; Sharylaine 2025",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "sharylaine"
+  ],
+  "substitui": [
+   "dados"
+  ]
+ },
+ {
+  "id": "L1_P15",
+  "pessoa": "KL Jay",
+  "epoca": "2026",
+  "cenas": [
+   [
+    9,
+    7
+   ],
+   [
+    9,
+    8
+   ]
+  ],
+  "descricao": "KL Jay nos toca-discos num estúdio, fone num ouvido, olhando para a frente com meio sorriso; vinis de capa lisa ao redor; luz rosa e âmbar. Plano médio. KL Jay no terço direito; espaço livre à esquerda.",
+  "referencia_busca": "KL Jay 2025 2026; KL Jay DJ toca-discos",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "kl_jay"
+  ],
+  "substitui": [
+   "dados",
+   "dados"
+  ]
+ },
+ {
+  "id": "L1_P16",
+  "pessoa": "Os quatro Racionais hoje",
+  "epoca": "2026",
+  "cenas": [
+   [
+    9,
+    5
+   ],
+   [
+    10,
+    3
+   ]
+  ],
+  "descricao": "Mano Brown, Ice Blue, Edi Rock e KL Jay lado a lado no topo de um prédio no centro de São Paulo à noite, DE FRENTE (o L1_31 é de costas), chuva fina, neon refletindo nas roupas; postura serena de veteranos. Plano médio-aberto. Grupo do centro para a direita; espaço livre à esquerda.",
+  "referencia_busca": "Racionais MC's 2025 2026; Racionais terradeninguem.com 2026; Mano Brown 2026",
+  "lado_texto": "esquerda",
+  "pastas_ref": [
+   "mano_brown",
+   "ice_blue",
+   "edi_rock",
+   "kl_jay"
+  ],
+  "substitui": [
+   "dados",
+   "dados"
+  ]
+ }
+]
