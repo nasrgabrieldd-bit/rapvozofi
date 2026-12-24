@@ -4,7 +4,14 @@ md = open(sys.argv[1]).read()
 m = re.search(r'^## Pronúncia[^\n]*\n(.*?)(?=^## )', md, re.S | re.M)
 out = {}
 for line in (m.group(1) if m else '').splitlines():
-    line = line.strip().lstrip('-* ').strip()
+    line = line.strip()
+    if line.startswith('|'):
+        cells = [c.strip() for c in line.strip('|').split('|')]
+        if len(cells) >= 2 and not set(cells[0]) <= set('-: ') and cells[0].lower() not in ('escrito', 'texto', 'palavra'):
+            line = cells[0] + ' → ' + ' / '.join('"' + x.strip() + '"' for x in cells[1].split('/'))
+        else:
+            continue
+    line = line.lstrip('-* ').strip()
     for item in re.split(r'\s+·\s+', line):
         if '→' not in item: continue
         a, b = item.split('→', 1)
