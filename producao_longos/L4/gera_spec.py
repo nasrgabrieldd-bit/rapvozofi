@@ -84,7 +84,7 @@ TAB = [
  # ===== 5 Abril de dois mil e onze: de graça =====
  (5, 0, D, 'iris', [big('25 DE ABRIL:|DE GRAÇA', 'vinte', 160, size=130, hi=['GRAÇA']), tag('SOUNDS AND COLOURS', 'sounds', 470), card('NÓ NA ORELHA NO AR', 'download de graça no site do artista', 'avisa', 540)]),
  (5, 1, D, None, [card('2006', '500 cópias prensadas', 'lá', 240, 'L'), card('2011', 'sem limite de cópias', 'aqui', 240, 'R'), mono('UM COMPUTADOR + UMA CONEXÃO', 'computador', 560)]),
- (5, 2, 'vid:lg_L4_17', None, [mono('2011 · MADRUGADA', 'notebook', 170), big('A PORTA|DE ENTRADA', 'porta', 240, size=130)]),
+ (5, 2, 'img:L4_23', None, [mono('2011 · MADRUGADA', 'notebook', 170), big('A PORTA|DE ENTRADA', 'porta', 240, size=130)]),
  (5, 3, 'vid:lg_L4_5', None, [tag('ROLLING STONE · JUNHO', 'rolling', 170), pills([('CD', 'cd'), ('VINIL', 'vinil')], 250), card('GRÁTIS E NA LOJA', 'ao mesmo tempo', 'loja', 500)]),
  (5, 4, 'img:L4_24', None, [stamp('ESGOTADO', 'esgotam', 'L', 290), mono('EM POUCAS HORAS', 'poucas', 400), card('DATA EXTRA', 'esgota também', 'extra', 480)]),
  (5, 5, 'img:L4_25', None, [big('SHOW NA RUA', 'show', 180, size=130), card('GRÁTIS', 'com os DJs Mr. Brown e Dan Dan', 'gratuito', 370), lower('PRAÇA VICTOR CIVITA', 'Pinheiros · 11/06/2011 · das 17h às 19h', 'praça')]),
