@@ -1708,8 +1708,8 @@
     },
     {
      "k": "stamp",
-     "t": "SEGUE",
-     "w": "segue",
+     "t": "O SHOW SEGUE",
+     "w": "show",
      "x": "R",
      "y": 620
     }
