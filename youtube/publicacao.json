@@ -421,11 +421,11 @@
    "fica_publico": "2026-12-24 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_019_mini.jpg",
    "video_id": "rH50zUgctWM",
-   "miniatura": "pendente",
+   "miniatura": "erro",
    "playlist": "PLIzh5l6wFV-0",
    "playlist_status": "via S&C",
    "estrategia": "B_pergunta_aberta",
-   "obs": " Enviado 24/12 05:06 pelo S&C; público 13h (Buffer detectou no canal 13h00)."
+   "obs": "Enviado 24/12 05:06 pelo S&C; público 13h (Buffer detectou no canal 13h00). | 25/12: miniatura NÃO aplicada — API do YouTube respondeu 403 (cota diária esgotada) em 2 tentativas; tentar de novo na próxima rotina."
   },
   {
    "id": "yt_006",
@@ -435,11 +435,11 @@
    "fica_publico": "2026-12-24 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_006_mini.jpg",
    "video_id": "17RnDU3yQyQ",
-   "miniatura": "pendente",
+   "miniatura": "erro",
    "playlist": "PLdJnd0BfBJvw",
    "playlist_status": "via S&C",
    "estrategia": "C_sem_introducao",
-   "obs": " Enviado 24/12 05:08 pelo S&C; público 17h (Buffer detectou no canal 17h00)."
+   "obs": "Enviado 24/12 05:08 pelo S&C; público 17h (Buffer detectou no canal 17h00). | 25/12: miniatura NÃO aplicada — API do YouTube respondeu 403 (cota diária esgotada) em 2 tentativas; tentar de novo na próxima rotina."
   },
   {
    "id": "yt_014",
