@@ -2,6 +2,8 @@
 
 Meta do Gabriel: **todo dia, pelo menos 4 Shorts e 2 vídeos longos públicos no YouTube.** O TikTok continua no Schedule & Chill (S&C) do jeito que está e nunca é mexido por esta rotina.
 
+> **Atenção (25/12/2026):** a fila de YouTube do S&C foi reorganizada em 25/12 00h44 por outra sessão (`producao_longos/plano_fila_yt.json`): 2 envios a cada 2 dias, às 12h e 17h (públicos 13h e 18h), mais longos novos fora da rotina (ex.: S&C 34696). Os horários 05:06/05:08/05:10 da tabela abaixo não valem mais para esses posts. Até o Gabriel confirmar o plano novo, a rotina não aplica o plano B a posts movidos por esse plano (não é falha de cota) e não põe no Buffer itens que estejam na fila do S&C (`canal_yt` "sc").
+
 ## Como os envios estão divididos (desde 09/12/2026)
 
 | O quê | Ferramenta | Horário de envio | Fica público |

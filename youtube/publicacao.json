@@ -420,11 +420,12 @@
    "sobe_privado": "2026-12-24 05:06",
    "fica_publico": "2026-12-24 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_019_mini.jpg",
-   "video_id": null,
+   "video_id": "rH50zUgctWM",
    "miniatura": "pendente",
    "playlist": "PLIzh5l6wFV-0",
    "playlist_status": "via S&C",
-   "estrategia": "B_pergunta_aberta"
+   "estrategia": "B_pergunta_aberta",
+   "obs": " Enviado 24/12 05:06 pelo S&C; público 13h (Buffer detectou no canal 13h00)."
   },
   {
    "id": "yt_006",
@@ -433,115 +434,124 @@
    "sobe_privado": "2026-12-24 05:08",
    "fica_publico": "2026-12-24 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_006_mini.jpg",
-   "video_id": null,
+   "video_id": "17RnDU3yQyQ",
    "miniatura": "pendente",
    "playlist": "PLdJnd0BfBJvw",
    "playlist_status": "via S&C",
-   "estrategia": "C_sem_introducao"
+   "estrategia": "C_sem_introducao",
+   "obs": " Enviado 24/12 05:08 pelo S&C; público 17h (Buffer detectou no canal 17h00)."
   },
   {
    "id": "yt_014",
    "post_id": 15782,
    "media_id": 18171,
-   "sobe_privado": "2026-12-25 05:08",
-   "fica_publico": "2026-12-25 17:00",
+   "sobe_privado": "2026-12-28 12:00",
+   "fica_publico": "2026-12-28 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_014_mini.jpg",
    "video_id": null,
    "miniatura": "pendente",
    "playlist": "PLQfXbnU9Duas",
    "playlist_status": "via S&C",
-   "estrategia": "D_contagem"
+   "estrategia": "D_contagem",
+   "obs": " 25/12: movido pelo novo plano da fila (antes 2026-12-25 05:08 → público 2026-12-25 17:00)."
   },
   {
    "id": "yt_033",
    "post_id": 15783,
    "media_id": 18172,
-   "sobe_privado": "2026-12-26 05:06",
-   "fica_publico": "2026-12-26 13:00",
+   "sobe_privado": "2027-01-03 17:00",
+   "fica_publico": "2027-01-03 18:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_033_mini.jpg",
    "video_id": null,
    "miniatura": "pendente",
    "playlist": "PLa3iAKvu1DVc",
    "playlist_status": "via S&C",
-   "estrategia": "A_controle"
+   "estrategia": "A_controle",
+   "obs": " 25/12: movido pelo novo plano da fila (antes 2026-12-26 05:06 → público 2026-12-26 13:00)."
   },
   {
    "id": "yt_039",
    "post_id": 15785,
    "media_id": 18174,
-   "sobe_privado": "2026-12-26 05:08",
-   "fica_publico": "2026-12-26 17:00",
+   "sobe_privado": "2027-01-05 12:00",
+   "fica_publico": "2027-01-05 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_039_mini.jpg",
    "video_id": null,
    "miniatura": "pendente",
    "playlist": "PLPN5BTWQvM1Q",
    "playlist_status": "via S&C",
-   "estrategia": "B_pergunta_aberta"
+   "estrategia": "B_pergunta_aberta",
+   "obs": " 25/12: movido pelo novo plano da fila (antes 2026-12-26 05:08 → público 2026-12-26 17:00)."
   },
   {
    "id": "yt_027",
    "post_id": 15787,
    "media_id": 18176,
-   "sobe_privado": "2026-12-27 05:06",
-   "fica_publico": "2026-12-27 13:00",
+   "sobe_privado": "2027-01-07 17:00",
+   "fica_publico": "2027-01-07 18:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_027_mini.jpg",
    "video_id": null,
    "miniatura": "pendente",
    "playlist": "PLJJh6Sh3cW2g",
    "playlist_status": "via S&C",
-   "estrategia": "C_sem_introducao"
+   "estrategia": "C_sem_introducao",
+   "obs": " 25/12: movido pelo novo plano da fila (antes 2026-12-27 05:06 → público 2026-12-27 13:00)."
   },
   {
    "id": "yt_020",
    "post_id": 15789,
    "media_id": 18178,
-   "sobe_privado": "2026-12-27 05:08",
-   "fica_publico": "2026-12-27 17:00",
+   "sobe_privado": "2027-01-09 12:00",
+   "fica_publico": "2027-01-09 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_020_mini.jpg",
    "video_id": null,
    "miniatura": "pendente",
    "playlist": "PLIzh5l6wFV-0",
    "playlist_status": "via S&C",
-   "estrategia": "D_contagem"
+   "estrategia": "D_contagem",
+   "obs": " 25/12: movido pelo novo plano da fila (antes 2026-12-27 05:08 → público 2026-12-27 17:00)."
   },
   {
    "id": "yt_007",
    "post_id": 15791,
    "media_id": 18180,
-   "sobe_privado": "2026-12-28 05:06",
-   "fica_publico": "2026-12-28 13:00",
+   "sobe_privado": "2027-01-11 17:00",
+   "fica_publico": "2027-01-11 18:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_007_mini.jpg",
    "video_id": null,
    "miniatura": "pendente",
    "playlist": "PLdJnd0BfBJvw",
    "playlist_status": "via S&C",
-   "estrategia": "A_controle"
+   "estrategia": "A_controle",
+   "obs": " 25/12: movido pelo novo plano da fila (antes 2026-12-28 05:06 → público 2026-12-28 13:00)."
   },
   {
    "id": "yt_015",
    "post_id": 15792,
    "media_id": 18181,
-   "sobe_privado": "2026-12-28 05:08",
-   "fica_publico": "2026-12-28 17:00",
+   "sobe_privado": "2027-01-13 12:00",
+   "fica_publico": "2027-01-13 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_015_mini.jpg",
    "video_id": null,
    "miniatura": "pendente",
    "playlist": "PLQfXbnU9Duas",
    "playlist_status": "via S&C",
-   "estrategia": "B_pergunta_aberta"
+   "estrategia": "B_pergunta_aberta",
+   "obs": " 25/12: movido pelo novo plano da fila (antes 2026-12-28 05:08 → público 2026-12-28 17:00)."
   },
   {
    "id": "yt_034",
    "post_id": 15793,
    "media_id": 18182,
-   "sobe_privado": "2026-12-29 05:06",
-   "fica_publico": "2026-12-29 13:00",
+   "sobe_privado": "2027-01-15 17:00",
+   "fica_publico": "2027-01-15 18:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_034_mini.jpg",
    "video_id": null,
    "miniatura": "pendente",
    "playlist": "PLa3iAKvu1DVc",
    "playlist_status": "via S&C",
-   "estrategia": "C_sem_introducao"
+   "estrategia": "C_sem_introducao",
+   "obs": " 25/12: movido pelo novo plano da fila (antes 2026-12-29 05:06 → público 2026-12-29 13:00)."
   },
   {
    "id": "esp_02",
@@ -615,14 +625,15 @@
    "id": "esp_07",
    "post_id": 15899,
    "media_id": 18321,
-   "sobe_privado": "2026-12-25 05:06",
-   "fica_publico": "2026-12-25 15:00",
+   "sobe_privado": "2026-12-26 12:00",
+   "fica_publico": "2026-12-26 13:00",
    "video_id": null,
    "miniatura": "pendente",
    "playlist": "PLJQ2J5gLYXSc",
    "playlist_status": "via S&C",
    "estrategia": "Caderno do Rap #2: o rap em 2026",
-   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/esp_07_mini.jpg"
+   "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/esp_07_mini.jpg",
+   "obs": " 25/12: movido pelo novo plano da fila (antes 2026-12-25 05:06 → público 2026-12-25 15:00)."
   },
   {
    "id": "yt_041",
@@ -662,6 +673,18 @@
    "fica_publico": "2026-12-23 13:00",
    "video_id": "Vq_LYe2iLX8",
    "obs": "Agendado no S&C fora desta rotina (22/12). Enviado 23/12 05:09, privado com publishAt 13h, miniatura set (S&C + API do YouTube). | 23/12 (rotina de miniaturas): sem miniatura_url no item, nada aplicado pela API; S&C informa thumbnail_status \"set\"."
+  },
+  {
+   "id": "sc_34696",
+   "post_id": 34696,
+   "sobe_privado": "2026-12-25 12:00",
+   "fica_publico": null,
+   "miniatura_url": null,
+   "video_id": null,
+   "miniatura": null,
+   "playlist": null,
+   "playlist_status": null,
+   "obs": "Longo do Criolo (Nó na Orelha), criado fora da rotina em 25/12; envio S&C 25/12 12:00. Horário público não registrado aqui."
   }
  ],
  "regra_horarios": "Desde 09/12/2026: no máximo 3 envios por dia no S&C (cota real do canal ~3/dia, só logo após ~05:05). 05:06 longo das 13h (ou especial das 15h), 05:08 longo das 17h, 05:10 o 4º Short do dia (privado, público às 16h). Cada vídeo sobe no mesmo dia em que fica público. Os outros 3 Shorts do dia (13h, 15h, 18h) vão pelo Buffer.",

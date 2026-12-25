@@ -1,5 +1,5 @@
 {
- "regras": "Limite real: o canal do YouTube aceita ~5 envios em 24h corridas (somando S&C, Buffer e Studio; erro 'daily posting limit'). Por dia: S&C 05:06 longo, 05:08 longo, 05:10 Short (privado, público 16h); Buffer 13h e 18h (2 Shorts). Total 5 = 3 Shorts + 2 longos. Itens das 15h ficam com status 'sem_vaga' e voltam quando o limite subir. TikTok nunca muda.",
+ "regras": "Limite real: o canal do YouTube aceita ~5 envios em 24h corridas (somando S&C, Buffer e Studio; erro 'daily posting limit'). Por dia: S&C 05:06 longo, 05:08 longo, 05:10 Short (privado, público 16h); Buffer 13h e 18h (2 Shorts). Total 5 = 3 Shorts + 2 longos. Itens das 15h ficam com status 'sem_vaga' e voltam quando o limite subir. TikTok nunca muda. | 25/12: a fila de YouTube do S&C foi reorganizada (producao_longos/plano_fila_yt.json): 2 envios a cada 2 dias, 12h e 17h, públicos 13h e 18h; os itens 'pendente' das 18h e os 'split' passaram para canal_yt 'sc'. O Buffer segue com 1 Short por dia às 13h.",
  "fila": [
   {
    "vid": "rv_mulheres_006",
@@ -435,8 +435,9 @@
    "atrasado": true,
    "canal_yt": "sc",
    "sc_youtube_post": 16200,
-   "yt_publica": "2026-12-31 16:00",
-   "obs": "23/12: envio S&C remarcado para 31/12 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
+   "yt_publica": "2027-01-21 13:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16200 (yt), envio 2027-01-21 12:00, público 2027-01-21 13:00. Antes: 2026-12-31 16:00. Não pôr no Buffer.",
+   "sc_envio": "2027-01-21 12:00"
   },
   {
    "vid": "rv_sabia_009",
@@ -461,8 +462,9 @@
    "atrasado": true,
    "canal_yt": "sc",
    "sc_youtube_post": 16204,
-   "yt_publica": "2027-01-04 16:00",
-   "obs": "23/12: envio S&C remarcado para 04/01 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
+   "yt_publica": "2027-01-31 18:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16204 (yt), envio 2027-01-31 17:00, público 2027-01-31 18:00. Antes: 2027-01-04 16:00. Não pôr no Buffer.",
+   "sc_envio": "2027-01-31 17:00"
   },
   {
    "vid": "rv_quebrada_010",
@@ -578,8 +580,9 @@
    "atrasado": true,
    "canal_yt": "sc",
    "sc_youtube_post": 16205,
-   "yt_publica": "2027-01-05 16:00",
-   "obs": "23/12: envio S&C remarcado para 05/01 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
+   "yt_publica": "2027-02-02 18:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16205 (yt), envio 2027-02-02 17:00, público 2027-02-02 18:00. Antes: 2027-01-05 16:00. Não pôr no Buffer.",
+   "sc_envio": "2027-02-02 17:00"
   },
   {
    "vid": "rv_mulheres_009",
@@ -604,8 +607,9 @@
    "atrasado": true,
    "canal_yt": "sc",
    "sc_youtube_post": 16206,
-   "yt_publica": "2027-01-06 16:00",
-   "obs": "23/12: envio S&C remarcado para 06/01 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
+   "yt_publica": "2027-02-04 18:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16206 (yt), envio 2027-02-04 17:00, público 2027-02-04 18:00. Antes: 2027-01-06 16:00. Não pôr no Buffer.",
+   "sc_envio": "2027-02-04 17:00"
   },
   {
    "vid": "rv_raiz_011",
@@ -694,12 +698,12 @@
    ],
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_008.mp4",
-   "buffer_post": null,
-   "status": "sem_vaga",
+   "buffer_post": "6b2e2ef020526577bb44ec65",
+   "status": "agendado_buffer",
    "categoria": "27",
-   "buffer_due": "2026-12-13 18:00",
+   "buffer_due": "2027-01-02 13:00",
    "canal_yt": "buffer",
-   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga."
+   "obs": "25/12: reabastecimento do Buffer (2027-01-02 13:00). Os itens 'pendente' estão todos na fila do S&C pelo novo plano, então entrou o sem_vaga mais antigo (YouTube já fora do S&C 11546, só TikTok)."
   },
   {
    "vid": "rv_quebrada_011",
@@ -717,12 +721,12 @@
    ],
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_011.mp4",
-   "buffer_post": null,
-   "status": "sem_vaga",
+   "buffer_post": "6b2e2ef92b0a871074be37eb",
+   "status": "agendado_buffer",
    "categoria": "27",
-   "buffer_due": "2026-12-14 13:00",
+   "buffer_due": "2027-01-03 13:00",
    "canal_yt": "buffer",
-   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga."
+   "obs": "25/12: reabastecimento do Buffer (2027-01-03 13:00). Os itens 'pendente' estão todos na fila do S&C pelo novo plano, então entrou o sem_vaga mais antigo (YouTube já fora do S&C 11547, só TikTok)."
   },
   {
    "vid": "rv_bronx_009",
@@ -746,8 +750,9 @@
    "buffer_due": "2026-12-14 15:00",
    "canal_yt": "sc",
    "sc_youtube_post": 24901,
-   "yt_publica": "2027-01-07 16:00",
-   "obs": "15/12: envio do S&C ficou com \"Processamento interrompido\" no YouTube Studio (arquivo original está íntegro). Reenvio agendado 30/12 05:10 (post 24901). Gabriel apaga o vídeo quebrado no Studio. 23/12: envio S&C remarcado para 07/01 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
+   "yt_publica": "2027-02-06 18:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 24901 (yt), envio 2027-02-06 17:00, público 2027-02-06 18:00. Antes: 2027-01-07 16:00. Não pôr no Buffer.",
+   "sc_envio": "2027-02-06 17:00"
   },
   {
    "vid": "rv_gta_007",
@@ -1286,11 +1291,14 @@
    "playlist": "PLdJnd0BfBJvw",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_raiz_014.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-20 18:00",
-   "canal_yt": "buffer",
-   "obs": "16/12: Buffer recusou (erro: máximo de 1 post de YouTube por dia; 20/12 já tem o das 13h). Vídeo já está no Buffer (asset 6b224fbcec08fab19beda852). YouTube continua no post S&C 11567 (20/12 18h). Aguarda decisão do Gabriel. 17/12: nova tentativa, mesma recusa (máximo 1 por dia). 18/12: terceira recusa, mesmo motivo. 21/12: S&C 11567 não subiu em 20/12 (cota do S&C); YouTube pendente, empurrado para 22/12 05:17 e vai disputar a cota da manhã. 22/12: S&C 11567 ainda com YouTube pendente (cota do S&C), empurrado de novo; não subiu em 22/12 05:17."
+   "canal_yt": "sc",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 11567 (pub), envio 2026-12-30 12:00, público 2026-12-30 13:00. Antes: 2026-12-20 18:00. Não pôr no Buffer.",
+   "sc_youtube_post": 11567,
+   "yt_publica": "2026-12-30 13:00",
+   "sc_envio": "2026-12-30 12:00"
   },
   {
    "vid": "rv_sabia_014",
@@ -1355,11 +1363,14 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_014.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-21 18:00",
-   "canal_yt": "buffer",
-   "obs": "22/12: S&C 11570 (21/12 18h) com YouTube pendente pela cota do S&C, empurrado para a manhã seguinte."
+   "canal_yt": "sc",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 11570 (pub), envio 2026-12-30 17:00, público 2026-12-30 18:00. Antes: 2026-12-21 18:00. Não pôr no Buffer.",
+   "sc_youtube_post": 11570,
+   "yt_publica": "2026-12-30 18:00",
+   "sc_envio": "2026-12-30 17:00"
   },
   {
    "vid": "rv_quebrada_015",
@@ -1424,10 +1435,14 @@
    "playlist": "PLdJnd0BfBJvw",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_raiz_015.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-22 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 11573,
+   "yt_publica": "2027-01-01 13:00",
+   "sc_envio": "2027-01-01 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 11573 (pub), envio 2027-01-01 12:00, público 2027-01-01 13:00. Antes: 2026-12-22 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_sabia_015",
@@ -1446,10 +1461,11 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_sabia_015.mp4",
    "buffer_post": "6b23a0bf965f1ed12f205e6a",
-   "status": "agendado_buffer",
+   "status": "publico",
    "categoria": "27",
    "buffer_due": "2026-12-23 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "Público em 23/12 13h06 pelo Buffer (status sent)."
   },
   {
    "vid": "rv_faixa_015",
@@ -1491,10 +1507,14 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_bronx_015.mp4",
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-23 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 11576,
+   "yt_publica": "2027-01-01 18:00",
+   "sc_envio": "2027-01-01 17:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 11576 (pub), envio 2027-01-01 17:00, público 2027-01-01 18:00. Antes: 2026-12-23 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_raiz_001",
@@ -1517,8 +1537,9 @@
    "buffer_due": null,
    "canal_yt": "sc",
    "sc_youtube_post": 11578,
-   "yt_publica": "2027-01-01 16:00",
-   "obs": "23/12: envio S&C remarcado para 01/01 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
+   "yt_publica": "2027-01-23 13:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 11578 (yt), envio 2027-01-23 12:00, público 2027-01-23 13:00. Antes: 2027-01-01 16:00. Não pôr no Buffer.",
+   "sc_envio": "2027-01-23 12:00"
   },
   {
    "vid": "rv_bronx_032",
@@ -1537,10 +1558,11 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": null,
    "buffer_post": "6b24f22eb91efb231725ae61",
-   "status": "agendado_buffer",
+   "status": "publico",
    "categoria": "27",
    "buffer_due": "2026-12-24 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "obs": "Público em 24/12 13h05 pelo Buffer (status sent)."
   },
   {
    "vid": "rv_raiz_031",
@@ -1580,10 +1602,14 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-24 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 15929,
+   "yt_publica": "2026-12-26 18:00",
+   "sc_envio": "2026-12-26 17:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15929 (pub), envio 2026-12-26 17:00, público 2026-12-26 18:00. Antes: 2026-12-24 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_sabia_001",
@@ -1606,8 +1632,9 @@
    "buffer_due": null,
    "canal_yt": "sc",
    "sc_youtube_post": 11579,
-   "yt_publica": "2027-01-02 16:00",
-   "obs": "23/12: envio S&C remarcado para 02/01 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
+   "yt_publica": "2027-01-25 13:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 11579 (yt), envio 2027-01-25 12:00, público 2027-01-25 13:00. Antes: 2027-01-02 16:00. Não pôr no Buffer.",
+   "sc_envio": "2027-01-25 12:00"
   },
   {
    "vid": "rv_mulheres_034",
@@ -1669,10 +1696,14 @@
    "playlist": "PLQfXbnU9Duas",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-25 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 15931,
+   "yt_publica": "2027-01-03 13:00",
+   "sc_envio": "2027-01-03 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15931 (split), envio 2027-01-03 12:00, público 2027-01-03 13:00. Antes: 2026-12-25 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_faixa_001",
@@ -1695,8 +1726,9 @@
    "buffer_due": null,
    "canal_yt": "sc",
    "sc_youtube_post": 11580,
-   "yt_publica": "2027-01-03 16:00",
-   "obs": "23/12: envio S&C remarcado para 03/01 05:10 (fora da rotina, para os Shorts do Rauls); publish_at não conferido."
+   "yt_publica": "2027-01-29 13:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 11580 (yt), envio 2027-01-29 12:00, público 2027-01-29 13:00. Antes: 2027-01-03 16:00. Não pôr no Buffer.",
+   "sc_envio": "2027-01-29 12:00"
   },
   {
    "vid": "rv_sabia_036",
@@ -1758,10 +1790,14 @@
    "playlist": "PLdJnd0BfBJvw",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-26 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 15939,
+   "yt_publica": "2027-01-07 13:00",
+   "sc_envio": "2027-01-07 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15939 (split), envio 2027-01-07 12:00, público 2027-01-07 13:00. Antes: 2026-12-26 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_quebrada_031",
@@ -1821,10 +1857,14 @@
    "playlist": "PLQfXbnU9Duas",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-27 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 15943,
+   "yt_publica": "2027-01-11 13:00",
+   "sc_envio": "2027-01-11 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15943 (split), envio 2027-01-11 12:00, público 2027-01-11 13:00. Antes: 2026-12-27 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_raiz_033",
@@ -1887,10 +1927,14 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-28 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 15947,
+   "yt_publica": "2027-01-15 13:00",
+   "sc_envio": "2027-01-15 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15947 (split), envio 2027-01-15 12:00, público 2027-01-15 13:00. Antes: 2026-12-28 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_raiz_034",
@@ -1950,10 +1994,14 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-29 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 15952,
+   "yt_publica": "2027-01-17 18:00",
+   "sc_envio": "2027-01-17 17:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15952 (split), envio 2027-01-17 17:00, público 2027-01-17 18:00. Antes: 2026-12-29 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_raiz_037",
@@ -2015,10 +2063,14 @@
    "playlist": "PLa3iAKvu1DVc",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-30 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 15953,
+   "yt_publica": "2027-01-19 18:00",
+   "sc_envio": "2027-01-19 17:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15953 (split), envio 2027-01-19 17:00, público 2027-01-19 18:00. Antes: 2026-12-30 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_raiz_043",
@@ -2080,10 +2132,14 @@
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2026-12-31 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 15963,
+   "yt_publica": "2027-01-21 18:00",
+   "sc_envio": "2027-01-21 17:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15963 (split), envio 2027-01-21 17:00, público 2027-01-21 18:00. Antes: 2026-12-31 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_sabia_041",
@@ -2145,10 +2201,14 @@
    "playlist": "PLQfXbnU9Duas",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-01 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 15972,
+   "yt_publica": "2027-01-23 18:00",
+   "sc_envio": "2027-01-23 17:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15972 (split), envio 2027-01-23 17:00, público 2027-01-23 18:00. Antes: 2027-01-01 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_sabia_032",
@@ -2166,10 +2226,14 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-02 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 15967,
+   "yt_publica": "2027-01-25 18:00",
+   "sc_envio": "2027-01-25 17:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15967 (split), envio 2027-01-25 17:00, público 2027-01-25 18:00. Antes: 2027-01-02 13:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_mulheres_044",
@@ -2187,10 +2251,14 @@
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-02 15:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 15974,
+   "yt_publica": "2027-01-27 13:00",
+   "sc_envio": "2027-01-27 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15974 (split), envio 2027-01-27 12:00, público 2027-01-27 13:00. Antes: 2027-01-02 15:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_sabia_043",
@@ -2208,10 +2276,14 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-02 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 15969,
+   "yt_publica": "2027-01-27 18:00",
+   "sc_envio": "2027-01-27 17:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15969 (split), envio 2027-01-27 17:00, público 2027-01-27 18:00. Antes: 2027-01-02 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_sabia_033",
@@ -2229,10 +2301,14 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-03 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 15968,
+   "yt_publica": "2027-01-29 18:00",
+   "sc_envio": "2027-01-29 17:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15968 (split), envio 2027-01-29 17:00, público 2027-01-29 18:00. Antes: 2027-01-03 13:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_sabia_034",
@@ -2250,10 +2326,14 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-03 15:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 15970,
+   "yt_publica": "2027-01-31 13:00",
+   "sc_envio": "2027-01-31 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15970 (split), envio 2027-01-31 12:00, público 2027-01-31 13:00. Antes: 2027-01-03 15:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_tela_001",
@@ -2271,10 +2351,14 @@
    "playlist": "PLaU-t1-6i-K4",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-04 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 16044,
+   "yt_publica": "2027-02-02 13:00",
+   "sc_envio": "2027-02-02 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16044 (split), envio 2027-02-02 12:00, público 2027-02-02 13:00. Antes: 2027-01-04 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_tela_002",
@@ -2292,10 +2376,14 @@
    "playlist": "PLaU-t1-6i-K4",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-05 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 16046,
+   "yt_publica": "2027-02-04 13:00",
+   "sc_envio": "2027-02-04 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16046 (split), envio 2027-02-04 12:00, público 2027-02-04 13:00. Antes: 2027-01-05 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_tela_003",
@@ -2313,10 +2401,14 @@
    "playlist": "PLaU-t1-6i-K4",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-06 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 16069,
+   "yt_publica": "2027-02-06 13:00",
+   "sc_envio": "2027-02-06 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16069 (split), envio 2027-02-06 12:00, público 2027-02-06 13:00. Antes: 2027-01-06 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_tela_004",
@@ -2334,10 +2426,14 @@
    "playlist": "PLaU-t1-6i-K4",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-07 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 16070,
+   "yt_publica": "2027-02-08 13:00",
+   "sc_envio": "2027-02-08 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16070 (split), envio 2027-02-08 12:00, público 2027-02-08 13:00. Antes: 2027-01-07 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_tela_005",
@@ -2355,10 +2451,14 @@
    "playlist": "PLaU-t1-6i-K4",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-08 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 16047,
+   "yt_publica": "2027-02-08 18:00",
+   "sc_envio": "2027-02-08 17:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16047 (split), envio 2027-02-08 17:00, público 2027-02-08 18:00. Antes: 2027-01-08 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_tela_006",
@@ -2376,10 +2476,14 @@
    "playlist": "PLaU-t1-6i-K4",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-09 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 16048,
+   "yt_publica": "2027-02-10 13:00",
+   "sc_envio": "2027-02-10 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16048 (split), envio 2027-02-10 12:00, público 2027-02-10 13:00. Antes: 2027-01-09 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_tela_008",
@@ -2397,10 +2501,14 @@
    "playlist": "PLaU-t1-6i-K4",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-10 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 16055,
+   "yt_publica": "2027-02-10 18:00",
+   "sc_envio": "2027-02-10 17:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16055 (split), envio 2027-02-10 17:00, público 2027-02-10 18:00. Antes: 2027-01-10 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_tela_009",
@@ -2418,10 +2526,14 @@
    "playlist": "PLaU-t1-6i-K4",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-11 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 16056,
+   "yt_publica": "2027-02-12 13:00",
+   "sc_envio": "2027-02-12 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16056 (split), envio 2027-02-12 12:00, público 2027-02-12 13:00. Antes: 2027-01-11 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_tela_010",
@@ -2439,10 +2551,14 @@
    "playlist": "PLaU-t1-6i-K4",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-12 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 16057,
+   "yt_publica": "2027-02-12 18:00",
+   "sc_envio": "2027-02-12 17:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16057 (split), envio 2027-02-12 17:00, público 2027-02-12 18:00. Antes: 2027-01-12 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_tela_011",
@@ -2460,10 +2576,14 @@
    "playlist": "PLaU-t1-6i-K4",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-13 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 16058,
+   "yt_publica": "2027-02-14 13:00",
+   "sc_envio": "2027-02-14 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16058 (split), envio 2027-02-14 12:00, público 2027-02-14 13:00. Antes: 2027-01-13 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_tela_012",
@@ -2481,10 +2601,14 @@
    "playlist": "PLaU-t1-6i-K4",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-14 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 16062,
+   "yt_publica": "2027-02-14 18:00",
+   "sc_envio": "2027-02-14 17:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16062 (split), envio 2027-02-14 17:00, público 2027-02-14 18:00. Antes: 2027-01-14 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_tela_013",
@@ -2502,10 +2626,14 @@
    "playlist": "PLaU-t1-6i-K4",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-15 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 16063,
+   "yt_publica": "2027-02-16 13:00",
+   "sc_envio": "2027-02-16 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16063 (split), envio 2027-02-16 12:00, público 2027-02-16 13:00. Antes: 2027-01-15 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_tela_014",
@@ -2523,10 +2651,14 @@
    "playlist": "PLaU-t1-6i-K4",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-16 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 16064,
+   "yt_publica": "2027-02-16 18:00",
+   "sc_envio": "2027-02-16 17:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16064 (split), envio 2027-02-16 17:00, público 2027-02-16 18:00. Antes: 2027-01-16 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rv_tela_015",
@@ -2544,10 +2676,14 @@
    "playlist": "PLaU-t1-6i-K4",
    "video_url": null,
    "buffer_post": null,
-   "status": "pendente",
+   "status": "agendado_sc_youtube",
    "categoria": "27",
    "buffer_due": "2027-01-17 18:00",
-   "canal_yt": "buffer"
+   "canal_yt": "sc",
+   "sc_youtube_post": 16065,
+   "yt_publica": "2027-02-18 13:00",
+   "sc_envio": "2027-02-18 12:00",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 16065 (split), envio 2027-02-18 12:00, público 2027-02-18 13:00. Antes: 2027-01-17 18:00. Não pôr no Buffer."
   },
   {
    "vid": "rauls_sc_31657",
@@ -2557,11 +2693,11 @@
    "canal_yt": "sc",
    "sc_youtube_post": 31657,
    "yt_publica": "2026-12-23 16:00",
-   "status": "publicado_privado_ate_16h",
+   "status": "publico",
    "video_id": "IXNmXrY9zmI",
    "buffer_post": null,
    "buffer_due": null,
-   "obs": "Criado no S&C em 22/12 fora desta rotina. Enviado 23/12 05:10, privado com publishAt 16h (API do YouTube)."
+   "obs": "Público em 23/12 16h (S&C publicado; Buffer detectou no canal às 16h00)."
   },
   {
    "vid": "rauls_sc_31662",
@@ -2571,11 +2707,11 @@
    "canal_yt": "sc",
    "sc_youtube_post": 31662,
    "yt_publica": "2026-12-24 16:00",
-   "status": "agendado_sc_youtube",
-   "video_id": null,
+   "status": "publico",
+   "video_id": "KqQ7oOdMcnw",
    "buffer_post": null,
    "buffer_due": null,
-   "obs": "Criado no S&C em 22/12 fora desta rotina. Horário público não conferido."
+   "obs": "Enviado pelo S&C em 24/12 05:10; público 16h (Buffer detectou no canal às 16h00)."
   },
   {
    "vid": "rauls_sc_31683",
@@ -2584,12 +2720,13 @@
    "title": "Short do Rauls (agendado fora da rotina)",
    "canal_yt": "sc",
    "sc_youtube_post": 31683,
-   "yt_publica": "2026-12-25 16:00",
+   "yt_publica": "2026-12-28 18:00",
    "status": "agendado_sc_youtube",
    "video_id": null,
    "buffer_post": null,
    "buffer_due": null,
-   "obs": "Criado no S&C em 22/12 fora desta rotina. Horário público não conferido."
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 31683 (yt), envio 2026-12-28 17:00, público 2026-12-28 18:00. Antes: 2026-12-25 16:00. Não pôr no Buffer.",
+   "sc_envio": "2026-12-28 17:00"
   },
   {
    "vid": "rauls_sc_31695",
@@ -2598,12 +2735,13 @@
    "title": "Short do Rauls (agendado fora da rotina)",
    "canal_yt": "sc",
    "sc_youtube_post": 31695,
-   "yt_publica": "2026-12-26 16:00",
+   "yt_publica": "2027-01-05 18:00",
    "status": "agendado_sc_youtube",
    "video_id": null,
    "buffer_post": null,
    "buffer_due": null,
-   "obs": "Criado no S&C em 22/12 fora desta rotina. Horário público não conferido."
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 31695 (yt), envio 2027-01-05 17:00, público 2027-01-05 18:00. Antes: 2026-12-26 16:00. Não pôr no Buffer.",
+   "sc_envio": "2027-01-05 17:00"
   },
   {
    "vid": "rauls_sc_31697",
@@ -2612,12 +2750,13 @@
    "title": "Short do Rauls (agendado fora da rotina)",
    "canal_yt": "sc",
    "sc_youtube_post": 31697,
-   "yt_publica": "2026-12-27 16:00",
+   "yt_publica": "2027-01-09 18:00",
    "status": "agendado_sc_youtube",
    "video_id": null,
    "buffer_post": null,
    "buffer_due": null,
-   "obs": "Criado no S&C em 22/12 fora desta rotina. Horário público não conferido."
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 31697 (yt), envio 2027-01-09 17:00, público 2027-01-09 18:00. Antes: 2026-12-27 16:00. Não pôr no Buffer.",
+   "sc_envio": "2027-01-09 17:00"
   },
   {
    "vid": "rauls_sc_31701",
@@ -2626,12 +2765,13 @@
    "title": "Short do Rauls (agendado fora da rotina)",
    "canal_yt": "sc",
    "sc_youtube_post": 31701,
-   "yt_publica": "2026-12-28 16:00",
+   "yt_publica": "2027-01-13 18:00",
    "status": "agendado_sc_youtube",
    "video_id": null,
    "buffer_post": null,
    "buffer_due": null,
-   "obs": "Criado no S&C em 22/12 fora desta rotina. Horário público não conferido."
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 31701 (yt), envio 2027-01-13 17:00, público 2027-01-13 18:00. Antes: 2026-12-28 16:00. Não pôr no Buffer.",
+   "sc_envio": "2027-01-13 17:00"
   },
   {
    "vid": "rauls_sc_31703",
@@ -2640,12 +2780,13 @@
    "title": "Short do Rauls (agendado fora da rotina)",
    "canal_yt": "sc",
    "sc_youtube_post": 31703,
-   "yt_publica": "2026-12-29 16:00",
+   "yt_publica": "2027-01-17 13:00",
    "status": "agendado_sc_youtube",
    "video_id": null,
    "buffer_post": null,
    "buffer_due": null,
-   "obs": "Criado no S&C em 22/12 fora desta rotina. Horário público não conferido."
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 31703 (yt), envio 2027-01-17 12:00, público 2027-01-17 13:00. Antes: 2026-12-29 16:00. Não pôr no Buffer.",
+   "sc_envio": "2027-01-17 12:00"
   },
   {
    "vid": "rauls_sc_31708",
@@ -2654,12 +2795,13 @@
    "title": "Short do Rauls (agendado fora da rotina)",
    "canal_yt": "sc",
    "sc_youtube_post": 31708,
-   "yt_publica": "2026-12-30 16:00",
+   "yt_publica": "2027-01-19 13:00",
    "status": "agendado_sc_youtube",
    "video_id": null,
    "buffer_post": null,
    "buffer_due": null,
-   "obs": "Criado no S&C em 22/12 fora desta rotina. Horário público não conferido."
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 31708 (yt), envio 2027-01-19 12:00, público 2027-01-19 13:00. Antes: 2026-12-30 16:00. Não pôr no Buffer.",
+   "sc_envio": "2027-01-19 12:00"
   }
  ]
 }
