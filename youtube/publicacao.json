@@ -684,7 +684,7 @@
    "miniatura": null,
    "playlist": null,
    "playlist_status": null,
-   "obs": "Longo do Criolo (Nó na Orelha), criado fora da rotina em 25/12; envio S&C 25/12 12:00. Horário público não registrado aqui. | 26/12 05:45: NÃO subiu. Envio de 25/12 12h ficou esperando a cota do S&C, foi empurrado para 26/12 05:19 e às 05:45 ainda estava pendente (vídeo não aparece no canal). Plano B não usado: horário público não registrado e o post é do plano novo da fila; decisão com o Gabriel."
+   "obs": "Longo do Criolo (Nó na Orelha), criado fora da rotina em 25/12; envio S&C 25/12 12:00. Horário público não registrado aqui. | 26/12 05:45: NÃO subiu. Envio de 25/12 12h ficou esperando a cota do S&C, foi empurrado para 26/12 05:19 e às 05:45 ainda estava pendente (vídeo não aparece no canal). Plano B não usado: horário público não registrado e o post é do plano novo da fila; decisão com o Gabriel. | 26/12 (rotina de miniaturas): ainda pendente; S&C diz que sai sozinho por volta de 27/12 05:19 (esperando a cota diária de uploads). Item sem miniatura_url: quando subir, não há miniatura para aplicar pela API."
   }
  ],
  "regra_horarios": "Desde 09/12/2026: no máximo 3 envios por dia no S&C (cota real do canal ~3/dia, só logo após ~05:05). 05:06 longo das 13h (ou especial das 15h), 05:08 longo das 17h, 05:10 o 4º Short do dia (privado, público às 16h). Cada vídeo sobe no mesmo dia em que fica público. Os outros 3 Shorts do dia (13h, 15h, 18h) vão pelo Buffer.",
