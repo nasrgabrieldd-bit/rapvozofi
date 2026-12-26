@@ -796,12 +796,12 @@
    ],
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_mulheres_011.mp4",
-   "buffer_post": null,
-   "status": "sem_vaga",
+   "buffer_post": "6b2f7e9b73b72b98a40894ca",
+   "status": "agendado_buffer",
    "categoria": "27",
-   "buffer_due": "2026-12-14 18:00",
+   "buffer_due": "2027-01-04 13:00",
    "canal_yt": "buffer",
-   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga."
+   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga. | 26/12: reabastecimento do Buffer (2027-01-04 13:00, asset 6b2f7e8f514d5c2662e46850). Não há itens buffer \"pendente\"; entrou o sem_vaga mais antigo. S&C 11549 já era só TikTok (publicado), sem mudança."
   },
   {
    "vid": "rv_raiz_012",
@@ -1652,10 +1652,12 @@
    "playlist": "PLPN5BTWQvM1Q",
    "video_url": null,
    "buffer_post": "6b24f22f53ff05cb2912b750",
-   "status": "agendado_buffer",
+   "status": "publico",
    "categoria": "27",
    "buffer_due": "2026-12-25 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "video_id": "chM3Ap4AaQU",
+   "obs": "26/12: público em 25/12 13h05 pelo Buffer (status sent; API do YouTube confirma chM3Ap4AaQU público)."
   },
   {
    "vid": "rv_quebrada_035",

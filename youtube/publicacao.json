@@ -421,11 +421,11 @@
    "fica_publico": "2026-12-24 13:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_019_mini.jpg",
    "video_id": "rH50zUgctWM",
-   "miniatura": "erro",
+   "miniatura": "ok",
    "playlist": "PLIzh5l6wFV-0",
    "playlist_status": "via S&C",
    "estrategia": "B_pergunta_aberta",
-   "obs": "Enviado 24/12 05:06 pelo S&C; público 13h (Buffer detectou no canal 13h00). | 25/12: miniatura NÃO aplicada — API do YouTube respondeu 403 (cota diária esgotada) em 2 tentativas; tentar de novo na próxima rotina."
+   "obs": "Enviado 24/12 05:06 pelo S&C; público 13h (Buffer detectou no canal 13h00). | 25/12: miniatura NÃO aplicada — API do YouTube respondeu 403 (cota diária esgotada) em 2 tentativas; tentar de novo na próxima rotina. | 26/12: miniatura aplicada via API do YouTube (Composio, sucesso confirmado)."
   },
   {
    "id": "yt_006",
@@ -435,11 +435,11 @@
    "fica_publico": "2026-12-24 17:00",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/yt_006_mini.jpg",
    "video_id": "17RnDU3yQyQ",
-   "miniatura": "erro",
+   "miniatura": "ok",
    "playlist": "PLdJnd0BfBJvw",
    "playlist_status": "via S&C",
    "estrategia": "C_sem_introducao",
-   "obs": "Enviado 24/12 05:08 pelo S&C; público 17h (Buffer detectou no canal 17h00). | 25/12: miniatura NÃO aplicada — API do YouTube respondeu 403 (cota diária esgotada) em 2 tentativas; tentar de novo na próxima rotina."
+   "obs": "Enviado 24/12 05:08 pelo S&C; público 17h (Buffer detectou no canal 17h00). | 25/12: miniatura NÃO aplicada — API do YouTube respondeu 403 (cota diária esgotada) em 2 tentativas; tentar de novo na próxima rotina. | 26/12: miniatura aplicada via API do YouTube (Composio, sucesso confirmado)."
   },
   {
    "id": "yt_014",
@@ -684,7 +684,7 @@
    "miniatura": null,
    "playlist": null,
    "playlist_status": null,
-   "obs": "Longo do Criolo (Nó na Orelha), criado fora da rotina em 25/12; envio S&C 25/12 12:00. Horário público não registrado aqui."
+   "obs": "Longo do Criolo (Nó na Orelha), criado fora da rotina em 25/12; envio S&C 25/12 12:00. Horário público não registrado aqui. | 26/12 05:45: NÃO subiu. Envio de 25/12 12h ficou esperando a cota do S&C, foi empurrado para 26/12 05:19 e às 05:45 ainda estava pendente (vídeo não aparece no canal). Plano B não usado: horário público não registrado e o post é do plano novo da fila; decisão com o Gabriel."
   }
  ],
  "regra_horarios": "Desde 09/12/2026: no máximo 3 envios por dia no S&C (cota real do canal ~3/dia, só logo após ~05:05). 05:06 longo das 13h (ou especial das 15h), 05:08 longo das 17h, 05:10 o 4º Short do dia (privado, público às 16h). Cada vídeo sobe no mesmo dia em que fica público. Os outros 3 Shorts do dia (13h, 15h, 18h) vão pelo Buffer.",
