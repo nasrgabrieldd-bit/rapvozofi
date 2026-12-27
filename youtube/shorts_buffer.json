@@ -819,12 +819,12 @@
    ],
    "playlist": "PLdJnd0BfBJvw",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_raiz_012.mp4",
-   "buffer_post": null,
-   "status": "sem_vaga",
+   "buffer_post": "6b30d02deecc05c0d3e1d97f",
+   "status": "agendado_buffer",
    "categoria": "27",
-   "buffer_due": "2026-12-15 13:00",
+   "buffer_due": "2027-01-05 13:00",
    "canal_yt": "buffer",
-   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga."
+   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga. | 27/12: reabastecimento do Buffer (2027-01-05 13:00, asset 6b30d01ea681f851eb63313c). Não há itens buffer \"pendente\"; entrou o sem_vaga mais antigo. S&C 11550 já era só TikTok (publicado), sem mudança."
   },
   {
    "vid": "rv_faixa_011",
@@ -1602,14 +1602,15 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": null,
    "buffer_post": null,
-   "status": "agendado_sc_youtube",
+   "status": "publico",
    "categoria": "27",
    "buffer_due": "2026-12-24 18:00",
    "canal_yt": "sc",
    "sc_youtube_post": 15929,
-   "yt_publica": "2026-12-26 18:00",
+   "yt_publica": "2026-12-27 05:07",
    "sc_envio": "2026-12-26 17:00",
-   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15929 (pub), envio 2026-12-26 17:00, público 2026-12-26 18:00. Antes: 2026-12-24 18:00. Não pôr no Buffer."
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 15929 (pub), envio 2026-12-26 17:00, público 2026-12-26 18:00. Antes: 2026-12-24 18:00. Não pôr no Buffer. | 27/12: o envio de 26/12 17h foi empurrado pela cota do S&C e subiu em 27/12 05:06 (8YA6fuYcsg0). Como o horário de publicação (26/12 18h) já tinha passado, o vídeo ficou público na hora (API do YouTube: public, processed).",
+   "video_id": "8YA6fuYcsg0"
   },
   {
    "vid": "rv_sabia_001",
@@ -1748,10 +1749,12 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": null,
    "buffer_post": "6b26441fd0c4ec9f2a49d705",
-   "status": "agendado_buffer",
+   "status": "publico",
    "categoria": "27",
    "buffer_due": "2026-12-26 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "video_id": "2oXTLTab7iM",
+   "obs": "26/12: Buffer sent 13h05, público (API do YouTube)."
   },
   {
    "vid": "rv_bronx_031",
