@@ -1,7 +1,7 @@
 {
  "regras": {
   "conta": "@rapvoz (Composio instagram_beeway-gabi, ig_user_id 29072264165806303; a instagram_latuka-kid perdeu o token em dez/2026)",
-  "horario": "13:00 America/Sao_Paulo, 1 por dia",
+  "horario": "13:00 e 18:00 America/Sao_Paulo, 2 por dia (1 por execução)",
   "share_to_feed": false,
   "ordem_quadros": [
    "raiz",
@@ -11,7 +11,7 @@
    "bronx",
    "mulheres"
   ],
-  "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/<id>.mp4",
+  "video_url": "campo video_url do item, se existir; senão https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/<id>.mp4",
   "hashtags": "usar # normal na legenda (não %23)",
   "aviso_imagens": "Toda legenda termina com: Imagens ilustrativas. Não retratam as pessoas citadas no vídeo."
  },
@@ -631,6 +631,398 @@
    "legenda": "Tasha & Tracie (Tasha e Tracie Okereke) são gêmeas do Jardim Peri, zona norte de SP, filhas de mãe brasileira e pai nigeriano. Criaram o blog Expensive $hit (2014), lançaram os EPs Rouff e Diretoria, foram indicadas ao BET Hip Hop Awards (2022), abriram o The Town (2023) e lançaram Serena & Venus (2025).\nFontes: ELLE Brasil, Billboard Brasil, Rolling Stone Brasil, Hypebeast.\n#tashaetracie #mulheresnorap #rapnacional #jardimperi #mulheresnomic #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
    "status": "pendente",
    "data_prevista": "2027-02-27 13:00"
+  },
+  {
+   "id": "rv_raiz_031",
+   "legenda": "O RZO (Rapaziada da Zona Oeste), de Pirituba, nasceu nos anos 80 com Helião, Sandrão e DJ Cia. O primeiro disco (1996) trouxe O Rap do Trem; depois veio Todos São Manos (1999). Voltou aos palcos em 2014.\n\nFontes: Diário do Grande ABC; Rolling Stone Brasil; VICE Brasil (fotos de Alexandre De Maio); Last.fm (biografia)\n\n#rzo #pirituba #rapnacional #raiz #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/ad84169e-b1db-4f92-8806-b2d9dca2cce7.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_faixa_035",
+   "legenda": "Hoje Cedo junta Emicida e Pitty no primeiro álbum de estúdio do rapper, O Glorioso Retorno de Quem Nunca Esteve Aqui (2013), lançado pelo Laboratório Fantasma.\n\nFontes: YouTube Brasil (blog oficial, 26/09/2013); Catraca Livre; Guia da Semana; Qobuz; Vagalume (letra)\n\n#emicida #pitty #hojecedo #rapnacional #portrasdafaixa #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/632bd5c0-9af0-4765-97c6-4e388fa4c5f9.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_sabia_032",
+   "legenda": "Hook (anzol, em inglês) é o nome do refrão no rap. Um estudo de 2016 com 3 mil pessoas, liderado por Kelly Jakubowski (Goldsmiths/Durham), mostrou que as músicas que grudam na cabeça (earworms) costumam ser mais rápidas, com melodia de formato comum e algum salto ou repetição diferente.\n\nFontes: APA (comunicado do estudo, 03/11/2016); Goldsmiths, University of London; Durham University (Durham Research Online); CBS News (2016)\n\n#hook #refrao #earworm #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/63918b40-4fa2-4371-b328-98f52ba3485b.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_quebrada_031",
+   "legenda": "O Instituto Favela da Paz, no Jardim Ângela (SP), nasceu da banda Poesia Samba Soul (1989), dos irmãos Claudio e Fábio Miranda. Oficializado em 2010, une estúdio, aulas de música, vídeo e grafite e ações de sustentabilidade.\n\nFontes: The Christian Science Monitor (2013); RioOnWatch; Tamera (Portugal); Repositório UNIP (pesquisa); Rolling Stone Brasil\n\n#faveladapaz #jardimangela #quebradaquetransforma #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/88315abf-4869-4716-a6cb-9b8530fb8b55.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_bronx_031",
+   "legenda": "Mas Que Nada, de Jorge Ben (1963), virou sucesso com Sérgio Mendes em 1966 e voltou em 2006, regravada com o Black Eyed Peas no álbum Timeless, produzido por will.i.am.\n\nFontes: Rolling Stone Brasil (guia de CD); NPR (2006); Qobuz (Timeless); Miami New Times\n\n#masquenada #sergiomendes #blackeyedpeas #jorgeben #dobronxpromundo #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/de84ed9f-4a26-4b46-96a3-e5eb2d384b86.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_mulheres_033",
+   "legenda": "Ebony (Milena Pinto de Oliveira), de Queimados (RJ), começou em 2018 postando faixas gravadas no celular, foi Revelação do Rap no Genius Brasil 2019 e lançou Terapia (2023) e KM2 (2025).\n\nFontes: Rolling Stone Brasil; Billboard Brasil; Qobuz (biografia); O Povo (2024)\n\n#ebony #km2 #terapia #mulheresnomic #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/05e5e11c-ac4e-425b-989d-41c766582abd.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_tela_001",
+   "legenda": "Antônia (Tata Amaral, roteiro com Roberto Moreira) acompanha quatro amigas da Vila Brasilândia que deixam de fazer vocal de apoio para um grupo de rap masculino e criam o próprio grupo. As protagonistas são Negra Li, Leilah Moreno, Quelynah e Cindy, cantoras que estrearam como atrizes; o elenco tem ainda Thaíde e Sandra de Sá. O filme passou pelo Festival de Toronto em 2006, estreou nos cinemas em fevereiro de 2007 e deu origem a uma série da Globo com o mesmo elenco.\n\nFontes: Rolling Stone Brasil (A excêntrica família de Antônia); Revista AIM (entrevista com Tata Amaral); Guia da Semana (Antônia); IFFR (Festival de Roterdã, ficha do filme); Screen Daily (crítica de Antônia)\n\n#antonia #negrali #rapnacional #rapnatela #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/327c4045-591a-4a5e-9e88-a2f93b8205c4.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_gta_001",
+   "legenda": "Young Maylay (Chris Bellard), rapper de Los Angeles, foi escolhido para dar voz e movimentos ao CJ de GTA San Andreas (2004) depois de uma ligação com DJ Pooh que estava no viva-voz numa reunião da Rockstar.\n\nFontes: GameSpot (elenco de San Andreas, 2004); Gameranx (2025); Rolling Stone (20 anos de San Andreas); IMDb (créditos do jogo)\n\n#gta #sanandreas #cj #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/21b80a9c-7737-41da-88c4-e342e2ae9de7.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_raiz_033",
+   "legenda": "O 509-E foi criado em 1999 por Dexter e Afro-X, que dividiam a cela 509-E do pavilhão 7 do Carandiru. Lançou Provérbios 13 (2000) e MMII DC (2002), terminou em 2003 e voltou aos palcos em 2019 com a turnê Vivos.\n\nFontes: Brasil de Fato (24/06/2019); CartaCapital; Alma Preta; Unicamp (PRP, 2024); UnB (TCC, 2016)\n\n#509e #dexter #afrox #carandiru #raiz #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/10ad1585-6f16-4076-bff1-a2b497a0eee8.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_faixa_042",
+   "legenda": "Não É Sério, do Charlie Brown Jr. com Negra Li, saiu em Nadando com os Tubarões (2000). A composição é dividida entre Chorão, Champignon, Renato Pelado e Negra Li, que voltou a cantar a faixa com a banda no Acústico MTV (2003).\n\nFontes: Rolling Stone Brasil (Negra Li sobre Chorão); Nova Brasil FM (2023); Deezer (créditos); Gazeta de S. Paulo (Acústico MTV)\n\n#naoeserio #charliebrownjr #negrali #portrasdafaixa #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/34bc5ff7-c454-408b-a427-577b0479b905.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_sabia_033",
+   "legenda": "Feat. é abreviação de featuring (com a participação de). Em 2002, o Grammy criou a categoria de melhor colaboração de rap com canto; a primeira vencedora foi Let Me Blow Ya Mind, de Eve com Gwen Stefani. Desde 2021 ela se chama Best Melodic Rap Performance; em 2026, venceu luther, de Kendrick Lamar com SZA.\n\nFontes: Grammy.com (categoria e vencedores); Rolling Stone (vencedores de 2002); Apple Music (Best Rap/Sung Collaboration); American Songwriter\n\n#feat #grammy #parceria #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/506999eb-245e-4a0a-89ea-c3ba43948014.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_quebrada_034",
+   "legenda": "O Museu de Favela (MUF), fundado em 2008 por moradores do Pavão, Pavãozinho e Cantagalo, na zona sul do Rio, trata o território como acervo vivo. O Circuito Casas-Tela, idealizado pelo grafiteiro ACME, conta a história das comunidades em grafites nas fachadas das casas.\n\nFontes: RioOnWatch (perfil do MUF); Revista UERJ Intratextos; Revista Unochapecó (Becos e vielas do Museu de Favela); Le Petit Journal Rio (2015); Christian Science Monitor (2024)\n\n#museudefavela #cantagalo #pavaopavaozinho #quebradaquetransforma #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/79377d08-e423-4472-9a41-af23fc25fb96.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_bronx_032",
+   "legenda": "Beautiful (Snoop Dogg com Pharrell e Charlie Wilson), produzida pelos Neptunes, teve o clipe gravado no Rio de Janeiro em janeiro de 2003, com cenas no Parque Lage, no Leme e na Escadaria Selarón.\n\nFontes: Omelete (17/01/2003); Last.fm (ficha da música); Chuck's Connection (clipe); IMDb (clipe de 2003)\n\n#snoopdogg #pharrell #beautiful #rio #dobronxpromundo #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/a7670578-2791-4b1f-9013-f89aaa254060.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_mulheres_034",
+   "legenda": "Duquesa (Jeysa Ribeiro) nasceu em Feira de Santana (BA) em 1º/05/2000, começou em 2015 e lançou Taurus (2023) e Taurus, Vol. 2 (2024), pelo selo Boogie Naipe, que passou de 176 milhões de streams.\n\nFontes: Rolling Stone Brasil; Billboard Brasil; Alma Preta (15/12/2024); O Povo\n\n#duquesa #taurus #rapbaiano #mulheresnomic #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/b58ec876-4e61-4c9f-bca2-6d4ea66b3be1.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_tela_002",
+   "legenda": "Racionais: Das Ruas de São Paulo pro Mundo (2022), dirigido por Juliana Vicente e produzido pela Preta Portê Filmes, reúne entrevistas e cenas inéditas de 30 anos de carreira de Mano Brown, Ice Blue, Edi Rock e KL Jay. Foi exibido na 46ª Mostra de São Paulo (31/10/2022, Cinemateca), estreou na Netflix em 16/11/2022 e chegou ao topo da plataforma no Brasil no dia seguinte.\n\nFontes: Rolling Stone Brasil (2022); ELLE Brasil (entrevista com Juliana Vicente); AdoroCinema (entrevista com Juliana Vicente); Olhar Digital (2022); 46ª Mostra Internacional de Cinema de São Paulo\n\n#racionais #manobrown #documentario #rapnatela #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/7540b29c-7b9b-4f59-b19a-3dde96575df0.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_gta_002",
+   "legenda": "No GTA VI (lançado em 19/11/2026), a rádio Dirty South Classics é apresentada por Trick Daddy e Trina, dois nomes do rap de Miami. São 39 músicas do rap do sul dos EUA, de Atlanta a Nova Orleans, e ainda o programa The Tap In, com Gucci Mane.\n\nFontes: Rockstar Games (site oficial do GTA VI, 08/10/2026); Video Games Chronicle (DJs e apresentadores do GTA 6); GamePro (lista da Dirty South Classics); Revolt (anúncio dos locutores)\n\n#gta6 #gtavi #trickdaddy #trina #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/99fc6efd-744d-4dd8-ad57-03ac93512670.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_raiz_034",
+   "legenda": "O Câmbio Negro foi fundado em 1990 na Ceilândia (DF) pelo rapper X. Lançou Sub-Raça (1993), Diário de um Feto (1995) e Câmbio Negro (1998), virou banda em 1994 e comemorou 35 anos em 2025 com festival na Esplanada dos Ministérios.\n\nFontes: Correio Braziliense; Jornal de Brasília (35 anos); Uai (2018); Metrópoles (2017); Brasil de Fato\n\n#cambionegro #ceilandia #rapdf #raiz #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/91ea86a6-cde1-42d5-82a0-585b877b07dd.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_faixa_044",
+   "legenda": "Rap da Felicidade, de Cidinho e Doca, da Cidade de Deus, é um dos hinos do funk carioca dos anos 90, época em que as músicas dos MCs de funk eram chamadas de raps. Hoje é tema de artigos acadêmicos e atividades escolares.\n\nFontes: Jornal de Brasília (funk em 1994); Gazeta de S. Paulo; Revista Alere (Unemat); Google Arts & Culture (Folha de S.Paulo); eduCAPES\n\n#rapdafelicidade #cidinhoedoca #funkcarioca #portrasdafaixa #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/4645a4b8-9a40-4c0d-bdfe-65391013e94e.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_sabia_034",
+   "legenda": "A cappella é a gravação só de voz. A versão a cappella de The Black Album (Jay-Z, novembro de 2003) foi lançada para incentivar remixes; com ela, Danger Mouse fez The Grey Album (fevereiro de 2004), misturando a voz do Jay-Z com samples do Álbum Branco dos Beatles. A EMI tentou barrar a distribuição.\n\nFontes: Rolling Stone (2004 e 2020); NPR (28/02/2004); American Songwriter; Grammy.com (The Black Album)\n\n#acappella #jayz #greyalbum #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/7869af79-7d19-4e84-bd26-89b36354c335.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_quebrada_035",
+   "legenda": "A Taça das Favelas, organizada pela CUFA desde 2012, é considerada o maior torneio de futebol entre favelas do mundo. Começou no Rio, se espalhou pelo país e, segundo a CUFA, cerca de 500 jovens já chegaram ao futebol profissional por ela.\n\nFontes: Meio & Mensagem (13/01/2012); Lance! (Taça das Favelas Nacional); Brasil de Fato (2024); Gazeta Esportiva; Prefeitura de Jundiaí\n\n#tacadasfavelas #cufa #futebol #quebradaquetransforma #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/418848ec-75ee-4ba6-a3dc-8a928d63aeaf.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_bronx_034",
+   "legenda": "Straight Outta Compton, do N.W.A (agosto de 1988, Ruthless Records), produzido por Dr. Dre e DJ Yella, virou platina sem tocar no rádio. O grupo entrou no Hall da Fama do Rock em 2016, e o disco, no Registro Nacional de Gravações da Biblioteca do Congresso em 2017.\n\nFontes: GRAMMY.com (For The Record); NBC Washington (Biblioteca do Congresso); Louder (35 anos); XXL; HISTORY.com\n\n#nwa #straightouttacompton #drdre #icecube #dobronxpromundo #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/461c5387-67d4-4f67-96b4-21d0f573e1c6.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_mulheres_036",
+   "legenda": "Clara Lima, de Belo Horizonte, começou no freestyle em 2014, foi a primeira mineira na final do Duelo de MCs Nacional (2015), integrou a DV Tribo com Djonga, FBC, Hot, Oreia e Coyote e lançou o EP Transgressão (2017).\n\nFontes: Uai (22/11/2015); Uai (2020); Billboard Brasil (As Ruas Sabem); Estado de Minas (2025)\n\n#claralima #dvtribo #rapmineiro #mulheresnomic #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/2d730bbe-12f9-45c9-ae5c-e4e8d6f4affc.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_tela_003",
+   "legenda": "AmarElo – É Tudo Pra Ontem (Netflix, 08/12/2020), dirigido por Fred Ouro Preto e realizado pelo Laboratório Fantasma com produção de Evandro Fióti, tem como fio condutor o show de Emicida no Theatro Municipal de São Paulo (novembro de 2019). Em três atos, liga a Semana de Arte Moderna de 1922, o ato do MNU de 1978 e o show; usa animação onde não há arquivo e traz entrevistas com Gilberto Gil, Zeca Pagodinho e Mateus Aleluia. Abre e fecha com o ditado iorubá sobre Exu e a pedra.\n\nFontes: Netflix Media Center (AmarElo – É Tudo Pra Ontem); Correio Braziliense (2020); A Gazeta (2020); MAPS – Universidade de Coimbra (Fernanda Vilar); Sounds and Colours (2020)\n\n#emicida #amarelo #documentario #rapnatela #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/244e375e-2007-4adc-be72-318dc194d54f.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_gta_003",
+   "legenda": "Em 15/12/2021, a expansão The Contract do GTA Online trouxe seis faixas inéditas do Dr. Dre, com Eminem, Snoop Dogg, Busta Rhymes, Anderson .Paak e Nipsey Hussle. Na história, Franklin, do GTA V, recupera o celular do Dre cheio de músicas inéditas. Só depois as faixas chegaram ao streaming.\n\nFontes: Pitchfork via uDiscover Music (seis faixas, 2021); PC Gamer (anúncio de The Contract, 2021); DJ Mag (lançamento, 15/12/2021); AllHipHop (faixas só no jogo, 2021); Screen Rant (faixas no streaming)\n\n#gta #gtaonline #drdre #franklin #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/567ee48f-71f6-42db-a7b5-b6c82928f380.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_raiz_035",
+   "legenda": "Manos e Minas começou em 1993 como quadro do Metrópolis, na TV Cultura, virou programa próprio em 2008 e teve a produção encerrada em 2019. A edição de dez anos (2018) reuniu Elza Soares, Negra Li, GOG, Dexter e Black Alien.\n\nFontes: Alma Preta (08/07/2019); Le Monde Diplomatique Brasil (estreia); Vermelho (mobilização); TheTVDB (episódios)\n\n#manoseminas #tvcultura #hiphop #raiz #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/f3681c03-a160-481c-b068-cd0fff29a902.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_sabia_035",
+   "legenda": "O drill nasceu em Chicago no começo dos anos 2010 e ganhou o mundo com I Don't Like (2012), de Chief Keef. Em Londres, virou UK drill, misturado ao grime, e voltou aos EUA com sotaque próprio.\n\nFontes: NME (história do drill); MusicRadar (guia do drill); MasterClass (guia do drill); PBS (drill no mundo); Red Bull (UK drill)\n\n#drill #ukdrill #chicago #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/6b38f934-6fde-41f4-a439-3f809dff7953.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_quebrada_036",
+   "legenda": "As Fábricas de Cultura, programa do Governo do Estado de São Paulo, oferecem cursos gratuitos de arte e tecnologia em periferias da capital e de outras cidades. Em 11 anos, as 12 unidades receberam 12,5 milhões de pessoas; em 2022, o programa teve sua maior expansão, com as unidades 4.0.\n\nFontes: ABC do ABC (2022); São Paulo para Crianças (2022); Gazeta de S. Paulo (cursos, 2022); Unicamp (PRP, histórico do programa)\n\n#fabricasdecultura #periferia #quebradaquetransforma #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/21f9ccbb-e78b-4d0b-a706-ad9a187948a2.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_bronx_035",
+   "legenda": "Paid in Full (julho de 1987), estreia de Eric B. & Rakim, ajudou a popularizar a rima interna e um flow calmo e técnico, inspirado no jazz. A faixa I Know You Got Soul inspirou o Public Enemy, e a capa com jaquetas de Dapper Dan virou ícone.\n\nFontes: NPR (2023); Apple Music (biografia e álbum); Billboard / registros do álbum\n\n#ericbandrakim #paidinfull #rakim #dobronxpromundo #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/b3c73aa5-eaa7-404d-af23-0202e508ba63.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_mulheres_043",
+   "legenda": "Pink Friday (22/11/2010), estreia de Nicki Minaj, começou em 2º lugar na Billboard 200 com 375 mil cópias e depois chegou ao 1º, o primeiro disco de rapper mulher no topo desde 1999. Super Bass chegou ao 3º lugar da Hot 100.\n\nFontes: Complex (10 anos de Pink Friday); The Hollywood Reporter; BET (marcos da carreira); uDiscover Music\n\n#nickiminaj #pinkfriday #superbass #mulheresnomic #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/8fab72f5-942c-4598-8a76-c97f83835506.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_tela_004",
+   "legenda": "Sabotage: O Maestro do Canão (2015), de Ivan Vale Ferreira (Ivan 13P), usa imagens que o diretor gravou em 2002 para Favela no Ar (2007), cinco meses antes da morte do rapper. Segundo a Rolling Stone, são 30 entrevistas (Mano Brown, Rappin Hood, Sandrão, Helião, Paulo Miklos, BNegão, Thaíde, Hector Babenco e outros), costuradas pelos clipes de Um Bom Lugar e Respeito É pra Quem Tem, com ilustrações de Alexandre De Maio na abertura.\n\nFontes: Rolling Stone Brasil (Maestro do Canão); Tribuna PR (sessão ao ar livre); Brasil de Fato / Outras Palavras (entrevista com Ivan Vale Ferreira); AdoroCinema (Sabotage: Maestro do Canão)\n\n#sabotage #maestrodocanao #rapnacional #rapnatela #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/2bbb76e0-3984-4c40-b387-8f93f8bb02cf.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_gta_004",
+   "legenda": "A Radio Los Santos, de GTA San Andreas (2004, ambientado em 1992), era apresentada por Julio G, DJ real do rádio de Los Angeles. Foi o primeiro GTA só com músicas licenciadas, e a rádio reunia 16 faixas do rap da costa oeste, como Dr. Dre, Snoop Dogg e Too Short.\n\nFontes: GameSpot (trilha completa de San Andreas, 2004); GTABase (rádios de San Andreas); RouteNote (lista da Radio Los Santos); PC Gamer (músicas retiradas, 2014); Apple Podcasts (Westside Radio com Julio G)\n\n#gta #sanandreas #radiolossantos #westcoast #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/812e04ee-4afc-4209-943e-18ce401a3264.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_raiz_037",
+   "legenda": "Boogie Naipe (dezembro de 2016), primeiro disco solo de Mano Brown, tem 22 faixas inspiradas no funk, soul, disco e R&B dos anos 70 e 80, produção dele com Lino Krizz e participações de Leon Ware, Ellen Oléria, Carlos Dafé e Seu Jorge.\n\nFontes: Rolling Stone Brasil; Uai (11/11/2016); Jornal da Paraíba (09/12/2016); Mais Goiás (Estadão)\n\n#manobrown #boogienaipe #soul #raiz #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/8ac5f462-e7b3-442c-8057-91603ab5fb4f.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_sabia_036",
+   "legenda": "Grime é o rap acelerado de Londres, perto de 140 BPM, que surgiu no começo dos anos 2000 nas rádios piratas. Dizzee Rascal venceu o Mercury Prize de 2003 com Boy in da Corner; Skepta venceu em 2016 com Konnichiwa.\n\nFontes: London Museum (estrelas do grime); Time Out (história do grime); Red Bull Music Academy; MasterClass (guia do grime); New Statesman (2019)\n\n#grime #londres #dizzeerascal #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/6553afc5-64ee-4809-9ead-1f1035a44f72.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_quebrada_042",
+   "legenda": "O G10 Favelas, bloco de líderes e empreendedores das maiores favelas do país criado por Gilson Rodrigues, de Paraisópolis, fez seu primeiro encontro em novembro de 2019. Na pandemia, Paraisópolis criou os presidentes de rua (50 famílias cada) e chegou a 10 mil marmitas por dia. Depois vieram o G10 Bank e a bolsa de valores das favelas.\n\nFontes: Forbes Brasil (2019 e 2022); Jornal do Brasil (Slum Summit, 2019); Tribuna de Jundiaí (entrevista com Gilson Rodrigues); BBC Brasil via Outras Palavras (marmitas, 2020); Carta Capital (presidentes de rua); Jornal do Comércio (16 estados, 2026)\n\n#g10favelas #paraisopolis #favela #quebradaquetransforma #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/179ec9fa-51a5-421c-af07-afd5eacca9eb.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_bronx_038",
+   "legenda": "It Takes a Nation of Millions to Hold Us Back (28/06/1988, Def Jam), do Public Enemy, foi produzido pelo Bomb Squad, de Hank Shocklee, com camadas de samples tiradas de uma coleção de mais de 10 mil discos. Virou platina em 1999.\n\nFontes: The World (PRI, 2018 e 2020); The Source; Dallas Morning News (2018); New York Post (2018)\n\n#publicenemy #chuckd #bombsquad #dobronxpromundo #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/beb8da11-a5a6-4b57-89c0-762e8d68ae26.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_mulheres_044",
+   "legenda": "Ms. Dynamite (Niomi McLean-Daley) venceu o Mercury Prize de 2002, aos 21 anos, com A Little Deeper, sendo a primeira mulher negra em carreira solo a ganhar o prêmio. Doou as 20 mil libras para a caridade e, em 2003, ganhou dois Brit Awards.\n\nFontes: RTÉ (18/09/2002); Hot Press (2002); Qobuz (biografia); uDiscover Music; Official Charts\n\n#msdynamite #mercuryprize #ukrap #mulheresnomic #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/6486094b-1bf9-429c-99b6-586b5f01c17c.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_tela_005",
+   "legenda": "Carandiru (2003), de Hector Babenco, adapta Estação Carandiru (1999), livro em que Drauzio Varella relata dez anos de atendimento voluntário na Casa de Detenção de São Paulo; Varella foi oncologista de Babenco. Roteiro de Babenco, Fernando Bonassi e Victor Navas. Sabotage interpreta Fuinha, mas morreu em janeiro de 2003, antes da estreia (11/04/2003). O filme teve 468.293 espectadores no fim de semana de estreia, recorde para um filme brasileiro na época, e 4.693.853 no total.\n\nFontes: Jornal de Brasília (abril de 2003); Companhia das Letras (Estação Carandiru); Screen Daily (2003); AdoroCinema (Carandiru); Omelete (Carandiru)\n\n#carandiru #sabotage #cinemanacional #rapnatela #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/4a66eba4-fa9f-46c7-8769-c4cba9dde7c9.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_gta_005",
+   "legenda": "No GTA VI, a Vice City Rap Radio toca rap e trap atual, com a JT (City Girls) como DJ JT e o produtor DJ Stevie J como DJ Stevie, além do programa matinal Early AF, com Charlamagne tha God e Ivy Rivera. São 25 faixas nos créditos, com Travis Scott, Cardi B, Central Cee e Denzel Curry.\n\nFontes: Rockstar Games (créditos de música do GTA VI); Dexerto (Vice City Rap Radio); RouteNote (lista da VCRR); Baller Alert (JT e a faixa GMA, 18/11/2026)\n\n#gta6 #gtavi #jt #citygirls #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/fc798af9-d04f-414b-9033-c2151c57e260.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_raiz_043",
+   "legenda": "Kamau (Marcus Vinicius Andrade e Silva), do Tucuruvi (SP), começou em 1997 no grupo Consequência e estreou solo em 2008 com Non Ducor Duco, frase do brasão de São Paulo que quer dizer \"não sou conduzido, conduzo\". Depois lançou Licença Poética (2015) e Documentário (2024).\n\nFontes: Folha Vitória (10 anos de Non Ducor Duco); VICE Brasil (entrevista); Gazeta de S. Paulo; CartaCapital\n\n#kamau #nonducorduco #rapnacional #raiz #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/d941fe77-37c6-47d0-a8dd-e6c7e72cd9e6.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_sabia_037",
+   "legenda": "O lo-fi hip-hop (baixa fidelidade) é um rap instrumental lento, com chiado de vinil e fita, que tem J Dilla e Nujabes como pioneiros. O canal Lofi Girl, do produtor francês Dimitri, transmite o estilo 24 horas por dia no YouTube.\n\nFontes: WBUR (2023); IASPM Journal (2019); Daily Dot; MasterClass (guia do lo-fi); e-Compós (artigo acadêmico)\n\n#lofi #lofihiphop #lofigirl #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/2bf68ccb-1558-4843-941d-e038cff38a33.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_tela_006",
+   "legenda": "Sintonia nasceu de uma ideia original de KondZilla (Konrad Dantas) e foi criada com Felipe Braga e Guilherme Quintella. A 1ª temporada (6 episódios) estreou na Netflix em 09/08/2019, e o 1º episódio ficou 48 h grátis no canal da KondZilla no YouTube, algo inédito da Netflix no Brasil. A 4ª temporada chegou ao 1º lugar do Top 10 global de séries em língua não inglesa (2023); a 5ª e última estreou em 05/02/2025, com festival gratuito para mais de 10 mil fãs no Memorial da América Latina.\n\nFontes: Netflix (notas à imprensa de 2019, 2023 e 2025); Omelete (2019 e 2025); Acontecendo Aqui (agosto de 2019); IstoÉ (2019); Meio & Mensagem (2019)\n\n#sintonia #kondzilla #seriebrasileira #rapnatela #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/2a17e4a0-4ef6-45d4-93bb-e732bbf48f72.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_gta_006",
+   "legenda": "No GTA Vice City (2002, ambientado em 1986), a rádio de rap Wildstyle era apresentada por Mr. Magic, DJ real de Nova York que em 1983 estreou na WBLS o primeiro programa só de rap numa grande rádio comercial. Em 2026, o GTA VI voltou a Vice City com a Vice City Rap Radio, apresentada pela JT.\n\nFontes: Game Informer (Mr. Magic e a Wildstyle, 2009); Shazam/Apple Music (biografia de Mr. Magic); GTABase (rádios de Vice City); Sportskeeda (lista da Wildstyle); Dexerto (Vice City Rap Radio)\n\n#gta #vicecity #gta6 #mrmagic #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/c456075e-86bc-4fbe-8468-dfc0fb5d5a02.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_sabia_041",
+   "legenda": "O LP (long play) foi lançado pela Columbia em junho de 1948: vinil de 12 polegadas a 33⅓ rpm, com mais de 20 minutos por lado. Em 1949, a RCA Victor respondeu com o disco de 7 polegadas a 45 rpm, o formato do single. Antes, obras longas vinham em vários discos de 78 rpm vendidos juntos, os \"álbuns\". No streaming, em geral: single até 3 faixas; EP de 4 a 6 e menos de 30 min; álbum com 7+ faixas ou mais de 30 min.\n\nFontes: Library of Congress (primeiro LP, 1948); EBSCO Research Starters (LP e o 45); CBS News (o disco de 45 rpm, 1949); CD Baby (categorias no Spotify)\n\n#vinil #lp #single #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/95328ec0-598d-4c54-bf04-4efa89a327bf.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_tela_008",
+   "legenda": "Favela Rising (2005), de Jeff Zimbalist e Matt Mochary, acompanha Anderson Sá e o AfroReggae em Vigário Geral (Rio). Zimbalist editou cerca de 180 horas de material em 80 minutos. O filme estreou no Festival de Tribeca em abril de 2005, onde a dupla venceu como melhor documentarista estreante; levou também o prêmio de longa da International Documentary Association (2005) e foi exibido pela Cinemax em 2006. Segundo a NPR, só 5 dos cerca de 60 projetos ligados ao AfroReggae aparecem no filme.\n\nFontes: NPR (Favela Rising); IPS News (2005); Brown Alumni Magazine (2005); International Documentary Association (prêmios 2005); TCM (ficha de Favela Rising)\n\n#afroreggae #favelarising #documentario #rapnatela #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/a676149b-4d4c-4b33-add0-da492f37baf2.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_gta_007",
+   "legenda": "O elenco de GTA San Andreas (2004) tem rappers de verdade: Ice-T (Madd Dogg), MC Eiht (Ryder), Yo-Yo (Kendl) e Chuck D, do Public Enemy, como Forth Right MC, locutor da Playback FM. Também participam The Game, Kid Frost e o locutor Big Boy.\n\nFontes: GameSpot (elenco de San Andreas, 2004); IMDb (créditos do jogo); RouteNote (lista da Radio Los Santos); Metacritic (ficha técnica); ComicBook.com (dubladores famosos do GTA)\n\n#gta #sanandreas #icet #chuckd #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/61edfcfe-12e1-4bd2-8669-8a98b535846b.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_sabia_043",
+   "legenda": "Turntablism é a arte de usar o toca-discos como instrumento. Rockit (1983), de Herbie Hancock, trouxe o scratch de Grandmixer D.ST (DXT) e ganhou o Grammy; a apresentação na cerimônia de 1984 inspirou DJs como Mix Master Mike e Qbert. O termo foi popularizado em 1995 por DJ Babu.\n\nFontes: Oxford University Press (momentos do DJ no hip-hop, 2012); TIDAL Magazine (40 anos de Future Shock); PBS History Detectives (turntablism); MusicRadar (linha do tempo do turntablism); KQED (2023)\n\n#turntablism #scratch #dj #vocesabia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/e1f8eada-c891-40f5-b32e-966a5c546404.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_tela_009",
+   "legenda": "O título de 8 Mile (2002) vem da 8 Mile Road, avenida que separa Detroit, de maioria negra, dos subúrbios ao norte, de maioria branca. Dirigido por Curtis Hanson (Oscar por L.A. Confidential), com roteiro de Scott Silver, o filme se passa em 1995. Estreou em 08/11/2002 em 2.470 salas, com US$ 51,2 milhões no fim de semana de abertura (1º lugar), custou US$ 41 milhões e arrecadou US$ 242,9 milhões no mundo.\n\nFontes: Box Office Mojo (2002); Rolling Stone (crítica de 8 Mile, 2002); The Michigan Daily (2002); The Numbers (8 Mile); CBS News (2002)\n\n#8mile #eminem #detroit #rapnatela #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/04b469ac-4565-458d-8588-0d1d0e584584.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_gta_008",
+   "legenda": "Grand Theft Auto VI: The Album, feito pela Rockstar com a Atlantic Records, foi anunciado em 17/09/2026 com 34 faixas novas e exclusivas e saiu junto com o jogo, em novembro. Tem Travis Scott, Yung Lean com Future e Metro Boomin, Playboi Carti e Gunna. O jogo vendeu US$ 3,79 bilhões no primeiro dia, segundo a Take-Two.\n\nFontes: Red Bull (anúncio do álbum); Revolt (34 faixas, 2026); DJ Mag (lista completa, 16/11/2026); Anadolu Agency (vendas do primeiro dia, 23/11/2026)\n\n#gta6 #gtavi #travisscott #rap #trilhasonora #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/a1764208-bf23-432e-8068-ff8a53efd5fe.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_tela_010",
+   "legenda": "Straight Outta Compton (2015), dirigido por F. Gary Gray e produzido por Ice Cube e Dr. Dre, conta a trajetória do N.W.A. O'Shea Jackson Jr. estreou no cinema vivendo o pai, Ice Cube; Corey Hawkins fez Dr. Dre e Jason Mitchell, Eazy-E. Com orçamento de US$ 29 milhões, estreou em 14/08/2015 com US$ 60,2 milhões no fim de semana (EUA e Canadá), maior abertura de uma cinebiografia musical, mais que o dobro de Johnny & June (US$ 22,3 milhões). Foi indicado ao Oscar de roteiro original.\n\nFontes: The Hollywood Reporter (2015); Associated Press / Washington Informer (2015); Fortune / Entertainment Weekly (2015); E! Online; XXL\n\n#straightouttacompton #nwa #icecube #rapnatela #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/2e9c3f01-feaa-490c-9eda-d7e8953231f7.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_gta_009",
+   "legenda": "DJ Pooh, produtor de Los Angeles e corroteirista do filme Friday com Ice Cube, ajudou a escrever e coproduziu GTA San Andreas (2004) depois de ligar para um número que achou na caixa de um GTA. Depois foi consultor criativo do GTA V, coescreveu o GTA Online, apresenta a rádio West Coast Classics e ajudou a levar Dr. Dre para The Contract.\n\nFontes: BET (história oral de The Contract); IMDb (créditos e biografia de DJ Pooh); AllMusic e Shazam (biografia de DJ Pooh); Rolling Stone (Ice Cube sobre Friday); Gameranx (a ligação de Young Maylay, 2025)\n\n#gta #sanandreas #djpooh #icecube #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/76760ad2-6843-49d5-85f3-9c2ab753f62a.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_tela_011",
+   "legenda": "Boyz n the Hood (1991) foi o primeiro longa de John Singleton, que cresceu no sul de Los Angeles. Em 1992, aos 24 anos, ele foi indicado ao Oscar de direção e de roteiro original: o primeiro diretor negro indicado na categoria e o mais jovem até hoje. O filme marcou a estreia de Ice Cube como ator (o título vem de um rap escrito por ele) e ajudou a lançar Cuba Gooding Jr., Morris Chestnut, Nia Long e Regina King.\n\nFontes: History.com (19/02/1992); Variety (2019); KQED (2019); Essence (Boyz n the Hood, 30 anos); BFI\n\n#boyznthehood #johnsingleton #icecube #rapnatela #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/756d35cb-ccd9-4bb4-a928-bfb4e2cdaf27.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_gta_010",
+   "legenda": "Shawn Fonteno, a voz e os movimentos do Franklin no GTA V (2013), é primo mais velho de Young Maylay, a voz do CJ no San Andreas (2004). Fonteno, que usa o nome Solo, já tinha feito a voz de um personagem secundário no San Andreas e voltou como Franklin em The Contract (2021).\n\nFontes: IMDb (biografia e créditos de Shawn Fonteno); Screen Rant (Franklin e CJ primos); Sportskeeda (dubladores do GTA V); Insider Gaming (live com Kai Cenat); Rolling Stone (20 anos de San Andreas)\n\n#gta #gtav #franklin #sanandreas #rap #rapnogta #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/a5694323-dc78-472f-8903-296803df525a.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_tela_012",
+   "legenda": "Atlanta (FX), criada e estrelada por Donald Glover (Childish Gambino), se passa na cena de rap de Atlanta, com Brian Tyree Henry como o rapper Alfred \"Paper Boi\" Miles. Em 17/09/2017, Glover venceu os Emmys de ator e de direção em série de comédia, este pelo episódio B.A.N., e se tornou o primeiro diretor negro a vencer a categoria. A série já tinha dois Globos de Ouro e somou 26 indicações e 7 vitórias no Emmy.\n\nFontes: Television Academy (Emmys); GRAMMY.com (2017); Fortune (2017); The Hollywood Reporter (2017); Refinery29 (2017)\n\n#atlanta #donaldglover #childishgambino #rapnatela #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/d5d785c7-08af-487c-a138-27b45e4edb1e.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_tela_013",
+   "legenda": "The Get Down (Netflix), criada por Baz Luhrmann e Stephen Adly Guirgis, se passa no Bronx a partir de 1977. Grandmaster Flash foi produtor associado e personagem, Nas foi produtor executivo e escreveu as rimas do narrador, com colaboração de Kool Herc, Kurtis Blow e Nelson George. A temporada saiu em duas partes (agosto de 2016 e abril de 2017), custou cerca de US$ 120 milhões, segundo a imprensa americana, e foi cancelada em maio de 2017.\n\nFontes: Netflix Media Center (The Get Down); NPR (2016); Rolling Stone (2016); Complex (2017); Stereogum (2017)\n\n#thegetdown #grandmasterflash #nas #rapnatela #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/065914ad-d8e5-4859-a685-88e0568c7a5f.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_tela_014",
+   "legenda": "Hip-Hop Evolution, série documental da Banger Films (Toronto) criada por Darby Wheeler e apresentada pelo rapper Shad, estreou no Hot Docs, foi ao ar na HBO Canada em setembro de 2016 e chegou à Netflix em dezembro de 2016. A 1ª temporada tem quatro episódios de uma hora. Em 2017, ganhou o Peabody (segundo a Bell Media, uma das 12 premiadas entre cerca de 1.200 inscrições) e o Emmy Internacional de Programa de Artes.\n\nFontes: Peabody Awards (Hip-Hop Evolution); Bell Media (2016 e 2017); Playback (2017); NPR (2017); CBC\n\n#hiphopevolution #historiadohiphop #documentario #rapnatela #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/77b750f5-81d7-4e6d-95bd-61573c01273c.mp4",
+   "origem": "schedulenchill"
+  },
+  {
+   "id": "rv_tela_015",
+   "legenda": "Juice (lançado em 17/01/1992) foi a estreia na direção de Ernest R. Dickerson, diretor de fotografia de Spike Lee, que escreveu o roteiro com Gerard Brown. Rodado no Harlem, marcou a estreia de Omar Epps (Q) como protagonista e de Tupac Shakur (Bishop) no cinema. A trilha é de Hank Shocklee e The Bomb Squad, primeira de Shocklee para cinema. Orçamento estimado em US$ 5 milhões.\n\nFontes: Essence (Juice, 30 anos); The Root (2017); AFI Catalog (Juice); Yahoo Entertainment (2022); Little White Lies\n\n#juice #tupac #cinemahiphop #rapnatela #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
+   "status": "pendente",
+   "video_url": "https://files.schedulenchill.com/media/0bf02e84-eaa6-4bbf-9434-d026f0bdf4d6.mp4",
+   "origem": "schedulenchill"
   }
  ]
 }
