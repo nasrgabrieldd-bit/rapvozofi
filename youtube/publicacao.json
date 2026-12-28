@@ -628,12 +628,12 @@
    "sobe_privado": "2026-12-26 12:00",
    "fica_publico": "2026-12-26 13:00",
    "video_id": "spgXxxvAhFA",
-   "miniatura": "pendente",
+   "miniatura": "ok",
    "playlist": "PLJQ2J5gLYXSc",
    "playlist_status": "via S&C",
    "estrategia": "Caderno do Rap #2: o rap em 2026",
    "miniatura_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/youtube/videos/esp_07_mini.jpg",
-   "obs": " 25/12: movido pelo novo plano da fila (antes 2026-12-25 05:06 → público 2026-12-25 15:00). | 26/12 12h: não subiu (cota do S&C); empurrado para 27/12 e de novo para 28/12 05:19. Plano B não usado (post do plano novo da fila). | 28/12 05:06: subiu pelo S&C (spgXxxvAhFA). Como o horário de publicação (26/12 13h) já tinha passado, ficou público na hora (API do YouTube: public, processed). Miniatura ainda não aplicada."
+   "obs": " 25/12: movido pelo novo plano da fila (antes 2026-12-25 05:06 → público 2026-12-25 15:00). | 26/12 12h: não subiu (cota do S&C); empurrado para 27/12 e de novo para 28/12 05:19. Plano B não usado (post do plano novo da fila). | 28/12 05:06: subiu pelo S&C (spgXxxvAhFA). Como o horário de publicação (26/12 13h) já tinha passado, ficou público na hora (API do YouTube: public, processed). Miniatura ainda não aplicada. | 28/12: miniatura aplicada via API do YouTube (Composio, sucesso confirmado)."
   },
   {
    "id": "yt_041",
@@ -684,7 +684,7 @@
    "miniatura": null,
    "playlist": null,
    "playlist_status": null,
-   "obs": "Longo do Criolo (Nó na Orelha), criado fora da rotina em 25/12; envio S&C 25/12 12:00. Horário público não registrado aqui. | 26/12 05:45: NÃO subiu. Envio de 25/12 12h ficou esperando a cota do S&C, foi empurrado para 26/12 05:19 e às 05:45 ainda estava pendente (vídeo não aparece no canal). Plano B não usado: horário público não registrado e o post é do plano novo da fila; decisão com o Gabriel. | 26/12 (rotina de miniaturas): ainda pendente; S&C diz que sai sozinho por volta de 27/12 05:19 (esperando a cota diária de uploads). Item sem miniatura_url: quando subir, não há miniatura para aplicar pela API. | 27/12 05:45: ainda NÃO subiu. Não saiu em 27/12 05:19; o S&C empurrou de novo para 28/12 05:19 (cota diária de todos os usuários esgotada; só 1 envio do canal passou hoje, às 05:06). Plano B não usado (mesmo motivo de 26/12). Risco: o S&C falha o post após ~3 dias empurrado. | 28/12 05:45: ainda NÃO subiu. Só 1 envio do canal passou hoje (esp_07, 05:06); o S&C empurrou o Criolo para 29/12 05:30 (\"Waiting for YouTube's daily upload limit\"). Plano B não usado (mesmo motivo). 4º dia esperando."
+   "obs": "Longo do Criolo (Nó na Orelha), criado fora da rotina em 25/12; envio S&C 25/12 12:00. Horário público não registrado aqui. | 26/12 05:45: NÃO subiu. Envio de 25/12 12h ficou esperando a cota do S&C, foi empurrado para 26/12 05:19 e às 05:45 ainda estava pendente (vídeo não aparece no canal). Plano B não usado: horário público não registrado e o post é do plano novo da fila; decisão com o Gabriel. | 26/12 (rotina de miniaturas): ainda pendente; S&C diz que sai sozinho por volta de 27/12 05:19 (esperando a cota diária de uploads). Item sem miniatura_url: quando subir, não há miniatura para aplicar pela API. | 27/12 05:45: ainda NÃO subiu. Não saiu em 27/12 05:19; o S&C empurrou de novo para 28/12 05:19 (cota diária de todos os usuários esgotada; só 1 envio do canal passou hoje, às 05:06). Plano B não usado (mesmo motivo de 26/12). Risco: o S&C falha o post após ~3 dias empurrado. | 28/12 05:45: ainda NÃO subiu. Só 1 envio do canal passou hoje (esp_07, 05:06); o S&C empurrou o Criolo para 29/12 05:30 (\"Waiting for YouTube's daily upload limit\"). Plano B não usado (mesmo motivo). 4º dia esperando. | 28/12 (rotina de miniaturas): ainda pendente no S&C (esperando a cota diária de uploads, próxima tentativa 29/12 05:30). Sem miniatura_url, nada a aplicar."
   }
  ],
  "regra_horarios": "Desde 09/12/2026: no máximo 3 envios por dia no S&C (cota real do canal ~3/dia, só logo após ~05:05). 05:06 longo das 13h (ou especial das 15h), 05:08 longo das 17h, 05:10 o 4º Short do dia (privado, público às 16h). Cada vídeo sobe no mesmo dia em que fica público. Os outros 3 Shorts do dia (13h, 15h, 18h) vão pelo Buffer.",
