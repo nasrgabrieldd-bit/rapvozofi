@@ -913,12 +913,12 @@
    ],
    "playlist": "PLJJh6Sh3cW2g",
    "video_url": "https://raw.githubusercontent.com/nasrgabrieldd-bit/rapvozofi/main/videos/rv_quebrada_012.mp4",
-   "buffer_post": "6b2056e7716257528b9ec674",
-   "status": "sem_vaga",
+   "buffer_post": "6b3372f75a6ad1030a34df13",
+   "status": "agendado_buffer",
    "categoria": "27",
-   "buffer_due": "2026-12-16 13:00",
+   "buffer_due": "2027-01-07 13:00",
    "canal_yt": "buffer",
-   "obs": "16/12 13h: Buffer deu erro \"daily posting limit\" (post 6b2056e7716257528b9ec674, status error). Não saiu no YouTube. Volta quando houver vaga."
+   "obs": "16/12 13h: Buffer deu erro \"daily posting limit\" (post 6b2056e7716257528b9ec674, status error). Não saiu no YouTube. Volta quando houver vaga. | 29/12: reabastecimento do Buffer (2027-01-07 13:00, asset 6b3372edad5661ec9cd776a8, post novo 6b3372f75a6ad1030a34df13). Não há itens buffer \"pendente\"; entrou o sem_vaga mais antigo. O post antigo com erro (6b2056e7716257528b9ec674) ficou como estava. S&C 11553 já era só TikTok (publicado), sem mudança."
   },
   {
    "vid": "rv_bronx_011",
@@ -1890,10 +1890,12 @@
    "playlist": "PLdJnd0BfBJvw",
    "video_url": null,
    "buffer_post": "6b2795138853afb10b1ba3d1",
-   "status": "agendado_buffer",
+   "status": "publico",
    "categoria": "27",
    "buffer_due": "2026-12-28 13:00",
-   "canal_yt": "buffer"
+   "canal_yt": "buffer",
+   "video_id": "j8aCX9WvnH4",
+   "obs": "28/12: saiu pelo Buffer 13h06 (status sent), público na API do YouTube (j8aCX9WvnH4)."
   },
   {
    "vid": "rv_sabia_037",
@@ -2732,7 +2734,7 @@
    "video_id": null,
    "buffer_post": null,
    "buffer_due": null,
-   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 31683 (yt), envio 2026-12-28 17:00, público 2026-12-28 18:00. Antes: 2026-12-25 16:00. Não pôr no Buffer.",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 31683 (yt), envio 2026-12-28 17:00, público 2026-12-28 18:00. Antes: 2026-12-25 16:00. Não pôr no Buffer. | 29/12: ainda não subiu (envio 28/12 17h fora da janela das 05:05); S&C empurrou para 30/12 05:30 (\"Waiting for YouTube's daily upload limit\"). Plano B não usado (plano novo da fila).",
    "sc_envio": "2026-12-28 17:00"
   },
   {
