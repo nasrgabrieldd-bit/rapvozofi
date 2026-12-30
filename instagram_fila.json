@@ -159,14 +159,19 @@
   {
    "id": "rv_raiz_002",
    "legenda": "O dia em que um disco de rap entrou na lista de leitura obrigatória da Unicamp. Em 2018, Sobrevivendo no Inferno, dos Racionais MC's, entrou na lista do Vestibular 2020, na categoria poesia.\nFontes: JB e Metrópoles (24/05/2018), Companhia das Letras, Revista Muitas Vozes (UEPG).\n#rapnacional #racionais #hiphop #vestibular #historiadorap #rapvoz\n(Ligar o rótulo \"conteúdo gerado por IA\".)\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
-   "status": "pendente",
-   "data_prevista": "2026-12-06 13:00"
+   "status": "revisar",
+   "data_prevista": "2026-12-06 13:00",
+   "obs": "Legenda contém nota interna \"(Ligar o rótulo \"conteúdo gerado por IA\".)\" que sairia publicada; remover a nota (e marcar o rótulo de IA manualmente, se desejado) e voltar para pendente. Pulado em 2026-12-30 18:04."
   },
   {
    "id": "rv_faixa_002",
    "legenda": "Ismália é um poema de Alphonsus de Guimaraens, poeta simbolista mineiro. Em 2019, virou faixa do álbum AmarElo, do Emicida, com Larissa Luz e Fernanda Montenegro.\nFontes: Estado de Minas (10/11/2019), Billboard Brasil, Outras Palavras, Revista Ecos (Unemat).\n#emicida #amarelo #rapnacional #literatura #poesia #rapvoz\n\nImagens ilustrativas. Não retratam as pessoas citadas no vídeo.",
-   "status": "pendente",
-   "data_prevista": "2026-12-07 13:00"
+   "status": "publicado",
+   "data_prevista": "2026-12-07 13:00",
+   "ig_media_id": "18042455612887094",
+   "permalink": "https://www.instagram.com/reel/Dhlk0hrovhH/",
+   "publicado_em": "2026-12-30 18:05",
+   "obs": "OK: só aba Reels (is_shared_to_feed=false), legenda completa com hashtags."
   },
   {
    "id": "rv_sabia_002",
