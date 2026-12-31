@@ -941,7 +941,7 @@
    "categoria": "27",
    "buffer_due": "2026-12-16 15:00",
    "canal_yt": "buffer",
-   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga. | 30/12: tentativa de reabastecer o Buffer (2027-01-08 13:00, asset 6b34c433b7bc0dfc3104700f) RECUSADA pelo Buffer: \"Automatic publishing to YouTube is not available on the Free plan right now\". Nenhum post criado; continua sem_vaga."
+   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga. | 30/12: tentativa de reabastecer o Buffer (2027-01-08 13:00, asset 6b34c433b7bc0dfc3104700f) RECUSADA pelo Buffer: \"Automatic publishing to YouTube is not available on the Free plan right now\". Nenhum post criado; continua sem_vaga. | 31/12: nova tentativa (2027-01-08 13:00, mesmo asset) RECUSADA de novo: \"Automatic publishing to YouTube is not available on the Free plan right now\". Nada criado."
   },
   {
    "vid": "rv_gta_009",
@@ -2029,11 +2029,11 @@
    "playlist": "PLdJnd0BfBJvw",
    "video_url": "https://files.schedulenchill.com/media/8ac5f462-e7b3-442c-8057-91603ab5fb4f.mp4",
    "buffer_post": "6b28e6e97a0966409e062e6d",
-   "status": "agendado_buffer",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-30 13:00",
    "canal_yt": "buffer",
-   "obs": "21/12: agendado no Buffer (30/12 13h, asset 6b28e6db7cb49ea133e24396); YouTube tirado do S&C 15949 (só TikTok)."
+   "obs": "21/12: agendado no Buffer (30/12 13h, asset 6b28e6db7cb49ea133e24396); YouTube tirado do S&C 15949 (só TikTok). | 30/12 13h: Buffer deu erro \"daily posting limit\" (post 6b28e6e97a0966409e062e6d, status error). Não saiu no YouTube. Volta a sem_vaga."
   },
   {
    "vid": "rv_mulheres_036",
