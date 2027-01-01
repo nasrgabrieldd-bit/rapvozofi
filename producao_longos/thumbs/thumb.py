@@ -48,7 +48,7 @@ def posiciona(arte, rosto, layout):
     cx, cy = (rx0 + rx1) / 2 * nw, (ry0 + ry1) / 2 * nh
     alvo_y = (0.40 if layout != 'centro' else 0.27) * H
     ox = min(max(cx - alvo_x, 0), nw - W); oy = min(max(cy - alvo_y, 0), nh - H)
-    topo_cabeca = ry0 * nh - (ry1 - ry0) * nh * 0.22
+    topo_cabeca = ry0 * nh - (ry1 - ry0) * nh * 0.30
     if topo_cabeca - oy < 22: oy = max(0, topo_cabeca - 22)
     img = arte.resize((nw, nh), Image.LANCZOS).crop((int(ox), int(oy), int(ox) + W, int(oy) + H))
     caixa = (rx0 * nw - ox, ry0 * nh - oy, rx1 * nw - ox, ry1 * nh - oy)
