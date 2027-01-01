@@ -48,6 +48,8 @@ def posiciona(arte, rosto, layout):
     cx, cy = (rx0 + rx1) / 2 * nw, (ry0 + ry1) / 2 * nh
     alvo_y = (0.40 if layout != 'centro' else 0.27) * H
     ox = min(max(cx - alvo_x, 0), nw - W); oy = min(max(cy - alvo_y, 0), nh - H)
+    topo_cabeca = ry0 * nh - (ry1 - ry0) * nh * 0.22
+    if topo_cabeca - oy < 22: oy = max(0, topo_cabeca - 22)
     img = arte.resize((nw, nh), Image.LANCZOS).crop((int(ox), int(oy), int(ox) + W, int(oy) + H))
     caixa = (rx0 * nw - ox, ry0 * nh - oy, rx1 * nw - ox, ry1 * nh - oy)
     # margem em volta do rosto (cabelo, queixo): nada de texto aqui
@@ -139,9 +141,9 @@ def selo(img, lado):
     d = ImageDraw.Draw(img); f = F(30); t = 'RAPVOZ · DOC'
     bb = d.textbbox((0, 0), t, font=f); w = bb[2] + 32
     x = M if lado == 'esq' else W - M - w
-    d.rounded_rectangle((x, 26, x + w, 26 + bb[3] + 18), 12, fill=ROSA)
-    d.text((x + 16, 30), t, font=f, fill=BRANCO)
-    return (x, 26, x + w, 26 + bb[3] + 18)
+    d.rounded_rectangle((x, 36, x + w, 36 + bb[3] + 18), 12, fill=ROSA)
+    d.text((x + 16, 40), t, font=f, fill=BRANCO)
+    return (x, 36, x + w, 36 + bb[3] + 18)
 
 def seta(img, p0, p1, cor=(255, 40, 40), larg=14):
     d = ImageDraw.Draw(img)
@@ -180,7 +182,8 @@ def monta(spec):
     elif layout == 'esq': area = (int(max(livre[2] + 10, 560)), M, W - M, H - M); alinha = 'right'
     else:                 area = (M, M, W - M, H - M); alinha = 'center'
     x0, _, x1, y1 = area; larg = x1 - x0
-    tam, tc = bloco_texto(d, chamada, linhas, larg, 160 if spec.get('polaroids') and layout != 'centro' else 190)
+    if alinha in ('right', 'center'): y1 = min(y1, H - 118)   # canto de baixo à direita é do YouTube
+    tam, tc = bloco_texto(d, chamada, linhas, larg, 150 if (spec.get('polaroids') or spec.get('apoio')) and layout != 'centro' else 190)
     bbc = d.textbbox((0, 0), chamada, font=F(tc)); pw, ph = bbc[2] + 40, bbc[3] + 24
     def alturas(tam):
         hs = []
@@ -224,6 +227,20 @@ def monta(spec):
     alvo_seta = None
     for i, p in enumerate(pols):
         src = Image.open(p['img'])
+        if p.get('tipo') == 'circulo' and layout != 'centro':
+            # lupa no alto do lado do texto, encostada no rosto, sem tocar selo nem pílula
+            topo = M
+            diam = min(300, int(y_pil - 40 - topo - 28))
+            if layout == 'dir':
+                x0c = max(int(livre[0]) - diam - 60, M)
+                if x0c < sc[2] + 30: topo = sc[3] + 30; diam = min(diam, int(y_pil - 40 - topo - 28))
+            else:
+                x0c = min(int(livre[2]) + 30, W - M - diam - 28)
+                if x0c + diam + 28 > sc[0] - 30: topo = sc[3] + 30; diam = min(diam, int(y_pil - 40 - topo - 28))
+            if diam < 230: print('círculo fora: ficaria pequeno demais'); continue
+            cx = circulo(img, src, x0c + diam // 2 + 14, topo + diam // 2 + 14, diam, p.get('foco', [0.5, 0.5, 0.25]), ROSA if p.get('cor') == 'rosa' else AMAR)
+            if alvo_seta is None: alvo_seta = cx
+            continue
         lp = 250 if len(pols) == 1 else 210
         espaco = (y_pil - 60) - (sc[3] + 18)
         lp = min(lp, int((espaco - 20) * src.width / src.height))
@@ -232,7 +249,7 @@ def monta(spec):
             # sem espaço embaixo do selo: vai para o alto, encostada no rosto
             lp = min(300, int(((y_pil - 50) - M - 20) * src.width / src.height))
             topo_livre = True
-        if layout == 'centro' or lp < 160: print('polaroid fora: sem espaço'); continue
+        if layout == 'centro' or lp < 200: print('apoio fora: sem espaço'); continue
         if layout == 'dir':   px = M + 8 + i * (lp + 14)
         elif layout == 'esq': px = W - M - (lp + 40) - i * (lp + 14)
         else:                 px = (M + 10) if i == 0 else W - M - lp - 40
@@ -241,8 +258,10 @@ def monta(spec):
             py = M - 6
             px = int(livre[0] - lp - 44) if layout == 'dir' else int(livre[2] + 24)
             px = max(sc[2] + 16, px) if layout == 'dir' else min(px, sc[0] - lp - 40)
+        if p.get('tipo') != 'circulo' and lp < 320: print('polaroid fora: pequena demais'); continue
         if p.get('tipo') == 'circulo':
-            diam = min(int(lp * 0.92), 270, int((y_pil - 30) - py - 28))
+            diam = min(300, int((y_pil - 34) - py - 28))
+            if diam < 230: print('círculo fora: ficaria pequeno demais'); continue
             ccx = px + diam // 2 + 14; ccy = py + diam // 2 + 14
             cx = circulo(img, src, ccx, ccy, diam, p.get('foco', [0.5, 0.5, 0.25]), ROSA if p.get('cor') == 'rosa' else AMAR)
         else:
@@ -254,13 +273,15 @@ def monta(spec):
     if tipo_seta is True: tipo_seta = 'curva'
     if tipo_seta and alvo_seta and layout != 'centro':
         pil = caixas_txt[0]
-        # seta curta, no vão entre o apoio e a pílula, apontando para a lateral do apoio
-        ey = (alvo_seta[1] + alvo_seta[3]) / 2
-        if layout == 'dir':
-            p0 = (min(alvo_seta[2] + 120, livre[0] - 20), max(pil[1] - 14, ey + 40)); p1 = (alvo_seta[2] + 6, ey + 10)
-        else:
-            p0 = (max(alvo_seta[0] - 120, livre[2] + 20), max(pil[1] - 14, ey + 40)); p1 = (alvo_seta[0] - 6, ey + 10)
-        if math.dist(p0, p1) < 90: print('seta curta demais: sem seta')
+        # sai da ponta de cima da pílula (lado de dentro) e para a ~15 px do apoio
+        ecx, ecy = (alvo_seta[0] + alvo_seta[2]) / 2, (alvo_seta[1] + alvo_seta[3]) / 2
+        if layout == 'dir': p0 = (pil[2] - 30, pil[1] - 10)
+        else:               p0 = (pil[0] + 30, pil[1] - 10)
+        ang = math.atan2(p0[1] - ecy, p0[0] - ecx); rr = (alvo_seta[2] - alvo_seta[0]) / 2 + 15
+        p1 = (ecx + rr * math.cos(ang), ecy + rr * math.sin(ang))
+        if math.dist(p0, p1) > 220:
+            k = 220 / math.dist(p0, p1); p0 = (p1[0] + (p0[0] - p1[0]) * k, p1[1] + (p0[1] - p1[1]) * k)
+        if math.dist(p0, p1) < 110: print('seta curta demais: sem seta')
         elif tipo_seta == 'reta': seta(img, p0, p1)
         else: seta_curva(img, p0, p1, -0.35 if layout == 'dir' else 0.35)
     if spec.get('balao'):
@@ -269,6 +290,13 @@ def monta(spec):
     for c in caixas_txt:
         if cruza(c, tuple(caixa)): print('AVISO: texto sobre o rosto', c)
         if c[0] < 0 or c[2] > W or c[1] < 0 or c[3] > H: print('AVISO: texto fora da tela', c)
+    if spec.get('titulo'):
+        import re
+        pal = lambda t: {w for w in re.findall(r'[a-zà-ú0-9]{4,}', t.lower())}
+        rep = pal(spec['titulo']) & pal(' '.join(linhas + [chamada]))
+        if rep: print('AVISO: frase repete o título:', sorted(rep))
+    for c in caixas_txt:
+        if c[2] > 1080 and c[3] > 620: print('AVISO: texto no canto da duração', c)
     img.convert('RGB').save(spec['saida'], quality=92)
     print('ok', spec['saida'], 'rosto', [int(v) for v in caixa])
 
