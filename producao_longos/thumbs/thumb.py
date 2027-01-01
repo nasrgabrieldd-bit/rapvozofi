@@ -41,18 +41,18 @@ def posiciona(arte, rosto, layout):
     iw, ih = arte.size
     rx0, ry0, rx1, ry1 = rosto
     alvo_x = {'dir': 0.70, 'esq': 0.30, 'centro': 0.50}[layout] * W
-    alvo_alt = (0.50 if layout != 'centro' else 0.40) * H       # altura do rosto+cabelo na tela
+    alvo_alt = (0.50 if layout != 'centro' else 0.34) * H       # altura do rosto+cabelo na tela
     s = max(W / iw, H / ih, alvo_alt / ((ry1 - ry0) * ih * 1.6))
     s = min(s, max(W / iw, H / ih) * 1.9)
     nw, nh = int(iw * s), int(ih * s)
     cx, cy = (rx0 + rx1) / 2 * nw, (ry0 + ry1) / 2 * nh
-    alvo_y = (0.40 if layout != 'centro' else 0.33) * H
+    alvo_y = (0.40 if layout != 'centro' else 0.27) * H
     ox = min(max(cx - alvo_x, 0), nw - W); oy = min(max(cy - alvo_y, 0), nh - H)
     img = arte.resize((nw, nh), Image.LANCZOS).crop((int(ox), int(oy), int(ox) + W, int(oy) + H))
     caixa = (rx0 * nw - ox, ry0 * nh - oy, rx1 * nw - ox, ry1 * nh - oy)
     # margem em volta do rosto (cabelo, queixo): nada de texto aqui
     bw, bh = caixa[2] - caixa[0], caixa[3] - caixa[1]
-    livre = (caixa[0] - bw * 0.35, caixa[1] - bh * 0.5, caixa[2] + bw * 0.35, caixa[3] + bh * 0.45)
+    livre = (caixa[0] - bw * 0.12, caixa[1] - bh * 0.3, caixa[2] + bw * 0.12, caixa[3] + bh * 0.12)
     return img, caixa, livre
 
 def cruza(a, b):
@@ -100,14 +100,14 @@ def seta(img, p0, p1, cor=(255, 40, 40), larg=14):
     a = math.atan2(p1[1] - p0[1], p1[0] - p0[0]); L = 40
     d.polygon([p1, (p1[0] - L * math.cos(a - .5), p1[1] - L * math.sin(a - .5)), (p1[0] - L * math.cos(a + .5), p1[1] - L * math.sin(a + .5))], fill=cor, outline=PRETO)
 
-def bloco_texto(d, chamada, linhas, larg_max, tam_max=140):
+def bloco_texto(d, chamada, linhas, larg_max, tam_max=190):
     """Escolhe o maior tamanho que cabe na largura."""
     tam = tam_max
     while tam > 70:
         w = max(d.textbbox((0, 0), t, font=F(tam), stroke_width=9)[2] for t in linhas)
         if w <= larg_max: break
         tam -= 4
-    tc = 46
+    tc = 58
     while tc > 28 and d.textbbox((0, 0), chamada, font=F(tc))[2] + 40 > larg_max: tc -= 2
     return tam, tc
 
@@ -127,34 +127,46 @@ def monta(spec):
     d = ImageDraw.Draw(img)
     linhas, chamada, dest = spec['linhas'], spec['chamada'], spec.get('destaque', 1)
     # área do texto
-    if layout == 'dir':   area = (M, M, int(min(livre[0] - 20, 640)), H - M); alinha = 'left'
-    elif layout == 'esq': area = (int(max(livre[2] + 20, 640)), M, W - M, H - M); alinha = 'right'
+    if layout == 'dir':   area = (M, M, int(min(livre[0] - 10, 720)), H - M); alinha = 'left'
+    elif layout == 'esq': area = (int(max(livre[2] + 10, 560)), M, W - M, H - M); alinha = 'right'
     else:                 area = (M, M, W - M, H - M); alinha = 'center'
     x0, _, x1, y1 = area; larg = x1 - x0
-    tam, tc = bloco_texto(d, chamada, linhas, larg)
+    tam, tc = bloco_texto(d, chamada, linhas, larg, 160 if spec.get('polaroids') and layout != 'centro' else 190)
     bbc = d.textbbox((0, 0), chamada, font=F(tc)); pw, ph = bbc[2] + 40, bbc[3] + 24
+    def alturas(tam):
+        hs = []
+        for t in linhas:
+            bb = d.textbbox((0, 0), t, font=F(tam), stroke_width=9); hs.append((bb[1], bb[3]))
+        gap = int(tam * 0.07)
+        return hs, sum(h[1] - h[0] for h in hs) + gap * (len(linhas) - 1), gap
+    pilula_no_topo = False
+    if layout == 'centro':
+        tc = 48; bbc = d.textbbox((0, 0), chamada, font=F(tc)); pw, ph = bbc[2] + 40, bbc[3] + 24
+        pilula_no_topo = pw <= livre[0] - M - 10
     while True:
-        alt_lin = int(tam * 1.0)
-        y_lin = y1 - 2 * alt_lin - 6
-        y_pil = y_lin - ph - 14
-        bloco = (x0, y_pil, x1, y1)
-        if layout != 'centro' or not cruza(bloco, livre) or tam <= 80: break
-        tam -= 6; tc = max(40, tc - 1); bbc = d.textbbox((0, 0), chamada, font=F(tc)); pw, ph = bbc[2] + 40, bbc[3] + 24
+        hs, alt_tot, gap = alturas(tam)
+        y_lin = y1 - alt_tot
+        y_pil = (M + 84) if pilula_no_topo else (y_lin - ph - 16)
+        topo = y_lin if pilula_no_topo else y_pil
+        if not cruza((x0, topo, x1, y1), livre) or tam <= 80: break
+        tam -= 4
     def xal(w): return x0 if alinha == 'left' else (x1 - w if alinha == 'right' else x0 + (larg - w) // 2)
     # pílula
-    xp = xal(pw)
+    xp = M if pilula_no_topo else xal(pw)
     d.rounded_rectangle((xp, y_pil, xp + pw, y_pil + ph), 14, fill=AMAR, outline=PRETO, width=5)
     d.text((xp + 20, y_pil + 6), chamada, font=F(tc), fill=PRETO)
     caixas_txt = [(xp, y_pil, xp + pw, y_pil + ph)]
-    # linhas
+    # linhas, empilhadas de baixo para cima até a margem
+    y = y_lin
     for i, t in enumerate(linhas):
         f = F(tam); bb = d.textbbox((0, 0), t, font=f, stroke_width=9); w = bb[2]
-        x = xal(w); y = y_lin + i * alt_lin - bb[1] + 4
+        x = xal(w); yy = y - hs[i][0]
         sh = Image.new('RGBA', img.size, (0, 0, 0, 0))
-        ImageDraw.Draw(sh).text((x + 7, y + 9), t, font=f, fill=(0, 0, 0, 210), stroke_width=11, stroke_fill=(0, 0, 0, 210))
+        ImageDraw.Draw(sh).text((x + 7, yy + 9), t, font=f, fill=(0, 0, 0, 210), stroke_width=11, stroke_fill=(0, 0, 0, 210))
         img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6))); d = ImageDraw.Draw(img)
-        d.text((x, y), t, font=f, fill=AMAR if i == dest else BRANCO, stroke_width=9, stroke_fill=PRETO)
-        caixas_txt.append((x, y + bb[1], x + w, y + bb[3]))
+        d.text((x, yy), t, font=f, fill=AMAR if i == dest else BRANCO, stroke_width=9, stroke_fill=PRETO)
+        caixas_txt.append((x, y, x + w, y + hs[i][1] - hs[i][0]))
+        y += hs[i][1] - hs[i][0] + gap
     # selo do lado do texto
     sc = selo(img, 'esq' if layout in ('dir', 'centro') else 'dir')
     # polaroids na faixa de cima do lado do texto, sem tocar rosto nem texto
@@ -163,14 +175,26 @@ def monta(spec):
     for i, p in enumerate(pols):
         src = Image.open(p)
         lp = 250 if len(pols) == 1 else 210
+        espaco = (y_pil - 60) - (sc[3] + 18)
+        lp = min(lp, int((espaco - 20) * src.width / src.height))
+        topo_livre = False
+        if layout != 'centro' and lp < 160:
+            # sem espaço embaixo do selo: vai para o alto, encostada no rosto
+            lp = min(300, int(((y_pil - 50) - M - 20) * src.width / src.height))
+            topo_livre = True
+        if layout == 'centro' or lp < 160: print('polaroid fora: sem espaço'); continue
         if layout == 'dir':   px = M + 8 + i * (lp + 14)
         elif layout == 'esq': px = W - M - (lp + 40) - i * (lp + 14)
         else:                 px = (M + 10) if i == 0 else W - M - lp - 40
         py = sc[3] + 18 + (i * 16 if layout != 'centro' else 0)
+        if topo_livre:
+            py = M - 6
+            px = int(livre[0] - lp - 44) if layout == 'dir' else int(livre[2] + 24)
+            px = max(sc[2] + 16, px) if layout == 'dir' else min(px, sc[0] - lp - 40)
         cx = polaroid(img, src, px, py, lp, (-6 if i == 0 else 6) * (1 if layout != 'esq' else -1))
         for c in caixas_txt + [tuple(livre)]:
             if cruza(cx, c): print('AVISO: polaroid encosta em', c)
-        if i == 0: alvo_seta = cx
+        if alvo_seta is None: alvo_seta = cx
     if spec.get('seta', True) and alvo_seta and layout != 'centro':
         pil = caixas_txt[0]
         if layout == 'dir': seta(img, (pil[0] + pw * 0.75, pil[1] - 6), (alvo_seta[2] - 50, alvo_seta[3] - 14))
