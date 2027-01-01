@@ -1,0 +1,795 @@
+{
+ "atualizado": "2027-01-01",
+ "regra": "Antes de baixar vídeo novo do Pexels, procure aqui por categoria ou palavra (busca_pexels). Depois de usar um vídeo novo, trate com prep_clips.sh e acrescente aqui.",
+ "fora_do_banco": {
+  "L4_17": "logo de marca na tela do notebook",
+  "L1_12": "logo no controle",
+  "L2_19": "controle com logo",
+  "L1_13": "telas de jogos com personagens",
+  "L5_9": "obras de arte reais",
+  "L5_6": "camiseta com texto/marca"
+ },
+ "itens": [
+  {
+   "arquivo": "banco_videos/cidade_noite/city_lights_night_timelapse_midnight__L1_1.mp4",
+   "categoria": "cidade_noite",
+   "busca_pexels": "city lights night timelapse midnight",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L1"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/cidade_noite/new_york_city_skyline_night_aerial__L1_10.mp4",
+   "categoria": "cidade_noite",
+   "busca_pexels": "new york city skyline night aerial",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L1"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/cidade_noite/young_man_hoodie_walking_alone_city_night__L2_6.mp4",
+   "categoria": "cidade_noite",
+   "busca_pexels": "young man hoodie walking alone city night",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/cidade_noite/empty_city_street_night_rain__L2_9.mp4",
+   "categoria": "cidade_noite",
+   "busca_pexels": "empty city street night rain",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/cidade_noite/three_friends_walking_city_street_night__L2_24.mp4",
+   "categoria": "cidade_noite",
+   "busca_pexels": "three friends walking city street night",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/cidade_noite/sao_paulo_city_skyline_night__L5_11.mp4",
+   "categoria": "cidade_noite",
+   "busca_pexels": "sao paulo city skyline night",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/cidade_noite/night_city_square_young_people_gathering__L5_14.mp4",
+   "categoria": "cidade_noite",
+   "busca_pexels": "night city square young people gathering",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/cidade_noite/crowd_concert_rain_night_raincoats__L1_7.mp4",
+   "categoria": "cidade_noite",
+   "busca_pexels": "crowd concert rain night raincoats",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L1"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/cidade_dia_e_por_do_sol/rio_de_janeiro_street_at_night_lights__L2_8.mp4",
+   "categoria": "cidade_dia_e_por_do_sol",
+   "busca_pexels": "rio de janeiro street at night lights",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/cidade_dia_e_por_do_sol/new_york_street_block_party_1970s__L5_2.mp4",
+   "categoria": "cidade_dia_e_por_do_sol",
+   "busca_pexels": "new york street block party 1970s",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/cidade_dia_e_por_do_sol/sao_paulo_downtown_street_pedestrians_old_buildings__L5_3.mp4",
+   "categoria": "cidade_dia_e_por_do_sol",
+   "busca_pexels": "sao paulo downtown street pedestrians old buildings",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/cidade_dia_e_por_do_sol/young_man_walking_city_street_with_folder__L5_5.mp4",
+   "categoria": "cidade_dia_e_por_do_sol",
+   "busca_pexels": "young man walking city street with folder",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/cidade_dia_e_por_do_sol/sao_paulo_skyline_sunset__L4_8.mp4",
+   "categoria": "cidade_dia_e_por_do_sol",
+   "busca_pexels": "sao paulo skyline sunset",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/cidade_dia_e_por_do_sol/university_campus_walkway_morning_students_blurred__L1_4.mp4",
+   "categoria": "cidade_dia_e_por_do_sol",
+   "busca_pexels": "university campus walkway morning students blurred",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L1"
+   ],
+   "cuidado": "placa LIBRARY visível"
+  },
+  {
+   "arquivo": "banco_videos/quebrada_e_bairro/brazilian_favela_houses_rooftops_sunset__L2_1.mp4",
+   "categoria": "quebrada_e_bairro",
+   "busca_pexels": "brazilian favela houses rooftops sunset",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/quebrada_e_bairro/construction_worker_bricklayer_sunset__L2_7.mp4",
+   "categoria": "quebrada_e_bairro",
+   "busca_pexels": "construction worker bricklayer sunset",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/quebrada_e_bairro/stray_dog_street_brazil__L2_12.mp4",
+   "categoria": "quebrada_e_bairro",
+   "busca_pexels": "stray dog street brazil",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/quebrada_e_bairro/brazilian_street_vendor_sidewalk__L4_1.mp4",
+   "categoria": "quebrada_e_bairro",
+   "busca_pexels": "brazilian street vendor sidewalk",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/quebrada_e_bairro/crowd_gathering_community_center_night__L4_2.mp4",
+   "categoria": "quebrada_e_bairro",
+   "busca_pexels": "crowd gathering community center night",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/quebrada_e_bairro/amateur_soccer_match_night_field__L4_6.mp4",
+   "categoria": "quebrada_e_bairro",
+   "busca_pexels": "amateur soccer match night field",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/transporte_metro_onibus_aeroporto/subway_station_entrance_stairs_city_evening__L2_4.mp4",
+   "categoria": "transporte_metro_onibus_aeroporto",
+   "busca_pexels": "subway station entrance stairs city evening",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/transporte_metro_onibus_aeroporto/empty_bus_interior_at_night__L2_14.mp4",
+   "categoria": "transporte_metro_onibus_aeroporto",
+   "busca_pexels": "empty bus interior at night",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": "texto no ônibus"
+  },
+  {
+   "arquivo": "banco_videos/transporte_metro_onibus_aeroporto/highway_at_night_from_bus_window__L2_15.mp4",
+   "categoria": "transporte_metro_onibus_aeroporto",
+   "busca_pexels": "highway at night from bus window",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/transporte_metro_onibus_aeroporto/airport_passport_control_queue__L2_16.mp4",
+   "categoria": "transporte_metro_onibus_aeroporto",
+   "busca_pexels": "airport passport control queue",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/transporte_metro_onibus_aeroporto/sao_paulo_train_window_city_view__L4_4.mp4",
+   "categoria": "transporte_metro_onibus_aeroporto",
+   "busca_pexels": "sao paulo train window city view",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/transporte_metro_onibus_aeroporto/airport_departure_board_travel_night__L4_7.mp4",
+   "categoria": "transporte_metro_onibus_aeroporto",
+   "busca_pexels": "airport departure board travel night",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/transporte_metro_onibus_aeroporto/tour_bus_highway__L4_21.mp4",
+   "categoria": "transporte_metro_onibus_aeroporto",
+   "busca_pexels": "tour bus highway",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/transporte_metro_onibus_aeroporto/subway_station_stairs_people_walking__L5_1.mp4",
+   "categoria": "transporte_metro_onibus_aeroporto",
+   "busca_pexels": "subway station stairs people walking",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": "muito escuro"
+  },
+  {
+   "arquivo": "banco_videos/transporte_metro_onibus_aeroporto/crowded_subway_station_exit_people__L5_13.mp4",
+   "categoria": "transporte_metro_onibus_aeroporto",
+   "busca_pexels": "crowded subway station exit people",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/palco_show_plateia/empty_concert_stage_lights_turning_off__L1_5.mp4",
+   "categoria": "palco_show_plateia",
+   "busca_pexels": "empty concert stage lights turning off",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L1"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/palco_show_plateia/empty_auditorium_seats_golden_light__L1_8.mp4",
+   "categoria": "palco_show_plateia",
+   "busca_pexels": "empty auditorium seats golden light",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L1"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/palco_show_plateia/festival_crowd_sunset_desert_palm_trees__L2_17.mp4",
+   "categoria": "palco_show_plateia",
+   "busca_pexels": "festival crowd sunset desert palm trees",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/palco_show_plateia/concert_stage_lights_crowd_hands_up__L2_22.mp4",
+   "categoria": "palco_show_plateia",
+   "busca_pexels": "concert stage lights crowd hands up",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/palco_show_plateia/concert_crowd_from_behind_lights__L4_18.mp4",
+   "categoria": "palco_show_plateia",
+   "busca_pexels": "concert crowd from behind lights",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/palco_show_plateia/woman_singing_microphone_silhouette_stage_light__L5_12.mp4",
+   "categoria": "palco_show_plateia",
+   "busca_pexels": "woman singing microphone silhouette stage light",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/palco_show_plateia/microphone_close_up_dark_stage__L5_17.mp4",
+   "categoria": "palco_show_plateia",
+   "busca_pexels": "microphone close up dark stage",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/palco_show_plateia/woman_singing_microphone_home_studio_night__L1_14.mp4",
+   "categoria": "palco_show_plateia",
+   "busca_pexels": "woman singing microphone home studio night",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L1"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/estudio_e_equipamento/subwoofer_speaker_bass_vibration_close_up__L1_2.mp4",
+   "categoria": "estudio_e_equipamento",
+   "busca_pexels": "subwoofer speaker bass vibration close up",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L1"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/estudio_e_equipamento/podcast_microphone_close_up_warm_light_studio__L1_6.mp4",
+   "categoria": "estudio_e_equipamento",
+   "busca_pexels": "podcast microphone close up warm light studio",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L1"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/estudio_e_equipamento/recording_studio_mixing_desk_hands_night__L1_9.mp4",
+   "categoria": "estudio_e_equipamento",
+   "busca_pexels": "recording studio mixing desk hands night",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L1"
+   ],
+   "cuidado": "muito escuro"
+  },
+  {
+   "arquivo": "banco_videos/estudio_e_equipamento/vintage_radio_studio_microphone_close_up__L2_3.mp4",
+   "categoria": "estudio_e_equipamento",
+   "busca_pexels": "vintage radio studio microphone close up",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/estudio_e_equipamento/party_wristband_hand_nightclub_lights__L2_10.mp4",
+   "categoria": "estudio_e_equipamento",
+   "busca_pexels": "party wristband hand nightclub lights",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/estudio_e_equipamento/recording_studio_microphone_dark__L4_13.mp4",
+   "categoria": "estudio_e_equipamento",
+   "busca_pexels": "recording studio microphone dark",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": "marca no microfone pode aparecer"
+  },
+  {
+   "arquivo": "banco_videos/estudio_e_equipamento/dj_turntable_scratching__L4_14.mp4",
+   "categoria": "estudio_e_equipamento",
+   "busca_pexels": "dj turntable scratching",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/estudio_e_equipamento/headphones_on_wooden_table__L4_24.mp4",
+   "categoria": "estudio_e_equipamento",
+   "busca_pexels": "headphones on wooden table",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/discos_e_objetos/vinyl_record_spinning_turntable_warm_light__L1_3.mp4",
+   "categoria": "discos_e_objetos",
+   "busca_pexels": "vinyl record spinning turntable warm light",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L1"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/discos_e_objetos/vinyl_records_crate_digging_hands__L1_11.mp4",
+   "categoria": "discos_e_objetos",
+   "busca_pexels": "vinyl records crate digging hands",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L1"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/discos_e_objetos/hands_drawing_comic_book_sketch_pencil__L2_2.mp4",
+   "categoria": "discos_e_objetos",
+   "busca_pexels": "hands drawing comic book sketch pencil",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/discos_e_objetos/yellow_paper_envelope_close_up__L2_11.mp4",
+   "categoria": "discos_e_objetos",
+   "busca_pexels": "yellow paper envelope close up",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/discos_e_objetos/old_cd_shop_shelf_discs__L2_13.mp4",
+   "categoria": "discos_e_objetos",
+   "busca_pexels": "old cd shop shelf discs",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/discos_e_objetos/family_photo_album_old_pictures__L4_3.mp4",
+   "categoria": "discos_e_objetos",
+   "busca_pexels": "family photo album old pictures",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/discos_e_objetos/vinyl_record_store_shelves__L4_5.mp4",
+   "categoria": "discos_e_objetos",
+   "busca_pexels": "vinyl record store shelves",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/discos_e_objetos/cd_case_macro__L4_11.mp4",
+   "categoria": "discos_e_objetos",
+   "busca_pexels": "cd case macro",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/discos_e_objetos/cardboard_box_packing__L4_12.mp4",
+   "categoria": "discos_e_objetos",
+   "busca_pexels": "cardboard box packing",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/discos_e_objetos/vinyl_record_store_browsing_crates__L5_10.mp4",
+   "categoria": "discos_e_objetos",
+   "busca_pexels": "vinyl record store browsing crates",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/discos_e_objetos/library_study_desk_books__L5_16.mp4",
+   "categoria": "discos_e_objetos",
+   "busca_pexels": "library study desk books",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/discos_e_objetos/stack_of_documents_papers_desk__L5_20.mp4",
+   "categoria": "discos_e_objetos",
+   "busca_pexels": "stack of documents papers desk",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/danca_grafite_rua/hip_hop_freestyle_circle_street_night__L2_5.mp4",
+   "categoria": "danca_grafite_rua",
+   "busca_pexels": "hip hop freestyle circle street night",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/danca_grafite_rua/street_dance_circle_crowd_watching__L5_4.mp4",
+   "categoria": "danca_grafite_rua",
+   "busca_pexels": "street dance circle crowd watching",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/danca_grafite_rua/concrete_plaza_teenagers_hanging_out_city__L5_7.mp4",
+   "categoria": "danca_grafite_rua",
+   "busca_pexels": "concrete plaza teenagers hanging out city",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/danca_grafite_rua/breakdance_dancer_spinning_on_floor__L5_8.mp4",
+   "categoria": "danca_grafite_rua",
+   "busca_pexels": "breakdance dancer spinning on floor",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/danca_grafite_rua/breakdance_competition_stage_spotlight__L5_18.mp4",
+   "categoria": "danca_grafite_rua",
+   "busca_pexels": "breakdance competition stage spotlight",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/danca_grafite_rua/graffiti_spray_cans_wall_urban__L5_21.mp4",
+   "categoria": "danca_grafite_rua",
+   "busca_pexels": "graffiti spray cans wall urban",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/moda/clothing_store_rack_hoodies_minimal__L2_18.mp4",
+   "categoria": "moda",
+   "busca_pexels": "clothing store rack hoodies minimal",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/moda/fashion_runway_model_black_clothes__L2_20.mp4",
+   "categoria": "moda",
+   "busca_pexels": "fashion runway model black clothes",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/moda/diverse_models_fashion_show_backstage__L2_21.mp4",
+   "categoria": "moda",
+   "busca_pexels": "diverse models fashion show backstage",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/premiacao/golden_award_trophy_stage_lights__L2_23.mp4",
+   "categoria": "premiacao",
+   "busca_pexels": "golden award trophy stage lights",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L2"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/premiacao/award_ceremony_stage_lights__L4_19.mp4",
+   "categoria": "premiacao",
+   "busca_pexels": "award ceremony stage lights",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/premiacao/samba_instruments_pandeiro__L4_20.mp4",
+   "categoria": "premiacao",
+   "busca_pexels": "samba instruments pandeiro",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L4"
+   ],
+   "cuidado": "pandeiro com estampa colorida (carnaval)"
+  },
+  {
+   "arquivo": "banco_videos/instituicoes/university_campus_students_walking__L5_15.mp4",
+   "categoria": "instituicoes",
+   "busca_pexels": "university campus students walking",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  },
+  {
+   "arquivo": "banco_videos/instituicoes/brasilia_congress_building__L5_19.mp4",
+   "categoria": "instituicoes",
+   "busca_pexels": "brasilia congress building",
+   "origem": "Pexels (licença Pexels, tratado: SDR, 1080p, loop ida e volta)",
+   "duracao_s": 24.0,
+   "usado_em": [
+    "L5"
+   ],
+   "cuidado": ""
+  }
+ ]
+}
