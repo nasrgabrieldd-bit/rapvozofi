@@ -86,6 +86,55 @@ def polaroid(img, src, x, y, larg, ang):
     img.alpha_composite(p, (x, y))
     return (x, y, x + p.width, y + p.height)
 
+def circulo(img, src, cx, cy, diam, foco, cor=AMAR):
+    """Lupa redonda: mostra um detalhe da cena (foco = [x, y, raio] de 0 a 1, raio em fração da largura)."""
+    src = src.convert('RGB'); fx, fy, fr = foco
+    r = int(fr * src.width); x0, y0 = int(fx * src.width) - r, int(fy * src.height) - r
+    x0 = max(0, min(x0, src.width - 2 * r)); y0 = max(0, min(y0, src.height - 2 * r))
+    rec = src.crop((x0, y0, x0 + 2 * r, y0 + 2 * r)).resize((diam, diam), Image.LANCZOS)
+    m = Image.new('L', (diam, diam), 0); ImageDraw.Draw(m).ellipse((0, 0, diam - 1, diam - 1), fill=255)
+    sh = Image.new('RGBA', img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).ellipse((cx - diam // 2 + 8, cy - diam // 2 + 12, cx + diam // 2 + 8, cy + diam // 2 + 12), fill=(0, 0, 0, 170))
+    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
+    d = ImageDraw.Draw(img)
+    d.ellipse((cx - diam // 2 - 14, cy - diam // 2 - 14, cx + diam // 2 + 14, cy + diam // 2 + 14), fill=PRETO)
+    d.ellipse((cx - diam // 2 - 10, cy - diam // 2 - 10, cx + diam // 2 + 10, cy + diam // 2 + 10), fill=cor)
+    img.paste(rec, (cx - diam // 2, cy - diam // 2), m)
+    return (cx - diam // 2 - 14, cy - diam // 2 - 14, cx + diam // 2 + 14, cy + diam // 2 + 14)
+
+def seta_curva(img, p0, p1, curva=0.35, cor=(235, 30, 40)):
+    """Seta grossa e curva, vermelha com borda branca e preta (estilo das refs)."""
+    (x0, y0), (x1, y1) = p0, p1
+    mx, my = (x0 + x1) / 2, (y0 + y1) / 2
+    nx, ny = -(y1 - y0), (x1 - x0)
+    cx, cy = mx + nx * curva, my + ny * curva
+    pts = [((1 - t) ** 2 * x0 + 2 * (1 - t) * t * cx + t ** 2 * x1, (1 - t) ** 2 * y0 + 2 * (1 - t) * t * cy + t ** 2 * y1) for t in [i / 40 for i in range(41)]]
+    corpo = pts[:-6]
+    a = math.atan2(pts[-1][1] - pts[-7][1], pts[-1][0] - pts[-7][0]); L, A = min(60, 0.45 * math.dist(p0, p1)), 0.62
+    ponta = [pts[-1], (pts[-1][0] - L * math.cos(a - A), pts[-1][1] - L * math.sin(a - A)), (pts[-1][0] - L * math.cos(a + A), pts[-1][1] - L * math.sin(a + A))]
+    d = ImageDraw.Draw(img)
+    for larg, c in ((38, PRETO), (30, BRANCO), (20, cor)):
+        d.line(corpo, fill=c, width=larg, joint='curve')
+        r = larg // 2; d.ellipse((corpo[0][0] - r, corpo[0][1] - r, corpo[0][0] + r, corpo[0][1] + r), fill=c)
+    d.polygon(ponta, fill=PRETO)
+    cxp = sum(p[0] for p in ponta) / 3; cyp = sum(p[1] for p in ponta) / 3
+    enc = lambda k: [(cxp + (p[0] - cxp) * k, cyp + (p[1] - cyp) * k) for p in ponta]
+    d.polygon(enc(0.86), fill=BRANCO); d.polygon(enc(0.70), fill=cor)
+
+def balao(img, txt, x, y, cor_txt=PRETO, destaque=None, rabo='baixo-dir', tam=44):
+    """Balão branco com rabicho, duas linhas (segunda pode ser vermelha)."""
+    d = ImageDraw.Draw(img); linhas = txt.split('/')
+    f = F(tam); ws = [d.textbbox((0, 0), t.strip(), font=f)[2] for t in linhas]
+    w = max(ws) + 44; h = len(linhas) * int(tam * 1.08) + 26
+    d.rounded_rectangle((x - 4, y - 4, x + w + 4, y + h + 4), 18, fill=PRETO)
+    d.rounded_rectangle((x, y, x + w, y + h), 16, fill=BRANCO)
+    tx = x + w - 70 if 'dir' in rabo else x + 40
+    d.polygon([(tx, y + h - 2), (tx + 34, y + h - 2), (tx + 44, y + h + 30)], fill=BRANCO, outline=PRETO)
+    for i, t in enumerate(linhas):
+        t = t.strip(); cor = (230, 30, 40) if (destaque is not None and i == destaque) else cor_txt
+        d.text((x + (w - ws[i]) // 2, y + 10 + i * int(tam * 1.08)), t, font=f, fill=cor)
+    return (x, y, x + w, y + h + 30)
+
 def selo(img, lado):
     d = ImageDraw.Draw(img); f = F(30); t = 'RAPVOZ · DOC'
     bb = d.textbbox((0, 0), t, font=f); w = bb[2] + 32
@@ -170,10 +219,11 @@ def monta(spec):
     # selo do lado do texto
     sc = selo(img, 'esq' if layout in ('dir', 'centro') else 'dir')
     # polaroids na faixa de cima do lado do texto, sem tocar rosto nem texto
-    pols = spec.get('polaroids', [])[:2]
+    apoio = spec.get('apoio') or [{'tipo': 'polaroid', 'img': p} for p in spec.get('polaroids', [])]
+    pols = apoio[:2]
     alvo_seta = None
     for i, p in enumerate(pols):
-        src = Image.open(p)
+        src = Image.open(p['img'])
         lp = 250 if len(pols) == 1 else 210
         espaco = (y_pil - 60) - (sc[3] + 18)
         lp = min(lp, int((espaco - 20) * src.width / src.height))
@@ -191,14 +241,31 @@ def monta(spec):
             py = M - 6
             px = int(livre[0] - lp - 44) if layout == 'dir' else int(livre[2] + 24)
             px = max(sc[2] + 16, px) if layout == 'dir' else min(px, sc[0] - lp - 40)
-        cx = polaroid(img, src, px, py, lp, (-6 if i == 0 else 6) * (1 if layout != 'esq' else -1))
+        if p.get('tipo') == 'circulo':
+            diam = min(int(lp * 0.92), 270, int((y_pil - 30) - py - 28))
+            ccx = px + diam // 2 + 14; ccy = py + diam // 2 + 14
+            cx = circulo(img, src, ccx, ccy, diam, p.get('foco', [0.5, 0.5, 0.25]), ROSA if p.get('cor') == 'rosa' else AMAR)
+        else:
+            cx = polaroid(img, src, px, py, lp, (-6 if i == 0 else 6) * (1 if layout != 'esq' else -1))
         for c in caixas_txt + [tuple(livre)]:
             if cruza(cx, c): print('AVISO: polaroid encosta em', c)
         if alvo_seta is None: alvo_seta = cx
-    if spec.get('seta', True) and alvo_seta and layout != 'centro':
+    tipo_seta = spec.get('seta', 'curva')
+    if tipo_seta is True: tipo_seta = 'curva'
+    if tipo_seta and alvo_seta and layout != 'centro':
         pil = caixas_txt[0]
-        if layout == 'dir': seta(img, (pil[0] + pw * 0.75, pil[1] - 6), (alvo_seta[2] - 50, alvo_seta[3] - 14))
-        else:               seta(img, (pil[2] - pw * 0.75, pil[1] - 6), (alvo_seta[0] + 50, alvo_seta[3] - 14))
+        # seta curta, no vão entre o apoio e a pílula, apontando para a lateral do apoio
+        ey = (alvo_seta[1] + alvo_seta[3]) / 2
+        if layout == 'dir':
+            p0 = (min(alvo_seta[2] + 120, livre[0] - 20), max(pil[1] - 14, ey + 40)); p1 = (alvo_seta[2] + 6, ey + 10)
+        else:
+            p0 = (max(alvo_seta[0] - 120, livre[2] + 20), max(pil[1] - 14, ey + 40)); p1 = (alvo_seta[0] - 6, ey + 10)
+        if math.dist(p0, p1) < 90: print('seta curta demais: sem seta')
+        elif tipo_seta == 'reta': seta(img, p0, p1)
+        else: seta_curva(img, p0, p1, -0.35 if layout == 'dir' else 0.35)
+    if spec.get('balao'):
+        b = spec['balao']
+        caixas_txt.append(balao(img, b['texto'], int(b['x'] * W), int(b['y'] * H), destaque=b.get('destaque'), rabo=b.get('rabo', 'baixo-dir')))
     for c in caixas_txt:
         if cruza(c, tuple(caixa)): print('AVISO: texto sobre o rosto', c)
         if c[0] < 0 or c[2] > W or c[1] < 0 or c[3] > H: print('AVISO: texto fora da tela', c)
