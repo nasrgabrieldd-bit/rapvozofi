@@ -941,7 +941,7 @@
    "categoria": "27",
    "buffer_due": "2026-12-16 15:00",
    "canal_yt": "buffer",
-   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga. | 30/12: tentativa de reabastecer o Buffer (2027-01-08 13:00, asset 6b34c433b7bc0dfc3104700f) RECUSADA pelo Buffer: \"Automatic publishing to YouTube is not available on the Free plan right now\". Nenhum post criado; continua sem_vaga. | 31/12: nova tentativa (2027-01-08 13:00, mesmo asset) RECUSADA de novo: \"Automatic publishing to YouTube is not available on the Free plan right now\". Nada criado."
+   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga. | 30/12: tentativa de reabastecer o Buffer (2027-01-08 13:00, asset 6b34c433b7bc0dfc3104700f) RECUSADA pelo Buffer: \"Automatic publishing to YouTube is not available on the Free plan right now\". Nenhum post criado; continua sem_vaga. | 31/12: nova tentativa (2027-01-08 13:00, mesmo asset) RECUSADA de novo: \"Automatic publishing to YouTube is not available on the Free plan right now\". Nada criado. | 01/01: 3ª tentativa (2027-01-08 13:00, mesmo asset) RECUSADA de novo: \"Automatic publishing to YouTube is not available on the Free plan right now\". Nada criado."
   },
   {
    "vid": "rv_gta_009",
@@ -1295,7 +1295,7 @@
    "categoria": "27",
    "buffer_due": "2026-12-20 18:00",
    "canal_yt": "sc",
-   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 11567 (pub), envio 2026-12-30 12:00, público 2026-12-30 13:00. Antes: 2026-12-20 18:00. Não pôr no Buffer.",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 11567 (pub), envio 2026-12-30 12:00, público 2026-12-30 13:00. Antes: 2026-12-20 18:00. Não pôr no Buffer. | 01/01 05:45: YouTube ainda pendente no S&C (\"Waiting for YouTube's daily upload limit\"); nenhum envio do canal passou hoje.",
    "sc_youtube_post": 11567,
    "yt_publica": "2026-12-30 13:00",
    "sc_envio": "2026-12-30 12:00"
@@ -1367,7 +1367,7 @@
    "categoria": "27",
    "buffer_due": "2026-12-21 18:00",
    "canal_yt": "sc",
-   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 11570 (pub), envio 2026-12-30 17:00, público 2026-12-30 18:00. Antes: 2026-12-21 18:00. Não pôr no Buffer.",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 11570 (pub), envio 2026-12-30 17:00, público 2026-12-30 18:00. Antes: 2026-12-21 18:00. Não pôr no Buffer. | 01/01 05:45: YouTube ainda pendente no S&C (\"Waiting for YouTube's daily upload limit\"); nenhum envio do canal passou hoje.",
    "sc_youtube_post": 11570,
    "yt_publica": "2026-12-30 18:00",
    "sc_envio": "2026-12-30 17:00"
@@ -1442,7 +1442,7 @@
    "sc_youtube_post": 11573,
    "yt_publica": "2027-01-01 13:00",
    "sc_envio": "2027-01-01 12:00",
-   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 11573 (pub), envio 2027-01-01 12:00, público 2027-01-01 13:00. Antes: 2026-12-22 18:00. Não pôr no Buffer."
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 11573 (pub), envio 2027-01-01 12:00, público 2027-01-01 13:00. Antes: 2026-12-22 18:00. Não pôr no Buffer. | 01/01 05:45: YouTube pendente no S&C, envio marcado para hoje fora da janela das 05:05 (tende a ser empurrado)."
   },
   {
    "vid": "rv_sabia_015",
@@ -1514,7 +1514,7 @@
    "sc_youtube_post": 11576,
    "yt_publica": "2027-01-01 18:00",
    "sc_envio": "2027-01-01 17:00",
-   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 11576 (pub), envio 2027-01-01 17:00, público 2027-01-01 18:00. Antes: 2026-12-23 18:00. Não pôr no Buffer."
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 11576 (pub), envio 2027-01-01 17:00, público 2027-01-01 18:00. Antes: 2026-12-23 18:00. Não pôr no Buffer. | 01/01 05:45: YouTube pendente no S&C, envio marcado para hoje fora da janela das 05:05 (tende a ser empurrado)."
   },
   {
    "vid": "rv_raiz_001",
@@ -2098,11 +2098,11 @@
    "playlist": "PLdJnd0BfBJvw",
    "video_url": "https://files.schedulenchill.com/media/d941fe77-37c6-47d0-a8dd-e6c7e72cd9e6.mp4",
    "buffer_post": "6b2a38cf83d86b2a4aecdf36",
-   "status": "agendado_buffer",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2026-12-31 13:00",
    "canal_yt": "buffer",
-   "obs": "22/12: agendado no Buffer (31/12 13h, asset 6b2a38be9c1cd81e2d061560); YouTube tirado do S&C 15950 (só TikTok)."
+   "obs": "22/12: agendado no Buffer (31/12 13h, asset 6b2a38be9c1cd81e2d061560); YouTube tirado do S&C 15950 (só TikTok). | 31/12 13h: Buffer deu erro \"daily posting limit\" (post 6b2a38cf83d86b2a4aecdf36, status error; o canal só tinha recebido o longo dos Racionais às 05:10). Não saiu no YouTube. Volta quando houver vaga."
   },
   {
    "vid": "rv_mulheres_043",
@@ -2735,7 +2735,7 @@
    "video_id": null,
    "buffer_post": null,
    "buffer_due": null,
-   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 31683 (yt), envio 2026-12-28 17:00, público 2026-12-28 18:00. Antes: 2026-12-25 16:00. Não pôr no Buffer. | 29/12: ainda não subiu (envio 28/12 17h fora da janela das 05:05); S&C empurrou para 30/12 05:30 (\"Waiting for YouTube's daily upload limit\"). Plano B não usado (plano novo da fila). | 30/12 05:45: ainda não subiu; S&C empurrou para 31/12 05:30 (\"Waiting for YouTube's daily upload limit\"). Nenhum envio do canal passou hoje.",
+   "obs": "25/12: no novo plano da fila do YouTube (producao_longos/plano_fila_yt.json, feito em 25/12 00h44) o YouTube deste item fica no S&C 31683 (yt), envio 2026-12-28 17:00, público 2026-12-28 18:00. Antes: 2026-12-25 16:00. Não pôr no Buffer. | 29/12: ainda não subiu (envio 28/12 17h fora da janela das 05:05); S&C empurrou para 30/12 05:30 (\"Waiting for YouTube's daily upload limit\"). Plano B não usado (plano novo da fila). | 30/12 05:45: ainda não subiu; S&C empurrou para 31/12 05:30 (\"Waiting for YouTube's daily upload limit\"). Nenhum envio do canal passou hoje. | 01/01 05:45: YouTube ainda pendente no S&C (\"Waiting for YouTube's daily upload limit\"); nenhum envio do canal passou hoje.",
    "sc_envio": "2026-12-28 17:00"
   },
   {
