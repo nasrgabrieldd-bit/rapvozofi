@@ -22,3 +22,6 @@ Só use WebFetch em URLs que apareceram num resultado do seu WebSearch ou que j�
 
 ## Calendário do lote (para evitar repetir artista)
 L6 Djonga (06/01) · L7 Budah e a Era das Minas (08/01) · L8 Matuê (11/01) · L9 Kendrick Lamar · L10 Xamã · L11 Flora Matos · depois: BK', Hungria, Baco Exu do Blues, Black Alien, Filipe Ret, trap no Brasil, funk e trap no Spotify 2026, Rashid, rap e várzea, Pharrell, Tyler the Creator, MF DOOM, J Dilla, Lauryn Hill. Artista que é tema de um vídeo aparece nos outros só de passagem.
+
+## Thumb (regra nova do Gabriel, 01/01/2027: padrão visual fixo, layout variado)
+Siga a skill rapvoz-thumbs. No fim da seção "## Personagens (Codex)", inclua o item `Lxx_TA` (arte da thumb, sem texto): a pessoa do vídeo do peito para cima, rosto INTEIRO, expressão forte e respeitosa, fundo escuro com brilho rosa (#FF40AA) e roxo (#C452FF), luz de palco, canto de baixo à direita livre. Escreva no item "LAYOUT: DIREITA | ESQUERDA | CENTRO" (varie em relação aos vídeos vizinhos) e diga qual parte da imagem fica escura para o texto. Na parte de título do roteiro, dê: chamada de curiosidade (até 5 palavras: pergunta, contraste ou número que surpreende, sempre verdadeira e entregue no vídeo, nunca fala inventada) + frase grande em 2 linhas (parte de destaque em amarelo) que NÃO repete o título.
