@@ -1,0 +1,10 @@
+{
+  "objetivo": "Comparar o desempenho dos longos antes e depois da thumb nova (layouts variados, frase de curiosidade).",
+  "como_medir": "Views por dia e, quando a cota deixar, CTR de impressões (YouTube Studio > Alcance). Comparar 7 dias antes x 7 dias depois da troca.",
+  "videos": [
+    {"longo": "L4 Criolo", "video_id": "mGKhJUkFhQ8", "publicado": "2026-12-29T05:18-03:00", "antes": {"em": "2027-01-01T00:31-03:00", "views": 153, "likes": 5, "comentarios": 1}, "thumb_nova": "v2/L4_thumb.jpg", "trocada_em": null, "obs": "cota da API estourada às 00:31; nova tentativa às 05:15"},
+    {"longo": "L1 Racionais", "video_id": "SSqV3N8aWFI", "publicado": "2026-12-31T05:11-03:00", "antes": {"em": "2027-01-01T00:31-03:00", "views": 120, "likes": 5, "comentarios": 1}, "thumb_nova": "v2/L1_thumb.jpg", "trocada_em": null, "obs": "cota da API estourada às 00:31; nova tentativa às 05:15"},
+    {"longo": "L2 Emicida", "post_sc": 34961, "thumb_nova": "v2/L2_thumb.jpg", "obs": "sai já com a thumb nova (sem antes): comparar com a média dos longos antigos"},
+    {"longo": "L5 São Bento", "post_sc": 35112, "thumb_nova": "v2/L5_thumb.jpg", "obs": "sai já com a thumb nova (sem antes)"}
+  ]
+}
