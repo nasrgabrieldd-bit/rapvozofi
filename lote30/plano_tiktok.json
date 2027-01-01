@@ -1,0 +1,147 @@
+{
+ "regra": "4º curto do dia no TikTok, 20h (Gabriel 01/01/2027)",
+ "agendados": [
+  {
+   "id": "rv_l30_002",
+   "quando": "2027-01-01T20:00:00-03:00",
+   "quadro": "mulheres",
+   "sc_post": 47970
+  },
+  {
+   "id": "rv_l30_010",
+   "quando": "2027-01-02T20:00:00-03:00",
+   "quadro": "sabia",
+   "sc_post": 47971
+  },
+  {
+   "id": "rv_l30_013",
+   "quando": "2027-01-03T20:00:00-03:00",
+   "quadro": "mulheres",
+   "sc_post": 47972
+  },
+  {
+   "id": "rv_l30_004",
+   "quando": "2027-01-04T20:00:00-03:00",
+   "quadro": "quebrada",
+   "sc_post": 47974
+  },
+  {
+   "id": "rv_l30_011",
+   "quando": "2027-01-05T20:00:00-03:00",
+   "quadro": "faixa",
+   "sc_post": 47975
+  },
+  {
+   "id": "rv_l30_015",
+   "quando": "2027-01-06T20:00:00-03:00",
+   "quadro": "sabia",
+   "sc_post": 47976
+  },
+  {
+   "id": "rv_l30_021",
+   "quando": "2027-01-07T20:00:00-03:00",
+   "quadro": "raiz",
+   "sc_post": 47977
+  },
+  {
+   "id": "rv_l30_014",
+   "quando": "2027-01-08T20:00:00-03:00",
+   "quadro": "mulheres",
+   "sc_post": 47978
+  },
+  {
+   "id": "rv_l30_005",
+   "quando": "2027-01-09T20:00:00-03:00",
+   "quadro": "quebrada",
+   "sc_post": 47979
+  },
+  {
+   "id": "rv_l30_012",
+   "quando": "2027-01-10T20:00:00-03:00",
+   "quadro": "faixa",
+   "sc_post": 47980
+  },
+  {
+   "id": "rv_l30_017",
+   "quando": "2027-01-11T20:00:00-03:00",
+   "quadro": "sabia",
+   "sc_post": 47981
+  },
+  {
+   "id": "rv_l30_022",
+   "quando": "2027-01-12T20:00:00-03:00",
+   "quadro": "raiz",
+   "sc_post": 47988
+  },
+  {
+   "id": "rv_l30_026",
+   "quando": "2027-01-13T20:00:00-03:00",
+   "quadro": "mulheres",
+   "sc_post": 47989
+  },
+  {
+   "id": "rv_l30_018",
+   "quando": "2027-01-14T20:00:00-03:00",
+   "quadro": "quebrada",
+   "sc_post": 47990
+  },
+  {
+   "id": "rv_l30_016",
+   "quando": "2027-01-15T20:00:00-03:00",
+   "quadro": "faixa",
+   "sc_post": 47991
+  },
+  {
+   "id": "rv_l30_019",
+   "quando": "2027-01-16T20:00:00-03:00",
+   "quadro": "sabia",
+   "sc_post": 47992
+  },
+  {
+   "id": "rv_l30_023",
+   "quando": "2027-01-17T20:00:00-03:00",
+   "quadro": "raiz",
+   "sc_post": 47993
+  },
+  {
+   "id": "rv_l30_029",
+   "quando": "2027-01-18T20:00:00-03:00",
+   "quadro": "mulheres",
+   "sc_post": 47994
+  },
+  {
+   "id": "rv_l30_030",
+   "quando": "2027-01-19T20:00:00-03:00",
+   "quadro": "quebrada",
+   "sc_post": 47995
+  },
+  {
+   "id": "rv_l30_027",
+   "quando": "2027-01-20T20:00:00-03:00",
+   "quadro": "faixa",
+   "sc_post": 47996
+  },
+  {
+   "id": "rv_l30_025",
+   "quando": "2027-01-21T20:00:00-03:00",
+   "quadro": "sabia",
+   "sc_post": 47997
+  },
+  {
+   "id": "rv_l30_028",
+   "quando": "2027-01-22T20:00:00-03:00",
+   "quadro": "raiz",
+   "sc_post": 47998
+  }
+ ],
+ "segurados": {
+  "001": "detalhes do jogo sem fonte",
+  "003": "gancho sem fonte",
+  "006": "sem fonte",
+  "007": "cita O Povo",
+  "008": "programa com 1 fonte (Rap Dab)",
+  "009": "\"primeiro rapper solo no Maracanã\" sem 2ª fonte",
+  "020": "cita O Povo",
+  "024": "gancho vem do O Povo"
+ }
+}
