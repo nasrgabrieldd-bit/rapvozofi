@@ -1,0 +1,12 @@
+{
+  "regra": "Gabriel 01/01/2027: só os longos documentários (15-25 min) vão ao TikTok, 2 por semana (domingo e quarta, 20h), depois da estreia no YouTube. Instagram fica de fora por enquanto. Reels/Shorts seguem como estão.",
+  "conta_tiktok_sc": 477,
+  "limite_api_s": 3600,
+  "posts": [
+    {"longo": "L4 Criolo", "sc_post": 46745, "quando": "2027-01-03 20:00", "media": 50287},
+    {"longo": "L1 Racionais", "sc_post": 46746, "quando": "2027-01-06 20:00", "media": 50289},
+    {"longo": "L2 Emicida", "sc_post": 46747, "quando": "2027-01-10 20:00", "media": 50290, "obs": "conferir se já estreou no YouTube antes"},
+    {"longo": "L5 São Bento", "sc_post": 46748, "quando": "2027-01-13 20:00", "media": 50291, "obs": "conferir se já estreou no YouTube antes"}
+  ],
+  "proximos": "L6 Djonga em diante: cada longo novo entra no TikTok alguns dias depois do YouTube, mantendo domingo e quarta 20h."
+}
