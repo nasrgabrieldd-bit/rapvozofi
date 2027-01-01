@@ -1,0 +1,902 @@
+[
+ {
+  "id": "yt_008",
+  "ordem_publicacao": 1,
+  "video_id": "z98t6xQyxWU",
+  "tema": "AmarElo, do Emicida: Belchior, Ismália e Principia, as vozes do passado dentro do disco",
+  "thumb_antiga": null,
+  "pessoa_principal": "Emicida",
+  "layout": "dir",
+  "chamada": "A VOZ DO POEMA",
+  "linhas": [
+   "ATÉ FERNANDA",
+   "MONTENEGRO"
+  ],
+  "destaque": 1,
+  "gatilho": "contradição",
+  "fato_que_sustenta": "Na faixa, a cantora baiana Larissa Luz divide a música com Emicida, e a atriz Fernanda Montenegro declama o poema original. A voz de uma das maiores atrizes do país dentro de um rap.",
+  "arte": "yt_008_TA.png"
+ },
+ {
+  "id": "yt_002",
+  "ordem_publicacao": 2,
+  "video_id": "8tWGLEG88fU",
+  "tema": "Diário de um Detento e Negro Drama: as histórias por trás de dois clássicos dos Racionais",
+  "thumb_antiga": "DO CADERNO / AO VESTIBULAR DIÁRIO DE UM DETENTO",
+  "pessoa_principal": "Mano Brown",
+  "layout": "esq",
+  "chamada": "LEITURA OBRIGATÓRIA",
+  "linhas": [
+   "AO LADO",
+   "DE CAMÕES"
+  ],
+  "destaque": 1,
+  "gatilho": "contraste",
+  "fato_que_sustenta": "Na lista, na categoria poesia, ao lado dos sonetos de Camões, estava Sobrevivendo no Inferno.",
+  "arte": "yt_002_TA.png"
+ },
+ {
+  "id": "yt_028",
+  "ordem_publicacao": 3,
+  "video_id": "fdkqC_3aoIs",
+  "tema": "11 de agosto de 1973: a festa no Bronx que virou o nascimento do hip-hop",
+  "thumb_antiga": "A FESTA / QUE CRIOU TUDO BRONX, 11/08/1973",
+  "pessoa_principal": "Kool Herc (Clive Campbell)",
+  "layout": "centro",
+  "chamada": "A ENTRADA CUSTAVA",
+  "linhas": [
+   "SÓ 50",
+   "CENTAVOS"
+  ],
+  "destaque": 1,
+  "gatilho": "número",
+  "fato_que_sustenta": "A entrada custava 25 centavos para as meninas e 50 centavos para os meninos.",
+  "arte": "yt_028_TA.png"
+ },
+ {
+  "id": "yt_021",
+  "ordem_publicacao": 4,
+  "video_id": "0Y3pdsyQwMQ",
+  "tema": "CUFA e AfroReggae: como a cultura da favela transformou o Rio",
+  "thumb_antiga": "RAP E TAMBOR / NA FAVELA CUFA E AFROREGGAE",
+  "pessoa_principal": "MV Bill",
+  "layout": "dir",
+  "chamada": "COM 3 COISAS",
+  "linhas": [
+   "E UMA BOLA",
+   "DE BASQUETE"
+  ],
+  "destaque": 1,
+  "gatilho": "revelação parcial",
+  "fato_que_sustenta": "Um tambor, um microfone e uma bola de basquete. Com essas três coisas, dois grupos nascidos nas favelas do Rio criaram alguns dos projetos sociais mais conhecidos do Brasil.",
+  "arte": "yt_021_TA.png"
+ },
+ {
+  "id": "yt_003",
+  "ordem_publicacao": 5,
+  "video_id": "6kKEhW2oDkg",
+  "tema": "Estação São Bento: o passeio pelo centro de SP onde o hip-hop brasileiro nasceu",
+  "thumb_antiga": "ONDE TUDO / COMEÇOU ESTAÇÃO SÃO BENTO, SP",
+  "pessoa_principal": "Nelson Triunfo",
+  "layout": "esq",
+  "chamada": "POR QUE ALI?",
+  "linhas": [
+   "O SEGREDO",
+   "ERA O CHÃO"
+  ],
+  "destaque": 1,
+  "gatilho": "pergunta aberta",
+  "fato_que_sustenta": "Encontraram o largo da estação São Bento: um espaço amplo, com chão liso, perfeito para abrir a roda e ligar a caixa de som.",
+  "arte": "yt_003_TA.png"
+ },
+ {
+  "id": "yt_001",
+  "ordem_publicacao": 6,
+  "video_id": "zT67jQC7Vn0",
+  "tema": "Racionais MC's de 1988 a 1997: do Consciência Black ao Sobrevivendo no Inferno",
+  "thumb_antiga": "1,5 MILHÃO / DE DISCOS RACIONAIS: DE 1988 A 1997",
+  "pessoa_principal": "Racionais MC's (Mano Brown, Ice Blue, Edi Rock e KL Jay)",
+  "layout": "centro",
+  "chamada": "EM SÓ 9 ANOS",
+  "linhas": [
+   "DE 2 FAIXAS",
+   "AO PRÓPRIO SELO"
+  ],
+  "destaque": 1,
+  "gatilho": "contraste",
+  "fato_que_sustenta": "Em nove anos, o grupo saiu de duas faixas numa coletânea para um disco lançado pelo próprio selo, que depois chegaria até a lista de leitura de um vestibular.",
+  "arte": "yt_001_TA.png"
+ },
+ {
+  "id": "yt_010",
+  "ordem_publicacao": 7,
+  "video_id": "juMBATzL5nM",
+  "tema": "Criolo: do Grajaú e da Rinha dos MCs ao Grammy Latino",
+  "thumb_antiga": "DO GRAJAÚ / AO GRAMMY CRIOLO",
+  "pessoa_principal": "Criolo",
+  "layout": "dir",
+  "chamada": "O DISCO DA VIRADA",
+  "linhas": [
+   "FOI LIBERADO",
+   "DE GRAÇA"
+  ],
+  "destaque": 1,
+  "gatilho": "contradição",
+  "fato_que_sustenta": "Em 2011 veio o disco que mudou tudo: Nó na Orelha, liberado de graça na internet.",
+  "arte": "yt_010_TA.png"
+ },
+ {
+  "id": "yt_029",
+  "ordem_publicacao": 8,
+  "video_id": "oE-YtSdTyGY",
+  "tema": "Rapper's Delight e Sylvia Robinson: a história do primeiro hit do rap",
+  "thumb_antiga": "A MÃE / DO HIP-HOP SYLVIA ROBINSON",
+  "pessoa_principal": "Sylvia Robinson",
+  "layout": "esq",
+  "chamada": "ELA MONTOU O GRUPO",
+  "linhas": [
+   "TESTE NUMA",
+   "PIZZARIA"
+  ],
+  "destaque": 1,
+  "gatilho": "revelação parcial",
+  "fato_que_sustenta": "Segundo a enciclopédia Britannica e o site History, os testes aconteceram numa pizzaria de Englewood, onde trabalhava Henry Jackson, que viraria Big Bank Hank. [...] Sylvia escolheu os três e batizou o grupo de Sugarhill Gang.",
+  "arte": "yt_029_TA.png"
+ },
+ {
+  "id": "yt_022",
+  "ordem_publicacao": 9,
+  "video_id": "UOdlzGJpfvA",
+  "tema": "Batalhas de rima: Santa Cruz, Duelo de MCs, Aldeia e a história do freestyle no Brasil",
+  "thumb_antiga": "A RODA / DE RIMA SANTA CRUZ, DUELO E ALDEIA",
+  "pessoa_principal": null,
+  "layout": "centro",
+  "chamada": "SEM JURADO",
+  "linhas": [
+   "QUEM DECIDE",
+   "É O GRITO"
+  ],
+  "destaque": 1,
+  "gatilho": "contradição",
+  "fato_que_sustenta": "Dois MCs, uma batida e nenhum verso ensaiado. Quem decide quem ganhou é o grito da plateia.",
+  "arte": "yt_022_TA.png"
+ },
+ {
+  "id": "yt_004",
+  "ordem_publicacao": 10,
+  "video_id": "V-xRAa3DPas",
+  "tema": "Antes do rap nacional: Black Rio, Chic Show, rádio e o primeiro disco",
+  "thumb_antiga": "BAILE BLACK / VIGIADO ANTES DO RAP NACIONAL",
+  "pessoa_principal": "James Brown",
+  "layout": "dir",
+  "chamada": "QUEM TROUXE ELE?",
+  "linhas": [
+   "JAMES BROWN",
+   "EM SAMPA"
+  ],
+  "destaque": 0,
+  "gatilho": "pergunta aberta",
+  "fato_que_sustenta": "O auge veio em 11 de novembro de 1978, quando a Chic Show levou James Brown ao ginásio do Palmeiras.",
+  "arte": "yt_004_TA.png"
+ },
+ {
+  "id": "esp_01",
+  "ordem_publicacao": 11,
+  "video_id": "uHxEsLrdiBk",
+  "tema": "A linha do rap nacional: 12 estações de 1980 a 2026",
+  "thumb_antiga": "A LINHA DO RAP NACIONAL 1980 A 2026",
+  "pessoa_principal": null,
+  "layout": "esq",
+  "chamada": "O 1º RAP GRAVADO?",
+  "linhas": [
+   "UM APRESENTADOR",
+   "DE TV"
+  ],
+  "destaque": 0,
+  "gatilho": "contradição",
+  "fato_que_sustenta": "Primeira estação: 1980. O apresentador Miéle grava o Melô do Tagarela, uma versão em português de Rapper's Delight. Muita gente considera essa a primeira gravação de rap no Brasil.",
+  "arte": "esp_01_TA.png"
+ },
+ {
+  "id": "yt_035",
+  "ordem_publicacao": 12,
+  "video_id": "PPdoRJptKoo",
+  "tema": "Pioneiras do rap brasileiro: Sharylaine, Dina Di, Nega Gizza, Negra Li e a primeira campeã nacional",
+  "thumb_antiga": "AS PRIMEIRAS / DO RAP BR SHARYLAINE, DINA DI E MAIS",
+  "pessoa_principal": "Sharylaine",
+  "layout": "centro",
+  "chamada": "SEM LETRA PRA ELA",
+  "linhas": [
+   "REESCREVIA",
+   "NO FEMININO"
+  ],
+  "destaque": 1,
+  "gatilho": "revelação parcial",
+  "fato_que_sustenta": "Para cantar os raps que ouvia nas fitas, uma garota da zona leste de São Paulo trocava as palavras do masculino para o feminino. Era 1986, e quase não existiam letras escritas para a voz de uma mulher.",
+  "arte": "yt_035_TA.png"
+ },
+ {
+  "id": "yt_012",
+  "ordem_publicacao": 13,
+  "video_id": "rRbwEF7t1zY",
+  "tema": "Baco Exu do Blues: Bluesman, o curta e o Grand Prix inédito em Cannes",
+  "thumb_antiga": "UM LEÃO / EM CANNES BLUESMAN, DE BACO EXU DO BLUES",
+  "pessoa_principal": "Baco Exu do Blues",
+  "layout": "dir",
+  "chamada": "SÓ 2 GANHARAM",
+  "linhas": [
+   "UM BAIANO",
+   "E GAMBINO"
+  ],
+  "destaque": 0,
+  "gatilho": "número",
+  "fato_que_sustenta": "o júri de música entrega dois grandes prêmios. Um vai para This Is America, de Childish Gambino. O outro, para um rapper de Salvador.",
+  "arte": "yt_012_TA.png"
+ },
+ {
+  "id": "yt_023",
+  "ordem_publicacao": 14,
+  "video_id": "u2egzmRqIDM",
+  "tema": "Saraus e slams: a poesia que nasceu no bar e na praça da periferia de São Paulo",
+  "thumb_antiga": "POESIA / NO BAR SARAUS E SLAMS DE SP",
+  "pessoa_principal": "Sérgio Vaz",
+  "layout": "esq",
+  "chamada": "QUARTA À NOITE",
+  "linhas": [
+   "POR QUE",
+   "NINGUÉM FALA?"
+  ],
+  "destaque": 1,
+  "gatilho": "pergunta aberta",
+  "fato_que_sustenta": "Imagine um bar de periferia lotado numa quarta-feira à noite. De repente, ninguém fala. Não é briga, nem jogo na TV. É alguém lendo um poema no microfone.",
+  "arte": "yt_023_TA.png"
+ },
+ {
+  "id": "esp_02",
+  "ordem_publicacao": 15,
+  "video_id": "VmSKVQhwCRg",
+  "tema": "Mito ou Fato? 4 histórias sobre as ferramentas do rap",
+  "thumb_antiga": "AS FERRAMENTAS DO RAP: MITO OU FATO?",
+  "pessoa_principal": null,
+  "layout": "dir",
+  "chamada": "O MAIS FAMOSO",
+  "linhas": [
+   "NÃO ERA",
+   "PRA DJ"
+  ],
+  "destaque": 1,
+  "gatilho": "contradição",
+  "fato_que_sustenta": "O toca-discos mais famoso do hip-hop não foi feito para DJs.",
+  "arte": "esp_02_TA.png"
+ },
+ {
+  "id": "yt_031",
+  "ordem_publicacao": 16,
+  "video_id": "vaGOpPH_BJc",
+  "tema": "Run-DMC: Walk This Way, My Adidas e o dia em que o rap derrubou o muro do rock",
+  "thumb_antiga": "RAP / X ROCK RUN-DMC E AEROSMITH",
+  "pessoa_principal": "Run-DMC (Run, DMC e Jam Master Jay)",
+  "layout": "centro",
+  "chamada": "VALEU US$ 1 MILHÃO",
+  "linhas": [
+   "OS TÊNIS",
+   "PRO ALTO"
+  ],
+  "destaque": 1,
+  "gatilho": "número",
+  "fato_que_sustenta": "Em 19 de julho de 1986, num show no Madison Square Garden, o trio pediu que o público levantasse os tênis [...] Pouco depois, a marca fechou com o Run-DMC um contrato de um milhão de dólares.",
+  "arte": "yt_031_TA.png"
+ },
+ {
+  "id": "yt_016",
+  "ordem_publicacao": 17,
+  "video_id": "7H9jAafc_H0",
+  "tema": "Rap, MC, hip-hop, DJ, grafite e scratch: de onde vêm as palavras do hip-hop",
+  "thumb_antiga": "RAP NÃO / É SIGLA DE ONDE VÊM AS PALAVRAS",
+  "pessoa_principal": null,
+  "layout": "esq",
+  "chamada": "UM GESTO SÓ",
+  "linhas": [
+   "NA PAREDE",
+   "E NO DISCO"
+  ],
+  "destaque": 1,
+  "gatilho": "contradição",
+  "fato_que_sustenta": "Repara no detalhe: grafite vem do italiano para arranhar, e scratch é arranhar em inglês. Dois elementos do hip-hop, um na parede e outro no disco, carregam no nome o mesmo gesto.",
+  "arte": "yt_016_TA.png"
+ },
+ {
+  "id": "yt_037",
+  "ordem_publicacao": 18,
+  "video_id": "5weH3WSdiOk",
+  "tema": "Lauryn Hill e Missy Elliott: os recordes de duas mulheres que mudaram o rap",
+  "thumb_antiga": "DE VÊNUS / AO GRAMMY LAURYN HILL E MISSY ELLIOTT",
+  "pessoa_principal": "Missy Elliott",
+  "layout": "dir",
+  "chamada": "UMA FAIXA DE 1997",
+  "linhas": [
+   "ENVIADA",
+   "PRO ESPAÇO"
+  ],
+  "destaque": 1,
+  "gatilho": "revelação parcial",
+  "fato_que_sustenta": "Doze de julho de 2024. Uma antena da NASA transmite uma música em direção a Vênus. É The Rain, de Missy Elliott, a primeira música de hip-hop enviada ao espaço pela rede de antenas da agência.",
+  "arte": "yt_037_TA.png"
+ },
+ {
+  "id": "esp_03",
+  "ordem_publicacao": 19,
+  "video_id": "KL6Lyf5n-XM",
+  "tema": "A linha do trap brasileiro: 10 estações de Atlanta a Lisboa",
+  "thumb_antiga": "A LINHA DO TRAP BR ATLANTA A LISBOA",
+  "pessoa_principal": "Matuê",
+  "layout": "centro",
+  "chamada": "RECORDE NO BRASIL",
+  "linhas": [
+   "+16 MILHÕES",
+   "NUM DIA"
+  ],
+  "destaque": 0,
+  "gatilho": "número",
+  "fato_que_sustenta": "Setembro de 2024. Matuê lança 333 de forma independente, pelo selo 30PRAUM. São mais de dezesseis milhões de reproduções no primeiro dia, a maior estreia do streaming no Brasil.",
+  "arte": "esp_03_TA.png"
+ },
+ {
+  "id": "yt_009",
+  "ordem_publicacao": 20,
+  "video_id": "Nt3qXpf1CwA",
+  "tema": "Emicida antes de AmarElo: Boa Esperança, Mandume e Passarinhos",
+  "thumb_antiga": "A REVOLTA / E O REI EMICIDA ANTES DE AMARELO",
+  "pessoa_principal": "Emicida",
+  "layout": "esq",
+  "chamada": "O QUE INSPIROU?",
+  "linhas": [
+   "UMA VIAGEM",
+   "À ÁFRICA"
+  ],
+  "destaque": 1,
+  "gatilho": "pergunta aberta",
+  "fato_que_sustenta": "O passo seguinte nasceu de uma viagem. Emicida foi a Angola e Cabo Verde, e muitas faixas do disco seguinte trazem essa conexão com o continente africano.",
+  "arte": "yt_009_TA.png"
+ },
+ {
+  "id": "yt_025",
+  "ordem_publicacao": 21,
+  "video_id": "OtzrUrSbdwg",
+  "tema": "Rap além do eixo: GOG em Brasília e Brô MC's em Dourados",
+  "thumb_antiga": "FORA / DO EIXO DE BRASÍLIA A DOURADOS",
+  "pessoa_principal": "Brô MC's",
+  "layout": "centro",
+  "chamada": "O 1º DO PAÍS?",
+  "linhas": [
+   "UM ESTÚDIO",
+   "NA ALDEIA"
+  ],
+  "destaque": 1,
+  "gatilho": "contraste",
+  "fato_que_sustenta": "Com apoio do Instituto Alok, o grupo construiu o que, segundo os próprios integrantes, é o primeiro estúdio de música numa reserva indígena do país.",
+  "arte": "yt_025_TA.png"
+ },
+ {
+  "id": "yt_011",
+  "ordem_publicacao": 22,
+  "video_id": "nOpC6b-_d0s",
+  "tema": "Gabriel o Pensador: de Tô Feliz a Até Quando? e o Grammy Latino",
+  "thumb_antiga": "ATÉ / QUANDO? O RAP QUE CAIU NO ENEM",
+  "pessoa_principal": "Gabriel o Pensador",
+  "layout": "dir",
+  "chamada": "30 ANOS DEPOIS",
+  "linhas": [
+   "QUAL MÚSICA",
+   "DEU O PRÊMIO?"
+  ],
+  "destaque": 1,
+  "gatilho": "pergunta aberta",
+  "fato_que_sustenta": "que música levou esse carioca, mais de trinta anos depois, ao Grammy Latino? [...] E a resposta da pergunta do começo: Cachimbo da Paz 2, premiada em 2024.",
+  "arte": "yt_011_TA.png"
+ },
+ {
+  "id": "esp_04",
+  "ordem_publicacao": 23,
+  "video_id": "F8A7FkMh-Eg",
+  "tema": "O rap do Nordeste: do break em Olinda ao Grammy Latino",
+  "thumb_antiga": "O RAP DO NORDESTE ATÉ O GRAMMY",
+  "pessoa_principal": "Chico Science",
+  "layout": "esq",
+  "chamada": "ANTES DO MANGUEBEAT",
+  "linhas": [
+   "ELE ERA",
+   "DANÇARINO"
+  ],
+  "destaque": 1,
+  "gatilho": "contraste",
+  "fato_que_sustenta": "Antes de criar o manguebeat, Chico Science dançava break. [...] Primeira anotação: 1984. No bairro de Rio Doce, em Olinda, surge a turma de dança Legião Hip Hop. Entre os dançarinos estavam Chico Science e Jorge du Peixe.",
+  "arte": "esp_04_TA.png"
+ },
+ {
+  "id": "yt_018",
+  "ordem_publicacao": 24,
+  "video_id": "ckiCx7I9Ir8",
+  "tema": "A história dos sons do rap: Amen break, 808, MPC, scratch, beatbox e o processo de 1991",
+  "thumb_antiga": "7 SEGUNDOS / MUDARAM TUDO O BREAK MAIS SAMPLEADO",
+  "pessoa_principal": null,
+  "layout": "centro",
+  "chamada": "E VIROU ASSINATURA",
+  "linhas": [
+   "UM FRACASSO",
+   "DE VENDAS"
+  ],
+  "destaque": 0,
+  "gatilho": "contradição",
+  "fato_que_sustenta": "Em 1980, a Roland lançou a bateria eletrônica TR-808. Foi um fracasso de vendas [...] Mas, vendida barato em lojas de usados, a 808 caiu nas mãos de produtores. [...] O grave longo da 808 virou assinatura de um som inteiro.",
+  "arte": "yt_018_TA.png"
+ },
+ {
+  "id": "yt_040",
+  "ordem_publicacao": 25,
+  "video_id": "3jFzNwAJBjY",
+  "tema": "O rap no GTA: de Vice City 1986 ao GTA VI",
+  "thumb_antiga": "40 ANOS DE RAP / NO GTA",
+  "pessoa_principal": "Dr. Dre",
+  "layout": "esq",
+  "chamada": "SÓ NO JOGO",
+  "linhas": [
+   "6 INÉDITAS",
+   "DO DR. DRE"
+  ],
+  "destaque": 0,
+  "gatilho": "número",
+  "fato_que_sustenta": "Seis músicas inéditas do Dr. Dre estreiam num lugar onde ninguém procurava: dentro de um videogame. [...] No lançamento, só dava para ouvir jogando.",
+  "arte": "yt_040_TA.png"
+ },
+ {
+  "id": "yt_030",
+  "ordem_publicacao": 26,
+  "video_id": "J18Se9t2RvU",
+  "tema": "Grandmaster Flash: o DJ que inventou técnicas, gravou The Message e entrou no Hall da Fama",
+  "thumb_antiga": "O CIENTISTA / DO DISCO GRANDMASTER FLASH",
+  "pessoa_principal": "Grandmaster Flash",
+  "layout": "dir",
+  "chamada": "DO BRONX A ESTOCOLMO",
+  "linhas": [
+   "DAS MÃOS",
+   "DO REI"
+  ],
+  "destaque": 1,
+  "gatilho": "contraste",
+  "fato_que_sustenta": "Esse garoto do Bronx transformou o toca-discos num instrumento musical e, décadas depois, recebeu um prêmio das mãos do rei da Suécia.",
+  "arte": "yt_030_TA.png"
+ },
+ {
+  "id": "yt_005",
+  "ordem_publicacao": 27,
+  "video_id": "uxPoGPOOMCo",
+  "tema": "As posses, o Projeto Rappers e a Casa do Hip Hop: quando o hip-hop virou escola",
+  "thumb_antiga": "HIP-HOP / NA ESCOLA ANTES DO MEC",
+  "pessoa_principal": "Paulo Freire",
+  "layout": "esq",
+  "chamada": "SÃO PAULO, 1989",
+  "linhas": [
+   "PAULO FREIRE",
+   "E O RAP?"
+  ],
+  "destaque": 1,
+  "gatilho": "pergunta aberta",
+  "fato_que_sustenta": "Entre 1989 e 1991, o educador Paulo Freire foi secretário municipal de Educação de São Paulo, na gestão de Luiza Erundina. Segundo pesquisa da USP, a gestão abriu espaço para o hip-hop nas escolas, com um projeto chamado Rap, pensando a educação.",
+  "arte": "yt_005_TA.png"
+ },
+ {
+  "id": "yt_036",
+  "ordem_publicacao": 28,
+  "video_id": "2jCQP6-VCWo",
+  "tema": "MC Lyte, Queen Latifah e Salt-N-Pepa: as rainhas que abriram o rap americano",
+  "thumb_antiga": "TRÊS / RAINHAS MC LYTE, LATIFAH, SALT-N-PEPA",
+  "pessoa_principal": "Salt-N-Pepa (Cheryl James e Sandra Denton)",
+  "layout": "centro",
+  "chamada": "ANTES DO SUCESSO",
+  "linhas": [
+   "ELAS ERAM DA",
+   "ENFERMAGEM"
+  ],
+  "destaque": 1,
+  "gatilho": "revelação parcial",
+  "fato_que_sustenta": "Em Queens, Cheryl James e Sandra Denton estudavam enfermagem numa faculdade comunitária e trabalhavam juntas numa loja da Sears.",
+  "arte": "yt_036_TA.png"
+ },
+ {
+  "id": "esp_05",
+  "ordem_publicacao": 29,
+  "video_id": "XDTtkG5Hknk",
+  "tema": "Mito ou Fato? 5 histórias do grafite brasileiro",
+  "thumb_antiga": "GRAFITE NO BRASIL: MITO OU FATO?",
+  "pessoa_principal": null,
+  "layout": "dir",
+  "chamada": "PINTADO A CONVITE",
+  "linhas": [
+   "CASTELO DE",
+   "800 ANOS"
+  ],
+  "destaque": 1,
+  "gatilho": "contradição",
+  "fato_que_sustenta": "Brasileiros grafitaram um castelo de oitocentos anos na Escócia, a convite do dono.",
+  "arte": "esp_05_TA.png"
+ },
+ {
+  "id": "yt_013",
+  "ordem_publicacao": 30,
+  "video_id": "ManLVb_vtEA",
+  "tema": "Dear Mama e Juicy: as histórias por trás de dois clássicos do rap dos anos 90",
+  "thumb_antiga": "DUAS CARTAS / PRA MÃE VIRARAM TESOURO DOS EUA",
+  "pessoa_principal": "Tupac Shakur e The Notorious B.I.G.",
+  "layout": "centro",
+  "chamada": "QUAL CHEGOU ANTES?",
+  "linhas": [
+   "14 ANOS",
+   "DE DIFERENÇA"
+  ],
+  "destaque": 0,
+  "gatilho": "número",
+  "fato_que_sustenta": "Respondendo à pergunta do começo: Dear Mama entrou em 2010, e Ready to Die, o disco de Juicy, catorze anos depois.",
+  "arte": "yt_013_TA.png"
+ },
+ {
+  "id": "yt_041",
+  "ordem_publicacao": 31,
+  "video_id": "9B0Za1VP6qY",
+  "tema": "Liberty City: o rap de Nova York dentro do GTA",
+  "thumb_antiga": "O RAP DE NOVA YORK / NO GTA",
+  "pessoa_principal": "DJ Premier",
+  "layout": "dir",
+  "chamada": "QUE LENDA É ESSA?",
+  "linhas": [
+   "UMA RÁDIO",
+   "NAS MÃOS DELE"
+  ],
+  "destaque": 1,
+  "gatilho": "revelação parcial",
+  "fato_que_sustenta": "A outra rádio era só de clássicos do rap dos anos oitenta e noventa: a The Classics 104.1. E quem comandava era a resposta da nossa pergunta: o DJ Premier, produtor do Gang Starr.",
+  "arte": "yt_041_TA.png"
+ },
+ {
+  "id": "yt_024",
+  "ordem_publicacao": 32,
+  "video_id": "DKJkoZ-Ap2A",
+  "tema": "LAB Fantasma: como uma mixtape e uma camiseta viraram empresa",
+  "thumb_antiga": "CAMISETA / VIROU EMPRESA LAB FANTASMA",
+  "pessoa_principal": "Emicida e Evandro Fióti",
+  "layout": "centro",
+  "chamada": "FEITO EM CASA",
+  "linhas": [
+   "DE R$ 2",
+   "À PASSARELA"
+  ],
+  "destaque": 1,
+  "gatilho": "contraste",
+  "fato_que_sustenta": "Os CDs eram gravados em casa e vendidos de mão em mão, a um preço simbólico de cerca de dois reais nos shows [...] Em 2016, veio a estreia da marca LAB na São Paulo Fashion Week.",
+  "arte": "yt_024_TA.png"
+ },
+ {
+  "id": "yt_032",
+  "ordem_publicacao": 33,
+  "video_id": "ZROpSaJExM8",
+  "tema": "Breaking: do papelão no Bronx ao pódio olímpico em Paris",
+  "thumb_antiga": "DO PAPELÃO / AO PÓDIO BREAKING EM PARIS 2024",
+  "pessoa_principal": "Ami (b-girl japonesa)",
+  "layout": "esq",
+  "chamada": "A 1ª CAMPEÃ",
+  "linhas": [
+   "E FORA",
+   "EM 2028?"
+  ],
+  "destaque": 1,
+  "gatilho": "risco",
+  "fato_que_sustenta": "Só que o breaking não está no programa de Los Angeles 2028. Por enquanto, Ami e Phil Wizard seguem como os únicos campeões olímpicos da história da modalidade.",
+  "arte": "yt_032_TA.png"
+ },
+ {
+  "id": "yt_017",
+  "ordem_publicacao": 34,
+  "video_id": "aIgigAkDmJQ",
+  "tema": "Os cinco elementos do hip-hop: do Bronx de 1973 às leis brasileiras",
+  "thumb_antiga": "VIROU / LEI OS 5 ELEMENTOS DO HIP-HOP",
+  "pessoa_principal": null,
+  "layout": "dir",
+  "chamada": "FALTA UM",
+  "linhas": [
+   "QUAL É",
+   "O QUINTO?"
+  ],
+  "destaque": 1,
+  "gatilho": "pergunta aberta",
+  "fato_que_sustenta": "Mas quem juntou esses elementos numa ideia só? E de onde veio o quinto, o conhecimento? [...] A ideia nasceu dentro da própria Zulu Nation.",
+  "arte": "yt_017_TA.png"
+ },
+ {
+  "id": "esp_06",
+  "ordem_publicacao": 35,
+  "video_id": "Y5cG3uP7gzk",
+  "tema": "A linha do rap carioca: 10 estações de 1993 a 2026",
+  "thumb_antiga": "A LINHA DO RAP CARIOCA 1993 A 2026",
+  "pessoa_principal": "BK'",
+  "layout": "esq",
+  "chamada": "10 ANOS DE UM DISCO",
+  "linhas": [
+   "1º SOLO",
+   "NUM ESTÁDIO"
+  ],
+  "destaque": 1,
+  "gatilho": "número",
+  "fato_que_sustenta": "E setembro de 2026. Para comemorar dez anos de Castelos e Ruínas, BK' faz em São Paulo o primeiro show solo de um rapper brasileiro num estádio.",
+  "arte": "esp_06_TA.png"
+ },
+ {
+  "id": "yt_038",
+  "ordem_publicacao": 36,
+  "video_id": "ifDM3YOQORA",
+  "tema": "Cardi B e Doechii: as mulheres no topo do Grammy de melhor álbum de rap",
+  "thumb_antiga": "SÓ 3 / MULHERES MELHOR ÁLBUM DE RAP NO GRAMMY",
+  "pessoa_principal": "Cardi B e Doechii",
+  "layout": "centro",
+  "chamada": "QUEM ENTREGOU?",
+  "linhas": [
+   "A ÚLTIMA",
+   "CAMPEÃ"
+  ],
+  "destaque": 1,
+  "gatilho": "revelação parcial",
+  "fato_que_sustenta": "Quem entrega o prêmio de melhor álbum de rap é Cardi B, a última mulher a ter vencido. E quem sobe para buscar é outra mulher: Doechii.",
+  "arte": "yt_038_TA.png"
+ },
+ {
+  "id": "yt_042",
+  "ordem_publicacao": 37,
+  "video_id": "JUtnbDOP-W8",
+  "tema": "Los Santos depois de 2013: as rádios de rap do GTA V e do GTA Online",
+  "thumb_antiga": "AS RÁDIOS DE RAP DO / GTA V",
+  "pessoa_principal": "Danny Brown",
+  "layout": "dir",
+  "chamada": "DIRETO DE DETROIT",
+  "linhas": [
+   "6 ANOS",
+   "MAIS TARDE"
+  ],
+  "destaque": 0,
+  "gatilho": "número",
+  "fato_que_sustenta": "em 12 de dezembro de 2019, seis anos depois do lançamento, chegou a iFruit Radio [...] O apresentador é o rapper Danny Brown, de Detroit.",
+  "arte": "yt_042_TA.png"
+ },
+ {
+  "id": "rauls_longo",
+  "ordem_publicacao": 38,
+  "video_id": "Vq_LYe2iLX8",
+  "tema": "Rauls (Netflix): Samuel Naor, o Biel, as gírias, o funk e os golpes fora da tela (título exato não está nos arquivos; S&C 31552)",
+  "thumb_antiga": "DE ONDE VEM \"RAULS\"? A GÍRIA QUE VIROU SÉRIE",
+  "pessoa_principal": "Samuel Naor (protagonista de Rauls)",
+  "layout": "esq",
+  "chamada": "ELE DESCONFIOU",
+  "linhas": [
+   "DE TABOÃO",
+   "AO TOP 1"
+  ],
+  "destaque": 1,
+  "gatilho": "contraste",
+  "fato_que_sustenta": "Samuel Naor, de Taboão da Serra, recebeu o convite para ser protagonista de Rauls, da Netflix, e achou que era golpe. Virou o Biel, protagonista da série de língua não inglesa mais vista do mundo na semana de 7 a 13/12/2026.",
+  "arte": "rauls_longo_TA.png"
+ },
+ {
+  "id": "yt_026",
+  "ordem_publicacao": 39,
+  "video_id": "rIZFEZBuHt4",
+  "tema": "Rappers que investiram na quebrada: Nipsey Hussle, Chance the Rapper e Jay-Z",
+  "thumb_antiga": "DE VOLTA / PRO BAIRRO NIPSEY, CHANCE E JAY-Z",
+  "pessoa_principal": "Chance the Rapper",
+  "layout": "centro",
+  "chamada": "PRA ESCOLA PÚBLICA",
+  "linhas": [
+   "US$ 1 MILHÃO",
+   "DO BOLSO"
+  ],
+  "destaque": 0,
+  "gatilho": "número",
+  "fato_que_sustenta": "Em 6 de março de 2017, numa escola do bairro de Auburn Gresham, Chance anunciou a doação de um milhão de dólares do próprio bolso.",
+  "arte": "yt_026_TA.png"
+ },
+ {
+  "id": "yt_019",
+  "ordem_publicacao": 40,
+  "video_id": "rH50zUgctWM",
+  "tema": "O rap no Grammy: do boicote de 1989 aos recordes de Kendrick Lamar",
+  "thumb_antiga": "BOICOTE / NO GRAMMY 1989: O RAP FICOU FORA DA TV",
+  "pessoa_principal": "DJ Jazzy Jeff e The Fresh Prince (Will Smith)",
+  "layout": "dir",
+  "chamada": "O 1º PRÊMIO DE RAP",
+  "linhas": [
+   "PRA CADEIRAS",
+   "VAZIAS"
+  ],
+  "destaque": 1,
+  "gatilho": "contradição",
+  "fato_que_sustenta": "O primeiro Grammy de rap da história foi entregue para cadeiras vazias.",
+  "arte": "yt_019_TA.png"
+ },
+ {
+  "id": "yt_006",
+  "ordem_publicacao": 41,
+  "video_id": "17RnDU3yQyQ",
+  "tema": "Sabotage: o rapper do Canão que entrou no cinema com O Invasor e Carandiru",
+  "thumb_antiga": "REESCREVEU / UM FILME SABOTAGE NO CINEMA",
+  "pessoa_principal": "Sabotage",
+  "layout": "esq",
+  "chamada": "E VIROU ATOR",
+  "linhas": [
+   "DA FAVELA",
+   "A SUNDANCE"
+  ],
+  "destaque": 1,
+  "gatilho": "contraste",
+  "fato_que_sustenta": "Foi criado pela mãe na Favela do Canão, no bairro do Brooklin [...] O Invasor estreou nos cinemas em abril de 2002 [...] e o filme foi premiado no Festival de Sundance como melhor filme latino-americano.",
+  "arte": "yt_006_TA.png"
+ },
+ {
+  "id": "esp_07",
+  "ordem_publicacao": 42,
+  "video_id": "spgXxxvAhFA",
+  "tema": "O rap em 2026: o tributo aos Racionais no Grammy Latino, a batalha no viaduto e o streaming",
+  "thumb_antiga": "O RAP EM 2026 O QUE ROLOU",
+  "pessoa_principal": null,
+  "layout": "centro",
+  "chamada": "NA NOITE DO PRÊMIO",
+  "linhas": [
+   "QUEM FOI",
+   "HOMENAGEADO?"
+  ],
+  "destaque": 1,
+  "gatilho": "pergunta aberta",
+  "fato_que_sustenta": "Título do vídeo (post S&C 15899): \"O rap em 2026: o tributo aos Racionais no Grammy Latino, a batalha no viaduto e o streaming\".",
+  "arte": "esp_07_TA.png"
+ },
+ {
+  "id": "yt_014",
+  "ordem_publicacao": 43,
+  "video_id": null,
+  "tema": "Kendrick Lamar: Alright, DAMN. e o primeiro Pulitzer de um disco de rap",
+  "thumb_antiga": "PULITZER / PRO RAP KENDRICK LAMAR, 2018",
+  "pessoa_principal": "Kendrick Lamar",
+  "layout": "dir",
+  "chamada": "SÓ CLÁSSICO E JAZZ",
+  "linhas": [
+   "75 ANOS",
+   "SEM RAP"
+  ],
+  "destaque": 1,
+  "gatilho": "número",
+  "fato_que_sustenta": "Pela primeira vez em 75 anos, não é uma obra clássica nem de jazz. É um disco de rap.",
+  "arte": "yt_014_TA.png"
+ },
+ {
+  "id": "yt_033",
+  "ordem_publicacao": 44,
+  "video_id": null,
+  "tema": "Wild Style, Beat Street e Yo! MTV Raps: as telas que espalharam o hip-hop",
+  "thumb_antiga": "VEIO / PELA FITA WILD STYLE E YO! MTV RAPS",
+  "pessoa_principal": "Fab 5 Freddy",
+  "layout": "esq",
+  "chamada": "COMO SE APRENDIA",
+  "linhas": [
+   "APERTA PAUSE",
+   "E VOLTA"
+  ],
+  "destaque": 0,
+  "gatilho": "revelação parcial",
+  "fato_que_sustenta": "Antes da internet, aprender um passo de breaking era assim: alugar uma fita, apertar o pause, voltar, assistir de novo.",
+  "arte": "yt_033_TA.png"
+ },
+ {
+  "id": "yt_039",
+  "ordem_publicacao": 45,
+  "video_id": null,
+  "tema": "Nova geração do rap: Flora Matos, Tássia Reis, Drik Barbosa e Tasha & Tracie",
+  "thumb_antiga": "NOVA / GERAÇÃO FLORA, TÁSSIA, DRIK, TASHA & TRACIE",
+  "pessoa_principal": "Tasha & Tracie",
+  "layout": "centro",
+  "chamada": "SÃO PAULO, 2023",
+  "linhas": [
+   "QUEM ABRIU",
+   "O FESTIVAL?"
+  ],
+  "destaque": 1,
+  "gatilho": "pergunta aberta",
+  "fato_que_sustenta": "Em 2023, fizeram o primeiro show da história do festival The Town, em São Paulo.",
+  "arte": "yt_039_TA.png"
+ },
+ {
+  "id": "yt_027",
+  "ordem_publicacao": 46,
+  "video_id": null,
+  "tema": "Hip-hop que salva vidas: Hip Hop Public Health e a bolsa de Nas em Harvard",
+  "thumb_antiga": "RAP QUE / SALVA VIDAS HIP HOP PUBLIC HEALTH",
+  "pessoa_principal": "Olajide Williams e Doug E. Fresh",
+  "layout": "dir",
+  "chamada": "7 QUARTEIRÕES A PÉ",
+  "linhas": [
+   "UM MÉDICO",
+   "E UM BEATBOX"
+  ],
+  "destaque": 1,
+  "gatilho": "contraste",
+  "fato_que_sustenta": "Nova York, 2005. Todo fim de tarde, um neurologista termina o plantão num hospital do Harlem e anda sete quarteirões até o estúdio de uma lenda do hip-hop.",
+  "arte": "yt_027_TA.png"
+ },
+ {
+  "id": "yt_020",
+  "ordem_publicacao": 47,
+  "video_id": null,
+  "tema": "O rap nos palcos: Hamilton, LL Cool J no Kennedy Center e Jay-Z no Hall dos Compositores",
+  "thumb_antiga": "RAP NA / BROADWAY HAMILTON E OS PALCOS DOS EUA",
+  "pessoa_principal": "Lin-Manuel Miranda",
+  "layout": "esq",
+  "chamada": "CASA BRANCA, 2009",
+  "linhas": [
+   "RIRAM DA",
+   "IDEIA DELE"
+  ],
+  "destaque": 1,
+  "gatilho": "contradição",
+  "fato_que_sustenta": "Casa Branca, 2009, num evento de poesia. Um compositor anuncia que vai apresentar um rap sobre um dos fundadores dos Estados Unidos. A plateia ri. Seis anos depois, essa ideia estava na Broadway.",
+  "arte": "yt_020_TA.png"
+ },
+ {
+  "id": "yt_007",
+  "ordem_publicacao": 48,
+  "video_id": null,
+  "tema": "Rappin' Hood, Leci Brandão e o samba no rap brasileiro",
+  "thumb_antiga": "SAMBA / NO RAP RAPPIN' HOOD E LECI BRANDÃO",
+  "pessoa_principal": "Rappin' Hood e Leci Brandão",
+  "layout": "centro",
+  "chamada": "O 1º SHOW JUNTOS",
+  "linhas": [
+   "DEPOIS DE",
+   "QUASE 30 ANOS"
+  ],
+  "destaque": 1,
+  "gatilho": "número",
+  "fato_que_sustenta": "Em 2026, uma sambista e um rapper dividiram um show inteiro pela primeira vez, depois de quase trinta anos de parceria.",
+  "arte": "yt_007_TA.png"
+ },
+ {
+  "id": "yt_015",
+  "ordem_publicacao": 49,
+  "video_id": null,
+  "tema": "Lose Yourself: como o rap de Eminem ganhou o primeiro Oscar e abriu a porta para outros",
+  "thumb_antiga": "OSCAR / DORMINDO O RAP DE EMINEM",
+  "pessoa_principal": "Eminem",
+  "layout": "dir",
+  "chamada": "ELE NEM FOI",
+  "linhas": [
+   "QUEM SUBIU",
+   "NO LUGAR?"
+  ],
+  "destaque": 1,
+  "gatilho": "pergunta aberta",
+  "fato_que_sustenta": "Eminem não acreditava que um rap pudesse ganhar e nem foi à cerimônia. Quem subiu ao palco para receber foi Luis Resto.",
+  "arte": "yt_015_TA.png"
+ },
+ {
+  "id": "yt_034",
+  "ordem_publicacao": 50,
+  "video_id": null,
+  "tema": "Super Bowl 2022: o show de hip-hop que ganhou um Emmy inédito",
+  "thumb_antiga": "EMMY / INÉDITO SUPER BOWL 2022",
+  "pessoa_principal": "Snoop Dogg",
+  "layout": "esq",
+  "chamada": "NO MEIO DO ESTÁDIO",
+  "linhas": [
+   "UM BAIRRO",
+   "NO GRAMADO"
+  ],
+  "destaque": 1,
+  "gatilho": "contraste",
+  "fato_que_sustenta": "No meio do campo, um quarteirão inteiro de casas brancas. [...] Era uma forma de levar o bairro para dentro do estádio.",
+  "arte": "yt_034_TA.png"
+ }
+]
