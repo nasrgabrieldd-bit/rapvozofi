@@ -239,5 +239,301 @@
   "rv_tela_005",
   "rv_tela_013 (citam prisão/polícia)"
  ],
- "proximo": "a partir de 17/01 seguir a instagram_fila.json (itens sem video_url: subir do GitHub videos/<id>.mp4)"
+ "proximo": "a partir de 17/01 seguir a instagram_fila.json (itens sem video_url: subir do GitHub videos/<id>.mp4)",
+ "lotes_antigos": [
+  {
+   "id": "rv_raiz_001",
+   "quando": "2027-01-17T12:00:00-03:00",
+   "post_id": 50463,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_faixa_001",
+   "quando": "2027-01-17T17:00:00-03:00",
+   "post_id": 50464,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_sabia_001",
+   "quando": "2027-01-17T20:00:00-03:00",
+   "post_id": 50465,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_quebrada_001",
+   "quando": "2027-01-18T12:00:00-03:00",
+   "post_id": 50466,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_bronx_001",
+   "quando": "2027-01-18T17:00:00-03:00",
+   "post_id": 50467,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_mulheres_001",
+   "quando": "2027-01-18T20:00:00-03:00",
+   "post_id": 50468,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_rauls_001",
+   "quando": "2027-01-19T12:00:00-03:00",
+   "post_id": 50469,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_raiz_002",
+   "quando": "2027-01-19T17:00:00-03:00",
+   "post_id": 50470,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_faixa_002",
+   "quando": "2027-01-19T20:00:00-03:00",
+   "post_id": 50471,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_sabia_002",
+   "quando": "2027-01-20T12:00:00-03:00",
+   "post_id": 50472,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_quebrada_002",
+   "quando": "2027-01-20T17:00:00-03:00",
+   "post_id": 50473,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_bronx_002",
+   "quando": "2027-01-20T20:00:00-03:00",
+   "post_id": 50474,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_mulheres_002",
+   "quando": "2027-01-21T12:00:00-03:00",
+   "post_id": 50475,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_rauls_002",
+   "quando": "2027-01-21T17:00:00-03:00",
+   "post_id": 50476,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_raiz_003",
+   "quando": "2027-01-21T20:00:00-03:00",
+   "post_id": 50481,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_sabia_003",
+   "quando": "2027-01-22T12:00:00-03:00",
+   "post_id": 50482,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_quebrada_003",
+   "quando": "2027-01-22T17:00:00-03:00",
+   "post_id": 50483,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_bronx_003",
+   "quando": "2027-01-22T20:00:00-03:00",
+   "post_id": 50485,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_mulheres_003",
+   "quando": "2027-01-23T12:00:00-03:00",
+   "post_id": 50486,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_raiz_004",
+   "quando": "2027-01-23T17:00:00-03:00",
+   "post_id": 50487,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_rauls_003",
+   "quando": "2027-01-23T20:00:00-03:00",
+   "post_id": 50488,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_faixa_004",
+   "quando": "2027-01-24T12:00:00-03:00",
+   "post_id": 50489,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_sabia_004",
+   "quando": "2027-01-24T17:00:00-03:00",
+   "post_id": 50490,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_quebrada_004",
+   "quando": "2027-01-24T20:00:00-03:00",
+   "post_id": 50491,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_bronx_004",
+   "quando": "2027-01-25T12:00:00-03:00",
+   "post_id": 50492,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_mulheres_004",
+   "quando": "2027-01-25T17:00:00-03:00",
+   "post_id": 50493,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_raiz_005",
+   "quando": "2027-01-25T20:00:00-03:00",
+   "post_id": 50494,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_rauls_004",
+   "quando": "2027-01-26T12:00:00-03:00",
+   "post_id": 50495,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_faixa_005",
+   "quando": "2027-01-26T17:00:00-03:00",
+   "post_id": 50497,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_sabia_005",
+   "quando": "2027-01-26T20:00:00-03:00",
+   "post_id": 50498,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_quebrada_005",
+   "quando": "2027-01-27T12:00:00-03:00",
+   "post_id": 50499,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_bronx_005",
+   "quando": "2027-01-27T17:00:00-03:00",
+   "post_id": 50500,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_mulheres_005",
+   "quando": "2027-01-27T20:00:00-03:00",
+   "post_id": 50501,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_raiz_006",
+   "quando": "2027-01-28T12:00:00-03:00",
+   "post_id": 50502,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_rauls_006",
+   "quando": "2027-01-28T17:00:00-03:00",
+   "post_id": 50503,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_faixa_006",
+   "quando": "2027-01-28T20:00:00-03:00",
+   "post_id": 50504,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_sabia_006",
+   "quando": "2027-01-29T12:00:00-03:00",
+   "post_id": 50505,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_quebrada_006",
+   "quando": "2027-01-29T17:00:00-03:00",
+   "post_id": 50506,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_bronx_006",
+   "quando": "2027-01-29T20:00:00-03:00",
+   "post_id": 50507,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_mulheres_006",
+   "quando": "2027-01-30T12:00:00-03:00",
+   "post_id": 50508,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_raiz_007",
+   "quando": "2027-01-30T17:00:00-03:00",
+   "post_id": 50509,
+   "conta": 2129,
+   "status": "agendado"
+  },
+  {
+   "id": "rv_rauls_008",
+   "quando": "2027-01-30T20:00:00-03:00",
+   "post_id": 50510,
+   "conta": 2129,
+   "status": "agendado"
+  }
+ ]
 }
