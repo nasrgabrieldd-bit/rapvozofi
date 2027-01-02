@@ -1,0 +1,243 @@
+{
+ "regra": "Facebook só na página RapVoz (conta S&C 2129): 3 Reels/dia 12h/17h/20h + 2 longos/semana ter e sáb 19h (Gabriel 02/01/2027)",
+ "reels": [
+  {
+   "id": "rv_raiz_031",
+   "quando": "2027-01-03T12:00:00-03:00",
+   "sc_post": 50403
+  },
+  {
+   "id": "rv_faixa_035",
+   "quando": "2027-01-03T17:00:00-03:00",
+   "sc_post": 50405
+  },
+  {
+   "id": "rv_sabia_032",
+   "quando": "2027-01-03T20:00:00-03:00",
+   "sc_post": 50406
+  },
+  {
+   "id": "rv_quebrada_031",
+   "quando": "2027-01-04T12:00:00-03:00",
+   "sc_post": 50407
+  },
+  {
+   "id": "rv_bronx_031",
+   "quando": "2027-01-04T17:00:00-03:00",
+   "sc_post": 50408
+  },
+  {
+   "id": "rv_mulheres_033",
+   "quando": "2027-01-04T20:00:00-03:00",
+   "sc_post": 50409
+  },
+  {
+   "id": "rv_tela_001",
+   "quando": "2027-01-05T12:00:00-03:00",
+   "sc_post": 50410
+  },
+  {
+   "id": "rv_gta_001",
+   "quando": "2027-01-05T17:00:00-03:00",
+   "sc_post": 50411
+  },
+  {
+   "id": "rv_faixa_042",
+   "quando": "2027-01-05T20:00:00-03:00",
+   "sc_post": 50412
+  },
+  {
+   "id": "rv_sabia_033",
+   "quando": "2027-01-06T12:00:00-03:00",
+   "sc_post": 50413
+  },
+  {
+   "id": "rv_quebrada_034",
+   "quando": "2027-01-06T17:00:00-03:00",
+   "sc_post": 50414
+  },
+  {
+   "id": "rv_bronx_032",
+   "quando": "2027-01-06T20:00:00-03:00",
+   "sc_post": 50415
+  },
+  {
+   "id": "rv_mulheres_034",
+   "quando": "2027-01-07T12:00:00-03:00",
+   "sc_post": 50416
+  },
+  {
+   "id": "rv_tela_002",
+   "quando": "2027-01-07T17:00:00-03:00",
+   "sc_post": 50417
+  },
+  {
+   "id": "rv_gta_002",
+   "quando": "2027-01-07T20:00:00-03:00",
+   "sc_post": 50418
+  },
+  {
+   "id": "rv_raiz_034",
+   "quando": "2027-01-08T12:00:00-03:00",
+   "sc_post": 50420
+  },
+  {
+   "id": "rv_faixa_044",
+   "quando": "2027-01-08T17:00:00-03:00",
+   "sc_post": 50421
+  },
+  {
+   "id": "rv_sabia_034",
+   "quando": "2027-01-08T20:00:00-03:00",
+   "sc_post": 50422
+  },
+  {
+   "id": "rv_quebrada_035",
+   "quando": "2027-01-09T12:00:00-03:00",
+   "sc_post": 50423
+  },
+  {
+   "id": "rv_bronx_034",
+   "quando": "2027-01-09T17:00:00-03:00",
+   "sc_post": 50424
+  },
+  {
+   "id": "rv_mulheres_036",
+   "quando": "2027-01-09T20:00:00-03:00",
+   "sc_post": 50425
+  },
+  {
+   "id": "rv_tela_003",
+   "quando": "2027-01-10T12:00:00-03:00",
+   "sc_post": 50426
+  },
+  {
+   "id": "rv_gta_003",
+   "quando": "2027-01-10T17:00:00-03:00",
+   "sc_post": 50427
+  },
+  {
+   "id": "rv_raiz_035",
+   "quando": "2027-01-10T20:00:00-03:00",
+   "sc_post": 50428
+  },
+  {
+   "id": "rv_sabia_035",
+   "quando": "2027-01-11T12:00:00-03:00",
+   "sc_post": 50429
+  },
+  {
+   "id": "rv_quebrada_036",
+   "quando": "2027-01-11T17:00:00-03:00",
+   "sc_post": 50430
+  },
+  {
+   "id": "rv_bronx_035",
+   "quando": "2027-01-11T20:00:00-03:00",
+   "sc_post": 50431
+  },
+  {
+   "id": "rv_mulheres_043",
+   "quando": "2027-01-12T12:00:00-03:00",
+   "sc_post": 50432
+  },
+  {
+   "id": "rv_tela_004",
+   "quando": "2027-01-12T17:00:00-03:00",
+   "sc_post": 50433
+  },
+  {
+   "id": "rv_gta_004",
+   "quando": "2027-01-12T20:00:00-03:00",
+   "sc_post": 50436
+  },
+  {
+   "id": "rv_raiz_037",
+   "quando": "2027-01-13T12:00:00-03:00",
+   "sc_post": 50437
+  },
+  {
+   "id": "rv_sabia_036",
+   "quando": "2027-01-13T17:00:00-03:00",
+   "sc_post": 50438
+  },
+  {
+   "id": "rv_quebrada_042",
+   "quando": "2027-01-13T20:00:00-03:00",
+   "sc_post": 50439
+  },
+  {
+   "id": "rv_bronx_038",
+   "quando": "2027-01-14T12:00:00-03:00",
+   "sc_post": 50440
+  },
+  {
+   "id": "rv_mulheres_044",
+   "quando": "2027-01-14T17:00:00-03:00",
+   "sc_post": 50441
+  },
+  {
+   "id": "rv_gta_005",
+   "quando": "2027-01-14T20:00:00-03:00",
+   "sc_post": 50442
+  },
+  {
+   "id": "rv_raiz_043",
+   "quando": "2027-01-15T12:00:00-03:00",
+   "sc_post": 50443
+  },
+  {
+   "id": "rv_sabia_037",
+   "quando": "2027-01-15T17:00:00-03:00",
+   "sc_post": 50444
+  },
+  {
+   "id": "rv_tela_006",
+   "quando": "2027-01-15T20:00:00-03:00",
+   "sc_post": 50445
+  },
+  {
+   "id": "rv_gta_006",
+   "quando": "2027-01-16T12:00:00-03:00",
+   "sc_post": 50446
+  },
+  {
+   "id": "rv_sabia_041",
+   "quando": "2027-01-16T17:00:00-03:00",
+   "sc_post": 50447
+  },
+  {
+   "id": "rv_tela_008",
+   "quando": "2027-01-16T20:00:00-03:00",
+   "sc_post": 50448
+  }
+ ],
+ "longos": [
+  {
+   "longo": "L4 Criolo",
+   "quando": "2027-01-05T19:00",
+   "sc_post": 50449
+  },
+  {
+   "longo": "L1 Racionais",
+   "quando": "2027-01-09T19:00",
+   "sc_post": 50450
+  },
+  {
+   "longo": "L2 Emicida",
+   "quando": "2027-01-12T19:00",
+   "sc_post": 50451
+  },
+  {
+   "longo": "L5 São Bento",
+   "quando": "2027-01-16T19:00",
+   "sc_post": 50452
+  }
+ ],
+ "fora": [
+  "rv_raiz_033",
+  "rv_tela_005",
+  "rv_tela_013 (citam prisão/polícia)"
+ ],
+ "proximo": "a partir de 17/01 seguir a instagram_fila.json (itens sem video_url: subir do GitHub videos/<id>.mp4)"
+}
