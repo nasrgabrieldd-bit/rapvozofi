@@ -516,24 +516,27 @@
   },
   {
    "id": "rv_mulheres_006",
-   "quando": "2027-01-30T12:00:00-03:00",
+   "quando": "2027-01-02T14:00:00-03:00",
    "post_id": 50508,
    "conta": 2129,
-   "status": "agendado"
+   "status": "agendado",
+   "obs": "antecipado de 30/01 para 02/01 a pedido do Gabriel"
   },
   {
    "id": "rv_raiz_007",
-   "quando": "2027-01-30T17:00:00-03:00",
+   "quando": "2027-01-02T17:00:00-03:00",
    "post_id": 50509,
    "conta": 2129,
-   "status": "agendado"
+   "status": "agendado",
+   "obs": "antecipado de 30/01 para 02/01 a pedido do Gabriel"
   },
   {
    "id": "rv_rauls_008",
-   "quando": "2027-01-30T20:00:00-03:00",
+   "quando": "2027-01-02T19:00:00-03:00",
    "post_id": 50510,
    "conta": 2129,
-   "status": "agendado"
+   "status": "agendado",
+   "obs": "antecipado de 30/01 para 02/01 a pedido do Gabriel"
   }
  ]
 }
