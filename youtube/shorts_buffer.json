@@ -941,7 +941,7 @@
    "categoria": "27",
    "buffer_due": "2026-12-16 15:00",
    "canal_yt": "buffer",
-   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga. | 30/12: tentativa de reabastecer o Buffer (2027-01-08 13:00, asset 6b34c433b7bc0dfc3104700f) RECUSADA pelo Buffer: \"Automatic publishing to YouTube is not available on the Free plan right now\". Nenhum post criado; continua sem_vaga. | 31/12: nova tentativa (2027-01-08 13:00, mesmo asset) RECUSADA de novo: \"Automatic publishing to YouTube is not available on the Free plan right now\". Nada criado. | 01/01: 3ª tentativa (2027-01-08 13:00, mesmo asset) RECUSADA de novo: \"Automatic publishing to YouTube is not available on the Free plan right now\". Nada criado."
+   "obs": "YouTube tirado do S&C em 14/12 (limite do canal); TikTok já saiu ou sai normal. Volta quando houver vaga. | 30/12: tentativa de reabastecer o Buffer (2027-01-08 13:00, asset 6b34c433b7bc0dfc3104700f) RECUSADA pelo Buffer: \"Automatic publishing to YouTube is not available on the Free plan right now\". Nenhum post criado; continua sem_vaga. | 31/12: nova tentativa (2027-01-08 13:00, mesmo asset) RECUSADA de novo: \"Automatic publishing to YouTube is not available on the Free plan right now\". Nada criado. | 01/01: 3ª tentativa (2027-01-08 13:00, mesmo asset) RECUSADA de novo: \"Automatic publishing to YouTube is not available on the Free plan right now\". Nada criado. | 02/01: 4ª tentativa (2027-01-08 13:00, mesmo asset) RECUSADA de novo: \"Automatic publishing to YouTube is not available on the Free plan right now\". Nada criado."
   },
   {
    "vid": "rv_gta_009",
@@ -2167,11 +2167,11 @@
    "playlist": "PLIzh5l6wFV-0",
    "video_url": "https://files.schedulenchill.com/media/95328ec0-598d-4c54-bf04-4efa89a327bf.mp4",
    "buffer_post": "6b2b8adcf246ed45ed06d957",
-   "status": "agendado_buffer",
+   "status": "sem_vaga",
    "categoria": "27",
    "buffer_due": "2027-01-01 13:00",
    "canal_yt": "buffer",
-   "obs": "23/12: agendado no Buffer 01/01 13h; YouTube tirado do S&C 15965 (só TikTok)."
+   "obs": "23/12: agendado no Buffer 01/01 13h; YouTube tirado do S&C 15965 (só TikTok). | 01/01 13h: Buffer deu erro \"daily posting limit\" (post 6b2b8adcf246ed45ed06d957, status error; o canal não tinha recebido nenhum envio nas 24h anteriores). Não saiu no YouTube. Volta quando houver vaga."
   },
   {
    "vid": "rv_quebrada_034",
